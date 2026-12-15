@@ -1,0 +1,122 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.finanzas.pge_mef_snapshot.v1",
+    "entidad_fuente": "Ministerio de Desarrollo Económico y Productivo (ex MEF)",
+    "urls_oficiales": [
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/CUENTA-AHORRO-INVERSION-FINANCIAMIENTO.pdf",
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/22-CN_Por-Funcional.pdf",
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/1.-Programacion-Estrategia-y-Sostenibilidad-Fiscal.pdf",
+      "https://www.economicoproductivo.gob.ec/wp-content/plugins/download-monitor/download.php?id=18697",
+      "https://www.economicoproductivo.gob.ec/wp-content/plugins/download-monitor/download.php?id=18679"
+    ],
+    "tiempo_validez": {
+      "desde": "2026-01-01",
+      "hasta": "2026-12-31"
+    },
+    "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+    "base_legal": "CRE Arts. 286, 292-299, DT 18, DT 22; COPLAFIP Arts. 177-innum-2 (ex-Art. 81 derogado 2020), 177-innum-3 (ex-Art. 124 derogado 2020) y Disposición Transitoria Vigésima Sexta"
+  },
+  "pge_2026": {
+    "ejercicio": 2026,
+    "fuente_pdf": "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/CUENTA-AHORRO-INVERSION-FINANCIAMIENTO.pdf",
+    "pib_estimado_usd": 139046640000.0,
+    "presupuesto_inicial_estado_pie_usd": 46255572824.33,
+    "sobre_la_linea": {
+      "ingresos_totales_usd": 30120601628.75,
+      "ingresos_permanentes_usd": 21679911709.87,
+      "desglose_ingresos_permanentes_usd": {
+        "impuestos": 17557892708.59,
+        "tasas_y_contribuciones": 2224772302.41,
+        "venta_bienes_y_servicios": 64720819.27,
+        "rentas_y_multas": 533896792.48,
+        "transferencias_corrientes": 1296174863.26,
+        "otros_ingresos": 2454223.86
+      },
+      "ingresos_no_permanentes_usd": 8440689918.88,
+      "gastos_totales_usd": 35534402317.53,
+      "gastos_permanentes_usd": 23482204107.07,
+      "desglose_gastos_permanentes_usd": {
+        "gastos_en_personal": 10079151247.16,
+        "bienes_y_servicios_consumo": 2489993888.85,
+        "gastos_financieros_intereses": 4469763760.14,
+        "otros_gastos_corrientes": 191188409.49,
+        "transferencias_corrientes": 6252106801.43,
+        "transferencias_iess": 2921315343.0,
+        "transferencias_issfa": 455757244.0,
+        "transferencias_isspol": 311370573.4,
+        "bonos_proteccion_social": 1627486058.45
+      },
+      "gastos_no_permanentes_usd": 12052198210.46,
+      "desglose_gastos_no_permanentes_usd": {
+        "bienes_larga_duracion": 5556150638.56,
+        "transferencias_capital_total": 4314577297.05,
+        "transferencias_capital_gads": 3727370276.64,
+        "plan_anual_inversiones_proyectos": 2181470274.85
+      },
+      "resultado_primario_usd": -944036928.64,
+      "resultado_global_usd": -5413800688.78,
+      "resultado_global_pct_pib": -3.89
+    },
+    "bajo_la_linea": {
+      "financiamiento_publico_usd": 16054971195.58,
+      "amortizaciones_deuda_publica_usd": 8351571005.44,
+      "otros_pasivos_usd": 2161240170.14
+    },
+    "verificacion_regla_fiscal_art_286_cre": {
+      "ingresos_permanentes_usd": 21679911709.87,
+      "gastos_permanentes_usd": 23482204107.07,
+      "saldo_permanente_usd": -1802292397.2,
+      "cumple_regla_estricta_ip_ge_gp": false,
+      "nota_constitucional": "CRE Art. 286 y COPLAFIP Art. 177-innum-2 (ex-Art. 81 derogado 2020) exigen financiar egresos permanentes únicamente con ingresos permanentes (salvo excepciones temporales de salud, educación y justicia). Proforma 2026 presenta déficit permanente de USD -1.802,29 millones."
+    },
+    "asignaciones_funcionales_constitucionales": {
+      "fuente_pdf": "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/22-CN_Por-Funcional.pdf",
+      "salud_g00_usd": 5623427325.0,
+      "salud_pct_pib_2026": 4.044,
+      "salud_meta_dt22_cre_pct_pib": 4.0,
+      "salud_cumple_4pct_pib": true,
+      "educacion_i00_usd": 7329272894.19,
+      "educacion_pct_pib_2026": 5.271,
+      "educacion_meta_dt18_cre_pct_pib": 6.0,
+      "educacion_cumple_6pct_pib": false,
+      "proteccion_social_j00_usd": 6635815210.06,
+      "orden_publico_seguridad_c00_usd": 2635813712.63,
+      "defensa_b00_usd": 1953102781.46
+    }
+  },
+  "pge_2027_proforma": {
+    "ejercicio": 2027,
+    "fuente_pdf": "https://www.economicoproductivo.gob.ec/wp-content/plugins/download-monitor/download.php?id=18697",
+    "ingresos_totales_usd": 34426575136.79,
+    "ingresos_permanentes_usd": 24863051285.88,
+    "ingresos_no_permanentes_usd": 9563523850.91,
+    "gastos_totales_usd": 38838426869.92,
+    "gastos_permanentes_usd": 25896225324.92,
+    "gastos_no_permanentes_usd": 12942201545.0,
+    "transferencias_gads_corrientes_usd": 1280539653.57,
+    "transferencias_gads_capital_usd": 3065373681.9,
+    "resultado_primario_usd": 686296551.19,
+    "resultado_global_usd": -4411851733.13,
+    "resultado_global_pct_pib": -3.1,
+    "saldo_regla_fiscal_permanentes_usd": -1033174039.04,
+    "cumple_regla_estricta_ip_ge_gp": false
+  },
+  "deuda_publica_coplafip_jul2026": {
+    "fecha_corte": "2026-07-31",
+    "fuente_xlsx": "https://www.economicoproductivo.gob.ec/wp-content/plugins/download-monitor/download.php?id=18679",
+    "deuda_externa_usd": 51474515874.11,
+    "deuda_interna_usd": 16332734382.92,
+    "deuda_publica_total_spnf_ss_usd": 67807250257.03,
+    "pib_nominal_bce_jul2026_usd": 136017057000.0,
+    "indicador_deuda_pib_pct": 49.852,
+    "deuda_gads_interna_usd": 1213949021.77,
+    "limites_coplafip_art_124": {
+      "techo_estructural_permanente_pct_pib": 40.0,
+      "techo_transitorio_2025_pct_pib": 57.0,
+      "meta_convergencia_2030_pct_pib": 45.0,
+      "supera_techo_estructural_40pct": true,
+      "brecha_vs_40pct_pp": 9.852,
+      "dentro_techo_transitorio_57pct": true
+    }
+  }
+}

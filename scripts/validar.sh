@@ -7,7 +7,7 @@
 # Uso:
 #   bash scripts/validar.sh              # validación completa estándar (CI: todos los motores profundos Lean 4)
 #   bash scripts/validar.sh --sin-build  # omite compilación Lean 4
-#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 416 sembradas negativas
+#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 425 sembradas negativas
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -43,6 +43,8 @@ python3 -O scripts/generar_pruebas_fase7a.py --verificar
 python3 -O scripts/auditar_2148_l4.py --verificar
 python3 -O scripts/generar_benchmark_semantica.py --verificar
 python3 -O scripts/generar_pruebas_fase7b.py --verificar
+python3 -O scripts/verificar_datos_gobierno.py --verificar
+python3 -O scripts/generar_pruebas_fase7c.py --verificar
 
 echo "[2/5] Verificando higiene estricta (0 rastros comerciales, 0 sorry/axiom/native_decide, 0 HTML)..."
 if grep -rnEi --exclude-dir='.git' --exclude-dir='.lake' "$PAT" corpus/ leyes/ reglamentos/ reglas/ fuentes/ informes/ lean/ evaluacion/ Normativa/ Estado/ Finanzas/ Operacion/ datos/ ; then
@@ -95,12 +97,14 @@ print(
 )
 PYEOF
 
-echo "[4/5] Ejecutando pruebas unitarias Python (-O) y auditorías Z3 Fases 7A y 7B..."
+echo "[4/5] Ejecutando pruebas unitarias Python (-O) y auditorías Z3 Fases 7A, 7B y 7C..."
 "$Z3_PY" -O scripts/auditar_fase7a_z3.py --verificar
 "$Z3_PY" -O scripts/auditar_fase7b_z3.py --verificar
+"$Z3_PY" -O scripts/auditar_fase7c_z3.py --verificar
 python3 -O -m unittest -v scripts/test_verificador_fuentes.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7a.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7b.py
+"$Z3_PY" -O -m unittest -v scripts/test_fase7c.py
 
 echo "[5/5] Verificando Lean 4.36.0 (TODOS los motores profundos, 100 % axiomas/control y sembradas negativas)..."
 if [ "$SIN_BUILD" -eq 0 ]; then
@@ -143,7 +147,7 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         echo "  [Lean] +${mod}:olean (secuencial)"
         "${LAKE_SEQ[@]}" build "+${mod}:olean"
       done
-      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Fase7B.Comun         LeyesEc.Fase7B.Peldano2.Inventario2A         LeyesEc.Fase7B.Peldano2.DdhhBloque2B         LeyesEc.Fase7B.Peldano2.ComunidadAndina2C         LeyesEc.Fase7B.Peldano2.TratadosSectoriales2D         LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E         LeyesEc.Fase7B.CcModuladas         LeyesEc.Fase7B.AuditoriaL4         LeyesEc.Fase7B.Hallazgos7B         LeyesEc.Fase7B         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc; do
+      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Fase7B.Comun         LeyesEc.Fase7B.Peldano2.Inventario2A         LeyesEc.Fase7B.Peldano2.DdhhBloque2B         LeyesEc.Fase7B.Peldano2.ComunidadAndina2C         LeyesEc.Fase7B.Peldano2.TratadosSectoriales2D         LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E         LeyesEc.Fase7B.CcModuladas         LeyesEc.Fase7B.AuditoriaL4         LeyesEc.Fase7B.Hallazgos7B         LeyesEc.Fase7B         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc.Fase7C         LeyesEc; do
         echo "  [Lean] +${mod}:olean"
         "${LAKE_PAR[@]}" build "+${mod}:olean"
       done
@@ -177,7 +181,7 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         SEM_COUNT=$((SEM_COUNT + 1))
       done
     else
-      for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean pruebas/sembrada-fase7b*.lean; do
+      for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean pruebas/sembrada-fase7b*.lean pruebas/sembrada-fase7c*.lean; do
         if lake env lean "$f" >/dev/null 2>&1; then
           echo "ERROR: sembrada negativa $f compiló" >&2
           exit 1

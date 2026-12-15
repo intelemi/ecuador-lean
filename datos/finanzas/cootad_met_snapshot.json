@@ -1,0 +1,109 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.finanzas.cootad_met_snapshot.v1",
+    "entidad_fuente": "Ministerio de Desarrollo Económico y Productivo (ex MEF) + Consejo Nacional de Competencias (CNC)",
+    "urls_oficiales": [
+      "https://www.economicoproductivo.gob.ec/mas-recursos-para-obras-en-el-gobierno-de-daniel-noboa-asignacion-anual-a-los-gad-se-incrementa-a-usd-3-857-millones/",
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/2026/10/grafico-2-1024x543.png",
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/Anexo-2.-Justificativo-ingresos-y-egresos.pdf",
+      "https://www.competencias.gob.ec/wp-content/uploads/2024/05/Informe-Modelo-de-Equidad-Territorial-2023.pdf"
+    ],
+    "tiempo_validez": {
+      "desde": "2026-01-01",
+      "hasta": "2026-12-31"
+    },
+    "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+    "base_legal": "CRE Art. 271; COOTAD Arts. 192, 193, 194, 195"
+  },
+  "reglas_legales_cootad": {
+    "participacion_ingresos_permanentes_pct": 21.0,
+    "participacion_ingresos_no_permanentes_pct": 10.0,
+    "distribucion_por_nivel_art_192": {
+      "consejos_provinciales_pct": 27.0,
+      "municipios_y_distritos_metropolitanos_pct": 67.0,
+      "juntas_parroquiales_rurales_pct": 6.0
+    },
+    "estructura_formula_art_193_194": {
+      "monto_a": "Asignación histórica fija equivalente al año 2010",
+      "monto_b_criterios_constitucionales": [
+        "Tamaño poblacional",
+        "Densidad poblacional",
+        "Necesidades Básicas Insatisfechas (NBI)",
+        "Logros en mejoramiento de niveles de vida",
+        "Esfuerzo fiscal",
+        "Esfuerzo administrativo",
+        "Cumplimiento de metas del Plan Nacional de Desarrollo y PDOT"
+      ],
+      "recalculo_cuatrimestral": true
+    }
+  },
+  "asignaciones_nacionales_met_millones_usd": {
+    "proforma_inicial_2026_met": 3379.25,
+    "proforma_inicial_2026_total_transferencias_gads": 3727.37,
+    "actualizacion_octubre_2026": {
+      "total_2025": 3402.79,
+      "total_2026": 3857.34,
+      "incremento_absoluto_2026_vs_2025": 454.55,
+      "incremento_pct_real_anual_2026_vs_2025": 13.36,
+      "variacion_publicada_mef_vs_3er_cuatrimestre_2025_pct": 11.78,
+      "por_nivel_gobierno": {
+        "consejos_provinciales": {
+          "usd_millones_2025": 919.0,
+          "usd_millones_2026": 1041.48,
+          "participacion_real_2026_pct": 27.0,
+          "cuota_legal_cootad_pct": 27.0
+        },
+        "municipios": {
+          "usd_millones_2025": 2280.49,
+          "usd_millones_2026": 2585.28,
+          "participacion_real_2026_pct": 67.0224,
+          "cuota_legal_cootad_pct": 67.0
+        },
+        "juntas_parroquiales": {
+          "usd_millones_2025": 203.3,
+          "usd_millones_2026": 230.58,
+          "participacion_real_2026_pct": 5.9777,
+          "cuota_legal_cootad_pct": 6.0
+        }
+      }
+    }
+  },
+  "verificacion_teorica_vs_proforma_2026": {
+    "21pct_ip_bruto_millones": 4552.78,
+    "10pct_inp_bruto_millones": 844.07,
+    "suma_bruta_sin_exclusiones_millones": 5396.85,
+    "asignacion_met_proforma_inicial_millones": 3379.25,
+    "asignacion_met_actualizada_oct2026_millones": 3857.34,
+    "nota_exclusiones_art_192": "La diferencia frente al 21%/10% bruto corresponde a exclusiones legales de la base de cálculo del COOTAD Art. 192 (derivados importados, preasignaciones específicas y financiamiento)."
+  },
+  "piloto_santo_domingo_met": {
+    "nota_disponibilidad_desglose_individual": "Los acuerdos ministeriales cuatrimestrales del MET en economicoproductivo.gob.ec/acuerdos-ministeriales-met-2020/ y /met-historico/ retornaron HTTP 404 tras la migración de dominio finanzas.gob.ec -> economicoproductivo.gob.ec. El detalle de ingresos por transferencias fiscales del GAD Provincial Santo Domingo de los Tsáchilas se complementa desde su matriz presupuestaria LOTAIP en el Pilar Operación; las asignaciones del GAD Municipal de Santo Domingo requieren consulta desde IP de Ecuador por ConnectTimeout de www.santodomingo.gob.ec.",
+    "entidades_beneficiarias_provincia_23": [
+      {
+        "nivel": "Provincial",
+        "nombre": "GAD Provincial de Santo Domingo de los Tsáchilas",
+        "ruc": "1768139620001",
+        "dpa": "23"
+      },
+      {
+        "nivel": "Municipal",
+        "nombre": "GAD Municipal de Santo Domingo",
+        "ruc": "1760004060001",
+        "dpa": "2301"
+      },
+      {
+        "nivel": "Municipal",
+        "nombre": "GAD Municipal del Cantón La Concordia",
+        "ruc": "0860040700001",
+        "dpa": "2302",
+        "alerta_mef": "Codificado aún en 08/0808 en eSIGEF"
+      },
+      {
+        "nivel": "Parroquial",
+        "nombre": "7 Juntas Parroquiales Rurales de Santo Domingo + 3 de La Concordia",
+        "cantidad": 10,
+        "dpa": "230151-230157 / 230251-230253"
+      }
+    ]
+  }
+}

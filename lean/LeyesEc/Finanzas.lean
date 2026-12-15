@@ -1,5 +1,7 @@
 import LeyesEc.Jerarquia
 import LeyesEc.Instituciones
+import LeyesEc.Finanzas.Presupuesto
+import LeyesEc.Finanzas.ContratacionSERCOP
 
 /-!
 # LeyesEc.Finanzas — Pilar 3 de Gobierno Completo (`Finanzas/`)

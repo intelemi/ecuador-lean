@@ -1,0 +1,603 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.operacion.parametros_ciudadania.v1",
+    "entidades_fuente": [
+      {
+        "entidad": "Servicio de Rentas Internas (SRI)",
+        "url_oficial": "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/58a7f4f6-ab51-48b6-b9ff-a8e97e1a28ef/Tablas%20de%20c%c3%a1lculo%20de%20Impuesto%20a%20la%20Renta.pdf",
+        "sha256_pdf": "726b44d1f38e67524d228202c1ba0052efab44917657f534d8cc47ad87c91765"
+      },
+      {
+        "entidad": "Instituto Ecuatoriano de Seguridad Social (IESS)",
+        "url_oficial": "https://www.iess.gob.ec/es/web/guest/21",
+        "sha256_html": "92f6abe263acbeec12b27c85e7d1b388b6687f7a6eb1a4ac50651b9a4f24372e",
+        "nota_higiene": "El PDF Ley_seguridad_social.pdf del portal IESS fue descartado automáticamente por contener marcas comerciales de terceros."
+      },
+      {
+        "entidad": "Asamblea Nacional / Consejo Nacional Electoral (CNE)",
+        "url_oficial": "https://www.asambleanacional.gob.ec/es/pleno-asambleistas"
+      }
+    ],
+    "tiempo_validez": {
+      "desde": "2026-01-01",
+      "hasta": "2026-12-31"
+    },
+    "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+    "base_legal": "LRTI Art. 36-37; Res. NAC-DGERCGC25-00000043; Ley Seguridad Social; CRE Art. 118; Código de la Democracia Art. 164"
+  },
+  "sri_impuesto_renta": {
+    "personas_naturales_2025": {
+      "resolucion": "NAC-DGERCGC24-00000041 (R.O. 5to Supl. 708, 20-dic-2024)",
+      "tramos": [
+        {
+          "fraccion_basica_usd": 0,
+          "exceso_hasta_usd": 12081,
+          "impuesto_fraccion_basica_usd": 0,
+          "pct_excedente": 0
+        },
+        {
+          "fraccion_basica_usd": 12081,
+          "exceso_hasta_usd": 15387,
+          "impuesto_fraccion_basica_usd": 0,
+          "pct_excedente": 5
+        },
+        {
+          "fraccion_basica_usd": 15387,
+          "exceso_hasta_usd": 19978,
+          "impuesto_fraccion_basica_usd": 165,
+          "pct_excedente": 10
+        },
+        {
+          "fraccion_basica_usd": 19978,
+          "exceso_hasta_usd": 26422,
+          "impuesto_fraccion_basica_usd": 624,
+          "pct_excedente": 12
+        },
+        {
+          "fraccion_basica_usd": 26422,
+          "exceso_hasta_usd": 34770,
+          "impuesto_fraccion_basica_usd": 1398,
+          "pct_excedente": 15
+        },
+        {
+          "fraccion_basica_usd": 34770,
+          "exceso_hasta_usd": 46089,
+          "impuesto_fraccion_basica_usd": 2650,
+          "pct_excedente": 20
+        },
+        {
+          "fraccion_basica_usd": 46089,
+          "exceso_hasta_usd": 61359,
+          "impuesto_fraccion_basica_usd": 4914,
+          "pct_excedente": 25
+        },
+        {
+          "fraccion_basica_usd": 61359,
+          "exceso_hasta_usd": 81817,
+          "impuesto_fraccion_basica_usd": 8731,
+          "pct_excedente": 30
+        },
+        {
+          "fraccion_basica_usd": 81817,
+          "exceso_hasta_usd": 108810,
+          "impuesto_fraccion_basica_usd": 14869,
+          "pct_excedente": 35
+        },
+        {
+          "fraccion_basica_usd": 108810,
+          "exceso_hasta_usd": null,
+          "impuesto_fraccion_basica_usd": 24316,
+          "pct_excedente": 37
+        }
+      ]
+    },
+    "personas_naturales_2026": {
+      "resolucion": "NAC-DGERCGC25-00000043 (R.O. 2do Supl. 194, 30-dic-2025)",
+      "tramos": [
+        {
+          "fraccion_basica_usd": 0,
+          "exceso_hasta_usd": 12208,
+          "impuesto_fraccion_basica_usd": 0,
+          "pct_excedente": 0
+        },
+        {
+          "fraccion_basica_usd": 12208,
+          "exceso_hasta_usd": 15549,
+          "impuesto_fraccion_basica_usd": 0,
+          "pct_excedente": 5
+        },
+        {
+          "fraccion_basica_usd": 15549,
+          "exceso_hasta_usd": 20188,
+          "impuesto_fraccion_basica_usd": 167,
+          "pct_excedente": 10
+        },
+        {
+          "fraccion_basica_usd": 20188,
+          "exceso_hasta_usd": 26700,
+          "impuesto_fraccion_basica_usd": 631,
+          "pct_excedente": 12
+        },
+        {
+          "fraccion_basica_usd": 26700,
+          "exceso_hasta_usd": 35136,
+          "impuesto_fraccion_basica_usd": 1412,
+          "pct_excedente": 15
+        },
+        {
+          "fraccion_basica_usd": 35136,
+          "exceso_hasta_usd": 46575,
+          "impuesto_fraccion_basica_usd": 2678,
+          "pct_excedente": 20
+        },
+        {
+          "fraccion_basica_usd": 46575,
+          "exceso_hasta_usd": 62005,
+          "impuesto_fraccion_basica_usd": 4965,
+          "pct_excedente": 25
+        },
+        {
+          "fraccion_basica_usd": 62005,
+          "exceso_hasta_usd": 82679,
+          "impuesto_fraccion_basica_usd": 8823,
+          "pct_excedente": 30
+        },
+        {
+          "fraccion_basica_usd": 82679,
+          "exceso_hasta_usd": 109956,
+          "impuesto_fraccion_basica_usd": 15025,
+          "pct_excedente": 35
+        },
+        {
+          "fraccion_basica_usd": 109956,
+          "exceso_hasta_usd": null,
+          "impuesto_fraccion_basica_usd": 24572,
+          "pct_excedente": 37
+        }
+      ]
+    },
+    "sociedades_lrti_art_37": {
+      "tarifa_general_pct": 25.0,
+      "tarifa_paraisos_fiscales_o_incumplimiento_societario_pct": 28.0,
+      "rebaja_micro_pequena_empresa_o_exportadores_habituales_pp": -3.0,
+      "tarifa_efectiva_micro_pequena_pct": 22.0
+    }
+  },
+  "iess_seguridad_social": {
+    "tasas_aportacion_pct": {
+      "sector_privado_relacion_dependencia": {
+        "aporte_personal_pct": 9.45,
+        "aporte_patronal_pct": 11.15,
+        "total_iess_pct": 20.6,
+        "iece_secap_patronal_adicional_pct": 1.0,
+        "fondo_reserva_mensual_pct": 8.33,
+        "nota": "A partir del mes 13 con el mismo empleador se paga 8,33% de fondo de reserva."
+      },
+      "sector_publico_losep_y_loep": {
+        "aporte_personal_pct": 11.45,
+        "aporte_patronal_pct": 9.15,
+        "total_iess_pct": 20.6,
+        "fondo_reserva_mensual_pct": 8.33
+      },
+      "afiliacion_voluntaria_e_independiente": {
+        "aporte_total_pct": 17.6,
+        "nota": "Sin seguro de desempleo (2% personal / 1% patronal)."
+      }
+    },
+    "requisitos_jubilacion_ordinaria_vejez": [
+      {
+        "condicion": "Sin límite de edad",
+        "edad_minima": null,
+        "anios_aportacion_min": 40,
+        "imposiciones_min": 480
+      },
+      {
+        "condicion": "60 años o más",
+        "edad_minima": 60,
+        "anios_aportacion_min": 30,
+        "imposiciones_min": 360
+      },
+      {
+        "condicion": "65 años o más",
+        "edad_minima": 65,
+        "anios_aportacion_min": 15,
+        "imposiciones_min": 180
+      },
+      {
+        "condicion": "70 años o más",
+        "edad_minima": 70,
+        "anios_aportacion_min": 10,
+        "imposiciones_min": 120
+      }
+    ],
+    "base_calculo_pension": "Promedio de los 5 mejores años de sueldos/salarios sobre los cuales se aportó (60 meses), multiplicado por el coeficiente de años de aportación.",
+    "coeficientes_jubilacion_vejez": [
+      {
+        "anios_aportacion": 5,
+        "imposiciones_minimas": 60,
+        "coeficiente": 0.4375
+      },
+      {
+        "anios_aportacion": 6,
+        "imposiciones_minimas": 72,
+        "coeficiente": 0.45
+      },
+      {
+        "anios_aportacion": 7,
+        "imposiciones_minimas": 84,
+        "coeficiente": 0.4625
+      },
+      {
+        "anios_aportacion": 8,
+        "imposiciones_minimas": 96,
+        "coeficiente": 0.475
+      },
+      {
+        "anios_aportacion": 9,
+        "imposiciones_minimas": 108,
+        "coeficiente": 0.4875
+      },
+      {
+        "anios_aportacion": 10,
+        "imposiciones_minimas": 120,
+        "coeficiente": 0.5
+      },
+      {
+        "anios_aportacion": 11,
+        "imposiciones_minimas": 132,
+        "coeficiente": 0.5125
+      },
+      {
+        "anios_aportacion": 12,
+        "imposiciones_minimas": 144,
+        "coeficiente": 0.525
+      },
+      {
+        "anios_aportacion": 13,
+        "imposiciones_minimas": 156,
+        "coeficiente": 0.5375
+      },
+      {
+        "anios_aportacion": 14,
+        "imposiciones_minimas": 168,
+        "coeficiente": 0.55
+      },
+      {
+        "anios_aportacion": 15,
+        "imposiciones_minimas": 180,
+        "coeficiente": 0.5625
+      },
+      {
+        "anios_aportacion": 16,
+        "imposiciones_minimas": 192,
+        "coeficiente": 0.575
+      },
+      {
+        "anios_aportacion": 17,
+        "imposiciones_minimas": 204,
+        "coeficiente": 0.5875
+      },
+      {
+        "anios_aportacion": 18,
+        "imposiciones_minimas": 216,
+        "coeficiente": 0.6
+      },
+      {
+        "anios_aportacion": 19,
+        "imposiciones_minimas": 228,
+        "coeficiente": 0.6125
+      },
+      {
+        "anios_aportacion": 20,
+        "imposiciones_minimas": 240,
+        "coeficiente": 0.625
+      },
+      {
+        "anios_aportacion": 21,
+        "imposiciones_minimas": 252,
+        "coeficiente": 0.6375
+      },
+      {
+        "anios_aportacion": 22,
+        "imposiciones_minimas": 264,
+        "coeficiente": 0.65
+      },
+      {
+        "anios_aportacion": 23,
+        "imposiciones_minimas": 276,
+        "coeficiente": 0.6625
+      },
+      {
+        "anios_aportacion": 24,
+        "imposiciones_minimas": 288,
+        "coeficiente": 0.675
+      },
+      {
+        "anios_aportacion": 25,
+        "imposiciones_minimas": 300,
+        "coeficiente": 0.6875
+      },
+      {
+        "anios_aportacion": 26,
+        "imposiciones_minimas": 312,
+        "coeficiente": 0.7
+      },
+      {
+        "anios_aportacion": 27,
+        "imposiciones_minimas": 324,
+        "coeficiente": 0.7125
+      },
+      {
+        "anios_aportacion": 28,
+        "imposiciones_minimas": 336,
+        "coeficiente": 0.725
+      },
+      {
+        "anios_aportacion": 29,
+        "imposiciones_minimas": 348,
+        "coeficiente": 0.7375
+      },
+      {
+        "anios_aportacion": 30,
+        "imposiciones_minimas": 360,
+        "coeficiente": 0.75
+      },
+      {
+        "anios_aportacion": 31,
+        "imposiciones_minimas": 372,
+        "coeficiente": 0.7625
+      },
+      {
+        "anios_aportacion": 32,
+        "imposiciones_minimas": 384,
+        "coeficiente": 0.775
+      },
+      {
+        "anios_aportacion": 33,
+        "imposiciones_minimas": 396,
+        "coeficiente": 0.7875
+      },
+      {
+        "anios_aportacion": 34,
+        "imposiciones_minimas": 408,
+        "coeficiente": 0.8
+      },
+      {
+        "anios_aportacion": 35,
+        "imposiciones_minimas": 420,
+        "coeficiente": 0.8125
+      },
+      {
+        "anios_aportacion": 36,
+        "imposiciones_minimas": 432,
+        "coeficiente": 0.825
+      },
+      {
+        "anios_aportacion": 37,
+        "imposiciones_minimas": 444,
+        "coeficiente": 0.8375
+      },
+      {
+        "anios_aportacion": 38,
+        "imposiciones_minimas": 456,
+        "coeficiente": 0.85
+      },
+      {
+        "anios_aportacion": 39,
+        "imposiciones_minimas": 468,
+        "coeficiente": 0.8625
+      },
+      {
+        "anios_aportacion": 40,
+        "imposiciones_minimas": 480,
+        "coeficiente": 1.0
+      }
+    ],
+    "nota_reforma_salto_40_anios": "Entre 5 y 39 años el coeficiente crece +0,0125/año (39 años = 0,8625), con un salto discreto de +0,1375 al alcanzar 40 años (1,0000 = 100%)."
+  },
+  "cne_asignacion_escanos": {
+    "formula_constitucional_art_118_cre": {
+      "nacionales": 15,
+      "provinciales_base_por_provincia": 2,
+      "provinciales_adicional_por_poblacion": "1 asambleísta adicional por cada 200.000 habitantes o fracción que supere los 150.000, según último censo nacional (INEC 2022)",
+      "exterior": 6,
+      "metodo_asignacion_vigente_art_164_cod_democracia": "D'Hondt (divisores 1, 2, 3, 4..., vigente desde reforma del 24-07-2025, R.O. 2S 88)",
+      "metodo_aplicado_elecciones_feb_2025": "Webster (divisores impares 1, 3, 5, 7..., vigente entre 2020 y julio 2025)"
+    },
+    "comparativa_total": {
+      "historico_censo_2010": {
+        "nacionales": 15,
+        "provinciales": 116,
+        "exterior": 6,
+        "total": 137
+      },
+      "elecciones_2025_censo_2022": {
+        "nacionales": 15,
+        "provinciales": 130,
+        "exterior": 6,
+        "total": 151
+      },
+      "incremento_total": 14
+    },
+    "verificacion_pleno_asamblea_web_2026": {
+      "url_verificada": "https://www.asambleanacional.gob.ec/es/pleno-asambleistas",
+      "http_status": 200,
+      "total_asambleistas_publicado": 151,
+      "mujeres_publicado": 68,
+      "hombres_publicado": 83,
+      "porcentaje_mujeres_publicado_web": 43.71,
+      "porcentaje_mujeres_calculado_exacto": 45.03,
+      "anomalia_aritmetica_web_asamblea": "El portal de la Asamblea Nacional reporta 68 mujeres (43,71%) y 83 hombres (56,29%) sobre 151, pero 68/151 = 45,03% y 83/151 = 54,97% (los porcentajes mostrados corresponden a 66/151 y 85/151)."
+    },
+    "distribucion_provincial_2025_vs_historica": [
+      {
+        "dpa": "01",
+        "provincia": "Azuay",
+        "escanos_2021_137": 5,
+        "escanos_2025_151": 6,
+        "delta": 1
+      },
+      {
+        "dpa": "02",
+        "provincia": "Bolívar",
+        "escanos_2021_137": 3,
+        "escanos_2025_151": 3,
+        "delta": 0
+      },
+      {
+        "dpa": "03",
+        "provincia": "Cañar",
+        "escanos_2021_137": 3,
+        "escanos_2025_151": 3,
+        "delta": 0
+      },
+      {
+        "dpa": "04",
+        "provincia": "Carchi",
+        "escanos_2021_137": 3,
+        "escanos_2025_151": 3,
+        "delta": 0
+      },
+      {
+        "dpa": "05",
+        "provincia": "Cotopaxi",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 4,
+        "delta": 0
+      },
+      {
+        "dpa": "06",
+        "provincia": "Chimborazo",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 4,
+        "delta": 0
+      },
+      {
+        "dpa": "07",
+        "provincia": "El Oro",
+        "escanos_2021_137": 5,
+        "escanos_2025_151": 5,
+        "delta": 0
+      },
+      {
+        "dpa": "08",
+        "provincia": "Esmeraldas",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 5,
+        "delta": 1
+      },
+      {
+        "dpa": "09",
+        "provincia": "Guayas",
+        "escanos_2021_137": 20,
+        "escanos_2025_151": 24,
+        "delta": 4
+      },
+      {
+        "dpa": "10",
+        "provincia": "Imbabura",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 4,
+        "delta": 0
+      },
+      {
+        "dpa": "11",
+        "provincia": "Loja",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 4,
+        "delta": 0
+      },
+      {
+        "dpa": "12",
+        "provincia": "Los Ríos",
+        "escanos_2021_137": 6,
+        "escanos_2025_151": 6,
+        "delta": 0
+      },
+      {
+        "dpa": "13",
+        "provincia": "Manabí",
+        "escanos_2021_137": 9,
+        "escanos_2025_151": 10,
+        "delta": 1
+      },
+      {
+        "dpa": "14",
+        "provincia": "Morona Santiago",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 3,
+        "delta": 1
+      },
+      {
+        "dpa": "15",
+        "provincia": "Napo",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 2,
+        "delta": 0
+      },
+      {
+        "dpa": "16",
+        "provincia": "Pastaza",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 2,
+        "delta": 0
+      },
+      {
+        "dpa": "17",
+        "provincia": "Pichincha",
+        "escanos_2021_137": 16,
+        "escanos_2025_151": 19,
+        "delta": 3
+      },
+      {
+        "dpa": "18",
+        "provincia": "Tungurahua",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 5,
+        "delta": 1
+      },
+      {
+        "dpa": "19",
+        "provincia": "Zamora Chinchipe",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 2,
+        "delta": 0
+      },
+      {
+        "dpa": "20",
+        "provincia": "Galápagos",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 2,
+        "delta": 0
+      },
+      {
+        "dpa": "21",
+        "provincia": "Sucumbíos",
+        "escanos_2021_137": 3,
+        "escanos_2025_151": 3,
+        "delta": 0
+      },
+      {
+        "dpa": "22",
+        "provincia": "Orellana",
+        "escanos_2021_137": 2,
+        "escanos_2025_151": 3,
+        "delta": 1
+      },
+      {
+        "dpa": "23",
+        "provincia": "Santo Domingo de los Tsáchilas",
+        "escanos_2021_137": 4,
+        "escanos_2025_151": 4,
+        "delta": 0
+      },
+      {
+        "dpa": "24",
+        "provincia": "Santa Elena",
+        "escanos_2021_137": 3,
+        "escanos_2025_151": 4,
+        "delta": 1
+      }
+    ]
+  }
+}

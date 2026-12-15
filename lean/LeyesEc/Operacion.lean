@@ -1,4 +1,6 @@
 import LeyesEc.Instituciones
+import LeyesEc.Operacion.TransparenciaLOSEP
+import LeyesEc.Operacion.Ciudadania
 
 /-!
 # LeyesEc.Operacion — Pilar 4 de Gobierno Completo (`Operacion/`)
