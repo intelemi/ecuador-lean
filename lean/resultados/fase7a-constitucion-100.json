@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "norma": "constitucion-de-la-republica-del-ecuador",
+  "sha256_articulos_prefix": "1e3065650fc5",
+  "total_unidades": 507,
+  "articulos_numerados": 444,
+  "disposiciones_y_regimen_transicion": 63,
+  "unidades_sin_clasificar": 0,
+  "cobertura_porcentaje": 100.0,
+  "motor_profundo": 443,
+  "principio_rector_tipado": 64,
+  "por_motor": {
+    "disposicionesYRegimenTransicion": 63,
+    "titulo1_elementosEstadoYNacionalidad": 8,
+    "titulo2_derechosGarantiasDebidoProceso": 44,
+    "titulo3_garantiasConstitucionales": 11,
+    "titulo4_participacionYFuncionesEstado": 143,
+    "titulo5_organizacionTerritorialYCompetencias": 37,
+    "titulo6_regimenDesarrolloFiscalTributarioLaboral": 55,
+    "titulo7_buenVivirBiodiversidadYSistemas": 55,
+    "titulo8_relacionesInternacionalesYTratados": 6,
+    "titulo9_supremaciaCCYReformaConstitucional": 21
+  },
+  "por_regla": {
+    "DT_TRANSITORIAS_GENERALES_DEROGATORIA_FINAL": 63,
+    "T1_FORMA_ESTADO_IDIOMAS_TERRITORIO": 4,
+    "T1_IGUALDAD_EXTRANJEROS": 1,
+    "T1_NACIONALIDAD_NACIMIENTO_NATURALIZACION": 3,
+    "T2_APLICACION_PRO_PERSONA_NO_REGRESIVIDAD": 1,
+    "T2_DEBIDO_PROCESO_Y_PRIVACION_LIBERTAD": 8,
+    "T2_DERECHOS_LIBERTAD_PROTECCION_NATURALEZA": 9,
+    "T2_GRUPOS_ATENCION_PRIORITARIA": 21,
+    "T2_SUFRAGIO_OBLIGATORIO_FACULTATIVO": 5,
+    "T3_GARANTIAS_JURISDICCIONALES": 9,
+    "T3_GARANTIAS_NORMATIVAS_Y_POLITICAS": 2,
+    "T4_ADMINISTRACION_PUBLICA_ART225_237": 13,
+    "T4_FUNCION_EJECUTIVA_EXCEPCION_MUERTE_CRUZADA": 26,
+    "T4_FUNCION_JUDICIAL_Y_JUSTICIA_INDIGENA": 37,
+    "T4_FUNCION_LEGISLATIVA_Y_RESERVA_LEY": 23,
+    "T4_PARTICIPACION_Y_REVOCATORIA": 23,
+    "T4_TRANSPARENCIA_CONTROL_Y_ELECTORAL": 21,
+    "T5_AUTONOMIA_Y_ORGANIZACION_TERRITORIAL": 22,
+    "T5_COMPETENCIAS_EXCLUSIVAS_Y_ASIGNACIONES_GADS": 15,
+    "T6_REGIMEN_TRIBUTARIO_Y_FINANCIERO": 13,
+    "T6_REGLA_FISCAL_PRESUPUESTO_Y_DEUDA": 15,
+    "T6_SECTORES_ESTRATEGICOS_EMPRESAS_PUBLICAS": 6,
+    "T6_TRABAJO_PROPIEDAD_Y_PROHIBICION_CONFISCACION": 21,
+    "T7_BIODIVERSIDAD_AREAS_PROTEGIDAS_ART407": 21,
+    "T7_SISTEMAS_EDUCACION_SALUD_SEGURIDAD_SOCIAL": 34,
+    "T8_RATIFICACION_TRATADOS_Y_ARBITRAJE": 6,
+    "T9_REFORMA_ENMIENDA_Y_CONSTITUYENTE": 4,
+    "T9_SUPREMACIA_Y_CORTE_CONSTITUCIONAL": 17
+  },
+  "por_titulo": {
+    "Título I: ELEMENTOS CONSTITUTIVOS DEL ESTADO": {
+      "total": 9,
+      "motorProfundo": 8,
+      "principioRector": 1
+    },
+    "Título II: DERECHOS": {
+      "total": 74,
+      "motorProfundo": 44,
+      "principioRector": 30
+    },
+    "Título III: GARANTÍAS CONSTITUCIONALES": {
+      "total": 11,
+      "motorProfundo": 11,
+      "principioRector": 0
+    },
+    "Título IV: PARTICIPACIÓN Y ORGANIZACIÓN DEL PODER": {
+      "total": 143,
+      "motorProfundo": 143,
+      "principioRector": 0
+    },
+    "Título V: ORGANIZACIÓN TERRITORIAL DEL ESTADO": {
+      "total": 37,
+      "motorProfundo": 37,
+      "principioRector": 0
+    },
+    "Título VI: RÉGIMEN DE DESARROLLO": {
+      "total": 65,
+      "motorProfundo": 55,
+      "principioRector": 10
+    },
+    "Título VII: RÉGIMEN DEL BUEN VIVIR": {
+      "total": 76,
+      "motorProfundo": 55,
+      "principioRector": 21
+    },
+    "Título VIII: RELACIONES INTERNACIONALES": {
+      "total": 8,
+      "motorProfundo": 6,
+      "principioRector": 2
+    },
+    "Título IX: SUPREMACÍA DE LA CONSTITUCIÓN": {
+      "total": 21,
+      "motorProfundo": 21,
+      "principioRector": 0
+    },
+    "Disposiciones transitorias": {
+      "total": 28,
+      "motorProfundo": 28,
+      "principioRector": 0
+    },
+    "Disposiciones generales": {
+      "total": 3,
+      "motorProfundo": 3,
+      "principioRector": 0
+    },
+    "Disposición derogatoria": {
+      "total": 1,
+      "motorProfundo": 1,
+      "principioRector": 0
+    },
+    "RÉGIMEN DE TRANSICIÓN": {
+      "total": 30,
+      "motorProfundo": 30,
+      "principioRector": 0
+    },
+    "Disposición final": {
+      "total": 1,
+      "motorProfundo": 1,
+      "principioRector": 0
+    }
+  }
+}

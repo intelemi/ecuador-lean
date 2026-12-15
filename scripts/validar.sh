@@ -6,7 +6,7 @@
 # Uso:
 #   bash scripts/validar.sh              # validación completa estándar (CI)
 #   bash scripts/validar.sh --sin-build  # omite compilación Lean 4
-#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 388 sembradas
+#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 401 sembradas
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -35,6 +35,10 @@ PAT="$(python3 -c 'import base64, sys; print(base64.b64decode(sys.argv[1]).decod
 echo "[1/5] Verificando integridad estructural y SHA-256 (420 leyes + 16 reglamentos + manifiesto oficial)..."
 python3 -O scripts/verificar_corpus.py
 python3 -O scripts/generar_manifiesto_oficial.py --verificar
+python3 -O scripts/generar_instituciones_estado.py --verificar
+python3 -O scripts/generar_lean_fase7_constitucion100.py --verificar
+python3 -O scripts/generar_registro_fuentes.py --verificar
+python3 -O scripts/generar_pruebas_fase7a.py --verificar
 
 echo "[2/5] Verificando higiene estricta (0 rastros comerciales, 0 sorry/axiom/native_decide, 0 HTML)..."
 if grep -rnEi --exclude-dir='.git' --exclude-dir='.lake' "$PAT" corpus/ leyes/ reglamentos/ reglas/ fuentes/ informes/ lean/ ; then
@@ -88,7 +92,9 @@ print(
 PYEOF
 
 echo "[4/5] Ejecutando pruebas unitarias Python (-O)..."
+"$Z3_PY" -O scripts/auditar_fase7a_z3.py --verificar
 python3 -O -m unittest -v scripts/test_verificador_fuentes.py
+"$Z3_PY" -O -m unittest -v scripts/test_fase7a.py
 
 echo "[5/5] Verificando Lean 4.36.0 (lake build, axiomas y pruebas sembradas negativas)..."
 if [ "$SIN_BUILD" -eq 0 ]; then
@@ -116,22 +122,25 @@ if [ "$SIN_BUILD" -eq 0 ]; then
       done
       echo "  OK: árbol completo LeyesEc + todos los axiomas/control + $SEM_COUNT sembradas negativas rechazadas"
     else
-      lake build LeyesEc.Fase6
-      AX_OUT="$(lake env lean pruebas/fase6-axiomas.lean 2>&1)"
-      if printf '%s\n' "$AX_OUT" | grep -iE 'sorryAx|error:' ; then
-        echo "ERROR en fase6-axiomas.lean" >&2
-        exit 1
-      fi
+      lake build LeyesEc.Fase6 LeyesEc.Fase7
+      for ax in pruebas/fase6-axiomas.lean pruebas/fase7a-axiomas.lean; do
+        AX_OUT="$(lake env lean "$ax" 2>&1)"
+        if printf '%s\n' "$AX_OUT" | grep -iE 'sorryAx|Lean\.ofReduceBool|Lean\.trustCompiler|error:' ; then
+          echo "ERROR en $ax" >&2
+          exit 1
+        fi
+      done
       lake env lean pruebas/fase6-control.lean
+      lake env lean pruebas/fase7a-control.lean
       SEM_COUNT=0
-      for f in pruebas/sembrada-fase6*.lean; do
+      for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean; do
         if lake env lean "$f" >/dev/null 2>&1; then
           echo "ERROR: sembrada negativa $f compiló" >&2
           exit 1
         fi
         SEM_COUNT=$((SEM_COUNT + 1))
       done
-      echo "  OK: LeyesEc.Fase6, fase6-axiomas (98/98 teoremas), fase6-control y $SEM_COUNT/$SEM_COUNT sembradas Fase 6 rechazadas en kernel"
+      echo "  OK: LeyesEc.Fase6 + LeyesEc.Fase7, axiomas (98+69 teoremas), control y $SEM_COUNT/$SEM_COUNT sembradas Fase 6/7A rechazadas en kernel"
     fi
   )
 else

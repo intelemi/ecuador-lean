@@ -8,17 +8,18 @@ Monorepo abierto y gratuito mantenido por **Intelemi** como bien público digita
 
 | Dimensión | Total certificado | Detalle |
 | --- | ---: | --- |
-| Leyes vigentes (`leyes/`, `corpus/`) | **420** | `31.380` unidades normativas en Markdown + JSONL con SHA-256 |
+| Leyes vigentes (`leyes/`, `corpus/`) | **420** | `31.380` unidades normativas en Markdown + JSONL con SHA-256 (Constitución **100 % formalizada: 507/507 unidades**) |
 | Reglamentos generales vigentes (`reglamentos/`) | **16** | `3.459` unidades normativas en capa separada |
-| Hallazgos normativos certificados (Issues) | **187** | `0` falsos positivos, `0` duplicados, `290` descartes documentados |
-| Contraste contra fuentes oficiales limpias | **64 / 187** | `21` primarios R.O./Asamblea/CCE (`verificado-ro`) + `43` estatales limpios (`verificado-estatal`); `123` pendientes de cotejo primario (`requiere-cotejo-ro`) |
-| Teoremas formales Lean 4.36.0 (sin Mathlib) | **4.477** | `0 sorry`, `0 axiom` personalizados, `0 native_decide` |
-| Pruebas sembradas negativas en kernel Lean 4 | **388** | Mutaciones inválidas rechazadas deterministamente por el kernel |
-| Fuentes oficiales consolidadas (`fuentes/manifiesto_oficial.json`) | **187** | `52` documentos de auditoría R.O. + `94` facsímiles primarios + `41` sentencias CCE |
+| Pirámide Art. 425 e Instituciones Art. 225 | **197** | `98` instituciones activas (5 Funciones, Autónomos, GADs incl. Santo Domingo, Empresas Públicas) + `99` extintas/subrogadas (`188` relaciones) |
+| Hallazgos normativos certificados (Issues) | **189** | `187` Fase 1–6D + `2` Fase 7A (`CN7_01`, `IN7_01`), `0` falsos positivos, `0` duplicados, `294` descartes documentados |
+| Contraste contra fuentes oficiales limpias (línea base 1–6D) | **64 / 187** | `21` primarios R.O./Asamblea/CCE (`verificado-ro`) + `43` estatales limpios (`verificado-estatal`); `123` pendientes de cotejo primario (`requiere-cotejo-ro`); `CN7_01`/`IN7_01` añadidos en Fase 7A |
+| Teoremas formales Lean 4.36.0 (sin Mathlib) | **4.546** | `4.477` Fases 1–6 + `69` Fase 7A (`0 sorry`, `0 axiom` personalizados, `0 native_decide`) |
+| Pruebas sembradas negativas en kernel Lean 4 | **401** | `388` Fases 1–6 + `13` Fase 7A rechazadas determinísticamente por el kernel |
+| Registro Canónico y Manifiesto Oficial (`fuentes/`) | **28 + 187** | `28` orígenes oficiales Peldaños `1`–`8` (incl. Santo Domingo cantonal y provincial) + `187` documentos oficiales en `manifiesto_oficial.json` |
 
-## Distribución de los 187 hallazgos por prioridad (`P0`–`P3`)
+## Distribución de los hallazgos por prioridad (`P0`–`P3`)
 
-Cada uno de los 187 hallazgos está publicado como un **Issue abierto** en este repositorio con etiquetas de prioridad, tipo, área jurídica y estado de verificación frente al Registro Oficial:
+Los **187 hallazgos de la línea base Fases 1–6D** más los **2 hallazgos de Fase 7A** (`CN7_01` `P0-critico`, `IN7_01` `P1-alto` → **189 totales**) se publican como **Issues abiertos** con etiquetas de prioridad, tipo, área jurídica y estado de verificación frente al Registro Oficial (tabla de línea base Fases 1–6D):
 
 | Prioridad | Etiqueta | Cantidad | Criterio |
 | --- | --- | ---: | --- |
@@ -33,10 +34,10 @@ Cada uno de los 187 hallazgos está publicado como un **Issue abierto** en este 
 - `leyes/<slug>.md` — **420 leyes vigentes** en Markdown limpio, legible para juristas y optimizado para `git diff`.
 - `corpus/normas.jsonl` y `corpus/articulos/*.jsonl` — Corpus canónico JSONL determinista con huellas SHA-256.
 - `reglamentos/catalogo.jsonl` y `reglamentos/articulos/*.jsonl` — **16 reglamentos generales vigentes**.
-- `informes/` — **23 informes técnicos completos** (`informes/informe-maestro-420-leyes.md`, `informes/fase6d-auditoria-ro.md` y reportes por bloque/área).
-- `lean/` — Formalización completa en **Lean 4.36.0** (`lean/LeyesEc/`, `lean/pruebas/`, `lean/resultados/`, `lean/datos/`).
+- `informes/` — **24 informes técnicos completos** (`informes/informe-maestro-420-leyes.md`, `informes/fase6d-auditoria-ro.md`, `informes/fase7a-piramide-instituciones-constitucion.md` y reportes por bloque/área).
+- `lean/` — Formalización completa en **Lean 4.36.0** (`LeyesEc.Jerarquia`, `LeyesEc.Instituciones`, `LeyesEc.Fase7.Constitucion100`, `lean/LeyesEc/`, `lean/pruebas/`, `lean/resultados/`, `lean/datos/`).
 - `reglas/` — Representación intermedia (IR) de reglas normativas extraídas.
-- `fuentes/` — `manifiesto_oficial.json` (índice unificado de URLs oficiales `.gob.ec`/`.fin.ec` y SHA-256), `manifiesto-oficiales.jsonl` y `sentencias/*.yaml` (41 sentencias CCE).
+- `fuentes/` — `instituciones_estado.json` (197 instituciones del Estado Art. 225 CRE), `registro_fuentes.json` (28 orígenes oficiales Peldaños 1–8), `manifiesto_oficial.json`, `manifiesto-oficiales.jsonl` y `sentencias/*.yaml` (41 sentencias CCE).
 - `scripts/` — Validación global, consulta rápida, monitor del Registro Oficial y verificador independiente de fuentes oficiales.
 
 ## Guía rápida para juristas y desarrolladores
@@ -60,7 +61,7 @@ bash scripts/validar.sh
 # Validación rápida sin compilar Lean
 bash scripts/validar.sh --sin-build
 
-# Compilación total de todo el árbol Lean (420 leyes + 388 pruebas sembradas)
+# Compilación total de todo el árbol Lean (420 leyes + 401 pruebas sembradas)
 bash scripts/validar.sh --completo
 ```
 
