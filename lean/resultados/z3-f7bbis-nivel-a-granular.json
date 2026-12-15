@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "bloque": "7B-bis",
+  "z3_version": "5.5.0",
+  "previos_acumulados_7c": 199,
+  "total_nuevos_7bbis": 2,
+  "total_acumulado_monorepo": 201,
+  "duplicados_contra_previos": 0,
+  "falsos_positivos": 0,
+  "hallazgos_nuevos": [
+    {
+      "id": "P7BBIS_01",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 3 interno (LOSEP Art. 114 incisos 5-6 vs. inciso 7)",
+      "norma_a": "ley-organica-del-servicio-publico",
+      "articulo_a": "art-114",
+      "norma_b": "ley-organica-del-servicio-publico",
+      "articulo_b": "art-114#inc7",
+      "titulo": "Antinomia aritmética interna en LOSEP Art. 114 sobre recargo en días de descanso obligatorio: incisos 5-6 ordenan 60 % (horas extraordinarias) mientras inciso 7 ordena 100 % fuera de jornada ordinaria de 5 días",
+      "resultado_z3": "UNSAT (contradicción 60% vs 100%) + SAT (testigo brecha 40 pp)",
+      "testigo_z3": {
+        "hora_diurna_centavos": 1000,
+        "pago_inciso_5_6_recargo_60pct_centavos": 1600,
+        "pago_inciso_7_recargo_100pct_centavos": 2000,
+        "brecha_centavos_por_hora": 400
+      },
+      "nivel_verificacion": "fuente_primaria_ro_losep",
+      "cita_a": "a, hasta por un total máximo de sesenta horas al mes.  Se considerarán horas extraordinarias a aquellas en que el servidor labore justificadamente fuera de su jornada legal de trabajo, a partir de las 24h00 hasta las 06h00 durante los días hábiles; y, durante los días feriados y de descanso obligatorio; hasta por un total máximo de sesenta horas al mes.  Las horas suplementarias y extraordinarias no podrán exceder, cada una, de 60 horas en el mes y serán pagadas, respectivame",
+      "cita_b": "remuneración mensual unificada de la servidora o servidor. Para el cálculo de dichas horas se tomará como base la remuneración que perciba la servidora o servidor público que corresponda a la hora de trabajo diurno.  El trabajo que se desarrollare en sábados, domingos o días de descanso obligatorio, será pagado con el 100% de recargo y el trabajo en estos días forman parte de la jornada ordinaria de trabajo de cinco días semanales será "
+    },
+    {
+      "id": "P7BBIS_02",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 3 interno (COIP Art. 275 inciso 2 -> remisión a Art. 274 Evasión)",
+      "norma_a": "codigo-organico-integral-penal",
+      "articulo_a": "art-275",
+      "norma_b": "codigo-organico-integral-penal",
+      "articulo_b": "art-274",
+      "titulo": "Remisión penal indeterminada en COIP Art. 275 inc. 2: remite al 'máximo de la pena establecida en el artículo anterior' (Art. 274 Evasión, que fija 3 máximos distintos: 1, 3 y 5 años) en vez del 'inciso anterior' (3 años)",
+      "resultado_z3": "SAT (indeterminación punitiva multi-máximo: 1 vs 3 vs 5 años; 2x servidor -> 6 vs 10 años)",
+      "testigo_z3": {
+        "art274_max_culposa_anios": 1,
+        "art274_max_particular_anios": 3,
+        "art274_max_servidor_anios": 5,
+        "art275_inc1_max_anios": 3,
+        "delta_particular_anios": 2,
+        "delta_doble_servidor_inc5_anios": 4
+      },
+      "nivel_verificacion": "fuente_primaria_ro_coip",
+      "cita_a": "La persona que ingrese, por sí misma o a través de terceros, a los centros de privación de libertad sustancias sujetas a fiscalización en las cantidades que no constituyan el delito tipificado en el artículo 220, bebidas alcohólicas, dinero, joyas o metales preciosos, adheridos al cuerpo o a sus prendas de vestir, dentro del cuerpo o escondidos de cualquier forma, será sancionada con pena privativa de libertad de uno a tres años. El ingreso de equipos de comunicación, partes o piezas de teléfonos celulares o sateli",
+      "cita_b": "La persona que por acción u omisión permita que una persona privada de libertad se evada o fugue de un centro de privación de libertad en cualquiera de sus tipos, o de un centro de adolescentes infractores, o durante la ejecución de un traslado, remisión o actividad derivada de la privación de libertad o custodia del Estado, será sancionada con pena privativa de libertad de uno a tres años. Si el sujeto activo del delito es una servidora o un servidor público, la pena será de tres a cinco años de privación de liber"
+    }
+  ],
+  "estado": "VERDE"
+}

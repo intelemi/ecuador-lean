@@ -1,13 +1,13 @@
 {
   "schema_version": "0.1.0-dev",
   "corte": "2026-12-15",
-  "total_casos": 312,
+  "total_casos": 328,
   "metricas_separadas": {
-    "casos_ejecutables_lean": 276,
-    "casos_ejecutables_verificados_ok": 276,
+    "casos_ejecutables_lean": 292,
+    "casos_ejecutables_verificados_ok": 292,
     "exactitud_pct": 100.0,
-    "cobertura_ejecutable_pct": 88.46,
-    "cobertura_con_abstenciones_justificadas_pct": 96.15,
+    "cobertura_ejecutable_pct": 89.02,
+    "cobertura_con_abstenciones_justificadas_pct": 96.34,
     "abstenciones_justificadas": 24,
     "deuda_tecnica_peldano4": 12,
     "deuda_tecnica_peldanos_1_2_3": 0,
@@ -21,6 +21,6 @@
     "total_asamblea_cne2025_con_dmq": 151,
     "delta_dmq": 2
   },
-  "modulos_lean_evaluados": 43,
+  "modulos_lean_evaluados": 53,
   "estado": "VERDE"
 }

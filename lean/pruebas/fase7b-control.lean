@@ -6,6 +6,7 @@ import LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E
 import LeyesEc.Fase7B.CcModuladas
 import LeyesEc.Fase7B.AuditoriaL4
 import LeyesEc.Fase7B.Hallazgos7B
+import LeyesEc.Fase7B.Hallazgos7BBis
 
 #check LeyesEc.Fase7B.Peldano2.Inventario2A.thm_catalogo_2A_conteos_exactos
 #check LeyesEc.Fase7B.Peldano2.DdhhBloque2B.thm_pro_homine_art424_inc2_prevalece_si_mas_favorable
@@ -15,3 +16,4 @@ import LeyesEc.Fase7B.Hallazgos7B
 #check LeyesEc.Fase7B.CcModuladas.thm_10_18_y_11_18_CN_19_eficacia_directa_desde_RO_20190708
 #check LeyesEc.Fase7B.AuditoriaL4.thm_auditoria_2148_l4_particion_exacta
 #check LeyesEc.Fase7B.Hallazgos7B.thm_p7b_conteo_acumulado_192
+#check LeyesEc.Fase7B.Hallazgos7BBis.thm_p7bbis_conteo_acumulado_201

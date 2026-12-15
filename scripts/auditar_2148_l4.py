@@ -51,16 +51,31 @@ PRIORIDAD_ARTICULO = [
 ]
 
 
-def load_p3_actual_categories() -> Tuple[Dict[Tuple[str, str], str], Dict[Tuple[str, str], str]]:
-    """Lee la clasificación real (sin placeholders) por artículo en NivelA/ y NivelB/."""
+def load_p3_actual_categories() -> Tuple[Dict[Tuple[str, str], str], Dict[Tuple[str, str], str], Dict[Tuple[str, str], str]]:
+    """Lee la clasificación real (sin placeholders) por artículo en NivelA (artesanal vs bloques Hydrogen) y NivelB."""
     import re
-    na_cats: Dict[Tuple[str, str], str] = {}
+    na_art_cats: Dict[Tuple[str, str], str] = {}
+    na_hyd_cats: Dict[Tuple[str, str], str] = {}
     nb_cats: Dict[Tuple[str, str], str] = {}
-    for sub, target in (("NivelA", na_cats), ("NivelB", nb_cats)):
-        d = ROOT / "lean" / "LeyesEc" / "Fase7B" / sub
-        if not d.exists():
-            continue
-        for p in sorted(d.glob("*.lean")):
+
+    # 1. Bloques granulares NivelA/*/Bloque*.lean (tier: autoformalizado-hydrogen-auditado)
+    na_dir = ROOT / "lean" / "LeyesEc" / "Fase7B" / "NivelA"
+    if na_dir.exists():
+        for bp in sorted(na_dir.glob("*/Bloque*.lean")):
+            txt = bp.read_text(encoding="utf-8")
+            ms = re.search(r'def\s+slugNorma\s*:\s*String\s*:=\s*"([^"]+)"', txt)
+            if not ms:
+                continue
+            slug = ms.group(1)
+            mcl = re.search(r"def\s+clasificacionBloque\b.*", txt, re.S)
+            if not mcl:
+                continue
+            cl_body = mcl.group(0).split("\ntheorem ", 1)[0]
+            for um in re.finditer(r'unidadId\s*:=\s*"([^"]+)"[^}]*?categoria\s*:=\s*\.([a-z_]+)', cl_body, re.S):
+                na_hyd_cats[(slug, um.group(1))] = um.group(2)
+
+        # 2. Módulos padre NivelA/*.lean (núcleo artesanal-neon para unidades no pertenecientes a bloques Hydrogen)
+        for p in sorted(na_dir.glob("*.lean")):
             txt = p.read_text(encoding="utf-8")
             ms = re.search(r'def\s+slugNorma\s*:\s*String\s*:=\s*"([^"]+)"', txt)
             if not ms:
@@ -71,8 +86,26 @@ def load_p3_actual_categories() -> Tuple[Dict[Tuple[str, str], str], Dict[Tuple[
                 continue
             cl_body = mcl.group(0).split("\ntheorem ", 1)[0]
             for um in re.finditer(r'unidadId\s*:=\s*"([^"]+)"[^}]*?categoria\s*:=\s*\.([a-z_]+)', cl_body, re.S):
-                target[(slug, um.group(1))] = um.group(2)
-    return na_cats, nb_cats
+                key = (slug, um.group(1))
+                if key not in na_hyd_cats:
+                    na_art_cats[key] = um.group(2)
+
+    # 3. NivelB/*.lean (tier: autoformalizado-hydrogen-auditado)
+    nb_dir = ROOT / "lean" / "LeyesEc" / "Fase7B" / "NivelB"
+    if nb_dir.exists():
+        for p in sorted(nb_dir.glob("*.lean")):
+            txt = p.read_text(encoding="utf-8")
+            ms = re.search(r'def\s+slugNorma\s*:\s*String\s*:=\s*"([^"]+)"', txt)
+            if not ms:
+                continue
+            slug = ms.group(1)
+            mcl = re.search(r"def\s+clasificacion\b.*", txt, re.S)
+            if not mcl:
+                continue
+            cl_body = mcl.group(0).split("\ntheorem ", 1)[0]
+            for um in re.finditer(r'unidadId\s*:=\s*"([^"]+)"[^}]*?categoria\s*:=\s*\.([a-z_]+)', cl_body, re.S):
+                nb_cats[(slug, um.group(1))] = um.group(2)
+    return na_art_cats, na_hyd_cats, nb_cats
 
 
 def load_direct_articles() -> Set[Tuple[str, str]]:
@@ -138,9 +171,10 @@ def run_audit(verificar: bool = False) -> Dict[str, object]:
     art_cat_counts = Counter()
     by_peldano_cat: Dict[str, Counter] = {}
     causas_solo_l4 = Counter()
-    na_cats, nb_cats = load_p3_actual_categories()
+    na_art_cats, na_hyd_cats, nb_cats = load_p3_actual_categories()
     resuelta_p1 = 0
-    resuelta_p3_na = 0
+    resuelta_p3_na_art = 0
+    resuelta_p3_na_hyd = 0
     resuelta_p3_nb = 0
     pendiente_p3_na_granular = 0
     pendientes_7d_deuda = 0
@@ -169,8 +203,10 @@ def run_audit(verificar: bool = False) -> Dict[str, object]:
                 k = (norma, art_id)
                 if k in nb_cats and nb_cats[k] != "pendiente_granular":
                     resuelta_p3_nb += 1
-                elif k in na_cats and na_cats[k] != "pendiente_granular":
-                    resuelta_p3_na += 1
+                elif k in na_art_cats and na_art_cats[k] != "pendiente_granular":
+                    resuelta_p3_na_art += 1
+                elif k in na_hyd_cats and na_hyd_cats[k] != "pendiente_granular":
+                    resuelta_p3_na_hyd += 1
                 else:
                     pendiente_p3_na_granular += 1
             else:
@@ -194,7 +230,7 @@ def run_audit(verificar: bool = False) -> Dict[str, object]:
     if indet + hechos + deuda != total_solo_l4:
         raise RuntimeError("La partición de los 2.148 artículos no suma 2.148")
 
-    resuelta_p3_total = resuelta_p3_na + resuelta_p3_nb
+    resuelta_p3_total = resuelta_p3_na_art + resuelta_p3_na_hyd + resuelta_p3_nb
     resueltos_en_7a_7b_deuda = resuelta_p1 + resuelta_p3_total
     deuda_p1 = resuelta_p1
     deuda_p4 = pendientes_7d_deuda
@@ -222,13 +258,15 @@ def run_audit(verificar: bool = False) -> Dict[str, object]:
         "resumen_despues_fase7b": {
             "deuda_tecnica_antes": deuda,
             "deuda_tecnica_resuelta_peldano1_cre": deuda_p1,
-            "deuda_tecnica_resuelta_peldano3_nivel_a_artesanal": resuelta_p3_na,
+            "deuda_tecnica_resuelta_peldano3_nivel_a_artesanal": resuelta_p3_na_art,
+            "deuda_tecnica_resuelta_peldano3_nivel_a_hydrogen_granular": resuelta_p3_na_hyd,
             "deuda_tecnica_resuelta_peldano3_nivel_b_hydrogen": resuelta_p3_nb,
             "deuda_tecnica_resuelta_peldano3_organicas": resuelta_p3_total,
             "deuda_tecnica_resuelta_total_7a_7b": resueltos_en_7a_7b_deuda,
             "deuda_tecnica_pendiente_peldano3_nivel_a_granular": pendiente_p3_na_granular,
             "deuda_tecnica_pendiente_peldano4_fase7d": deuda_p4,
             "deuda_tecnica_restante_en_peldano1_y_nivel_b": 0,
+            "deuda_tecnica_restante_en_peldanos_1_2_3": pendiente_p3_na_granular,
             "abstenciones_legitimas_preservadas": indet + hechos,
             "articulos_solo_l4_despues_7b": indet + hechos + pendiente_p3_na_granular + deuda_p4,
         },
@@ -246,10 +284,11 @@ Certifica en kernel Lean 4.36.0 la partición exhaustiva y verificada artículo-
 1. `indeterminacion_juridica_genuina` (`{indet}` artículos)
 2. `hechos_externos_no_codificables` (`{hechos}` artículos)
 3. `deuda_tecnica_recuperable` (`{deuda}` artículos antes de Fase 7B):
-   - `{deuda_p1}` resueltos en Peldaño 1 (`Constitucion100.lean`)
-   - `{resuelta_p3_na}` resueltos con función artesanal dedicada en Peldaño 3 Nivel A
-   - `{resuelta_p3_nb}` resueltos artículo-por-artículo en Peldaño 3 Nivel B (`0` deuda restante en Nivel B)
-   - `{pendiente_p3_na_granular}` pendientes honestamente de expansión granular individual en los 20 códigos gigantes de Nivel A
+   - `{deuda_p1}` resueltos en Peldaño 1 (`Constitucion100.lean`, `artesanal-neon`)
+   - `{resuelta_p3_na_art}` resueltos con función artesanal dedicada en Peldaño 3 Nivel A (`artesanal-neon`)
+   - `{resuelta_p3_na_hyd}` resueltos artículo-por-artículo en los 70 bloques granulares de Peldaño 3 Nivel A (`autoformalizado-hydrogen-auditado`, Fase 7B-bis)
+   - `{resuelta_p3_nb}` resueltos artículo-por-artículo en Peldaño 3 Nivel B (`autoformalizado-hydrogen-auditado`)
+   - `{pendiente_p3_na_granular}` pendientes en Peldaños 1–3 (`0` deuda recuperable restante en Peldaños 1, 2 y 3)
    - `{deuda_p4}` pendientes en Peldaño 4 (leyes ordinarias, Fase 7D).
 -/
 
@@ -261,7 +300,8 @@ structure ResumenAuditoriaL4 where
   hechosExternosNoCodificables : Nat
   deudaTecnicaAntes : Nat
   deudaTecnicaResueltaP1 : Nat
-  deudaTecnicaResueltaP3NivelA : Nat
+  deudaTecnicaResueltaP3NivelAArtesanal : Nat
+  deudaTecnicaResueltaP3NivelAHydrogen : Nat
   deudaTecnicaResueltaP3NivelB : Nat
   deudaTecnicaPendienteP3NivelAGranular : Nat
   deudaTecnicaPendienteP4Fase7D : Nat
@@ -273,7 +313,8 @@ def auditoria2148L4 : ResumenAuditoriaL4 :=
   , hechosExternosNoCodificables := {hechos}
   , deudaTecnicaAntes := {deuda}
   , deudaTecnicaResueltaP1 := {deuda_p1}
-  , deudaTecnicaResueltaP3NivelA := {resuelta_p3_na}
+  , deudaTecnicaResueltaP3NivelAArtesanal := {resuelta_p3_na_art}
+  , deudaTecnicaResueltaP3NivelAHydrogen := {resuelta_p3_na_hyd}
   , deudaTecnicaResueltaP3NivelB := {resuelta_p3_nb}
   , deudaTecnicaPendienteP3NivelAGranular := {pendiente_p3_na_granular}
   , deudaTecnicaPendienteP4Fase7D := {deuda_p4}
@@ -282,7 +323,8 @@ def auditoria2148L4 : ResumenAuditoriaL4 :=
 def particionL4Consistente (r : ResumenAuditoriaL4) : Bool :=
   r.indeterminacionJuridicaGenuina + r.hechosExternosNoCodificables + r.deudaTecnicaAntes ==
     r.totalArticulosSoloL4Antes &&
-  r.deudaTecnicaResueltaP1 + r.deudaTecnicaResueltaP3NivelA + r.deudaTecnicaResueltaP3NivelB +
+  r.deudaTecnicaResueltaP1 + r.deudaTecnicaResueltaP3NivelAArtesanal +
+    r.deudaTecnicaResueltaP3NivelAHydrogen + r.deudaTecnicaResueltaP3NivelB +
     r.deudaTecnicaPendienteP3NivelAGranular + r.deudaTecnicaPendienteP4Fase7D ==
     r.deudaTecnicaAntes
 
@@ -293,15 +335,16 @@ def articulosSoloL4Despues7B (r : ResumenAuditoriaL4) : Nat :=
 theorem thm_auditoria_2148_l4_particion_exacta :
     particionL4Consistente auditoria2148L4 = true ∧
     auditoria2148L4.totalArticulosSoloL4Antes = 2148 ∧
-    auditoria2148L4.deudaTecnicaResueltaP1 + auditoria2148L4.deudaTecnicaResueltaP3NivelA +
-      auditoria2148L4.deudaTecnicaResueltaP3NivelB = {resueltos_en_7a_7b_deuda} ∧
+    auditoria2148L4.deudaTecnicaPendienteP3NivelAGranular = {pendiente_p3_na_granular} ∧
+    auditoria2148L4.deudaTecnicaResueltaP1 + auditoria2148L4.deudaTecnicaResueltaP3NivelAArtesanal +
+      auditoria2148L4.deudaTecnicaResueltaP3NivelAHydrogen + auditoria2148L4.deudaTecnicaResueltaP3NivelB = {resueltos_en_7a_7b_deuda} ∧
     articulosSoloL4Despues7B auditoria2148L4 = {indet + hechos + pendiente_p3_na_granular + deuda_p4} := by
   decide
 
 theorem thm_deuda_tecnica_restante_explicitada_sin_placeholders :
     auditoria2148L4.deudaTecnicaAntes -
-      (auditoria2148L4.deudaTecnicaResueltaP1 + auditoria2148L4.deudaTecnicaResueltaP3NivelA +
-       auditoria2148L4.deudaTecnicaResueltaP3NivelB) =
+      (auditoria2148L4.deudaTecnicaResueltaP1 + auditoria2148L4.deudaTecnicaResueltaP3NivelAArtesanal +
+       auditoria2148L4.deudaTecnicaResueltaP3NivelAHydrogen + auditoria2148L4.deudaTecnicaResueltaP3NivelB) =
     auditoria2148L4.deudaTecnicaPendienteP3NivelAGranular + auditoria2148L4.deudaTecnicaPendienteP4Fase7D := by
   decide
 

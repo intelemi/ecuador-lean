@@ -47,14 +47,16 @@
     "deuda_tecnica_antes": 1925,
     "deuda_tecnica_resuelta_peldano1_cre": 38,
     "deuda_tecnica_resuelta_peldano3_nivel_a_artesanal": 29,
+    "deuda_tecnica_resuelta_peldano3_nivel_a_hydrogen_granular": 446,
     "deuda_tecnica_resuelta_peldano3_nivel_b_hydrogen": 713,
-    "deuda_tecnica_resuelta_peldano3_organicas": 742,
-    "deuda_tecnica_resuelta_total_7a_7b": 780,
-    "deuda_tecnica_pendiente_peldano3_nivel_a_granular": 446,
+    "deuda_tecnica_resuelta_peldano3_organicas": 1188,
+    "deuda_tecnica_resuelta_total_7a_7b": 1226,
+    "deuda_tecnica_pendiente_peldano3_nivel_a_granular": 0,
     "deuda_tecnica_pendiente_peldano4_fase7d": 699,
     "deuda_tecnica_restante_en_peldano1_y_nivel_b": 0,
+    "deuda_tecnica_restante_en_peldanos_1_2_3": 0,
     "abstenciones_legitimas_preservadas": 223,
-    "articulos_solo_l4_despues_7b": 1368
+    "articulos_solo_l4_despues_7b": 922
   },
   "ejemplos_auditados": {
     "indeterminacion_juridica_genuina": [

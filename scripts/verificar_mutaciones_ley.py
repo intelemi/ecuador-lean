@@ -53,6 +53,12 @@ METADATA_DEFS = {
     "unidadesOficiales",
     "clasificacion",
     "metadatosLey",
+    "codigoPadre",
+    "bloqueId",
+    "unidadesBloque",
+    "clasificacionBloque",
+    "unidadesArtesanalNeon",
+    "bloquesGranularesHydrogen",
 }
 
 
@@ -166,11 +172,20 @@ def extract_string_def(clean_src: str, name: str) -> Optional[str]:
     return m.group(1) if m else None
 
 
-def extract_unidades_oficiales(clean_src: str) -> List[str]:
-    m = re.search(r"\bdef\s+unidadesOficiales\s*:\s*List\s+String\s*:=\s*\[(.*?)\]", clean_src, re.S)
+def extract_unidades_list(clean_src: str, def_name: str = "unidadesOficiales") -> List[str]:
+    m = re.search(rf"\bdef\s+{re.escape(def_name)}\s*:\s*List\s+String\s*:=\s*\[(.*?)\]", clean_src, re.S)
     if not m:
         return []
     return re.findall(r'"([^"]+)"', m.group(1))
+
+
+def extract_unidades_oficiales(clean_src: str) -> List[str]:
+    return extract_unidades_list(clean_src, "unidadesOficiales")
+
+
+def extract_tier_formalizacion(clean_src: str) -> Optional[str]:
+    m = re.search(r"\bdef\s+tierFormalizacion\s*:\s*TierFormalizacion\s*:=\s*\.([A-Za-z0-9_]+)", clean_src)
+    return m.group(1) if m else None
 
 
 def extract_namespace(clean_src: str) -> Optional[str]:
@@ -178,8 +193,63 @@ def extract_namespace(clean_src: str) -> Optional[str]:
     return m.group(1) if m else None
 
 
+def load_submodule_declared_names(lean_path: pathlib.Path) -> Dict[str, Set[str]]:
+    """Carga símbolos públicos ejecutables/tipos declarados en submódulos `lean_path.parent / lean_path.stem / *.lean`,
+    excluyendo metadatos, fixtures de prueba y declaraciones `private`."""
+    sub_dir = lean_path.parent / lean_path.stem
+    out: Dict[str, Set[str]] = {}
+    if not sub_dir.is_dir():
+        return out
+    for sp in sorted(sub_dir.glob("*.lean")):
+        sclean = strip_lean_comments(sp.read_text(encoding="utf-8"))
+        sdecls = parse_top_level_decls(sclean)
+        out[sp.stem] = {
+            d.name
+            for d in sdecls
+            if d.kind in ("def", "structure", "inductive", "abbrev")
+            and not d.header.lstrip().startswith("private ")
+            and d.name not in METADATA_DEFS
+            and not d.name.startswith(("caso", "ejemplo", "fixture"))
+        }
+    return out
+
+
+def check_parent_submodule_imports_and_partition(
+    lean_path: pathlib.Path, clean_src: str, unidades_padre: List[str]
+) -> List[str]:
+    """Verifica que todo submódulo `Bloque*.lean` esté importado en el padre y que sus
+    `unidadesBloque` sean disjuntas entre sí y subconjunto exacto de `unidadesOficiales`."""
+    sub_dir = lean_path.parent / lean_path.stem
+    if not sub_dir.is_dir():
+        return []
+    sub_files = sorted(sub_dir.glob("Bloque*.lean"))
+    if not sub_files:
+        return []
+    errs: List[str] = []
+    ns_padre = extract_namespace(clean_src) or ""
+    seen: Set[str] = set()
+    padre_set = set(unidades_padre)
+    for sp in sub_files:
+        expected_imp = f"import {ns_padre}.{sp.stem}"
+        if expected_imp not in clean_src:
+            errs.append(f"Falta `{expected_imp}` en módulo padre")
+        sclean = strip_lean_comments(sp.read_text(encoding="utf-8"))
+        b_units = extract_unidades_list(sclean, "unidadesBloque")
+        for u in b_units:
+            if u not in padre_set:
+                errs.append(f"{sp.name} contiene unidad fuera de unidadesOficiales del padre: `{u}`")
+            if u in seen:
+                errs.append(f"Unidad duplicada entre bloques de {lean_path.stem}: `{u}`")
+            seen.add(u)
+    return errs
+
+
 def check_clasificacion_and_stubs(
-    clean_src: str, decls: List[DeclBlock]
+    clean_src: str,
+    decls: List[DeclBlock],
+    clasif_name: str = "clasificacion",
+    submod_names: Optional[Dict[str, Set[str]]] = None,
+    prohibir_pendiente: bool = False,
 ) -> Tuple[List[str], Dict[str, int]]:
     errors: List[str] = []
     counts: Dict[str, int] = {
@@ -192,9 +262,20 @@ def check_clasificacion_and_stubs(
         "pendiente_granular": 0,
     }
     declared_names = {d.name for d in decls if d.kind in ("def", "structure", "inductive", "abbrev")}
-    clasif_block = next((d for d in decls if d.name == "clasificacion"), None)
+    submods = submod_names or {}
+
+    def symbol_exists(fn: str) -> bool:
+        if fn in declared_names:
+            return True
+        if "." in fn:
+            mod_part, sym_part = fn.split(".", 1)
+            if mod_part in submods and sym_part in submods[mod_part]:
+                return True
+        return False
+
+    clasif_block = next((d for d in decls if d.name == clasif_name), None)
     if not clasif_block:
-        errors.append("Falta `def clasificacion : List EntradaClasificacion`")
+        errors.append(f"Falta `def {clasif_name} : List EntradaClasificacion`")
         return errors, counts
 
     # Parse top-level `{ ... }` entries of the `clasificacion` list respecting nested braces
@@ -247,21 +328,23 @@ def check_clasificacion_and_stubs(
         if cat in ("regla_determinista", "regla_derrotable", "regla_mixta"):
             op_entries += 1
             if not funcs:
-                errors.append(f"Stub vacío en clasificacion: {uid} ({cat}) tiene funcionesAsociadas = []")
+                errors.append(f"Stub vacío en {clasif_name}: {uid} ({cat}) tiene funcionesAsociadas = []")
             for fn in funcs:
-                if fn not in declared_names:
-                    errors.append(f"clasificacion:{uid} referencia símbolo inexistente `{fn}`")
+                if not symbol_exists(fn):
+                    errors.append(f"{clasif_name}:{uid} referencia símbolo inexistente `{fn}`")
                 fn_fanin[fn] = fn_fanin.get(fn, 0) + 1
         elif cat == "definicion":
             for fn in funcs:
-                if fn not in declared_names:
-                    errors.append(f"clasificacion:{uid} referencia símbolo inexistente `{fn}`")
+                if not symbol_exists(fn):
+                    errors.append(f"{clasif_name}:{uid} referencia símbolo inexistente `{fn}`")
         elif cat == "pendiente_granular":
+            if prohibir_pendiente:
+                errors.append(f"{clasif_name}:{uid} conserva categoria prohibida `.pendiente_granular`")
             if funcs:
-                errors.append(f"clasificacion:{uid} pendiente_granular no debe enlazar funciones placeholder: {funcs}")
+                errors.append(f"{clasif_name}:{uid} pendiente_granular no debe enlazar funciones placeholder: {funcs}")
         elif cat == "estandar_abierto":
             if "motivoAbstencion" not in ent or "autoridadInterprete" not in ent:
-                errors.append(f"clasificacion:{uid} estandar_abierto sin FormalisationBoundary completo")
+                errors.append(f"{clasif_name}:{uid} estandar_abierto sin FormalisationBoundary completo")
 
     if op_entries >= 10:
         for fn, cnt in fn_fanin.items():
@@ -300,10 +383,10 @@ def check_dead_definitions(clean_src: str, decls: List[DeclBlock]) -> List[str]:
         in_other_defs = bool(re.search(rf"\b{re.escape(d.name)}\b", other_defs_text))
         in_tests = bool(re.search(rf"\b{re.escape(d.name)}\b", all_test_text))
 
-        # Check if it's a FormalisationBoundary value (referenced in clasificacion or tests)
+        # Check if it's a FormalisationBoundary value (referenced in clasificacion/clasificacionBloque or tests)
         is_boundary_val = "FormalisationBoundary" in d.header
         if is_boundary_val:
-            clasif_text = "\n".join(x.body for x in exec_decls if x.name == "clasificacion")
+            clasif_text = "\n".join(x.body for x in exec_decls if x.name in ("clasificacion", "clasificacionBloque"))
             if not (in_other_defs or in_tests or re.search(rf"\b{re.escape(d.name)}\b", clasif_text)):
                 errors.append(f"Frontera muerta `{d.name}` (línea {d.start_line}): no referenciada")
             continue
@@ -475,7 +558,7 @@ def run_axioms_check(module_path: pathlib.Path, ns: str, theorems: List[str]) ->
     """Verifica `#print axioms` sobre `cobertura_100` y los teoremas del módulo."""
     rel = module_path.resolve().relative_to(LEAN_DIR.resolve())
     mod_name = ".".join(rel.with_suffix("").parts)
-    check_names = [t for t in theorems if t == "cobertura_100" or t.startswith("thm_")]
+    check_names = [t for t in theorems if t in ("cobertura_100", "cobertura_bloque_100") or t.startswith("thm_")]
     if not check_names:
         check_names = theorems[:10]
     if not check_names:
@@ -551,12 +634,15 @@ def verify_law_file(
     # 2. Metadatos y cobertura 100 % contra corpus/articulos/<slug>.jsonl
     slug = extract_string_def(clean_src, "slugNorma")
     ns = extract_namespace(clean_src)
+    tier_val = extract_tier_formalizacion(clean_src)
     if not slug:
         errors.append("Falta `def slugNorma : String := \"...\"`")
     if not ns:
         errors.append("Falta declaración `namespace ...`")
 
-    unidades_lean = extract_unidades_oficiales(clean_src)
+    decls = parse_top_level_decls(clean_src)
+    is_bloque = any(d.name == "unidadesBloque" for d in decls)
+    unidades_lean = extract_unidades_list(clean_src, "unidadesBloque" if is_bloque else "unidadesOficiales")
     corpus_units: List[str] = []
     if slug:
         art_p = CORPUS_ART_DIR / f"{slug}.jsonl"
@@ -566,25 +652,52 @@ def verify_law_file(
             for ln in art_p.read_text(encoding="utf-8").splitlines():
                 if ln.strip():
                     corpus_units.append(json.loads(ln)["id"])
-            if unidades_lean != corpus_units:
-                missing = [u for u in corpus_units if u not in set(unidades_lean)]
-                extra = [u for u in unidades_lean if u not in set(corpus_units)]
-                if missing or extra or len(unidades_lean) != len(corpus_units):
+            if is_bloque:
+                corpus_set = set(corpus_units)
+                if not unidades_lean:
+                    errors.append("unidadesBloque está vacía")
+                if len(unidades_lean) != len(set(unidades_lean)):
+                    errors.append("unidadesBloque contiene IDs duplicados")
+                unknown_u = [u for u in unidades_lean if u not in corpus_set]
+                if unknown_u:
+                    errors.append(f"unidadesBloque contiene IDs inexistentes en corpus: {unknown_u[:5]}")
+                if tier_val != "autoformalizadoHydrogenAuditado":
                     errors.append(
-                        f"unidadesOficiales no coincide con corpus ({len(unidades_lean)} vs {len(corpus_units)}): "
-                        f"missing={missing[:5]} extra={extra[:5]}"
+                        f"Bloque granular debe declarar `tierFormalizacion := .autoformalizadoHydrogenAuditado` (actual: {tier_val})"
                     )
-                else:
-                    warnings.append("unidadesOficiales coincide en conjunto pero en distinto orden al JSONL")
+            else:
+                if unidades_lean != corpus_units:
+                    missing = [u for u in corpus_units if u not in set(unidades_lean)]
+                    extra = [u for u in unidades_lean if u not in set(corpus_units)]
+                    if missing or extra or len(unidades_lean) != len(corpus_units):
+                        errors.append(
+                            f"unidadesOficiales no coincide con corpus ({len(unidades_lean)} vs {len(corpus_units)}): "
+                            f"missing={missing[:5]} extra={extra[:5]}"
+                        )
+                    else:
+                        warnings.append("unidadesOficiales coincide en conjunto pero en distinto orden al JSONL")
 
-    decls = parse_top_level_decls(clean_src)
     theorems = [d.name for d in decls if d.kind in ("theorem", "lemma")]
-    if "cobertura_100" not in theorems:
-        errors.append("Falta `theorem cobertura_100`")
+    req_cov = "cobertura_bloque_100" if is_bloque else "cobertura_100"
+    if req_cov not in theorems:
+        errors.append(f"Falta `theorem {req_cov}`")
 
+    submod_names = {} if is_bloque else load_submodule_declared_names(lean_path)
+    if not is_bloque and submod_names:
+        errors.extend(check_parent_submodule_imports_and_partition(lean_path, clean_src, unidades_lean))
     # 3. Clasificación y 0 stubs vacíos
-    stub_errs, cat_counts = check_clasificacion_and_stubs(clean_src, decls)
+    stub_errs, cat_counts = check_clasificacion_and_stubs(
+        clean_src,
+        decls,
+        clasif_name="clasificacionBloque" if is_bloque else "clasificacion",
+        submod_names=submod_names,
+        prohibir_pendiente=is_bloque or bool(submod_names),
+    )
     errors.extend(stub_errs)
+    if is_bloque and sum(cat_counts.values()) != len(unidades_lean):
+        errors.append(
+            f"clasificacionBloque ({sum(cat_counts.values())}) no coincide con unidadesBloque ({len(unidades_lean)})"
+        )
 
     # 4. 0 constantes y definiciones muertas
     dead_errs = check_dead_definitions(clean_src, decls)
@@ -650,6 +763,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Gate automático de pureza, 0 muertos y mutación de fronteras Lean 4")
     ap.add_argument("archivos", nargs="*", help="Rutas a archivos .lean a verificar")
     ap.add_argument("--dir", dest="directorio", help="Verificar todos los .lean dentro de un directorio")
+    ap.add_argument("--recursivo", action="store_true", help="Con --dir, buscar archivos .lean recursivamente")
     ap.add_argument("--solo-estatico", action="store_true", help="Solo checks estáticos (sin ejecutar Lean ni mutantes)")
     ap.add_argument("--jobs", type=int, default=6, help="Paralelismo para compilación de mutantes")
     ap.add_argument("--max-mutantes", type=int, default=0, help="Límite opcional de mutantes por archivo (0 = todos)")
@@ -659,7 +773,7 @@ def main() -> int:
     targets: List[pathlib.Path] = [pathlib.Path(p) for p in args.archivos]
     if args.directorio:
         d = pathlib.Path(args.directorio)
-        targets.extend(sorted(d.glob("*.lean")))
+        targets.extend(sorted(d.rglob("*.lean") if args.recursivo else d.glob("*.lean")))
 
     if not targets:
         print("ERROR: indica al menos un archivo .lean o --dir", file=sys.stderr)
