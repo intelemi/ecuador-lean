@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Validación global autocontenida del monorepo `intelemi/leyes-ec`.
+# Validación global autocontenida del monorepo `intelemi/ecuador-lean` (0.1.0-dev).
 # Verifica integridad SHA-256 del corpus (420 leyes + 16 reglamentos), higiene estricta,
-# manifiesto oficial, reglas, auditoría Z3 187/187 en vivo, pruebas Python (-O) y Lean 4.36.0.
+# manifiesto oficial, registros bitemporales, grafo estatal de 7 relaciones, reglas,
+# auditorías Z3 en vivo, pruebas Python (-O) y TODOS los motores profundos en Lean 4.36.0.
 #
 # Uso:
-#   bash scripts/validar.sh              # validación completa estándar (CI)
+#   bash scripts/validar.sh              # validación completa estándar (CI: todos los motores profundos Lean 4)
 #   bash scripts/validar.sh --sin-build  # omite compilación Lean 4
-#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 401 sembradas
+#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 404 sembradas negativas
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -32,7 +33,7 @@ fi
 PAT_B64='KGZpZWx3ZWJ8ZmlkZWx3ZWJ8bGV4aXN8ZWN1YXBlZGlhfHZsZXh8ZGVyZWNob2VjdWFkb3J8bGV5ZXMtcmFnfHNjcmliZHxlc2lsZWN8d2lraXNvdXJjZXxtYWMtbGV4cGVyfGxleGlmaW5hfGVkaWNpb25lc2xlZ2FsZXN8bGV4cGVyfGJhbHRhKQ=='
 PAT="$(python3 -c 'import base64, sys; print(base64.b64decode(sys.argv[1]).decode())' "$PAT_B64")"
 
-echo "[1/5] Verificando integridad estructural y SHA-256 (420 leyes + 16 reglamentos + manifiesto oficial)..."
+echo "[1/5] Verificando integridad estructural, SHA-256 y registros bitemporales (420 leyes + 16 reglamentos + 4 pilares)..."
 python3 -O scripts/verificar_corpus.py
 python3 -O scripts/generar_manifiesto_oficial.py --verificar
 python3 -O scripts/generar_instituciones_estado.py --verificar
@@ -41,7 +42,7 @@ python3 -O scripts/generar_registro_fuentes.py --verificar
 python3 -O scripts/generar_pruebas_fase7a.py --verificar
 
 echo "[2/5] Verificando higiene estricta (0 rastros comerciales, 0 sorry/axiom/native_decide, 0 HTML)..."
-if grep -rnEi --exclude-dir='.git' --exclude-dir='.lake' "$PAT" corpus/ leyes/ reglamentos/ reglas/ fuentes/ informes/ lean/ ; then
+if grep -rnEi --exclude-dir='.git' --exclude-dir='.lake' "$PAT" corpus/ leyes/ reglamentos/ reglas/ fuentes/ informes/ lean/ Normativa/ Estado/ Finanzas/ Operacion/ datos/ ; then
   echo "ERROR: se detectaron rastros comerciales o de terceros no oficiales" >&2
   exit 1
 fi
@@ -91,28 +92,73 @@ print(
 )
 PYEOF
 
-echo "[4/5] Ejecutando pruebas unitarias Python (-O)..."
+echo "[4/5] Ejecutando pruebas unitarias Python (-O) y auditoría Z3 Fase 7A..."
 "$Z3_PY" -O scripts/auditar_fase7a_z3.py --verificar
 python3 -O -m unittest -v scripts/test_verificador_fuentes.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7a.py
 
-echo "[5/5] Verificando Lean 4.36.0 (lake build, axiomas y pruebas sembradas negativas)..."
+echo "[5/5] Verificando Lean 4.36.0 (TODOS los motores profundos, 100 % axiomas/control y sembradas negativas)..."
 if [ "$SIN_BUILD" -eq 0 ]; then
   (
     cd "$ROOT/lean"
-    if [ "$MODO_COMPLETO" -eq 1 ]; then
-      lake build
-      for ax in pruebas/*axiomas.lean; do
-        AX_OUT="$(lake env lean "$ax" 2>&1)"
-        if printf '%s\n' "$AX_OUT" | grep -iE 'sorryAx|error:' ; then
-          echo "ERROR en $ax" >&2
-          exit 1
+    LAKE_PAR=(lake)
+    LAKE_SEQ=(lake)
+    if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
+      if command -v taskset >/dev/null 2>&1; then
+        LAKE_PAR=(taskset -c 0,1 lake)
+        LAKE_SEQ=(taskset -c 0 lake)
+      fi
+      # Garantizar >= 16 GB de swap en runners CI para módulos Lean pesados (Ejecutable ~9.5 GB, HibridoA5 ~12.5 GB)
+      SWAP_MB="$(free -m | awk '/^Swap:/{print $2}')"
+      if [ "${SWAP_MB:-0}" -lt 12000 ] && command -v sudo >/dev/null 2>&1; then
+        SWAP_TARGET=""
+        for d in /mnt /; do
+          AVAIL_GB="$(df -BG "$d" | awk 'NR==2{gsub(/G/,"",$4); print $4}')"
+          if [ "${AVAIL_GB:-0}" -ge 18 ]; then
+            SWAP_TARGET="${d%/}/ci-lean-swapfile"
+            break
+          fi
+        done
+        if [ -n "$SWAP_TARGET" ] && [ ! -f "$SWAP_TARGET" ]; then
+          sudo fallocate -l 16G "$SWAP_TARGET" && sudo chmod 600 "$SWAP_TARGET" && sudo mkswap "$SWAP_TARGET" >/dev/null && sudo swapon "$SWAP_TARGET"
         fi
+      fi
+      free -h || true
+    fi
+    if [ "$MODO_COMPLETO" -eq 1 ]; then
+      "${LAKE_PAR[@]}" build
+    else
+      # Compilación por etapas (:olean, verificación completa en kernel sin codegen C innecesario)
+      # para compilar TODOS los motores profundos + raíz LeyesEc sin picos OOM en runners CI.
+      for mod in         LeyesEc.Basic         LeyesEc.Corpus         LeyesEc.Citas         LeyesEc.Integridad         LeyesEc.Reglas         LeyesEc.Tecnica         LeyesEc.Contradicciones         LeyesEc.Ejecutable.A1         LeyesEc.Ejecutable.A2         LeyesEc.Ejecutable.A3         LeyesEc.Ejecutable.A4         LeyesEc.Ejecutable.A5         LeyesEc.Ejecutable.A6; do
+        echo "  [Lean] +${mod}:olean"
+        "${LAKE_PAR[@]}" build "+${mod}:olean"
       done
-      for ctrl in pruebas/*control.lean; do
-        lake env lean "$ctrl"
+      for mod in         LeyesEc.Ejecutable         LeyesEc.Fase4         LeyesEc.Fase5.CaceriaAltoRetorno         LeyesEc.Fase5.MotorHibrido.HibridoA1         LeyesEc.Fase5.MotorHibrido.HibridoA2         LeyesEc.Fase5.MotorHibrido.HibridoA3         LeyesEc.Fase5.MotorHibrido.HibridoA4         LeyesEc.Fase5.MotorHibrido.HibridoA5         LeyesEc.Fase5.MotorHibrido.HibridoA6         LeyesEc.Fase5.MotorHibrido.MotorHibrido; do
+        echo "  [Lean] +${mod}:olean (secuencial)"
+        "${LAKE_SEQ[@]}" build "+${mod}:olean"
       done
-      SEM_COUNT=0
+      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc; do
+        echo "  [Lean] +${mod}:olean"
+        "${LAKE_PAR[@]}" build "+${mod}:olean"
+      done
+    fi
+    AX_COUNT=0
+    for ax in pruebas/*axiomas.lean; do
+      AX_OUT="$(lake env lean "$ax" 2>&1)"
+      if printf '%s\n' "$AX_OUT" | grep -iE 'sorryAx|Lean\.ofReduceBool|Lean\.trustCompiler|error:' ; then
+        echo "ERROR en $ax" >&2
+        exit 1
+      fi
+      AX_COUNT=$((AX_COUNT + 1))
+    done
+    CTRL_COUNT=0
+    for ctrl in pruebas/*control.lean; do
+      lake env lean "$ctrl" >/dev/null
+      CTRL_COUNT=$((CTRL_COUNT + 1))
+    done
+    SEM_COUNT=0
+    if [ "$MODO_COMPLETO" -eq 1 ]; then
       for f in pruebas/sembrada-*.lean; do
         if lake env lean "$f" >/dev/null 2>&1; then
           echo "ERROR: sembrada negativa $f compiló" >&2
@@ -120,19 +166,7 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         fi
         SEM_COUNT=$((SEM_COUNT + 1))
       done
-      echo "  OK: árbol completo LeyesEc + todos los axiomas/control + $SEM_COUNT sembradas negativas rechazadas"
     else
-      lake build LeyesEc.Fase6 LeyesEc.Fase7
-      for ax in pruebas/fase6-axiomas.lean pruebas/fase7a-axiomas.lean; do
-        AX_OUT="$(lake env lean "$ax" 2>&1)"
-        if printf '%s\n' "$AX_OUT" | grep -iE 'sorryAx|Lean\.ofReduceBool|Lean\.trustCompiler|error:' ; then
-          echo "ERROR en $ax" >&2
-          exit 1
-        fi
-      done
-      lake env lean pruebas/fase6-control.lean
-      lake env lean pruebas/fase7a-control.lean
-      SEM_COUNT=0
       for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean; do
         if lake env lean "$f" >/dev/null 2>&1; then
           echo "ERROR: sembrada negativa $f compiló" >&2
@@ -140,11 +174,11 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         fi
         SEM_COUNT=$((SEM_COUNT + 1))
       done
-      echo "  OK: LeyesEc.Fase6 + LeyesEc.Fase7, axiomas (98+69 teoremas), control y $SEM_COUNT/$SEM_COUNT sembradas Fase 6/7A rechazadas en kernel"
     fi
+    echo "  OK: todos los motores profundos Lean 4 + $AX_COUNT suites *axiomas.lean + $CTRL_COUNT suites *control.lean + $SEM_COUNT sembradas negativas rechazadas en kernel"
   )
 else
   echo "  Lean 4 omitido (--sin-build)."
 fi
 
-echo "VALIDACION MONOREPO LEYES-ECUADOR: VERDE"
+echo "VALIDACION MONOREPO ECUADOR-LEAN: VERDE"

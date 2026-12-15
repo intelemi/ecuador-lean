@@ -380,7 +380,7 @@ def sondear_url(url: str, timeout: float = 12.0) -> dict:
     """Realiza un sondeo HTTP real (HEAD y fallback GET con rango corto) registrando
     código de estado, disponibilidad, content-type y nota TLS si aplica."""
     headers = {
-        "User-Agent": "intelemi-leyes-ec/1.0 (+https://github.com/intelemi/leyes-ec)",
+        "User-Agent": "intelemi-ecuador-lean/0.1.0-dev (+https://github.com/intelemi/ecuador-lean)",
         "Accept": "text/html,application/pdf,*/*;q=0.8",
     }
     ctx_strict = ssl.create_default_context()
@@ -473,6 +473,14 @@ def validar_registro(root: pathlib.Path, data: dict) -> dict:
         check_req(f["mirror_r2_prefijo"].startswith(MIRROR_R2_PREFIX), f"Prefijo R2 inválido en {fid}")
         check_req(f.get("filtro_cero_marcas_comerciales") is True, f"Falta filtro_cero_marcas_comerciales=true en {fid}")
         check_req(all(1 <= p <= 8 for p in f["peldanos_art425"]), f"Peldaño fuera de 1..8 en {fid}")
+        tv = f.get("tiempo_validez")
+        tc = f.get("tiempo_conocimiento")
+        check_req(isinstance(tv, dict) and bool(tv.get("desde")), f"Falta tiempo_validez en {fid}")
+        check_req(isinstance(tc, dict) and bool(tc.get("desde")) and bool(tc.get("fuente")), f"Falta tiempo_conocimiento en {fid}")
+        if tv.get("hasta") is not None:
+            check_req(str(tv["desde"]) <= str(tv["hasta"]), f"tiempo_validez invertido en {fid}")
+        if tc.get("hasta") is not None:
+            check_req(str(tc["desde"]) <= str(tc["hasta"]), f"tiempo_conocimiento invertido en {fid}")
         peldanos_cubiertos.update(f["peldanos_art425"])
         serial = json.dumps(f, ensure_ascii=False)
         check_req(comm_re.search(serial) is None, f"Traza comercial detectada en {fid}")
@@ -504,6 +512,13 @@ def construir_registro(root: pathlib.Path, sondear: bool, previo: dict | None = 
     for f in sorted(FUENTES_CANONICAS, key=lambda x: x["id"]):
         entry = dict(f)
         entry["filtro_cero_marcas_comerciales"] = True
+        entry["tiempo_validez"] = {"desde": "2008-10-20", "hasta": None}
+        entry["tiempo_conocimiento"] = {
+            "desde": "2026-12-15",
+            "hasta": None,
+            "fuente": "sondeo-http-oficial",
+            "ultimo_sondeo_utc": fecha_sondeo,
+        }
         if sondear:
             entry["sondeo_http"] = sondeos[f["id"]]
         elif f["id"] in prev_map and prev_map[f["id"]] is not None:
@@ -525,8 +540,12 @@ def construir_registro(root: pathlib.Path, sondear: bool, previo: dict | None = 
         por_peldano[f"peldano_{p}"] = sum(1 for f in fuentes_out if p in f["peldanos_art425"])
 
     data = {
-        "schema_version": "1.0.0",
+        "schema_version": "0.1.0-dev",
         "corte": "2026-12-15",
+        "modelo_bitemporal": {
+            "ejes": ["tiempo_validez", "tiempo_conocimiento"],
+            "corte_conocimiento": "2026-12-15",
+        },
         "aviso_legal": "La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial (https://www.registroficial.gob.ec/).",
         "mirror_r2_base": MIRROR_R2_PREFIX,
         "mirror_r2_layout": "https://fuentes.intelemi.com/leyes-ec/sha256/<sha256>.pdf",
@@ -546,34 +565,148 @@ def construir_registro(root: pathlib.Path, sondear: bool, previo: dict | None = 
     return data
 
 
+def _extraer_fecha_iso_texto(texto: str | None) -> str | None:
+    if not texto:
+        return None
+    m = re.search(r"\b(\d{4}-\d{2}-\d{2})\b", str(texto))
+    if m:
+        return m.group(1)
+    m2 = re.search(r"\b(\d{2})-(\d{2})-(\d{4})\b", str(texto))
+    if m2:
+        return f"{m2.group(3)}-{m2.group(2)}-{m2.group(1)}"
+    return None
+
+
+def construir_registro_normas_bitemporal(root: pathlib.Path) -> dict:
+    """Construye el registro bitemporal canónico (`tiempo_validez` y `tiempo_conocimiento`)
+    para los 436 cuerpos normativos vigentes del corpus (`420` leyes + `16` reglamentos)
+    sin alterar el esquema congelado de `corpus/normas.jsonl`."""
+    normas_rows = [
+        json.loads(l)
+        for l in (root / "corpus" / "normas.jsonl").read_text(encoding="utf-8").splitlines()
+        if l.strip()
+    ]
+    regs_rows = [
+        json.loads(l)
+        for l in (root / "reglamentos" / "catalogo.jsonl").read_text(encoding="utf-8").splitlines()
+        if l.strip()
+    ]
+    comm_re = cargar_patron_comercial(root)
+    registros = []
+
+    for n in normas_rows:
+        f_orig = _extraer_fecha_iso_texto(n.get("ro_origen"))
+        f_ref = _extraer_fecha_iso_texto(n.get("ultima_reforma"))
+        f_act = _extraer_fecha_iso_texto(n.get("actualizado_al")) or "2026-12-15"
+        registros.append({
+            "slug": n["slug"],
+            "titulo": n["titulo"],
+            "capa": "leyes",
+            "tipo": n["tipo"],
+            "peldano_art425": int(n["jerarquia_art425"]),
+            "estado": n["estado"],
+            "ro_origen": n.get("ro_origen"),
+            "ultima_reforma": n.get("ultima_reforma"),
+            "tiempo_validez": {
+                "desde": f_orig or f_ref or "2008-10-20",
+                "hasta": None,
+                "ultima_reforma_fecha": f_ref,
+                "precision_desde": "ro_origen" if f_orig else ("ultima_reforma" if f_ref else "piso_constitucional_2008"),
+            },
+            "tiempo_conocimiento": {
+                "desde": f_act,
+                "hasta": None,
+                "fuente": n.get("estado_fuente_oficial", "oficial_verificada"),
+                "fuente_oficial_url": n.get("fuente_oficial_url"),
+                "sha256_articulos": n["sha256_articulos"],
+            },
+        })
+
+    for r in regs_rows:
+        f_orig = _extraer_fecha_iso_texto(r.get("ro_origen"))
+        f_ref = _extraer_fecha_iso_texto(r.get("ultima_reforma"))
+        f_act = _extraer_fecha_iso_texto(r.get("actualizado_al")) or "2026-12-15"
+        registros.append({
+            "slug": r["slug"],
+            "titulo": r.get("titulo", r["slug"]),
+            "capa": "reglamentos",
+            "tipo": r.get("tipo", "reglamento_general"),
+            "peldano_art425": 6,
+            "estado": r.get("estado", "vigente"),
+            "ro_origen": r.get("ro_origen"),
+            "ultima_reforma": r.get("ultima_reforma"),
+            "tiempo_validez": {
+                "desde": f_orig or f_ref or "2008-10-20",
+                "hasta": None,
+                "ultima_reforma_fecha": f_ref,
+                "precision_desde": "ro_origen" if f_orig else ("ultima_reforma" if f_ref else "piso_constitucional_2008"),
+            },
+            "tiempo_conocimiento": {
+                "desde": f_act,
+                "hasta": None,
+                "fuente": r.get("estado_fuente_oficial", "oficial_verificada"),
+                "fuente_oficial_url": r.get("fuente_oficial_url"),
+                "sha256_articulos": r["sha256_articulos"],
+            },
+        })
+
+    registros.sort(key=lambda x: (x["peldano_art425"], x["slug"]))
+    out = {
+        "schema_version": "0.1.0-dev",
+        "corte": "2026-12-15",
+        "pilar": "Normativa/",
+        "modelo_bitemporal": {
+            "ejes": ["tiempo_validez", "tiempo_conocimiento"],
+            "corte_conocimiento": "2026-12-15",
+        },
+        "resumen": {
+            "total_cuerpos": len(registros),
+            "leyes": len(normas_rows),
+            "reglamentos": len(regs_rows),
+            "por_peldano": dict(sorted(collections.Counter(f"peldano_{x['peldano_art425']}" for x in registros).items())),
+        },
+        "normas": registros,
+    }
+    serial = json.dumps(out, ensure_ascii=False)
+    check_req(comm_re.search(serial) is None, "Traza comercial detectada en registro_normas_bitemporal.json")
+    check_req(len(registros) == 436, f"Esperados 436 cuerpos normativos, hallados {len(registros)}")
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Genera y valida fuentes/registro_fuentes.json")
+    ap = argparse.ArgumentParser(description="Genera y valida fuentes/registro_fuentes.json y fuentes/registro_normas_bitemporal.json")
     ap.add_argument("--sondear", action="store_true", help="Ejecuta sondeo HTTP real contra todas las fuentes oficiales")
     ap.add_argument("--verificar", action="store_true", help="Valida offline integridad estructural, referencial y cero marcas comerciales")
     args = ap.parse_args(argv)
 
     out_path = ROOT / "fuentes" / "registro_fuentes.json"
+    normas_bt_path = ROOT / "fuentes" / "registro_normas_bitemporal.json"
+    normas_bt_expected = json.dumps(construir_registro_normas_bitemporal(ROOT), ensure_ascii=False, indent=2) + "\n"
 
     if args.verificar:
         check_req(out_path.exists(), "Falta fuentes/registro_fuentes.json")
         data = json.loads(out_path.read_text(encoding="utf-8"))
         info = validar_registro(ROOT, data)
-        # Verificar también que todos los campos canónicos coincidan con FUENTES_CANONICAS
         check_req(data.get("fecha_ultimo_sondeo_utc") is not None, "Falta fecha_ultimo_sondeo_utc del sondeo HTTP")
+        check_req(
+            normas_bt_path.exists() and normas_bt_path.read_text(encoding="utf-8") == normas_bt_expected,
+            "fuentes/registro_normas_bitemporal.json desactualizado",
+        )
         print(
-            f"OK verificar registro_fuentes.json: {info['total_fuentes']} fuentes oficiales, "
-            f"peldaños {info['peldanos_cubiertos']}, disponibles={info['disponibles_en_sondeo']}"
+            f"OK verificar registro_fuentes.json + registro_normas_bitemporal.json: {info['total_fuentes']} fuentes oficiales, "
+            f"peldaños {info['peldanos_cubiertos']}, disponibles={info['disponibles_en_sondeo']}, 436 cuerpos bitemporales"
         )
         return 0
 
     previo = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else None
     data = construir_registro(ROOT, sondear=args.sondear, previo=previo)
     out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    normas_bt_path.write_text(normas_bt_expected, encoding="utf-8")
     r = data["resumen"]
     print(
-        f"Generado fuentes/registro_fuentes.json: {r['total_fuentes']} fuentes oficiales "
-        f"(peldaños 1–8), disponibles={r['disponibles_ultimo_sondeo']}, "
-        f"no_disponibles={r['no_disponibles_o_bloqueadas_ultimo_sondeo']}"
+        f"Generados fuentes/registro_fuentes.json ({r['total_fuentes']} fuentes, peldaños 1–8, "
+        f"disponibles={r['disponibles_ultimo_sondeo']}, no_disponibles={r['no_disponibles_o_bloqueadas_ultimo_sondeo']}) "
+        f"y fuentes/registro_normas_bitemporal.json (436 cuerpos normativos)"
     )
     return 0
 

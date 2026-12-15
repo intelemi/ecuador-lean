@@ -270,6 +270,49 @@ inductive EfectoSentenciaCC where
   | precedenteObligatorio
   deriving DecidableEq, Repr, BEq
 
+/-- Intervalo bitemporal estricto (`tiempo_validez` y `tiempo_conocimiento`) en formato ordinal `YYYYMMDD`.
+    - `validezDesde` / `validezHasta`: vigencia jurídica real en el ordenamiento ecuatoriano (`none` = vigente).
+    - `conocidoDesde` / `conocidoHasta`: ventana en la que el sistema registra/verifica el dato desde fuente oficial. -/
+structure IntervaloBitemporal where
+  validezDesde : Nat
+  validezHasta : Option Nat := none
+  conocidoDesde : Nat
+  conocidoHasta : Option Nat := none
+  fuenteConocimiento : String
+  deriving DecidableEq, Repr, BEq
+
+/-- Verifica que un intervalo bitemporal tiene fechas positivas, no invertidas y fuente declarada. -/
+def intervaloBitemporalValido (bt : IntervaloBitemporal) : Bool :=
+  Nat.blt 0 bt.validezDesde &&
+  Nat.blt 0 bt.conocidoDesde &&
+  !bt.fuenteConocimiento.isEmpty &&
+  (match bt.validezHasta with
+    | none => true
+    | some vh => Nat.ble bt.validezDesde vh) &&
+  (match bt.conocidoHasta with
+    | none => true
+    | some ch => Nat.ble bt.conocidoDesde ch)
+
+/-- Verdadero si la entidad o norma está jurídicamente vigente en la fecha ordinal `fechaValidez`. -/
+def vigenteEnFecha (bt : IntervaloBitemporal) (fechaValidez : Nat) : Bool :=
+  Nat.ble bt.validezDesde fechaValidez &&
+  (match bt.validezHasta with
+    | none => true
+    | some vh => Nat.ble fechaValidez vh)
+
+/-- Verdadero si el registro consta en el conocimiento verificado del repositorio en `fechaConocimiento`. -/
+def conocidoEnFecha (bt : IntervaloBitemporal) (fechaConocimiento : Nat) : Bool :=
+  Nat.ble bt.conocidoDesde fechaConocimiento &&
+  (match bt.conocidoHasta with
+    | none => true
+    | some ch => Nat.ble fechaConocimiento ch)
+
+/-- Consulta bitemporal completa: validez jurídica en `fechaValidez` según conocimiento en `fechaConocimiento`. -/
+def activoBitemporalEn (bt : IntervaloBitemporal) (fechaValidez fechaConocimiento : Nat) : Bool :=
+  intervaloBitemporalValido bt &&
+  vigenteEnFecha bt fechaValidez &&
+  conocidoEnFecha bt fechaConocimiento
+
 /-- Norma formal tipada para análisis de validez y resolución de antinomias. -/
 structure NormaFormal where
   id : String
@@ -283,6 +326,11 @@ structure NormaFormal where
   efectoCC : EfectoSentenciaCC := .ninguno
   fechaVigenciaOrd : Nat := 20081020
   gradoEspecialidad : Nat := 0
+  bitemporal : IntervaloBitemporal := {
+    validezDesde := 20081020
+    conocidoDesde := 20261215
+    fuenteConocimiento := "registro-oficial"
+  }
   deriving DecidableEq, Repr, BEq
 
 /-- Causa de invalidez constitucional o competencial de una norma. -/
@@ -586,6 +634,49 @@ theorem antinomia_lex_posterior_a_igual_peldano_y_especialidad :
       gradoEspecialidad := 2, fechaVigenciaOrd := 20240601
     }
     resolverAntinomia ant post = .prevaleceB .lexPosterior := by
+  decide +kernel
+
+theorem bitemporal_norma_vigente_abierta_activa :
+    let bt : IntervaloBitemporal := {
+      validezDesde := 20081020, validezHasta := none,
+      conocidoDesde := 20261215, conocidoHasta := none,
+      fuenteConocimiento := "registro-oficial"
+    }
+    intervaloBitemporalValido bt = true ∧
+    activoBitemporalEn bt 20261215 20261215 = true ∧
+    activoBitemporalEn bt 20081019 20261215 = false := by
+  decide +kernel
+
+theorem bitemporal_norma_derogada_no_vigente_despues_de_hasta :
+    let bt : IntervaloBitemporal := {
+      validezDesde := 19961010, validezHasta := some 20150116,
+      conocidoDesde := 20261215, conocidoHasta := none,
+      fuenteConocimiento := "registro-oficial"
+    }
+    intervaloBitemporalValido bt = true ∧
+    activoBitemporalEn bt 20140101 20261215 = true ∧
+    activoBitemporalEn bt 20160101 20261215 = false := by
+  decide +kernel
+
+theorem bitemporal_intervalo_invertido_invalido :
+    let bt : IntervaloBitemporal := {
+      validezDesde := 20250101, validezHasta := some 20200101,
+      conocidoDesde := 20261215, conocidoHasta := none,
+      fuenteConocimiento := "registro-oficial"
+    }
+    intervaloBitemporalValido bt = false ∧
+    activoBitemporalEn bt 20220101 20261215 = false := by
+  decide +kernel
+
+theorem bitemporal_conocimiento_anterior_no_activo :
+    let bt : IntervaloBitemporal := {
+      validezDesde := 20081020, validezHasta := none,
+      conocidoDesde := 20261215, conocidoHasta := none,
+      fuenteConocimiento := "registro-oficial"
+    }
+    vigenteEnFecha bt 20260101 = true ∧
+    conocidoEnFecha bt 20260101 = false ∧
+    activoBitemporalEn bt 20260101 20260101 = false := by
   decide +kernel
 
 end LeyesEc.Jerarquia

@@ -1851,6 +1851,9 @@ def main() -> None:
         root_lean += "import LeyesEc.Instituciones\n"
     if (root / "lean" / "LeyesEc" / "Fase7.lean").exists():
         root_lean += "import LeyesEc.Fase7\n"
+    for pilar_mod in ("Normativa", "Estado", "Finanzas", "Operacion"):
+        if (root / "lean" / "LeyesEc" / f"{pilar_mod}.lean").exists():
+            root_lean += f"import LeyesEc.{pilar_mod}\n"
     (root / "lean" / "LeyesEc.lean").write_text(root_lean, encoding="utf-8")
 
     generar_pruebas(root, num_res, jer_res, cab, n_normas=corpus_res["normas"])

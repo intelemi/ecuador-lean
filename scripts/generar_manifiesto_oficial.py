@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera y verifica deterministamente el manifiesto oficial unificado
-`fuentes/manifiesto_oficial.json` de `leyes-ecuador`.
+`fuentes/manifiesto_oficial.json` de `intelemi/ecuador-lean`.
 
 Consolida cuatro fuentes oficiales limpias (0 referencias comerciales ni rutas locales):
   1. Las 52 fuentes oficiales limpias citadas en `lean/resultados/auditoria-ro-187.json`
@@ -259,7 +259,7 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
     sentencias = [_extraer_sentencia_yaml(p) for p in sent_files]
 
     manifiesto = {
-        "version": "1.0.0",
+        "version": "0.1.0-dev",
         "fecha_corte": aud["fecha_corte"],
         "fuente_vinculante": "https://www.registroficial.gob.ec/",
         "aviso_legal": (

@@ -3,8 +3,8 @@
 Constitución 100 %).
 
 Verifica determinísticamente con Z3 (sin `ast.Assert`, con manejo explícito de `z3.unknown`):
-  1. Consistencia formal de `fuentes/instituciones_estado.json` (197 instituciones, 188 relaciones,
-     aciclicidad, límites de Empresas Públicas y Agencias Adscritas, subrogaciones válidas).
+  1. Consistencia formal de `fuentes/instituciones_estado.json` (197 instituciones, 203 relaciones
+     tipadas en 7 ejes, DAG `adscripcion`/`delegacion`/`sucesion`, bitemporalidad y límites EP/Agencias).
   2. Consistencia formal de la partición 507/507 de la Constitución del Ecuador
      (`lean/resultados/fase7a-constitucion-100.json`).
   3. Cacería institucional y constitucional sobre las 420 leyes vigentes y 16 reglamentos:
@@ -75,14 +75,42 @@ def verificar_invariantes_instituciones_z3(inst_data: dict) -> dict:
     s = z3.Solver()
     s.set("timeout", 10000)
 
-    # Rangos topológicos para probar aciclicidad de dependenciaJerarquica y adscripcion en Z3
-    rank = {x["id"]: z3.Int(f"rk_{i}") for i, x in enumerate(insts)}
-    for iid, rv in rank.items():
-        s.add(rv >= 0, rv <= len(insts))
+    tipos_7 = {"adscripcion", "competencia", "delegacion", "control", "coordinacion", "jurisdiccion", "sucesion"}
+    presentes = {r["relacion"] for r in rels}
+    check_req(presentes == tipos_7, f"El grafo estatal debe cubrir exactamente las 7 relaciones: {sorted(presentes)}")
 
-    sub_edges = [r for r in rels if r["relacion"] in ("dependenciaJerarquica", "adscripcion")]
-    for r in sub_edges:
-        s.add(rank[r["origen"]] < rank[r["destino"]])
+    # Rangos topológicos independientes para probar aciclicidad de adscripcion, delegacion y sucesion en Z3
+    rank_ads = {x["id"]: z3.Int(f"rk_ads_{i}") for i, x in enumerate(insts)}
+    rank_del = {x["id"]: z3.Int(f"rk_del_{i}") for i, x in enumerate(insts)}
+    rank_suc = {x["id"]: z3.Int(f"rk_suc_{i}") for i, x in enumerate(insts)}
+    for iid in rank_ads:
+        s.add(rank_ads[iid] >= 0, rank_ads[iid] <= len(insts))
+        s.add(rank_del[iid] >= 0, rank_del[iid] <= len(insts))
+        s.add(rank_suc[iid] >= 0, rank_suc[iid] <= len(insts))
+
+    ads_edges = [r for r in rels if r["relacion"] == "adscripcion"]
+    del_edges = [r for r in rels if r["relacion"] == "delegacion"]
+    suc_edges = [r for r in rels if r["relacion"] == "sucesion"]
+    for r in ads_edges:
+        s.add(rank_ads[r["origen"]] < rank_ads[r["destino"]])
+    for r in del_edges:
+        s.add(rank_del[r["origen"]] < rank_del[r["destino"]])
+    for r in suc_edges:
+        s.add(rank_suc[r["origen"]] < rank_suc[r["destino"]])
+
+    # Validez bitemporal estricta en 100 % de nodos y aristas
+    def _bt_ok(obj: dict) -> bool:
+        tv = obj.get("tiempo_validez") or {}
+        tc = obj.get("tiempo_conocimiento") or {}
+        if not tv.get("desde") or not tc.get("desde") or not tc.get("fuente"):
+            return False
+        if tv.get("hasta") is not None and tv["desde"] > tv["hasta"]:
+            return False
+        if tc.get("hasta") is not None and tc["desde"] > tc["hasta"]:
+            return False
+        return True
+
+    bitemp_ok = all(_bt_ok(x) for x in insts) and all(_bt_ok(r) for r in rels)
 
     # Prohibición de potestad legislativa/tributaria en Empresas Públicas y Agencias Adscritas
     ep_ag_tipos = {
@@ -104,12 +132,12 @@ def verificar_invariantes_instituciones_z3(inst_data: dict) -> dict:
     ext_inactivas = all(
         (x["estado_subrogacion"] != "vigenteActiva") for x in insts if x["tipo"] == "entidadExtinta"
     )
-    s.add(z3.BoolVal(subrog_ok), z3.BoolVal(ext_inactivas))
+    s.add(z3.BoolVal(subrog_ok), z3.BoolVal(ext_inactivas), z3.BoolVal(bitemp_ok))
 
     res = check_z3(s, "instituciones_globales")
     check_req(res == z3.sat, "Invariante global de instituciones devolvió UNSAT")
 
-    # Mutación negativa: inyectar un ciclo artificial en dependenciaJerarquica -> UNSAT
+    # Mutación negativa: inyectar un ciclo artificial en adscripcion -> UNSAT
     s_mut = z3.Solver()
     s_mut.set("timeout", 10000)
     a, b = z3.Int("ciclo_a"), z3.Int("ciclo_b")
@@ -119,7 +147,12 @@ def verificar_invariantes_instituciones_z3(inst_data: dict) -> dict:
 
     return {
         "total_instituciones": len(insts),
-        "aristas_subordinacion": len(sub_edges),
+        "total_relaciones": len(rels),
+        "tipos_relacion_cubiertos": sorted(presentes),
+        "aristas_adscripcion": len(ads_edges),
+        "aristas_delegacion": len(del_edges),
+        "aristas_sucesion": len(suc_edges),
+        "bitemporal_100pct_valido": bitemp_ok,
         "empresas_y_agencias_acotadas": ep_ag_count,
         "resultado": "SAT",
         "mutacion_ciclo_unsat": True,
@@ -428,7 +461,7 @@ def construir_auditoria_7a(root: pathlib.Path) -> dict:
         check_req(clave_primaria not in claves_previas, f"Clave primaria duplicada con previos: {clave_primaria}")
 
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "0.1.0-dev",
         "fase": "7A",
         "z3_version": z3.get_version_string(),
         "invariantes_globales_z3": {

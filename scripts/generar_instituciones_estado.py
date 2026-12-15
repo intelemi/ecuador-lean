@@ -80,7 +80,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 121; LOFL Art. 14",
         "ambito_territorial": "nacional",
         "superior_id": "asamblea-nacional",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.asambleanacional.gob.ec/",
     },
     {
@@ -94,7 +94,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 126; LOFL Art. 21",
         "ambito_territorial": "nacional",
         "superior_id": "asamblea-nacional",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.asambleanacional.gob.ec/",
     },
     # ------------------------------------------------------------------
@@ -125,7 +125,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 149-150",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.vicepresidencia.gob.ec/",
     },
     # Ministerios de Estado (estructura vigente consolidada + rectores sectoriales)
@@ -140,7 +140,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.ministeriodegobierno.gob.ec/",
     },
     {
@@ -154,7 +154,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 158",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.ministeriodelinterior.gob.ec/",
     },
     {
@@ -168,7 +168,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 158, 261 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.defensa.gob.ec/",
     },
     {
@@ -182,7 +182,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 261 num. 2, 416",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.cancilleria.gob.ec/",
     },
     {
@@ -196,7 +196,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 286-299; COPLAFIP",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.finanzas.gob.ec/",
     },
     {
@@ -210,7 +210,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 325-333; LOSEP; CT",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.trabajo.gob.ec/",
     },
     {
@@ -224,7 +224,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 358-366",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.salud.gob.ec/",
     },
     {
@@ -238,7 +238,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 343-357, 377-383",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://educacion.gob.ec/",
     },
     {
@@ -252,7 +252,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 313, 395-415",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.ambiente.gob.ec/",
     },
     {
@@ -266,7 +266,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 151, 154, 261 num. 10, 313",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.obraspublicas.gob.ec/",
     },
     # Secretarías Nacionales y Órganos de Presidencia
@@ -281,7 +281,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 147 num. 5, 279-280",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.planificacion.gob.ec/",
     },
     {
@@ -295,7 +295,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 147 num. 5",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.presidencia.gob.ec/",
     },
     {
@@ -309,7 +309,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 389-390",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.gestionderiesgos.gob.ec/",
     },
     # Entidades Adscritas, Servicios Nacionales y Agencias de Regulación y Control
@@ -324,7 +324,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 3, 300-301; Ley de Creación del SRI",
         "ambito_territorial": "nacional",
         "superior_id": "ministerio-desarrollo-economico-productivo",
-        "relacion_superior": "rectoriaSectorial",
+        "relacion_superior": "competencia",
         "url_oficial": "https://www.sri.gob.ec/",
     },
     {
@@ -520,7 +520,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 225 num. 3; COMF Art. 79",
         "ambito_territorial": "nacional",
         "superior_id": "ministerio-desarrollo-economico-productivo",
-        "relacion_superior": "rectoriaSectorial",
+        "relacion_superior": "competencia",
         "url_oficial": "https://www.cosede.gob.ec/",
     },
     {
@@ -577,7 +577,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 158-162",
         "ambito_territorial": "nacional",
         "superior_id": "ministerio-defensa-nacional",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.ccffaa.mil.ec/",
     },
     {
@@ -591,7 +591,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 158, 163",
         "ambito_territorial": "nacional",
         "superior_id": "ministerio-interior",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "adscripcion",
         "url_oficial": "https://www.policia.gob.ec/",
     },
     # ------------------------------------------------------------------
@@ -622,7 +622,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 178 num. 2; COFJ Art. 206",
         "ambito_territorial": "provincial",
         "superior_id": "corte-nacional-justicia",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "jurisdiccion",
         "url_oficial": "https://www.funcionjudicial.gob.ec/",
     },
     {
@@ -636,7 +636,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 178 nums. 3-4, 189",
         "ambito_territorial": "cantonal",
         "superior_id": "cortes-provinciales-justicia",
-        "relacion_superior": "dependenciaJerarquica",
+        "relacion_superior": "jurisdiccion",
         "url_oficial": "https://www.funcionjudicial.gob.ec/",
     },
     {
@@ -692,7 +692,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 178, 199-200",
         "ambito_territorial": "nacional",
         "superior_id": "consejo-judicatura",
-        "relacion_superior": "controlYSupervision",
+        "relacion_superior": "control",
         "url_oficial": "https://www.funcionjudicial.gob.ec/",
     },
     {
@@ -1115,7 +1115,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.eppetroecuador.ec/",
     },
     {
@@ -1129,7 +1129,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.celec.gob.ec/",
     },
     {
@@ -1143,7 +1143,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.cnelep.gob.ec/",
     },
     {
@@ -1157,7 +1157,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.cnt.gob.ec/",
     },
     {
@@ -1171,7 +1171,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.flopec.com.ec/",
     },
     {
@@ -1185,7 +1185,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Art. 315; LOEP Art. 5 num. 1",
         "ambito_territorial": "nacional",
         "superior_id": "presidencia-republica",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.enamiep.gob.ec/",
     },
     # 8.2 Empresas Públicas de GADs (Art. 225 num. 4 CRE + LOEP Art. 5 num. 2)
@@ -1200,7 +1200,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "distrital_quito",
         "superior_id": "gad-dmq-quito",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.aguaquito.gob.ec/",
     },
     {
@@ -1214,7 +1214,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "distrital_quito",
         "superior_id": "gad-dmq-quito",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.epmmop.gob.ec/",
     },
     {
@@ -1228,7 +1228,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "cantonal_santo_domingo",
         "superior_id": "gad-municipal-santo-domingo",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.epmapasd.gob.ec/",
     },
     {
@@ -1242,7 +1242,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "cantonal_santo_domingo",
         "superior_id": "gad-municipal-santo-domingo",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.epmtsd.gob.ec/",
     },
     {
@@ -1256,7 +1256,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "cantonal_cuenca",
         "superior_id": "gad-municipal-cuenca",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.etapa.net.ec/",
     },
     {
@@ -1270,7 +1270,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 225 num. 4, 315; LOEP Art. 5 num. 2",
         "ambito_territorial": "cantonal_guayaquil",
         "superior_id": "gad-municipal-guayaquil",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": "https://www.guayaquil.gob.ec/",
     },
     # 8.3 Empresas Públicas Universitarias (LOEP Art. 5 num. 3)
@@ -1285,7 +1285,7 @@ INSTITUCIONES_ACTIVAS: list[dict] = [
         "base_constitucional": "CRE Arts. 315, 355; LOEP Art. 5 num. 3",
         "ambito_territorial": "nacional",
         "superior_id": "universidades-publicas",
-        "relacion_superior": "creacionEmpresaPublica",
+        "relacion_superior": "delegacion",
         "url_oficial": None,
     },
     # ------------------------------------------------------------------
@@ -1605,6 +1605,90 @@ def clasificar_subrogacion(ent: dict) -> tuple[str, str | None]:
     return ("vacioSubrogacion", None)
 
 
+def _iso_a_ord(fecha_iso: str) -> int:
+    partes = fecha_iso.split("-")
+    check_req(len(partes) == 3, f"Fecha ISO inválida: {fecha_iso}")
+    return int(partes[0]) * 10000 + int(partes[1]) * 100 + int(partes[2])
+
+
+TIPOS_RELACION_ESTATAL: tuple[str, ...] = (
+    "adscripcion",
+    "competencia",
+    "delegacion",
+    "control",
+    "coordinacion",
+    "jurisdiccion",
+    "sucesion",
+)
+
+ESQUEMA_GRAFO_7_RELACIONES: dict = {
+    "schema_version": "0.1.0-dev",
+    "corte": "2026-12-15",
+    "pilar": "Estado/",
+    "descripcion": (
+        "Contrato formal del grafo tipado bitemporal de 7 relaciones del Sector Público ecuatoriano "
+        "(Art. 225 CRE). Reemplaza la visión de árbol jerárquico único por un multigrafo dirigido "
+        "con semántica jurídica explícita y doble eje temporal (tiempo_validez, tiempo_conocimiento)."
+    ),
+    "modelo_bitemporal": {
+        "tiempo_validez": {
+            "campos": ["desde", "hasta"],
+            "formato": "YYYY-MM-DD (hasta=null indica vigencia abierta)",
+            "significado": "Intervalo en el que la institución o relación existe jurídicamente en el Ecuador.",
+        },
+        "tiempo_conocimiento": {
+            "campos": ["desde", "hasta", "fuente"],
+            "formato": "YYYY-MM-DD (hasta=null indica conocimiento vigente en el repositorio)",
+            "significado": "Intervalo en el que el repositorio registra y verifica el hecho desde fuente oficial.",
+        },
+    },
+    "relaciones": [
+        {
+            "tipo": "adscripcion",
+            "direccion": "entidad_adscrita -> entidad_superior",
+            "aciclico_obligatorio": True,
+            "descripcion": "Dependencia orgánica o adscripción administrativa directa (Ministerios/Secretarías -> Presidencia, Agencias -> Ministerios, FFAA -> MIDENA, Policía -> MDI, Registro Oficial -> Corte Constitucional).",
+        },
+        {
+            "tipo": "competencia",
+            "direccion": "ente_rector_competente -> entidad_regulada",
+            "aciclico_obligatorio": False,
+            "descripcion": "Rectoría sectorial, regulación de política pública y titularidad competencial (Arts. 261-267, 303, 313, 353 CRE).",
+        },
+        {
+            "tipo": "delegacion",
+            "direccion": "delegante_o_creador -> delegatario_o_empresa_publica",
+            "aciclico_obligatorio": True,
+            "descripcion": "Delegación ejecutiva (Art. 149 CRE: Presidencia -> Vicepresidencia) y creación/delegación de gestión a Empresas Públicas LOEP (Ejecutiva, GADs y Universidades).",
+        },
+        {
+            "tipo": "control",
+            "direccion": "organo_controlador -> entidad_controlada",
+            "aciclico_obligatorio": False,
+            "descripcion": "Control fiscal externo (CGE Art. 211), supervisión técnica de Superintendencias (Art. 213), evaluación CACES, régimen disciplinario judicial y control constitucional (Art. 436).",
+        },
+        {
+            "tipo": "coordinacion",
+            "direccion": "entidad_a -> entidad_b",
+            "aciclico_obligatorio": False,
+            "descripcion": "Coordinación interinstitucional horizontal sin subordinación (Art. 226 y Art. 238 CRE: entre Funciones, Estado Central y GADs autónomos, GAD Provincial y Municipal, Universidades autónomas Art. 355).",
+        },
+        {
+            "tipo": "jurisdiccion",
+            "direccion": "instancia_o_circunscripcion -> organo_jurisdiccional_o_territorial",
+            "aciclico_obligatorio": False,
+            "descripcion": "Ámbito jurisdiccional o territorial (instancias de la Función Judicial Art. 178, Justicia Indígena Art. 171, jurisdicción electoral TCE Art. 221, articulación territorial parroquial/cantonal/provincial y regímenes especiales).",
+        },
+        {
+            "tipo": "sucesion",
+            "direccion": "entidad_extinta -> entidad_sucesora_activa",
+            "aciclico_obligatorio": True,
+            "descripcion": "Sucesión o subrogación legal expresa/parcial de entidades extintas o fusionadas hacia sus sucesoras activas, dejando explícitos los vacíos de subrogación.",
+        },
+    ],
+}
+
+
 def construir_registro_instituciones(root: pathlib.Path) -> dict:
     sup_path = root / "lean" / "datos" / "instituciones_suprimidas.json"
     sup_raw = json.loads(sup_path.read_text(encoding="utf-8"))
@@ -1615,7 +1699,14 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
     instituciones: list[dict] = []
     relaciones: list[dict] = []
 
+    def _bt_activa(fuente: str = "constitucion-2008") -> dict:
+        return {
+            "tiempo_validez": {"desde": "2008-10-20", "hasta": None},
+            "tiempo_conocimiento": {"desde": "2026-12-15", "hasta": None, "fuente": fuente},
+        }
+
     for x in sorted(INSTITUCIONES_ACTIVAS, key=lambda r: r["id"]):
+        bt = _bt_activa("constitucion-2008-y-ro")
         rec = {
             "id": x["id"],
             "nombre": x["nombre"],
@@ -1629,65 +1720,101 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
             "base_constitucional": x["base_constitucional"],
             "ambito_territorial": x["ambito_territorial"],
             "url_oficial": x["url_oficial"],
+            "tiempo_validez": bt["tiempo_validez"],
+            "tiempo_conocimiento": bt["tiempo_conocimiento"],
         }
         instituciones.append(rec)
         if x["superior_id"] is not None:
             check_req(x["superior_id"] in activas_ids, f"superior_id inexistente: {x['superior_id']}")
+            rel_tipo = x["relacion_superior"]
+            check_req(rel_tipo in TIPOS_RELACION_ESTATAL, f"Relación superior fuera de las 7 canónicas: {rel_tipo}")
+            if rel_tipo in ("adscripcion", "jurisdiccion"):
+                origen, destino = x["id"], x["superior_id"]
+            elif rel_tipo in ("competencia", "control", "delegacion"):
+                origen, destino = x["superior_id"], x["id"]
+            else:
+                raise RuntimeError(f"Dirección no definida para relación superior: {rel_tipo}")
             relaciones.append({
-                "origen": x["id"],
-                "destino": x["superior_id"],
-                "relacion": x["relacion_superior"],
+                "origen": origen,
+                "destino": destino,
+                "relacion": rel_tipo,
                 "fundamento": x["base_constitucional"],
+                "tiempo_validez": bt["tiempo_validez"],
+                "tiempo_conocimiento": bt["tiempo_conocimiento"],
             })
 
-    # Relaciones constitucionales de autonomía, rectoría y control transversal
+    # Relaciones constitucionales del grafo tipado de 7 relaciones (control, competencia, coordinacion, jurisdiccion)
     relaciones_adicionales = [
-        # Control externo transversal de Contraloría (Art. 211 CRE) sobre las 5 Funciones, GADs y Empresas Públicas
-        ("cge", "presidencia-republica", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "asamblea-nacional", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "consejo-judicatura", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "cne", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "gad-dmq-quito", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "gad-municipal-santo-domingo", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "gad-provincial-santo-domingo-tsachilas", "controlYSupervision", "CRE Art. 211"),
-        ("cge", "ep-petroecuador", "controlYSupervision", "CRE Art. 211; LOEP Art. 47"),
-        ("cge", "ep-emapa-sd", "controlYSupervision", "CRE Art. 211; LOEP Art. 47"),
-        ("cge", "ep-epmt-sd", "controlYSupervision", "CRE Art. 211; LOEP Art. 47"),
-        ("cge", "iess", "controlYSupervision", "CRE Art. 211"),
-        # Supervisión técnica sectorial de Superintendencias (Art. 213 CRE)
-        ("superintendencia-bancos", "cfn", "controlYSupervision", "CRE Art. 213; COMF Art. 60"),
-        ("superintendencia-bancos", "banecuador", "controlYSupervision", "CRE Art. 213; COMF Art. 60"),
-        ("superintendencia-bancos", "bde", "controlYSupervision", "CRE Art. 213; COMF Art. 60"),
-        ("superintendencia-bancos", "biess", "controlYSupervision", "CRE Art. 213; COMF Art. 60"),
-        ("superintendencia-bancos", "iess", "controlYSupervision", "CRE Art. 213; LSS Art. 304"),
-        ("seps", "conafips", "controlYSupervision", "CRE Art. 213; LOEPS"),
-        ("sot", "gad-dmq-quito", "controlYSupervision", "CRE Art. 213; LOOTUGS Art. 96"),
-        ("sot", "gad-municipal-santo-domingo", "controlYSupervision", "CRE Art. 213; LOOTUGS Art. 96"),
-        ("sot", "gad-municipal-guayaquil", "controlYSupervision", "CRE Art. 213; LOOTUGS Art. 96"),
-        ("sot", "gad-municipal-cuenca", "controlYSupervision", "CRE Art. 213; LOOTUGS Art. 96"),
-        # Rectoría política y financiera
-        ("jprm", "banco-central-ecuador", "rectoriaSectorial", "CRE Art. 303; COMF"),
-        ("jprf", "superintendencia-bancos", "rectoriaSectorial", "CRE Art. 303; COMF"),
-        ("ministerio-ambiente-energia", "ep-petroecuador", "rectoriaSectorial", "CRE Art. 313; LOEP"),
-        ("ministerio-ambiente-energia", "ep-celec", "rectoriaSectorial", "CRE Art. 313; LOEP"),
-        ("ministerio-ambiente-energia", "ep-cnel", "rectoriaSectorial", "CRE Art. 313; LOEP"),
-        ("ministerio-ambiente-energia", "ep-enami", "rectoriaSectorial", "CRE Art. 313; LOEP"),
-        ("ministerio-infraestructura-tecnologia", "ep-cnt", "rectoriaSectorial", "CRE Art. 313; LOEP"),
-        ("ces", "universidades-publicas", "rectoriaSectorial", "CRE Art. 353 num. 1; LOES"),
-        ("caces", "universidades-publicas", "controlYSupervision", "CRE Art. 353 num. 2; LOES"),
-        # Autonomías constitucionales y territoriales (Arts. 238, 355, 429)
-        ("corte-constitucional", "asamblea-nacional", "autonomiaConstitucional", "CRE Arts. 429, 436"),
-        ("corte-constitucional", "presidencia-republica", "autonomiaConstitucional", "CRE Arts. 429, 436"),
-        ("gad-provincial-santo-domingo-tsachilas", "presidencia-republica", "autonomiaGAD", "CRE Art. 238"),
-        ("gad-municipal-santo-domingo", "presidencia-republica", "autonomiaGAD", "CRE Art. 238"),
-        ("gad-dmq-quito", "presidencia-republica", "autonomiaGAD", "CRE Art. 238"),
-        ("gad-municipal-guayaquil", "presidencia-republica", "autonomiaGAD", "CRE Art. 238"),
-        ("gad-municipal-cuenca", "presidencia-republica", "autonomiaGAD", "CRE Art. 238"),
-        ("universidades-publicas", "ministerio-educacion-deporte-cultura", "autonomiaConstitucional", "CRE Art. 355"),
+        # CONTROL: control externo CGE (Art. 211 CRE), supervisión Superintendencias (Art. 213), CACES y Corte Constitucional (Art. 436)
+        ("cge", "presidencia-republica", "control", "CRE Art. 211"),
+        ("cge", "asamblea-nacional", "control", "CRE Art. 211"),
+        ("cge", "consejo-judicatura", "control", "CRE Art. 211"),
+        ("cge", "cne", "control", "CRE Art. 211"),
+        ("cge", "gad-dmq-quito", "control", "CRE Art. 211"),
+        ("cge", "gad-municipal-santo-domingo", "control", "CRE Art. 211"),
+        ("cge", "gad-provincial-santo-domingo-tsachilas", "control", "CRE Art. 211"),
+        ("cge", "ep-petroecuador", "control", "CRE Art. 211; LOEP Art. 47"),
+        ("cge", "ep-emapa-sd", "control", "CRE Art. 211; LOEP Art. 47"),
+        ("cge", "ep-epmt-sd", "control", "CRE Art. 211; LOEP Art. 47"),
+        ("cge", "iess", "control", "CRE Art. 211"),
+        ("superintendencia-bancos", "cfn", "control", "CRE Art. 213; COMF Art. 60"),
+        ("superintendencia-bancos", "banecuador", "control", "CRE Art. 213; COMF Art. 60"),
+        ("superintendencia-bancos", "bde", "control", "CRE Art. 213; COMF Art. 60"),
+        ("superintendencia-bancos", "biess", "control", "CRE Art. 213; COMF Art. 60"),
+        ("superintendencia-bancos", "iess", "control", "CRE Art. 213; LSS Art. 304"),
+        ("seps", "conafips", "control", "CRE Art. 213; LOEPS"),
+        ("sot", "gad-dmq-quito", "control", "CRE Art. 213; LOOTUGS Art. 96"),
+        ("sot", "gad-municipal-santo-domingo", "control", "CRE Art. 213; LOOTUGS Art. 96"),
+        ("sot", "gad-municipal-guayaquil", "control", "CRE Art. 213; LOOTUGS Art. 96"),
+        ("sot", "gad-municipal-cuenca", "control", "CRE Art. 213; LOOTUGS Art. 96"),
+        ("caces", "universidades-publicas", "control", "CRE Art. 353 num. 2; LOES"),
+        ("corte-constitucional", "asamblea-nacional", "control", "CRE Arts. 429, 436"),
+        ("corte-constitucional", "presidencia-republica", "control", "CRE Arts. 429, 436"),
+        # COMPETENCIA: rectoría sectorial y regulación de política pública
+        ("jprm", "banco-central-ecuador", "competencia", "CRE Art. 303; COMF"),
+        ("jprf", "superintendencia-bancos", "competencia", "CRE Art. 303; COMF"),
+        ("ministerio-ambiente-energia", "ep-petroecuador", "competencia", "CRE Art. 313; LOEP"),
+        ("ministerio-ambiente-energia", "ep-celec", "competencia", "CRE Art. 313; LOEP"),
+        ("ministerio-ambiente-energia", "ep-cnel", "competencia", "CRE Art. 313; LOEP"),
+        ("ministerio-ambiente-energia", "ep-enami", "competencia", "CRE Art. 313; LOEP"),
+        ("ministerio-infraestructura-tecnologia", "ep-cnt", "competencia", "CRE Art. 313; LOEP"),
+        ("ces", "universidades-publicas", "competencia", "CRE Art. 353 num. 1; LOES"),
+        # COORDINACION: cooperación horizontal sin subordinación (Art. 226, 238, 260 y 355 CRE)
+        ("cpccs", "cge", "coordinacion", "CRE Arts. 204, 206"),
+        ("cpccs", "defensoria-del-pueblo", "coordinacion", "CRE Arts. 204, 206"),
+        ("cne", "tce", "coordinacion", "CRE Art. 217"),
+        ("consejo-judicatura", "corte-nacional-justicia", "coordinacion", "CRE Arts. 178, 181"),
+        ("fiscalia-general-estado", "defensoria-publica", "coordinacion", "CRE Arts. 178, 191, 194"),
+        ("gad-provincial-santo-domingo-tsachilas", "gad-municipal-santo-domingo", "coordinacion", "CRE Art. 260; COOTAD"),
+        ("gad-provincial-santo-domingo-tsachilas", "presidencia-republica", "coordinacion", "CRE Arts. 238, 260"),
+        ("gad-municipal-santo-domingo", "presidencia-republica", "coordinacion", "CRE Arts. 238, 260"),
+        ("gad-dmq-quito", "presidencia-republica", "coordinacion", "CRE Arts. 238, 260"),
+        ("gad-municipal-guayaquil", "presidencia-republica", "coordinacion", "CRE Arts. 238, 260"),
+        ("gad-municipal-cuenca", "presidencia-republica", "coordinacion", "CRE Arts. 238, 260"),
+        ("universidades-publicas", "ministerio-educacion-deporte-cultura", "coordinacion", "CRE Art. 355"),
+        ("consejos-nacionales-igualdad", "ministerio-trabajo-desarrollo-humano", "coordinacion", "CRE Art. 156"),
+        # JURISDICCION: ámbito jurisdiccional ordinario/indígena/electoral/constitucional y articulación territorial
+        ("justicia-indigena", "corte-constitucional", "jurisdiccion", "CRE Art. 171; LOGJCC Art. 65"),
+        ("cne", "tce", "jurisdiccion", "CRE Art. 221"),
+        ("corte-nacional-justicia", "corte-constitucional", "jurisdiccion", "CRE Arts. 94, 437"),
+        ("gad-municipal-santo-domingo", "gad-provincial-santo-domingo-tsachilas", "jurisdiccion", "CRE Art. 242; COOTAD"),
+        ("gad-parroquial-rural", "gad-municipal-regimen-general", "jurisdiccion", "CRE Art. 242; COOTAD"),
+        ("gad-municipal-regimen-general", "gad-provincial-regimen-general", "jurisdiccion", "CRE Art. 242; COOTAD"),
+        ("cgreg-galapagos", "presidencia-republica", "jurisdiccion", "CRE Art. 258; LOREG"),
+        ("regimen-especial-cti", "gad-provincial-regimen-general", "jurisdiccion", "CRE Art. 257; COOTAD"),
     ]
     for o, d, r, f in relaciones_adicionales:
         check_req(o in activas_ids and d in activas_ids, f"Relación inválida {o}->{d}")
-        relaciones.append({"origen": o, "destino": d, "relacion": r, "fundamento": f})
+        check_req(r in TIPOS_RELACION_ESTATAL, f"Tipo de relación fuera de las 7 canónicas: {r}")
+        bt = _bt_activa("constitucion-2008-y-ro")
+        relaciones.append({
+            "origen": o,
+            "destino": d,
+            "relacion": r,
+            "fundamento": f,
+            "tiempo_validez": bt["tiempo_validez"],
+            "tiempo_conocimiento": bt["tiempo_conocimiento"],
+        })
 
     # Integrar las 99 entidades extintas / fusionadas / subrogadas de `instituciones_suprimidas.json`
     extintas_ids: set[str] = set()
@@ -1698,6 +1825,12 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
         est_sub, suc_id = clasificar_subrogacion(ent)
         if suc_id is not None:
             check_req(suc_id in activas_ids, f"sucesora_id inexistente para {eid}: {suc_id}")
+        fecha_ext = str(ent["desde"])
+        val_desde_ext = "1979-08-10" if fecha_ext >= "1979-08-10" else "1945-01-01"
+        bt_ext = {
+            "tiempo_validez": {"desde": val_desde_ext, "hasta": fecha_ext},
+            "tiempo_conocimiento": {"desde": "2026-12-15", "hasta": None, "fuente": "instituciones-suprimidas-ro"},
+        }
         instituciones.append({
             "id": eid,
             "nombre": ent["nombre"],
@@ -1708,18 +1841,22 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
             "nivel_competencia": "centralExclusiva",
             "estado_subrogacion": est_sub,
             "sucesora_id": suc_id,
-            "base_constitucional": f"{ent['acto']} (desde {ent['desde']})",
+            "base_constitucional": f"{ent['acto']} (desde {fecha_ext})",
             "ambito_territorial": "historico",
             "url_oficial": None,
             "sucesora_detalle": ent["sucesora"],
             "id_suprimidas_ref": ent["id"],
+            "tiempo_validez": bt_ext["tiempo_validez"],
+            "tiempo_conocimiento": bt_ext["tiempo_conocimiento"],
         })
         if suc_id is not None:
             relaciones.append({
                 "origen": eid,
                 "destino": suc_id,
-                "relacion": "subrogacionLegal",
+                "relacion": "sucesion",
                 "fundamento": ent["acto"],
+                "tiempo_validez": {"desde": fecha_ext, "hasta": None},
+                "tiempo_conocimiento": {"desde": "2026-12-15", "hasta": None, "fuente": "instituciones-suprimidas-ro"},
             })
 
     instituciones.sort(key=lambda r: r["id"])
@@ -1729,16 +1866,25 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
     por_art225 = collections.Counter(x["art225"] for x in instituciones)
     por_tipo = collections.Counter(x["tipo"] for x in instituciones)
     por_subrog = collections.Counter(x["estado_subrogacion"] for x in instituciones)
+    por_relacion = collections.Counter(r["relacion"] for r in relaciones)
+    check_req(set(por_relacion.keys()) == set(TIPOS_RELACION_ESTATAL),
+              f"Deben cubrirse las 7 relaciones exactas; halladas: {sorted(por_relacion.keys())}")
 
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "0.1.0-dev",
         "corte": "2026-12-15",
         "base_constitucional": "Constitución de la República del Ecuador Arts. 225, 238, 315, 355, 425 y 429",
+        "modelo_bitemporal": {
+            "ejes": ["tiempo_validez", "tiempo_conocimiento"],
+            "corte_conocimiento": "2026-12-15",
+        },
+        "grafo_7_relaciones": list(TIPOS_RELACION_ESTATAL),
         "resumen": {
             "total_instituciones": len(instituciones),
             "activas": len(activas_ids),
             "extintas_suprimidas": len(extintas_ids),
             "total_relaciones": len(relaciones),
+            "por_relacion": dict(sorted(por_relacion.items())),
             "por_art225": dict(sorted(por_art225.items())),
             "por_funcion": dict(sorted(por_funcion.items())),
             "por_tipo": dict(sorted(por_tipo.items())),
@@ -1747,6 +1893,18 @@ def construir_registro_instituciones(root: pathlib.Path) -> dict:
         "instituciones": instituciones,
         "relaciones_organicas": relaciones,
     }
+
+
+def _fmt_bt_lean(tv: dict, tc: dict) -> str:
+    vd = _iso_a_ord(tv["desde"])
+    vh = f"some {_iso_a_ord(tv['hasta'])}" if tv["hasta"] else "none"
+    cd = _iso_a_ord(tc["desde"])
+    ch = f"some {_iso_a_ord(tc['hasta'])}" if tc["hasta"] else "none"
+    return (
+        f"{{ validezDesde := {vd}, validezHasta := {vh}, "
+        f"conocidoDesde := {cd}, conocidoHasta := {ch}, "
+        f"fuenteConocimiento := {q(tc['fuente'])} }}"
+    )
 
 
 def render_lean_instituciones(data: dict) -> str:
@@ -1762,6 +1920,7 @@ def render_lean_instituciones(data: dict) -> str:
     inst_lines = []
     for x in insts:
         suc = f"some {q(x['sucesora_id'])}" if x["sucesora_id"] else "none"
+        bt_s = _fmt_bt_lean(x["tiempo_validez"], x["tiempo_conocimiento"])
         inst_lines.append(
             "  { "
             f"id := {q(x['id'])}, "
@@ -1770,18 +1929,21 @@ def render_lean_instituciones(data: dict) -> str:
             f"tipo := .{x['tipo']}, "
             f"nivelCompetencia := .{x['nivel_competencia']}, "
             f"estadoSubrogacion := .{x['estado_subrogacion']}, "
-            f"sucesora := {suc}"
+            f"sucesora := {suc}, "
+            f"bitemporal := {bt_s}"
             " }"
         )
     inst_block = ",\n".join(inst_lines)
 
     rel_lines = []
     for r in rels:
+        bt_s = _fmt_bt_lean(r["tiempo_validez"], r["tiempo_conocimiento"])
         rel_lines.append(
             "  { "
             f"origen := {q(r['origen'])}, "
             f"destino := {q(r['destino'])}, "
-            f"relacion := .{r['relacion']}"
+            f"relacion := .{r['relacion']}, "
+            f"bitemporal := {bt_s}"
             " }"
         )
     rel_block = ",\n".join(rel_lines)
@@ -1789,23 +1951,25 @@ def render_lean_instituciones(data: dict) -> str:
     return f"""import LeyesEc.Jerarquia
 
 /-!
-# LeyesEc.Instituciones — Taxonomía y Jerarquía del Estado Ecuatoriano (Art. 225 CRE)
+# LeyesEc.Instituciones — Grafo Tipado Bitemporal del Estado Ecuatoriano (Art. 225 CRE)
 
 Generado deterministamente por `scripts/generar_instituciones_estado.py` a partir de la
 arquitectura constitucional del Art. 225 CRE, COOTAD, LOEP y `lean/datos/instituciones_suprimidas.json`.
 No editar a mano.
 
 Formalización pura en Lean 4.36.0 (sin Mathlib, pruebas completas verificadas por el kernel sin axiomas personalizados):
-- `{n_total}` instituciones tipadas (`{n_activas}` activas + `{n_extintas}` extintas/subrogadas).
-- `{n_rels}` relaciones orgánicas verificadas (dependencia jerárquica, adscripción,
-  rectoría sectorial, control/supervisión, autonomía constitucional/GAD, creación de
-  empresas públicas y subrogación legal).
+- `{n_total}` instituciones tipadas con modelo bitemporal (`tiempo_validez` y `tiempo_conocimiento`):
+  `{n_activas}` activas + `{n_extintas}` extintas/subrogadas.
+- `{n_rels}` aristas en un **grafo tipado de 7 relaciones** (no un árbol jerárquico plano):
+  `adscripcion`, `competencia`, `delegacion`, `control`, `coordinacion`, `jurisdiccion` y `sucesion`.
 - Vínculo formal en kernel `Institucion → List Peldano425` con teoremas sobre:
+  - Cobertura verificada de las 7 relaciones y validez bitemporal de 100 % de nodos y aristas.
+  - Aciclicidad estricta de los subgrafos `adscripcion`, `delegacion` y `sucesion`, preservando
+    relaciones horizontales y transversales (`coordinacion`, `control`, `competencia`, `jurisdiccion`).
   - Límites de Empresas Públicas y Agencias Adscritas (0 potestad de peldaños 1–7,
     0 potestad tributaria ni sancionatoria reservada a ley).
   - Separación de funciones y autonomía de GADs (incl. Santo Domingo cantonal y provincial,
     Quito, Guayaquil, Cuenca y Galápagos).
-  - Aciclicidad estricta del grafo de dependencia jerárquica y adscripción.
   - Consistencia de control de Contraloría y Superintendencias.
   - Invalidez normativa de entidades extintas sin subrogación.
 -/
@@ -1819,7 +1983,7 @@ open LeyesEc
 open LeyesEc.Jerarquia
 
 -- ============================================================================
--- 1. Taxonomía constitucional del Sector Público (Art. 225 CRE)
+-- 1. Taxonomía constitucional del Sector Público (Art. 225 CRE) y 7 Relaciones
 -- ============================================================================
 
 /-- Clasificación exacta del Sector Público según el Art. 225 de la Constitución del Ecuador. -/
@@ -1894,19 +2058,29 @@ inductive EstadoSubrogacion where
   | vacioSubrogacion
   deriving DecidableEq, Repr, BEq
 
-/-- Tipo de relación orgánica en el grafo del Estado ecuatoriano. -/
-inductive TipoRelacionOrganica where
-  | dependenciaJerarquica
+/-- Las 7 relaciones tipadas canónicas del grafo estatal ecuatoriano (Pilar `Estado/`). -/
+inductive TipoRelacionEstatal where
   | adscripcion
-  | rectoriaSectorial
-  | controlYSupervision
-  | autonomiaConstitucional
-  | autonomiaGAD
-  | creacionEmpresaPublica
-  | subrogacionLegal
+  | competencia
+  | delegacion
+  | control
+  | coordinacion
+  | jurisdiccion
+  | sucesion
   deriving DecidableEq, Repr, BEq
 
-/-- Registro formal de una institución del Estado ecuatoriano. -/
+/-- Lista canónica exhaustiva de los 7 tipos de relación estatal. -/
+def todosLosTiposRelacionEstatal : List TipoRelacionEstatal := [
+  .adscripcion,
+  .competencia,
+  .delegacion,
+  .control,
+  .coordinacion,
+  .jurisdiccion,
+  .sucesion
+]
+
+/-- Registro formal bitemporal de una institución del Estado ecuatoriano. -/
 structure Institucion where
   id : String
   art225 : SectorPublicoArt225
@@ -1915,13 +2089,15 @@ structure Institucion where
   nivelCompetencia : NivelCompetencia
   estadoSubrogacion : EstadoSubrogacion
   sucesora : Option String
+  bitemporal : IntervaloBitemporal
   deriving DecidableEq, Repr, BEq
 
-/-- Arista dirigida del grafo orgánico del Estado ecuatoriano. -/
-structure RelacionOrganica where
+/-- Arista dirigida bitemporal del grafo estatal de 7 relaciones. -/
+structure RelacionEstatal where
   origen : String
   destino : String
-  relacion : TipoRelacionOrganica
+  relacion : TipoRelacionEstatal
+  bitemporal : IntervaloBitemporal
   deriving DecidableEq, Repr, BEq
 
 -- ============================================================================
@@ -2033,16 +2209,16 @@ def sujetaAControlCGE (inst : Institucion) : Bool :=
   inst.estadoSubrogacion == .vigenteActiva && inst.art225 != .extintaSubrogada
 
 -- ============================================================================
--- 3. Catálogo completo del Estado Ecuatoriano y Grafo de Relaciones Orgánicas
+-- 3. Catálogo completo del Estado Ecuatoriano y Grafo Tipado de 7 Relaciones
 -- ============================================================================
 
-/-- Catálogo canónico de `{n_total}` instituciones (`{n_activas}` activas + `{n_extintas}` extintas/subrogadas). -/
+/-- Catálogo canónico bitemporal de `{n_total}` instituciones (`{n_activas}` activas + `{n_extintas}` extintas/subrogadas). -/
 def catalogoInstituciones : List Institucion := [
 {inst_block}
 ]
 
-/-- Grafo canónico de `{n_rels}` relaciones orgánicas del Estado ecuatoriano. -/
-def relacionesOrganicas : List RelacionOrganica := [
+/-- Grafo canónico bitemporal de `{n_rels}` relaciones estatales tipadas (7 relaciones). -/
+def relacionesEstatales : List RelacionEstatal := [
 {rel_block}
 ]
 
@@ -2054,35 +2230,50 @@ def buscarInstitucion (id : String) : Option Institucion :=
 def idsInstituciones : List String :=
   catalogoInstituciones.map (·.id)
 
-/-- Verifica que todas las aristas de `relacionesOrganicas` referencian IDs existentes,
-    sin auto-bucles y con subrogaciones apuntando siempre a entidades activas. -/
-def relacionesIntegras (insts : List Institucion) (rels : List RelacionOrganica) : Bool :=
+/-- Cuenta cuántas aristas tiene el grafo para un tipo de relación dado. -/
+def contarRelacionesTipo (rels : List RelacionEstatal) (t : TipoRelacionEstatal) : Nat :=
+  (rels.filter (fun r => r.relacion == t)).length
+
+/-- Verifica que las 7 relaciones tipadas canónicas tienen al menos una arista real en el grafo. -/
+def todasLas7RelacionesPresentes (rels : List RelacionEstatal) : Bool :=
+  todosLosTiposRelacionEstatal.all (fun t => Nat.blt 0 (contarRelacionesTipo rels t))
+
+/-- Verifica que todas las aristas de `relacionesEstatales` referencian IDs existentes,
+    sin auto-bucles, con intervalos bitemporales válidos y con sucesiones apuntando a activas. -/
+def relacionesIntegras (insts : List Institucion) (rels : List RelacionEstatal) : Bool :=
   let ids := insts.map (·.id)
   let activas := (insts.filter (fun i => i.estadoSubrogacion == .vigenteActiva)).map (·.id)
   rels.all fun r =>
     r.origen != r.destino &&
     ids.contains r.origen &&
     ids.contains r.destino &&
-    (r.relacion != .subrogacionLegal || activas.contains r.destino)
+    intervaloBitemporalValido r.bitemporal &&
+    (r.relacion != .sucesion || activas.contains r.destino)
 
-/-- Aristas estrictas de subordinación (`dependenciaJerarquica` y `adscripcion`). -/
-def esAristaSubordinacion (r : RelacionOrganica) : Bool :=
-  r.relacion == .dependenciaJerarquica || r.relacion == .adscripcion
+/-- Verifica que el 100 % de las instituciones tienen intervalo bitemporal válido. -/
+def catalogoBitemporalValido (insts : List Institucion) : Bool :=
+  insts.all (fun i => intervaloBitemporalValido i.bitemporal)
 
-/-- Recorre padres de subordinación con combustible acotado; devuelve `true` si llega a una raíz
-    en menos de `fuel` pasos sin repetir nodos (certifica aciclicidad). -/
-def cadenaSubordinacionAciclica (edges : List (String × String)) : Nat → List String → String → Bool
+/-- Recorre un subgrafo dirigido con combustible acotado; devuelve `true` si termina sin ciclos. -/
+def cadenaSubgrafoAciclica (edges : List (String × String)) : Nat → List String → String → Bool
   | 0, _, _ => false
   | fuel + 1, visitados, actual =>
     if visitados.contains actual then false
     else
-      let padres := (edges.filter (fun e => e.1 == actual)).map (·.2)
-      padres.all (fun p => cadenaSubordinacionAciclica edges fuel (actual :: visitados) p)
+      let siguientes := (edges.filter (fun e => e.1 == actual)).map (·.2)
+      siguientes.all (fun p => cadenaSubgrafoAciclica edges fuel (actual :: visitados) p)
 
-/-- Verifica aciclicidad global del subgrafo de dependencia jerárquica y adscripción. -/
-def grafoSubordinacionAciclico (insts : List Institucion) (rels : List RelacionOrganica) : Bool :=
-  let edges := (rels.filter esAristaSubordinacion).map (fun r => (r.origen, r.destino))
-  insts.all (fun i => cadenaSubordinacionAciclica edges 16 [] i.id)
+/-- Verifica aciclicidad global de un subgrafo filtrado por predicado de relación. -/
+def subgrafoAciclicoPor (insts : List Institucion) (rels : List RelacionEstatal)
+    (pred : RelacionEstatal → Bool) : Bool :=
+  let edges := (rels.filter pred).map (fun r => (r.origen, r.destino))
+  insts.all (fun i => cadenaSubgrafoAciclica edges 16 [] i.id)
+
+/-- Verifica aciclicidad estricta de los subgrafos jerárquicos/DAG (`adscripcion`, `delegacion` y `sucesion`). -/
+def subgrafosDirigidosAciclicos (insts : List Institucion) (rels : List RelacionEstatal) : Bool :=
+  subgrafoAciclicoPor insts rels (fun r => r.relacion == .adscripcion) &&
+  subgrafoAciclicoPor insts rels (fun r => r.relacion == .delegacion) &&
+  subgrafoAciclicoPor insts rels (fun r => r.relacion == .sucesion)
 
 /-- Verdadero si todas las Empresas Públicas y Agencias Adscritas del catálogo
     cumplen prohibición de emitir peldaños 1–7, impuestos e infracciones legales. -/
@@ -2120,6 +2311,14 @@ def subrogacionesCoherentes (insts : List Institucion) : Bool :=
 -- 4. Teoremas certificados en el kernel de Lean 4
 -- ============================================================================
 
+theorem tipos_relacion_estatal_son_siete :
+    todosLosTiposRelacionEstatal.length = 7 := by
+  decide +kernel
+
+theorem grafo_estatal_cubre_las_7_relaciones :
+    todasLas7RelacionesPresentes relacionesEstatales = true := by
+  decide +kernel
+
 theorem catalogo_instituciones_conteo_exacto :
     catalogoInstituciones.length = {n_total} := by
   decide +kernel
@@ -2133,13 +2332,17 @@ theorem catalogo_instituciones_ids_ordenados_y_unicos :
     estrictamenteOrdenadaStr idsInstituciones = true := by
   decide +kernel
 
-theorem relaciones_organicas_conteo_e_integridad :
-    relacionesOrganicas.length = {n_rels} ∧
-    relacionesIntegras catalogoInstituciones relacionesOrganicas = true := by
+theorem catalogo_bitemporal_100pct_valido :
+    catalogoBitemporalValido catalogoInstituciones = true := by
   decide +kernel
 
-theorem grafo_subordinacion_aciclico_certificado :
-    grafoSubordinacionAciclico catalogoInstituciones relacionesOrganicas = true := by
+theorem relaciones_estatales_conteo_e_integridad :
+    relacionesEstatales.length = {n_rels} ∧
+    relacionesIntegras catalogoInstituciones relacionesEstatales = true := by
+  decide +kernel
+
+theorem subgrafos_adscripcion_delegacion_sucesion_aciclicos :
+    subgrafosDirigidosAciclicos catalogoInstituciones relacionesEstatales = true := by
   decide +kernel
 
 theorem empresas_publicas_y_agencias_sin_potestad_peldanos_1_a_7 :
@@ -2234,36 +2437,42 @@ end LeyesEc.Instituciones
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Genera fuentes/instituciones_estado.json y lean/LeyesEc/Instituciones.lean")
+    ap = argparse.ArgumentParser(description="Genera fuentes/instituciones_estado.json, Estado/esquema_grafo_7_relaciones.json y lean/LeyesEc/Instituciones.lean")
     ap.add_argument("--verificar", action="store_true", help="Verifica determinismo byte a byte sin sobreescribir")
     args = ap.parse_args(argv)
 
     data = construir_registro_instituciones(ROOT)
     json_txt = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    esquema_txt = json.dumps(ESQUEMA_GRAFO_7_RELACIONES, ensure_ascii=False, indent=2) + "\n"
     lean_txt = render_lean_instituciones(data)
 
     json_path = ROOT / "fuentes" / "instituciones_estado.json"
+    esquema_path = ROOT / "Estado" / "esquema_grafo_7_relaciones.json"
     lean_path = ROOT / "lean" / "LeyesEc" / "Instituciones.lean"
 
     if args.verificar:
         check_req(json_path.exists() and json_path.read_text(encoding="utf-8") == json_txt,
                   "fuentes/instituciones_estado.json desactualizado")
+        check_req(esquema_path.exists() and esquema_path.read_text(encoding="utf-8") == esquema_txt,
+                  "Estado/esquema_grafo_7_relaciones.json desactualizado")
         check_req(lean_path.exists() and lean_path.read_text(encoding="utf-8") == lean_txt,
                   "lean/LeyesEc/Instituciones.lean desactualizado")
         print(
             f"OK verificar instituciones: {data['resumen']['total_instituciones']} "
             f"({data['resumen']['activas']} activas + {data['resumen']['extintas_suprimidas']} extintas), "
-            f"{data['resumen']['total_relaciones']} relaciones"
+            f"{data['resumen']['total_relaciones']} relaciones (7 tipos={data['resumen']['por_relacion']})"
         )
         return 0
 
+    esquema_path.parent.mkdir(parents=True, exist_ok=True)
     json_path.write_text(json_txt, encoding="utf-8")
+    esquema_path.write_text(esquema_txt, encoding="utf-8")
     lean_path.write_text(lean_txt, encoding="utf-8")
     print(
-        f"Generados fuentes/instituciones_estado.json y lean/LeyesEc/Instituciones.lean: "
+        f"Generados fuentes/instituciones_estado.json, Estado/esquema_grafo_7_relaciones.json y lean/LeyesEc/Instituciones.lean: "
         f"{data['resumen']['total_instituciones']} instituciones "
         f"({data['resumen']['activas']} activas + {data['resumen']['extintas_suprimidas']} extintas), "
-        f"{data['resumen']['total_relaciones']} relaciones"
+        f"{data['resumen']['total_relaciones']} relaciones (7 tipos={data['resumen']['por_relacion']})"
     )
     return 0
 

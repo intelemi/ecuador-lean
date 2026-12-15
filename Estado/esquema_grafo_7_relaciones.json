@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "pilar": "Estado/",
+  "descripcion": "Contrato formal del grafo tipado bitemporal de 7 relaciones del Sector Público ecuatoriano (Art. 225 CRE). Reemplaza la visión de árbol jerárquico único por un multigrafo dirigido con semántica jurídica explícita y doble eje temporal (tiempo_validez, tiempo_conocimiento).",
+  "modelo_bitemporal": {
+    "tiempo_validez": {
+      "campos": [
+        "desde",
+        "hasta"
+      ],
+      "formato": "YYYY-MM-DD (hasta=null indica vigencia abierta)",
+      "significado": "Intervalo en el que la institución o relación existe jurídicamente en el Ecuador."
+    },
+    "tiempo_conocimiento": {
+      "campos": [
+        "desde",
+        "hasta",
+        "fuente"
+      ],
+      "formato": "YYYY-MM-DD (hasta=null indica conocimiento vigente en el repositorio)",
+      "significado": "Intervalo en el que el repositorio registra y verifica el hecho desde fuente oficial."
+    }
+  },
+  "relaciones": [
+    {
+      "tipo": "adscripcion",
+      "direccion": "entidad_adscrita -> entidad_superior",
+      "aciclico_obligatorio": true,
+      "descripcion": "Dependencia orgánica o adscripción administrativa directa (Ministerios/Secretarías -> Presidencia, Agencias -> Ministerios, FFAA -> MIDENA, Policía -> MDI, Registro Oficial -> Corte Constitucional)."
+    },
+    {
+      "tipo": "competencia",
+      "direccion": "ente_rector_competente -> entidad_regulada",
+      "aciclico_obligatorio": false,
+      "descripcion": "Rectoría sectorial, regulación de política pública y titularidad competencial (Arts. 261-267, 303, 313, 353 CRE)."
+    },
+    {
+      "tipo": "delegacion",
+      "direccion": "delegante_o_creador -> delegatario_o_empresa_publica",
+      "aciclico_obligatorio": true,
+      "descripcion": "Delegación ejecutiva (Art. 149 CRE: Presidencia -> Vicepresidencia) y creación/delegación de gestión a Empresas Públicas LOEP (Ejecutiva, GADs y Universidades)."
+    },
+    {
+      "tipo": "control",
+      "direccion": "organo_controlador -> entidad_controlada",
+      "aciclico_obligatorio": false,
+      "descripcion": "Control fiscal externo (CGE Art. 211), supervisión técnica de Superintendencias (Art. 213), evaluación CACES, régimen disciplinario judicial y control constitucional (Art. 436)."
+    },
+    {
+      "tipo": "coordinacion",
+      "direccion": "entidad_a -> entidad_b",
+      "aciclico_obligatorio": false,
+      "descripcion": "Coordinación interinstitucional horizontal sin subordinación (Art. 226 y Art. 238 CRE: entre Funciones, Estado Central y GADs autónomos, GAD Provincial y Municipal, Universidades autónomas Art. 355)."
+    },
+    {
+      "tipo": "jurisdiccion",
+      "direccion": "instancia_o_circunscripcion -> organo_jurisdiccional_o_territorial",
+      "aciclico_obligatorio": false,
+      "descripcion": "Ámbito jurisdiccional o territorial (instancias de la Función Judicial Art. 178, Justicia Indígena Art. 171, jurisdicción electoral TCE Art. 221, articulación territorial parroquial/cantonal/provincial y regímenes especiales)."
+    },
+    {
+      "tipo": "sucesion",
+      "direccion": "entidad_extinta -> entidad_sucesora_activa",
+      "aciclico_obligatorio": true,
+      "descripcion": "Sucesión o subrogación legal expresa/parcial de entidades extintas o fusionadas hacia sus sucesoras activas, dejando explícitos los vacíos de subrogación."
+    }
+  ]
+}

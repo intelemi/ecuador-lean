@@ -4,5 +4,5 @@ contact_links:
     url: https://www.registroficial.gob.ec/
     about: Consulte la publicación oficial auténtica antes de reportar reformas o discrepancias.
   - name: Discusiones de la comunidad
-    url: https://github.com/intelemi/leyes-ec/discussions
+    url: https://github.com/intelemi/ecuador-lean/discussions
     about: Consultas generales, propuestas de metodología, uso del corpus o dudas sobre Lean 4 / Z3.
