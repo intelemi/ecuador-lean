@@ -1,0 +1,7 @@
+name = "leyes-ecuador"
+version = "0.2.0"
+defaultTargets = ["LeyesEc"]
+
+[[lean_lib]]
+name = "LeyesEc"
+globs = ["LeyesEc.*"]

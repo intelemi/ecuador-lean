@@ -1,0 +1,191 @@
+[
+  {
+    "sentencia": "2408-23-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 2408-23-EP.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "25-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Reglamento Interno de Trabajo de la Empresa Pública Metropolitana de Aseo de Quito (EMASEO EP), aprobado mediante Resolución No. 179-DIR-EMASEO EP-08/11/2019 (la ficha lo clasifica como resolución).",
+    "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad presentada dentro del caso 25-22-IN, con efectos hacia el futuro, por tanto, no cubre situaciones que se hayan suscitado con anterioridad a su emisión. 2. Declarar la inconstitucionalidad de los artículos 58 letra l y 67 del Reglamento Interno de Trabajo de la Empresa Pública Metropolitana de Aseo de Quito, emitido mediante Resolución No. 179-DIR-EMASEO EP-08/11/2019, por ser contraria a los artículos 132 número 1, 133 números 2 y 229 de la Constitución.",
+    "efectos_en_el_tiempo": "Con efectos hacia el futuro; no cubre situaciones que se hayan suscitado con anterioridad a su emisión.",
+    "efectos": []
+  },
+  {
+    "sentencia": "25-24-AN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Acción por incumplimiento sobre oficios del Procurador General del Estado (oficios 004491 de 18 de septiembre de 2007 y 05215 de 17 de octubre de 2007) vinculados al oficio MJ-2008-77; la resolutiva desestima la acción.",
+    "decision_literal": "1. Desestimar la acción por incumplimiento planteada en el caso 25-24-AN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "26-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Decreto Ejecutivo 1056 de 19 de mayo de 2020 (arts. 1 y 2: extinción de la Empresa Pública Correos del Ecuador CDE EP), de rango decreto-ejecutivo.",
+    "decision_literal": "1. Desestimar las acciones públicas de inconstitucionalidad 26-20-IN y 11-20 IA.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "26-21-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Desestima la acción; las resoluciones del Consejo de la Judicatura (98-2015, 309-2015 y 026-2018) son de rango resolución y quedan fuera de alcance, así que no se listan como efectos.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico General de Procesos",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-general-de-procesos",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-reformatoria-decima-sexta",
+        "unidad_texto": "disposición reformatoria décima sexta del COGEP (modifica el artículo 39 de la Ley de Arbitraje y Mediación)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda contra la disposición reformatoria décima sexta del COGEP, que queda vigente sin condicionamiento.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": "La ficha la llama disposición reformatoria décima séptima; el texto completo (nota 1 y párr. 4.1) dice décima sexta y la Corte la considera la impugnada. Se usó la del texto."
+      },
+      {
+        "norma_nombre": "Ley Reformatoria al Código Orgánico de la Función Judicial",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus como norma propia; la ley modificadora no aparece en _indice.tsv (el COFJ consolidado es codigo-organico-de-la-funcion-judicial, pero no es la misma norma)",
+        "unidad_id": "art-49",
+        "unidad_texto": "numeral 2 del artículo 49 de la Ley Reformatoria al COFJ",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda contra el numeral 2 del artículo 49, que modifica el artículo 264 del COFJ; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": "El rango de la ley reformatoria se infiere del tipo de norma; el índice no la tiene."
+      }
+    ]
+  },
+  {
+    "sentencia": "2615-18-EP/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acciones extraordinarias de protección desestimadas; no declaran ni condicionan ninguna norma con rango de ley.",
+    "decision_literal": "1. Desestimar las demandas de acción extraordinaria de protección propuestas.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "27-19-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción contra el Código Orgánico del Ambiente (la ficha venía vacía; la norma se identificó en los antecedentes del texto completo). El Reglamento del COAM (Decreto Ejecutivo 752: arts. 229, 231, 232, 235 y 242) es reglamento y queda fuera de alcance.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 27-19-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico del Ambiente",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-del-ambiente",
+        "slug_motivo": "",
+        "unidad_id": "art-75",
+        "unidad_texto": "artículo 75",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda contra el artículo 75; la Corte determina que no contradice los artículos 15, 73 y 401 de la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Código Orgánico del Ambiente",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-del-ambiente",
+        "slug_motivo": "",
+        "unidad_id": "art-76",
+        "unidad_texto": "artículo 76",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda contra el artículo 76; por sí solo no es incompatible con los artículos 15, 71, 73 inciso primero, 396 y 400 de la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Código Orgánico del Ambiente",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-del-ambiente",
+        "slug_motivo": "",
+        "unidad_id": "art-78",
+        "unidad_texto": "artículo 78",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda contra el artículo 78, que queda vigente sin condicionamiento.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "27-23-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción; el inciso segundo del artículo 24 queda vigente sin condicionamiento.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 27-23-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+        "slug_motivo": "",
+        "unidad_id": "art-24",
+        "unidad_texto": "inciso segundo del artículo 24",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el inciso segundo del artículo 24.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "No aplica.",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "2706-24-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 2706-24-EP.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "271-20-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 271-20-EP presentada por Jorge Bolívar López Nogales.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  }
+]

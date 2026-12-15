@@ -1,0 +1,26 @@
+sentencia: 49-21-CN/25
+caso: 49-21-CN
+tipo: CN
+fecha: '2025-01-23'
+registro_oficial: Edición Constitucional No. 15, 2025-04-02
+fuente: pdf
+decision_literal: '1. Absolver la consulta de constitucionalidad de norma 49-21-CN en los siguientes términos: Declarar inconstitucional la frase contenida en el último inciso primero del artículo 536 del COIP que establece: “tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia”. 2. Declarar que la presente sentencia tendrá los mismos efectos de las sentencias de control abstracto de constitucionalidad conforme al numeral 1 del artículo 143 de la LOGJCC.'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-536
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se expulsa la prohibición absoluta de sustituir la prisión preventiva en casos de reincidencia; el juez debe valorar la sustitución caso a caso.
+  texto_expulsado: tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia
+  texto_modulacion: ''
+  efectos_desde: hacia el futuro, con efectos generales (art. 143.1 LOGJCC); favorabilidad cuando corresponda
+  unidad_texto: frase «tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia», que forma el último inciso del artículo 536 (el inciso tercero, agregado por el art. 89 de la ley publicada en el R.O.S. 107 de 24-XII-2019, según la nota 9)
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: 'consulta de norma con efectos de control abstracto: inconstitucionalidad parcial por el fondo (igualdad)'
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'La frase sigue en el corpus. En el corpus el art. 536 es un solo párrafo y su redacción difiere de la versión que transcribe la sentencia («No cabe la sustitución en los delitos de peculado…», sin la referencia a penas superiores a cinco años): habría que revisar la vigencia del resto del artículo en el corpus.'
+efectos_en_el_tiempo: 'Efectos de control abstracto (art. 143.1 LOGJCC): generales y hacia el futuro, «sin perjuicio de la aplicabilidad del principio de favorabilidad cuando corresponda» (párr. 55). Sin diferimiento.'
+fecha_registro_oficial: '2025-04-02'
+notas: La consulta mencionaba también el art. 57 del COIP (reincidencia), pero la Corte tomó como norma consultada solo el inciso final del art. 536 (párr. 17); el art. 57 no fue juzgado.

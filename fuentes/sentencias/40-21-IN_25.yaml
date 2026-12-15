@@ -1,0 +1,27 @@
+sentencia: 40-21-IN/25
+caso: 40-21-IN
+tipo: IN
+fecha: '2025-10-08'
+registro_oficial: Edición Constitucional No. 149, 2026-01-13
+fuente: pdf
+decision_literal: '2. Declarar la inconstitucionalidad sustitutiva del inciso cuarto del artículo 281 del Código Orgánico Administrativo. 3. La disposición jurídica cuya inconstitucionalidad sustitutiva se ha declarado, deberá quedar configurada en el siguiente sentido: La o el coactivado puede hacer que cesen las medidas cautelares presentando, a satisfacción del órgano ejecutor, una póliza o garantía bancaria, incondicional y de cobro inmediato, por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo y los intereses devengados hasta la fecha de su emisión.'
+efectos:
+- slug: codigo-organico-administrativo
+  unidad: art-281
+  alcance: inciso
+  accion: inconstitucional
+  detalle: 'El inciso cuarto se sustituye por el texto fijado en la resolutiva 3: la póliza o garantía bancaria para levantar las medidas cautelares cubre el valor del título de crédito y los intereses devengados hasta su emisión. Se suprime la exigencia de cubrir los intereses del año siguiente y las costas del procedimiento (párrs. 58-59).'
+  texto_expulsado: por el valor total del capital, los intereses devengados y aquellos que se generen en el siguiente año y las costas del procedimiento
+  texto_modulacion: La o el coactivado puede hacer que cesen las medidas cautelares presentando, a satisfacción del órgano ejecutor, una póliza o garantía bancaria, incondicional y de cobro inmediato, por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo y los intereses devengados hasta la fecha de su emisión.
+  efectos_desde: hacia el futuro, sin fecha especial (sin diferimiento)
+  unidad_texto: inciso cuarto del artículo 281
+  norma_nombre: Código Orgánico Administrativo
+  via: ''
+  tipo_decision: inconstitucionalidad sustitutiva
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El corpus todavía muestra el inciso original sin sustituir.
+efectos_en_el_tiempo: 'Sin diferimiento ni retroactividad: efectos generales hacia el futuro (regla general del control abstracto, art. 95 LOGJCC).'
+fecha_registro_oficial: '2026-01-13'
+notas: El texto expulsado es el fragmento del inciso que cambia; la sustitución afecta al inciso completo (resolutiva 3).
+correcciones_revision: 'Solo el detalle: la extracción decía que la garantía ya no cubre «el capital». Según el texto sustitutivo, la garantía cubre el valor del título de crédito (capital incluido) y los intereses devengados hasta su emisión; lo suprimido son los intereses del año siguiente y las costas (párr. 59). Unidad, alcance, texto y rango confirmados.'

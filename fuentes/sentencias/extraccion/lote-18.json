@@ -1,0 +1,257 @@
+[
+  {
+    "sentencia": "52-18-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 52-18-IN",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Producción, Comercio e Inversiones",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+        "slug_motivo": "",
+        "unidad_id": "art-122",
+        "unidad_texto": "inciso segundo del artículo 122",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el inciso segundo del artículo 122 (el siniestro, sustracción, hurto o robo de mercancías importadas no extingue la obligación aduanera); la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha de la causa viene vacía; el artículo se tomó del resumen y de los antecedentes del texto completo. La demanda también impugnó los considerandos primero y segundo del COPCI y la palabra «Orgánico» del título; el texto completo dice que no cabe formular problema jurídico sobre ellos (considerando 7 y siguientes), así que no genero entrada para esas partes."
+      },
+      {
+        "norma_nombre": "Código Orgánico de la Producción, Comercio e Inversiones",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+        "slug_motivo": "",
+        "unidad_id": "art-135",
+        "unidad_texto": "última oración de la letra a), numeral 2 del artículo 135",
+        "alcance": "expresión",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra la última oración de la letra a), numeral 2 del artículo 135; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El art. 60 (segundo inciso, última oración) del Reglamento al Libro V del COPCI también fue impugnado; es norma de rango reglamentario y no se lista."
+      }
+    ]
+  },
+  {
+    "sentencia": "52-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento: Reglamento para la Aplicación de la Ley Orgánica de Simplificación y Progresividad Tributaria (arts. 144 y 145)",
+    "decision_literal": "1. Desestimar la demanda de acción pública de inconstitucionalidad 52-21-IN",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "52-25-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad por la forma de la Ley Orgánica de Integridad Pública con efectos retroactivos en segmentos puntuales e individualizables respecto de las siguientes temáticas: (i) materia penal y de ejecución de penas, exclusivamente respecto de las reformas introducidas por la LOIP; (ii) niñez y adolescencia (reformas al CONA), para revertir prolongaciones o restricciones más gravosas y restituir de inmediato el estándar previo conforme al interés superior; (iii) movilidad humana (LOMH), respecto de actuaciones efectuadas exclusivamente al amparo de reglas LOIP en lo que fuera aplicable.",
+    "efectos_en_el_tiempo": "Efectos generales hacia el futuro desde su publicación en el Registro Oficial (considerando 343 del texto completo); únicamente se disponen efectos retroactivos en los segmentos puntuales indicados en la resolutiva 2.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Integridad Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-integridad-publica",
+        "slug_motivo": "",
+        "unidad_id": "",
+        "unidad_texto": "totalidad de las disposiciones de la ley",
+        "alcance": null,
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma, con efectos retroactivos en segmentos puntuales",
+        "detalle": "Se declara la inconstitucionalidad por la forma de la ley en su totalidad; los efectos son generales hacia el futuro desde la publicación, con retroactividad solo en las temáticas (i) materia penal y de ejecución de penas, (ii) niñez y adolescencia y (iii) movilidad humana.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "hacia el futuro desde su publicación en el Registro Oficial; retroactivos solo en los segmentos puntuales indicados",
+        "duda": "La resolutiva no transcribe artículos; la expulsión es de la ley completa por la forma. Las conexas (Reglamento General a la LOIP; resoluciones MDT-2025-032, R.E-SERCOP-2025-0153, NAC-DGERCGC25-00000019 y MDT-2025-043) no son de rango de ley y no se listan."
+      }
+    ]
+  },
+  {
+    "sentencia": "53-18-EP/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección desestimada; no declara ni condiciona ninguna norma",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 53-18-EP. 2. Disponer la devolución del expediente al juzgado de origen.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "53-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo: Decreto Ejecutivo No. 1113 (arts. 4 y 11 y disposiciones reformatorias y derogatoria indicadas en la ficha)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 53-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "54-18-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 54-18-IN y acumulados.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público de Energía Eléctrica",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico-de-energia-electrica",
+        "slug_motivo": "",
+        "unidad_id": "art-56",
+        "unidad_texto": "inciso quinto del artículo 56",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el inciso quinto del artículo 56; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha viene vacía; la norma se identificó en el texto completo (causas 54-18-IN, 121-21-IN y 35-22-IN acumuladas). El resumen de la sentencia dice «quinto y octavo» pero el cuerpo (normas impugnadas, sección 3) dice «quinto y sexto»; el «octavo» aparece solo en el resumen y en votos salvados, que no se leyeron."
+      },
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público de Energía Eléctrica",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico-de-energia-electrica",
+        "slug_motivo": "",
+        "unidad_id": "art-56",
+        "unidad_texto": "inciso sexto del artículo 56",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el inciso sexto del artículo 56; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Ver duda del inciso quinto (quinto y sexto frente a quinto y octavo). El art. 8 del Acuerdo Ministerial MDT-2018-0065 también fue impugnado; es acuerdo ministerial y no se lista."
+      }
+    ]
+  },
+  {
+    "sentencia": "54-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza municipal del cantón Azogues: Reforma a la Ordenanza que norma la determinación, gestión y recaudación del impuesto de patentes municipales (art. 1, que reforma los numerales 4.2 y 4.3 del art. 4)",
+    "decision_literal": "2. Declarar la inconstitucionalidad del artículo 1 de la “Reforma a la Ordenanza que norma la determinación, gestión y recaudación del impuesto de patentes municipales en el cantón Azogues” que reformó el artículo 4, numerales 4.2 y 4.3, de la “Ordenanza que norma la determinación, gestión y recaudación del impuesto de patentes municipales en el cantón Azogues”, por ser contraria al principio de reserva de ley en materia tributaria contemplado en los artículos 132.3. y 301 de la CRE.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "54-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 54-21-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-585",
+        "unidad_texto": "inciso final del artículo 585",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el inciso final del artículo 585; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva no enumera artículos; los impugnados se tomaron de la ficha de la causa."
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-586",
+        "unidad_texto": "numeral 1 del artículo 586",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el numeral 1 del artículo 586; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Ídem: artículo tomado de la ficha de la causa, no de la resolutiva."
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-587",
+        "unidad_texto": "artículo 587",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el artículo 587; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Ídem: artículo tomado de la ficha de la causa, no de la resolutiva."
+      }
+    ]
+  },
+  {
+    "sentencia": "55-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 55-21-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica Reformatoria del Código Orgánico Integral Penal en Materia Anticorrupción",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus",
+        "unidad_id": "disposicion-reformatoria-quinta",
+        "unidad_texto": "disposición reformatoria quinta (incorpora el artículo 22.1 a la Ley Orgánica del Sistema Nacional de Contratación Pública)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda por el fondo contra la disposición reformatoria quinta; la Corte verifica la conexidad con la disposición reformatoria décima y concluye que el texto vigente del artículo 22.1 de la LOSNCP no es incompatible con los artículos 226, 211 y 212 de la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ley reformatoria no está en normas/_indice.tsv. Los artículos vigentes afectados son el 22.1 de la Ley Orgánica del Sistema Nacional de Contratación Pública (ley-organica-del-sistema-nacional-de-contratacion-publica) y el 18.1 de la Ley Orgánica de la Contraloría General del Estado (ley-organica-de-la-contraloria-general-del-estado). Se dejó la entrada en la ley reformatoria, como en lotes previos; si se prefiere, se puede duplicar en los artículos 22.1 y 18.1 de esas leyes."
+      },
+      {
+        "norma_nombre": "Ley Orgánica Reformatoria del Código Orgánico Integral Penal en Materia Anticorrupción",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus",
+        "unidad_id": "disposicion-reformatoria-decima",
+        "unidad_texto": "disposición reformatoria décima (incorpora el artículo 18.1 a la Ley Orgánica de la Contraloría General del Estado)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda por el fondo contra la disposición reformatoria décima; la Corte concluye que el texto vigente del artículo 18.1 de la LOCGE no es incompatible con los artículos 226, 211 y 212 de la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Ver duda de la disposición reformatoria quinta: la ley reformatoria no está en el corpus."
+      }
+    ]
+  },
+  {
+    "sentencia": "55-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanzas municipales del cantón Arenillas: Ordenanza Reformatoria y Ordenanza Sustitutiva que regulan el cobro de la tasa sobre el uso y ocupación de suelo urbano y rural (RO 475 de 2022 y RO 1531 de 2024)",
+    "decision_literal": "2. Declarar la inconstitucionalidad de la Ordenanza Reformatoria que Regula el Cobro de la Tasa Sobre el Uso y Ocupación de Suelo Urbano y Rural del cantón Arenillas, provincia de El Oro, publicada en el Registro Oficial 475 de 15 de septiembre de 2022, con efectos a futuro y respecto de procesos administrativos de determinación o cobro o procesos judiciales en curso. 3. Declarar la inconstitucionalidad de la Ordenanza Sustitutiva a la Ordenanza Reformatoria que Regula el Cobro de la Tasa Sobre el Uso y Ocupación de Suelo Urbano y Rural en el cantón Arenillas, provincia de El Oro, publicada en el Registro Oficial 1531 de 10 de abril de 2024, con efectos a futuro y respecto de procesos administrativos de determinación o cobro o procesos judiciales en curso.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

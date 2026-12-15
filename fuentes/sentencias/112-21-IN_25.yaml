@@ -1,0 +1,29 @@
+sentencia: 112-21-IN/25
+caso: 112-21-IN
+tipo: IN
+fecha: '2025-12-11'
+registro_oficial: Edición Constitucional No. 189, 2026-03-26
+fuente: pdf
+decision_literal: 3. Declarar la inconstitucionalidad del numeral 1 del artículo 25 de la LOSPEE.
+efectos:
+- slug: ley-organica-del-servicio-publico-de-energia-electrica
+  unidad: art-25
+  alcance: numeral
+  accion: inconstitucional
+  detalle: Se expulsa la causal de delegación a la iniciativa privada y a la economía popular y solidaria basada en el «interés público, colectivo o general». Queda la causal del numeral 2 y el inciso sobre energías renovables no convencionales.
+  texto_expulsado: 1. Cuando sea necesario para satisfacer el interés público, colectivo o general.
+  texto_modulacion: ''
+  efectos_desde: 'hacia el futuro: desde la publicación en el R.O. (EC 189, 26-03-2026), según el párr. 79'
+  unidad_texto: numeral 1 del artículo 25
+  norma_nombre: Ley Orgánica del Servicio Público de Energía Eléctrica
+  via: art. 4 num. 1 de la Ley Orgánica Reformatoria de la LOSPEE (R.O. 4S 452, 14-05-2021), que sustituyó el art. 25. La Corte juzgó el texto vigente por unidad normativa (párrs. 33-35)
+  tipo_decision: inconstitucionalidad por el fondo (delegación excepcional, art. 316 CRE)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: En el corpus el art. 25 es un solo párrafo con los numerales en línea. Al expulsar el numeral 1, el chapeau «en cualquiera de los siguientes casos:» queda con un solo caso (numeral 2).
+efectos_en_el_tiempo: Efectos generales hacia el futuro (resolutivo 1; párrs. 77-79). El numeral 1 ya no rige para supuestos fácticos surgidos a partir de la publicación en el R.O. (EC 189, 26-03-2026). No afecta delegaciones realizadas antes.
+fecha_registro_oficial: '2026-03-26'
+desestimadas_ley:
+- art. 3 num. 5 LOSPEE (desestimado en el resolutivo 2)
+- 'art. 3 num. 17, art. 25 num. 3 o inciso sobre renovables, art. 30 y art. 43 LOSPEE, reformados por los arts. 1, 4, 5 y 12 de la Ley Reformatoria: los cargos no llegaron a problema jurídico por ser incompletos (párrs. 43-47) y las normas quedan intactas'
+notas: La extracción traía la desestimación del art. 3 num. 5 dentro de «efectos»; aquí pasa a desestimadas_ley. El efecto positivo se confirma tal cual.

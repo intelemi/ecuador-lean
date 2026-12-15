@@ -1,0 +1,27 @@
+sentencia: 57-23-IN/24
+caso: 57-23-IN
+tipo: IN
+fecha: '2024-09-12'
+registro_oficial: Edición Constitucional No. 427, 2024-11-08
+fuente: pdf
+decision_literal: 1. Aceptar la acción pública de inconstitucionalidad 57-23-IN. 2. Revocar la suspensión provisional de la norma ordenada por la Sala de Admisión mediante auto de 29 de septiembre de 2023. 3. Declarar la inconstitucionalidad por la forma y el fondo del artículo 11 de la Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista. En consecuencia, se expulsa la norma del ordenamiento jurídico y se dispone que la declaratoria de inconstitucionalidad surta efectos inmediatos a futuro.
+efectos:
+- slug: ley-de-defensa-y-desarrollo-del-trabajador-autonomo-y-del-comerci
+  unidad: art-11
+  alcance: artículo
+  accion: inconstitucional
+  detalle: 'Se expulsa el artículo 11 (régimen especial de afiliación al IESS de trabajadores autónomos y comerciantes minoristas). Por la forma: se aprobó sin estudios actuariales; por el fondo: prestaciones sin fuente de financiamiento (arts. 34, 368 y 369 CRE). Los trabajadores autónomos pueden seguir afiliándose voluntariamente (párr. 55).'
+  texto_expulsado: Art. 11.- Seguridad Social. Las y los trabajadores autónomos y las y los comerciantes minoristas tendrán derecho a afiliarse al Instituto Ecuatoriano de Seguridad Social y gozarán a través de un régimen especial y gozarán de todos los beneficios que éste otorgue.
+  texto_modulacion: ''
+  efectos_desde: inmediatos a futuro (resolutiva 3)
+  unidad_texto: artículo 11
+  norma_nombre: Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista
+  via: ''
+  tipo_decision: inconstitucionalidad por la forma y por el fondo; expulsión del ordenamiento
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El corpus (fuente base-consolidada) aún contiene el artículo expulsado.
+efectos_en_el_tiempo: 'Efectos inmediatos a futuro (resolutiva 3; párr. 54: no se difieren porque ningún trabajador autónomo accedió al régimen especial). La norma estuvo suspendida provisionalmente desde el 30 de octubre de 2023 (notificación del auto de admisión de 29-IX-2023) y la sentencia revoca esa suspensión al resolver el fondo.'
+fecha_registro_oficial: '2024-11-08'
+notas: Solo se demandó el artículo 11. La llamada de atención a la Asamblea (resolutiva 4) no es efecto sobre la norma.
+correcciones_revision: Sin cambios de fondo. Se completa texto_expulsado con el texto del artículo 11 transcrito en el párr. 8 (la resolutiva no lo transcribe) y se añaden los campos de corpus.

@@ -1,0 +1,176 @@
+[
+  {
+    "sentencia": "64-19-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza sustitutiva del GAD municipal del cantón Atacames que establece el procedimiento, cobro y control del impuesto anual de patentes municipales (RO ed. especial 995 de 3 de julio de 2019); la resolutiva la declara inconstitucional, pero no es norma de rango de ley",
+    "decision_literal": "2. Declarar la inconstitucionalidad de los artículos 1 y 4 de la Ordenanza sustitutiva que establece el procedimiento, cobro y control del impuesto anual de patentes municipales en el cantón Atacames, publicada en el Registro Oficial edición especial 995 de 3 de julio de 2019.",
+    "efectos_en_el_tiempo": "La resolutiva declara efectos retroactivos para los contribuyentes que pagaron con fundamento en los supuestos del párrafo 33 supra, para activar mecanismos de pago indebido; revoca la suspensión provisional ordenada el 7 de febrero de 2020.",
+    "efectos": []
+  },
+  {
+    "sentencia": "66-16-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad.",
+    "efectos_en_el_tiempo": "no aplica (normas intactas)",
+    "efectos": [
+      {
+        "norma_nombre": "Mandato Constituyente 8",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus; la Corte le atribuye carácter de ley orgánica (jurisprudencia citada en el párrafo 7 de la sentencia)",
+        "unidad_id": "art-1",
+        "unidad_texto": "artículo 1",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el artículo 1 (prohibición de la tercerización e intermediación laboral); la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha de la causa no identifica la norma; se tomó del texto completo (párrafos 4 y 5)."
+      },
+      {
+        "norma_nombre": "Mandato Constituyente 8",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus; la Corte le atribuye carácter de ley orgánica (jurisprudencia citada en el párrafo 7 de la sentencia)",
+        "unidad_id": "disposicion-transitoria-primera",
+        "unidad_texto": "primer inciso de la disposición transitoria primera",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el primer inciso de la disposición transitoria primera (conclusión de los contratos de intermediación laboral vigentes); la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva no nombra la norma; se tomó del texto completo (párrafo 4)."
+      }
+    ]
+  },
+  {
+    "sentencia": "67-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Declarar que la norma penal sustantiva contenida en el artículo 300 del COIP, en lo atinente a la no acreditación de la legal importación o legítima adquisición de las mercancías, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente, no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación.",
+    "efectos_en_el_tiempo": "no señalado en la resolutiva",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-300",
+        "unidad_texto": "expresión del artículo 300 sobre la no acreditación de la legal importación o legítima adquisición dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera",
+        "alcance": "expresión",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada (interpretación conforme)",
+        "detalle": "La norma sigue vigente. Constitucional siempre que la falta de acreditación en 72 horas sea solo un indicio que habilita a la Fiscalía a iniciar la acción penal: (a) antes de 72 horas no existe el elemento normativo para procesar como delito flagrante; (b) la falta de documentos no basta para acreditar el tipo ni para presumir origen ilícito; (c) la Fiscalía debe probar todos los elementos del delito, en especial que el presunto responsable supo o debió saber el origen ilícito; (d) el investigado puede presentar la documentación en cualquier momento.",
+        "texto_expulsado": "",
+        "texto_modulacion": "no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal",
+        "efectos_desde": "no señalado en la resolutiva",
+        "duda": "La resolutiva no menciona el artículo 301.2 del COIP, aunque el resumen del texto completo declara cosa juzgada constitucional relativa sobre él; no se registra como efecto. El texto completo solo confirma la decisión del párrafo 1 de la resolutiva."
+      }
+    ]
+  },
+  {
+    "sentencia": "67-23-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Declarar la constitucionalidad condicionada del artículo 144 del COIP. De tal forma que se determina que dicho artículo será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.",
+    "efectos_en_el_tiempo": "Defensor del Pueblo: proyecto de ley que regule la eutanasia en 6 meses contados desde la notificación de la sentencia. Ministerio de Salud Pública: reglamento en 2 meses desde la notificación, vigente hasta la aprobación de la ley. Asamblea Nacional: ley en 12 meses desde la presentación del proyecto, con informes trimestrales.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-144",
+        "unidad_texto": "artículo 144",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada",
+        "detalle": "La norma sigue vigente. No se sanciona al médico que ejecute la conducta del artículo 144 cuando el paciente, con consentimiento inequívoco, libre e informado (o su representante), pida eutanasia activa por intenso sufrimiento proveniente de lesión corporal grave e irreversible o enfermedad grave e incurable.",
+        "texto_expulsado": "",
+        "texto_modulacion": "será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable",
+        "efectos_desde": "no señalado en la resolutiva",
+        "duda": "La resolutiva también modula el artículo 6 y expulsa el artículo 90 del Código de Ética Médica; no es norma de rango de ley, así que no se registra aquí."
+      }
+    ]
+  },
+  {
+    "sentencia": "672-24-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección desestimada; no declara ni condiciona ninguna norma con rango de ley",
+    "decision_literal": "1. Desestimar la demanda de acción extraordinaria de protección 672-24-EP.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "68-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 68-20-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico",
+        "slug_motivo": "",
+        "unidad_id": "art-26",
+        "unidad_texto": "artículo 26",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la acción contra el artículo 26; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "69-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decretos ejecutivos 1007 y 1028 (rango decreto ejecutivo); la acción se desestima",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 69-20-IN.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "7-19-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución 02-2016 de 22 de abril de 2016 de la Corte Nacional de Justicia; la acción carece de objeto porque la norma ya fue expulsada por la sentencia 50-21-CN/22. La resolutiva dice «acción de incumplimiento» pero el texto es una acción pública de inconstitucionalidad (caso 7-19-IN)",
+    "decision_literal": "1. Desestimar la acción de incumplimiento 7-19-IN.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "7-21-IA/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución SM-006-2014, de 10 de noviembre de 2014, del secretario de movilidad del Distrito Metropolitano de Quito (acto normativo de origen no parlamentario); la demanda se desestima por improcedente (derogada, sin reproducción en norma vigente ni ultractividad)",
+    "decision_literal": "1. Desestimar por improcedente la demanda de inconstitucionalidad 7-21-IA.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "7-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del GAD municipal del cantón Santiago de Quero para el pago de indemnización por jubilación y compensación económica por renuncia voluntaria; la acción se desestima",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 7-21-IN.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  }
+]

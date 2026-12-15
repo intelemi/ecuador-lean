@@ -1,0 +1,192 @@
+[
+  {
+    "sentencia": "1708-19-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección contra una sentencia de la Sala Civil y Mercantil de la Corte Provincial de Pichincha; no declara inconstitucional ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Aceptar parcialmente la acción extraordinaria de protección 1708-19-EP presentada por la señora Ximena Augusta Simbaña Rengifo... 3. Dejar sin efecto la sentencia dictada por la Sala Civil y Mercantil de la Corte Provincial de Justicia de Pichincha. 4. Ordenar que se retrotraiga el proceso para que un nuevo tribunal de la Sala Civil y Mercantil de la Corte Provincial de Justicia de Pichincha conozca y resuelva los recursos de apelación interpuestos.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "18-11-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad por el fondo de la pena privativa de libertad de tres días, únicamente, en relación con la contravención tipificada en el numeral 3 del primer inciso del artículo 386 del COIP. Para este fin se realiza la siguiente adición a esta disposición: 3. La o el conductor que con un vehículo automotor, exceda los límites de velocidad fuera del rango moderado, establecidos en el reglamento correspondiente. Esta contravención no será sancionada con pena privativa de la libertad.",
+    "efectos_en_el_tiempo": "no consta diferimiento en la resolutiva",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-386",
+        "unidad_texto": "expresión «pena privativa de libertad de tres días» del numeral 3 del primer inciso del artículo 386",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo de la pena, con adición de la conducta sin pena privativa de libertad",
+        "detalle": "Se expulsa la pena privativa de libertad de tres días para la contravención de exceso de velocidad fuera del rango moderado; la contravención queda sin sanción privativa de libertad, según la adición de la sentencia.",
+        "texto_expulsado": "pena privativa de libertad de tres días",
+        "texto_modulacion": "La o el conductor que con un vehículo automotor, exceda los límites de velocidad fuera del rango moderado, establecidos en el reglamento correspondiente. Esta contravención no será sancionada con pena privativa de la libertad.",
+        "efectos_desde": "no consta en la resolutiva (sin diferimiento expreso)",
+        "duda": "La resolutiva numera dos veces «3.» (la adición y la notificación); la adición se toma como parte de la decisión. La ficha no identifica la norma; se identifica por la propia resolutiva (COIP, art. 386, numeral 3)."
+      }
+    ]
+  },
+  {
+    "sentencia": "18-15-CN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Consulta absuelta: la aplicación del primer inciso del numeral 15 del artículo 643 del COIP al caso concreto no es inconstitucional; la norma queda vigente sin cambios.",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma 18-15-CN, respecto a que, la aplicación del primer inciso del numeral 15 del artículo 643 del Código Orgánico Integral Penal dentro del proceso judicial penal elevado a consulta no resulta inconstitucional, en el sentido que en esta sentencia ha sido analizado. 2. Devolver el expediente a la judicatura de origen.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-643",
+        "unidad_texto": "primer inciso del numeral 15 del artículo 643",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "consulta absuelta: aplicación al caso concreto no inconstitucional",
+        "detalle": "La norma no se expulsa ni se modula; la Corte descarta la inconstitucionalidad de su aplicación en el proceso consultado (párrafos 41-61 de la sentencia).",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma vigente)",
+        "duda": "La resolutiva dice «en el sentido que en esta sentencia ha sido analizado», que remite al análisis de la sentencia. Lo leí como límite de la absolución al caso concreto, no como interpretación conforme ni condicionamiento; si se considerara modulación, la acción cambiaría a «modulado» y el resultado a «con-efecto». Hay un voto disidente que no leí."
+      }
+    ]
+  },
+  {
+    "sentencia": "18-17-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución C.D. 100 del Consejo Directivo del IESS (Reglamento Interno, literal c del artículo 19), no norma con rango de ley.",
+    "decision_literal": "1. Desestimar la demanda de inconstitucionalidad identificada con el 18-17-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "18-18-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; las disposiciones impugnadas quedan intactas.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 18-18-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Prevención, Detección y Erradicación del Delito de Lavado de Activos y del Financiamiento del Delito",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-erradicacion-del-delito-d",
+        "slug_motivo": "",
+        "unidad_id": "art-3",
+        "unidad_texto": "artículo 3",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "El artículo queda vigente sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma vigente)",
+        "duda": "La resolutiva no enumera los artículos; las unidades se toman del resumen de la sentencia («artículos 3, 11 (incisos 1, 2 y 3) y 12 (literales f, g y m)»). El índice tiene otra ley con nombre «Combate…» (slug ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos); elegí el slug de la denominación de la sentencia (2024)."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Prevención, Detección y Erradicación del Delito de Lavado de Activos y del Financiamiento del Delito",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-erradicacion-del-delito-d",
+        "slug_motivo": "",
+        "unidad_id": "art-11",
+        "unidad_texto": "incisos primero, segundo y tercero del artículo 11",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "Los incisos quedan vigentes sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma vigente)",
+        "duda": "Unidades tomadas del resumen de la sentencia, no de la resolutiva."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Prevención, Detección y Erradicación del Delito de Lavado de Activos y del Financiamiento del Delito",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-erradicacion-del-delito-d",
+        "slug_motivo": "",
+        "unidad_id": "art-12",
+        "unidad_texto": "literales f, g y m del artículo 12",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "Los literales quedan vigentes sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma vigente)",
+        "duda": "Unidades tomadas del resumen de la sentencia, no de la resolutiva."
+      }
+    ]
+  },
+  {
+    "sentencia": "1891-23-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección contra un auto del Tribunal Contencioso Administrativo de Quito; no declara inconstitucional ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 1891-23-EP. 2. Declarar la vulneración del derecho al debido proceso en la garantía de la motivación por el vicio de incongruencia frente a las partes de Corporación Nacional de Telecomunicaciones («CNT»). 3.1. Dejar sin efecto el auto resolutorio de 28 de junio de 2023, emitido por el Tribunal Contencioso Administrativo con sede en el Distrito Metropolitano de Quito, provincia de Pichincha. 3.2. Ordenar que, previo sorteo, otra conformación del Tribunal Distrital de lo Contencioso Administrativo con sede en el Distrito Metropolitano de Quito, provincia de Pichincha (17811-2023-00189) emita una nueva decisión que garantice el derecho al debido proceso en la garantía de la motivación.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": []
+  },
+  {
+    "sentencia": "19-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; la disposición impugnada queda intacta.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 19-19-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+        "slug_motivo": "",
+        "unidad_id": "art-105",
+        "unidad_texto": "último inciso del artículo 105",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "El último inciso del artículo 105 queda vigente sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma vigente)",
+        "duda": "La resolutiva no identifica la disposición; se toma del resumen de la sentencia («último inciso del artículo 105 de la Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional»)."
+      }
+    ]
+  },
+  {
+    "sentencia": "19-21-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo interministerial del Ministerio de Turismo y el Ministerio del Ambiente y Agua No. 002-2020, de 13 de octubre de 2020 (no tiene rango de ley).",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 19-21-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución: Circular No. NAC-DGECCGC14-00002 del SRI (no tiene rango de ley). La Corte la declara inconstitucional parcialmente, pero la acción recae sobre una resolución, fuera del alcance de esta extracción.",
+    "decision_literal": "2. Declarar la inconstitucionalidad parcial con efectos inmediatos y hacia el futuro de la Circular 002 emitida por el SRI por contravenir los principios de reserva de ley en materia tributaria y de legalidad, consagrados en los artículos 301 y 226 de la Constitución. En consecuencia, se dispone eliminar de la Circular la frase “o bajo el régimen de afiliación voluntaria, según corresponda”.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2-22-IA/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resoluciones 107-DIR-2021-ANT y 104-DE-ANT-2021 de la Agencia Nacional de Tránsito (actos administrativos con efectos generales, no normas con rango de ley); la Corte desestima la acción y dispone el archivo.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 2-22-IA. 2. Disponer el archivo de la causa. 3. Notifíquese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

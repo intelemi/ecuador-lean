@@ -1,0 +1,71 @@
+name: Monitor Semanal del Registro Oficial
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor-ro:
+    name: Consultar feed oficial del Registro Oficial
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Consultar Registro Oficial (no falla CI ante caídas temporales)
+        id: feed
+        run: |
+          set +e
+          python3 scripts/actualizar_ro.py > /tmp/ro_feed.txt 2> /tmp/ro_err.txt
+          RC=$?
+          set -e
+          echo "rc=$RC" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Monitor del Registro Oficial ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            echo ""
+            if [ "$RC" -eq 0 ] && [ -s /tmp/ro_feed.txt ]; then
+              echo "Últimas ediciones detectadas en https://www.registroficial.gob.ec/feed/:"
+              echo ""
+              cat /tmp/ro_feed.txt
+            else
+              echo "Aviso: no se pudo consultar https://www.registroficial.gob.ec/feed/ en esta corrida (código $RC)."
+              echo ""
+              echo '```'
+              cat /tmp/ro_err.txt || true
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Abrir o actualizar issue único de seguimiento (monitor-ro)
+        if: steps.feed.outputs.rc == '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -s /tmp/ro_feed.txt ]; then
+            exit 0
+          fi
+          BODY_FILE=/tmp/monitor_body.md
+          {
+            echo "Último barrido automático del feed oficial https://www.registroficial.gob.ec/feed/ ($(date -u '+%Y-%m-%d %H:%M UTC')):"
+            echo ""
+            cat /tmp/ro_feed.txt
+            echo ""
+            echo "_Este issue se actualiza automáticamente cada lunes para seguimiento de posibles reformas normativas._"
+          } > "$BODY_FILE"
+
+          EXISTING="$(gh issue list --repo "${{ github.repository }}" --label "monitor-ro" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$EXISTING" ]; then
+            gh issue edit "$EXISTING" --repo "${{ github.repository }}" --body-file "$BODY_FILE"
+          else
+            gh issue create --repo "${{ github.repository }}"               --title "[Monitor R.O.] Seguimiento semanal de ediciones del Registro Oficial"               --label "monitor-ro"               --body-file "$BODY_FILE"
+          fi

@@ -1,0 +1,481 @@
+{
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "z3_version": "5.5.0",
+  "resumen": {
+    "normas_cargadas": 420,
+    "candidatos_evaluados_manual": 19,
+    "candidatos_descartados_revision": 12,
+    "familia_a_cuantitativas": 4,
+    "familia_b_deonticas": 2,
+    "familia_c_definiciones": 0,
+    "familia_d_competencia": 1,
+    "total_hallazgos_nuevos": 7
+  },
+  "familia_a_cuantitativas": [
+    {
+      "id": "CQ01",
+      "familia": "A_cuantitativa",
+      "alcance": "misma_norma",
+      "ambito": "seguridad_social",
+      "tipo_prueba": "insatisfacible",
+      "calificacion": "discordancia_cuantitativa_condicionada",
+      "titulo": "Discordancia de porcentaje de montepío/viudedad para único derechohabiente (Ley de Seguridad Social de las FFAA arts. 31 y 41)",
+      "supuestos_juridicos": [
+        "Mismo supuesto fáctico: fallecimiento del causante dejando al cónyuge o conviviente sobreviviente como único derechohabiente (excluyendo el acrecimiento posterior del inc. 1 del art. 41).",
+        "Hipótesis de coincidencia de base de cálculo (renta del causante en art. 31 equiparada a la pensión nominal de retiro o invalidez en art. 41; arts. 38–40 regulan reglas adicionales de cálculo).",
+        "Art. 31 figura como `modulado` en el corpus (literal c sin texto vigente) y art. 41 como `vigente`; su aplicación práctica queda sujeta al alcance concreto de la Sentencia 83-16-IN/21."
+      ],
+      "resumen": "Bajo el supuesto de único derechohabiente al fallecimiento del causante y equivalencia de base de cálculo, el art. 31 fija el montepío de viudedad en 60 % de la renta del causante, mientras el inciso segundo del art. 41 fija el montepío del único derechohabiente en 75 % de la pensión nominal de retiro o invalidez; ambos porcentajes (60 % y 75 %) son aritméticamente incompatibles.",
+      "unidad": "pct",
+      "z3_formula": "UNSAT(base_igual ∧ pct == 60 ∧ pct == 75)",
+      "z3_resultado": "unsat",
+      "cota_a": {
+        "lo": 60,
+        "hi": 60,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "cota_b": {
+        "lo": 75,
+        "hi": 75,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "testigo": null,
+      "norma_a": {
+        "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "titulo_norma": "Ley de Seguridad Social de las Fuerzas Armadas",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-31",
+        "indice_corpus": 30,
+        "estado": "modulado",
+        "sha256_texto": "ba7a141f451a",
+        "cita_literal": "El viudo o la viuda o el o la sobreviviente de la unión de hecho, reconocida legalmente, cuando sea único o única beneficiaria de la pensión de viudedad, percibirá el 60% de la renta que le corresponde al causante."
+      },
+      "norma_b": {
+        "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "titulo_norma": "Ley de Seguridad Social de las Fuerzas Armadas",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-41",
+        "indice_corpus": 40,
+        "estado": "vigente",
+        "sha256_texto": "c3a18c9d04ba",
+        "cita_literal": "Cuando al fallecimiento del causante, el grupo familiar esté constituido por un derechohabiente, su pensión será igual al setenta y cinco por ciento (75%) de la pensión nominal de retiro o invalidez que habría originado el causante."
+      }
+    },
+    {
+      "id": "CQ02",
+      "familia": "A_cuantitativa",
+      "alcance": "entre_normas",
+      "ambito": "financiero_mercantil",
+      "tipo_prueba": "asimetria_temporal_seguros",
+      "calificacion": "asimetria_temporal_delimitada",
+      "titulo": "Asimetría de plazos para pagar el siniestro de seguro ordinario (Código de Comercio art. 726 vs. COMF Libro III Ley General de Seguros art. 42)",
+      "supuestos_juridicos": [
+        "Reclamación ordinaria completa acompañada de los documentos previstos en la póliza (t_formalizacion = 0).",
+        "Sin objeción motivada ni allanamiento, y fuera de seguros paramétricos (sujetos al contrato) o pólizas de contratación pública (plazo especial de 10 días).",
+        "La remisión expresa del inciso cuarto del art. 726 al art. 42 del Libro III del COMF opera únicamente ante negativa u objeción, no armoniza el plazo de pago tras aceptación."
+      ],
+      "resumen": "En una reclamación ordinaria completa sin objeción, el art. 42 del Libro III del COMF (rango 3) exige pagar dentro de 30 días desde la presentación con documentos (t_pago <= 30), mientras el art. 726 del Código de Comercio (rango 4) otorga 30 días para aceptar o negar (0 <= t_acept <= 30) más 10 días posteriores a la aceptación para pagar (t_pago <= t_acept + 10). Aceptando en el día 30 y pagando en el día 35, se cumple el Código de Comercio pero se excede el plazo del COMF.",
+      "unidad": "dias",
+      "z3_formula": "SAT(0 <= t_acept <= 30 ∧ t_acept <= t_pago <= t_acept + 10 ∧ ¬(t_pago <= 30))",
+      "z3_resultado": "sat",
+      "plazo_aceptacion_a": 30,
+      "plazo_post_aceptacion_a": 10,
+      "plazo_pago_b": 30,
+      "testigo_aceptacion": 30,
+      "testigo_pago": 35,
+      "cota_a": {
+        "lo": 0,
+        "hi": 40,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "cota_b": {
+        "lo": 0,
+        "hi": 30,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "norma_a": {
+        "norma": "codigo-de-comercio",
+        "titulo_norma": "Código de Comercio",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-726",
+        "indice_corpus": 734,
+        "estado": "vigente",
+        "sha256_texto": "dda8a80f4e79",
+        "cita_literal": "Una vez concluido el análisis, el asegurador aceptará o negará, motivando su decisión, de conformidad con la ley, en el plazo de treinta (30) días, contados a partir de la presentación de la formalización de la solicitud de pago del siniestro. A falta de respuesta en este lapso, se entenderá aceptada.\n\nEl asegurador deberá proceder al pago dentro del plazo de los diez (10) días posteriores a la aceptación."
+      },
+      "norma_b": {
+        "norma": "codigo-organico-monetario-y-financiero",
+        "titulo_norma": "Código Orgánico Monetario y Financiero",
+        "jerarquia_art425": 3,
+        "articulo_id": "libro-iii-ley-general-de-seguros-codific--art-42",
+        "indice_corpus": 1074,
+        "estado": "vigente",
+        "sha256_texto": "66eb0b3f1616",
+        "cita_literal": "Las compañías de seguros y reaseguros tienen la obligación de pagar el seguro contratado o la parte correspondiente a la pérdida debidamente comprobada, según sea el caso, dentro del plazo de treinta (30) días siguientes de presentada la reclamación por parte del asegurado o beneficiario, acompañando los documentos determinados en la póliza."
+      }
+    },
+    {
+      "id": "CQ03",
+      "familia": "A_cuantitativa",
+      "alcance": "misma_norma",
+      "ambito": "societario",
+      "tipo_prueba": "inversion_unidades",
+      "calificacion": "discordancia_techo_general_vs_especial",
+      "titulo": "Discordancia entre techo general de multas en SMV y sanción especial en SBU (Ley de Compañías arts. 457 y 460)",
+      "supuestos_juridicos": [
+        "Art. 457 formula un techo general para «las multas previstas en esta Ley» sin cláusula de salvedad expresa (a diferencia del art. 445, que sí excepciona cuando exista sanción especial).",
+        "Art. 460 pertenece a la sección «Registro crediticio» (contemplando además multas de hasta 20 y de 100 RBU según conducta), por lo que en vía hermenéutica prima como disposición especial conforme al art. 12 del Código Civil; la discordancia es literal/técnica, no una imposibilidad jurídica irresoluble.",
+        "Condición aritmética explícita: 0 < SMV <= SBU (en Ecuador 1 SMV = 4 USD frente al SBU vigente)."
+      ],
+      "resumen": "El art. 457 enuncia un tope general de 12 SMV para «las multas previstas en esta Ley» sin salvedad expresa, mientras el art. 460 (sección Registro crediticio) fija una multa especial de 50 SBU por información dolosamente falsa. Para todo 0 < SMV <= SBU se cumple 12 * SMV < 50 * SBU, evidenciando una discordancia literal entre la regla general desactualizada en SMV y el régimen sancionador especial en SBU (resuelta en aplicación por especialidad, art. 12 CC).",
+      "unidad": "SMV_vs_SBU",
+      "z3_formula": "UNSAT(smv > 0 ∧ smv <= sbu ∧ ¬(12 * smv < 50 * sbu))",
+      "z3_resultado": "unsat",
+      "coef_a": 12,
+      "coef_b": 50,
+      "cota_a": {
+        "lo": null,
+        "hi": 12,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "cota_b": {
+        "lo": 50,
+        "hi": 50,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "testigo": null,
+      "norma_a": {
+        "norma": "ley-de-companias",
+        "titulo_norma": "Ley de Compañías",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-457",
+        "indice_corpus": 700,
+        "estado": "vigente",
+        "sha256_texto": "99db9c403ab3",
+        "cita_literal": "Las multas previstas en esta Ley podrán imponerse hasta por un monto de doce salarios mínimos vitales generales, de acuerdo con la gravedad de la infracción, a criterio del Superintendente o del funcionario delegado para el efecto."
+      },
+      "norma_b": {
+        "norma": "ley-de-companias",
+        "titulo_norma": "Ley de Compañías",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-460",
+        "indice_corpus": 704,
+        "estado": "vigente",
+        "sha256_texto": "320ae336334c",
+        "cita_literal": "La compañía que proporcione deliberada y dolosamente información falsa, maliciosa o contraria a la presente ley, será sancionada por el Superintendente de Compañías con una multa de 50 salarios básicos unificados para los trabajadores del sector privado, cada vez"
+      }
+    },
+    {
+      "id": "CQ04",
+      "familia": "A_cuantitativa",
+      "alcance": "misma_norma",
+      "ambito": "militar_policial",
+      "tipo_prueba": "solape_mutuo",
+      "calificacion": "solapamiento_condicionado_a_reincidencia",
+      "titulo": "Solapamiento sancionatorio en la tercera falta leve dentro de 365 días (COESCOP arts. 44 y 45)",
+      "supuestos_juridicos": [
+        "Hipótesis explícita de cómputo: la expresión «reincidencia de tres o más faltas leves en un periodo no superior a 365 días, contados desde el cometimiento de la primera falta» (art. 45) se computa sobre el total acumulado k >= 3 (incluyendo la primera falta), igual que el art. 44 («tercera falta leve», k = 3).",
+        "Si en vía interpretativa se exige una reincidencia diferenciada (p. ej. 3 reincidencias posteriores a la primera falta, k = 4, o resoluciones sancionadoras previas firmes conforme al contexto de arts. 42, 43, 172 y 299), el solapamiento desaparece; la ambigüedad textual reside precisamente en la redacción de ambos artículos consecutivos."
+      ],
+      "resumen": "En dos artículos consecutivos de la Sección II del COESCOP con la misma ventana de 365 días desde la primera falta, bajo la lectura literal del cómputo acumulado (k = 3), el art. 44 asigna la sanción pecuniaria menor (4 %) a la tercera falta leve mientras el art. 45 asigna la sanción pecuniaria mayor (8 %) a la reincidencia de 3 o más faltas leves, produciendo concurrencia en k = 3 con tarifas excluyentes (4 % != 8 %).",
+      "unidad": "faltas_y_pct",
+      "z3_formula": "SAT(k == 3 ∧ k >= 3) ∧ UNSAT(pct == 4 ∧ pct == 8)",
+      "z3_resultado": "sat_solape_y_unsat_tarifa",
+      "cota_a": {
+        "lo": 3,
+        "hi": 3,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "cota_b": {
+        "lo": 3,
+        "hi": null,
+        "lo_est": false,
+        "hi_est": false,
+        "excluye": false
+      },
+      "tarifa_a": 4,
+      "tarifa_b": 8,
+      "testigo": 3,
+      "norma_a": {
+        "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+        "titulo_norma": "Código Orgánico de las Entidades de Seguridad Ciudadana y Orden Público",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-44",
+        "indice_corpus": 43,
+        "estado": "vigente",
+        "sha256_texto": "e16c8dcf0bc8",
+        "cita_literal": "La sanción pecuniaria menor es la imposición económica equivalente al cuatro por ciento (4%) de la remuneración mensual del servidor público por el cometimiento de una tercera falta leve en un periodo no superior a los trescientos sesenta y cinco días, contados a partir del cometimiento de la primera falta."
+      },
+      "norma_b": {
+        "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+        "titulo_norma": "Código Orgánico de las Entidades de Seguridad Ciudadana y Orden Público",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-45",
+        "indice_corpus": 44,
+        "estado": "vigente",
+        "sha256_texto": "194065cacb68",
+        "cita_literal": "La sanción pecuniaria mayor es la imposición económica del ocho por ciento (8%) de la remuneración mensual, por el cometimiento de una falta grave; o por la reincidencia de tres o más faltas leves en un periodo no superior a trescientos sesenta y cinco días, contados desde el cometimiento de la primera falta."
+      }
+    }
+  ],
+  "familia_b_deonticas": [
+    {
+      "id": "CD01",
+      "familia": "B_deontica",
+      "alcance": "entre_normas",
+      "ambito": "constitucional_laboral",
+      "tipo_prueba": "prohibicion_vs_permiso",
+      "calificacion": "tension_constitucional_deontica",
+      "titulo": "Desempeño simultáneo de vocal de Junta Parroquial y servidor público (Constitución art. 230.1 vs. LOSEP art. 12 inc. 4)",
+      "supuestos_juridicos": [
+        "Supuesto individualizado: persona que ejerce simultáneamente dos cargos públicos remunerados (vocal de Junta Parroquial rural y servidor público no docente universitario), con compatibilidad horaria.",
+        "Se excluye del modelado el supuesto de músicos de orquestas sinfónicas en conservatorios (donde el conservatorio podría no ser público) y el inc. 3 sobre delegaciones no remuneradas a directorios; el inc. 5 prevé licencia sin remuneración para servidores de carrera electos, pero el inc. 4 autoriza expresamente el desempeño simultáneo para vocales parroquiales."
+      ],
+      "resumen": "El art. 230 numeral 1 de la Constitución (rango 1) prohíbe desempeñar más de un cargo público simultáneamente con la única excepción de la docencia universitaria. En contraste, el inciso cuarto del art. 12 de la LOSEP (rango 3, vigente sin modulación) declara expresamente compatible el ejercicio del cargo de vocal de Junta Parroquial con el desempeño simultáneo como servidora o servidor público cuando el horario lo permita.",
+      "conducta": "vocal_junta_parroquial_y_servidor_publico_simultaneo",
+      "modalidad_a": "prohibido",
+      "modalidad_b": "permitido",
+      "z3_formula": "UNSAT((obligatorio -> permitido) ∧ ¬permitido ∧ permitido)",
+      "z3_resultado": "unsat",
+      "norma_a": {
+        "norma": "constitucion-de-la-republica-del-ecuador",
+        "titulo_norma": "Constitución de la República del Ecuador",
+        "jerarquia_art425": 1,
+        "articulo_id": "art-230",
+        "indice_corpus": 229,
+        "estado": "vigente",
+        "sha256_texto": "b7c7aa253f25",
+        "cita_literal": "En el ejercicio del servicio público se prohíbe, además de lo que determine la ley:\n\n1. Desempeñar más de un cargo público simultáneamente a excepción de la docencia universitaria siempre que su horario lo permita."
+      },
+      "norma_b": {
+        "norma": "ley-organica-del-servicio-publico",
+        "titulo_norma": "Ley Orgánica del Servicio Público",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-12",
+        "indice_corpus": 14,
+        "estado": "vigente",
+        "sha256_texto": "af8a6f278b66",
+        "cita_literal": "El ejercicio del cargo de quienes sean elegidos para integrar, en calidad de vocales, las Juntas Parroquiales, no será incompatible con el desempeño de sus funciones como servidoras o servidores públicos, o docentes, siempre y cuando su horario de trabajo lo permita."
+      }
+    },
+    {
+      "id": "CD02",
+      "familia": "B_deontica",
+      "alcance": "entre_normas",
+      "ambito": "constitucional_laboral",
+      "tipo_prueba": "permiso_vs_prohibicion",
+      "calificacion": "incompatibilidad_preconstitucional_en_corpus",
+      "titulo": "Afiliación gremial obligatoria y prohibición de contratación de choferes no afiliados (Constitución arts. 66.13 y 326.7 vs. Ley de Choferes Profesionales arts. 2 y 4)",
+      "supuestos_juridicos": [
+        "Distinción de sujetos: (i) el chofer profesional con título y licencia que ejerce su libertad constitucional de no afiliarse o desafiliarse (CRE arts. 66.13 y 326.7), frente a (ii) la exigencia legal de afiliación a la Federación (art. 2) y la prohibición dirigida a todo empleador público o privado de contratarlo (art. 4).",
+        "Norma preconstitucional conservada como `vigente` en el corpus sin derogatoria expresa posterior; su eficacia material actual queda condicionada a la Disposición Derogatoria Única de la Constitución de 2008 y la jurisprudencia constitucional sobre afiliación gremial compulsiva."
+      ],
+      "resumen": "Los arts. 66.13 y 326.7 de la Constitución (rango 1) garantizan la libertad de asociarse voluntariamente y desafiliarse libremente, permitiendo trabajar sin afiliación gremial compulsiva. En oposición textual directa, la Ley de Ejercicio Profesional de los Choferes Profesionales (rango 4, vigente en el corpus) exige al chofer estar afiliado a la Federación (art. 2) y prohíbe a todo empleador contratar a quien no cumpla ese requisito (art. 4).",
+      "conducta": "trabajar_y_ser_contratado_como_chofer_sin_afiliacion_gremial",
+      "modalidad_a": "permitido",
+      "modalidad_b": "prohibido",
+      "z3_formula": "UNSAT((obligatorio -> permitido) ∧ permitido ∧ ¬permitido)",
+      "z3_resultado": "unsat",
+      "norma_a": {
+        "norma": "constitucion-de-la-republica-del-ecuador",
+        "titulo_norma": "Constitución de la República del Ecuador",
+        "jerarquia_art425": 1,
+        "articulo_id": "art-66",
+        "indice_corpus": 65,
+        "estado": "vigente",
+        "sha256_texto": "d4cd58b76b10",
+        "cita_literal": "13. El derecho a asociarse, reunirse y manifestarse en forma libre y voluntaria."
+      },
+      "norma_a2": {
+        "norma": "constitucion-de-la-republica-del-ecuador",
+        "titulo_norma": "Constitución de la República del Ecuador",
+        "jerarquia_art425": 1,
+        "articulo_id": "art-326",
+        "indice_corpus": 325,
+        "estado": "vigente",
+        "sha256_texto": "0c10212787d7",
+        "cita_literal": "7. Se garantizará el derecho y la libertad de organización de las personas trabajadoras, sin autorización previa. Este derecho comprende el de formar sindicatos, gremios, asociaciones y otras formas de organización, afiliarse a las de su elección y desafiliarse libremente."
+      },
+      "norma_b": {
+        "norma": "ley-de-ejercicio-profesional-de-los-choferes-profesionales",
+        "titulo_norma": "Ley de Ejercicio Profesional de los Choferes Profesionales",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-2",
+        "indice_corpus": 1,
+        "estado": "vigente",
+        "sha256_texto": "2b12279f36f7",
+        "cita_literal": "Para desempeñarse en la calidad de chofer profesional se requiere haber obtenido el título profesional en una de las escuelas de Capacitación de Choferes del país legalmente autorizadas; encontrarse afiliado a la Federación de Choferes Profesionales del Ecuador; y poseer licencia de chofer en una de las categorías técnicas reconocidas."
+      },
+      "norma_b2": {
+        "norma": "ley-de-ejercicio-profesional-de-los-choferes-profesionales",
+        "titulo_norma": "Ley de Ejercicio Profesional de los Choferes Profesionales",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-4",
+        "indice_corpus": 3,
+        "estado": "vigente",
+        "sha256_texto": "e68bc00c2fc6",
+        "cita_literal": "Toda entidad o empresa del sector público o privado está prohibida de emplear en calidad de chofer profesional a quienes no cumplan los requisitos establecidos en el artículo 2 de la presente Ley."
+      }
+    }
+  ],
+  "familia_c_definiciones": [],
+  "familia_d_competencia": [
+    {
+      "id": "CC01",
+      "familia": "D_competencia",
+      "alcance": "misma_norma",
+      "ambito": "financiero_bancario",
+      "tipo_prueba": "duplicacion_cobertura_supervision",
+      "calificacion": "duplicacion_atribuciones_sin_deslinde_interno",
+      "objeto": "supervision_antilavado_empresas_cambio_divisas",
+      "entidad_a": "Superintendencia de Bancos",
+      "entidad_b": "Superintendencia de Economía Popular y Solidaria",
+      "sectores_a": [
+        "publico",
+        "privado",
+        "popular_solidario"
+      ],
+      "sectores_b": [
+        "publico",
+        "privado",
+        "popular_solidario"
+      ],
+      "sectores_comunes": [
+        "publico",
+        "privado",
+        "popular_solidario"
+      ],
+      "coordinada_en_articulo": false,
+      "coordinacion_general_uafe_art71": true,
+      "titulo": "Duplicación textual de supervisión antilavado sobre empresas de cambio de divisas (Ley de Lavado de Activos art. 65.1.c vs. art. 65.2.f)",
+      "supuestos_juridicos": [
+        "No se presupone exclusividad institucional absoluta (el art. 65 enumera organismos de supervisión antilavado y su numeral 7 admite otras entidades facultadas; además, la supervisión antilavado es distinta de la prudencial del COMF).",
+        "El art. 71 atribuye a la UAFE la coordinación general y disposición de supervisiones focalizadas, de seguimiento o especiales; sin embargo, dentro del propio art. 65 ambos numerales atribuyen literalmente los tres sectores completos sin deslinde sectorial entre Superintendencia de Bancos y SEPS (a diferencia de la partición de los arts. 62 y 74 del COMF)."
+      ],
+      "resumen": "Dentro del art. 65 de la Ley Orgánica de Prevención del Lavado de Activos, el numeral 1 literal c) asigna el control y supervisión de «las empresas dedicadas al cambio de divisas del sector financiero público, privado y del popular y solidario» a la Superintendencia de Bancos, mientras el numeral 2 literal f) asigna textualmente los mismos tres sectores (publico, privado, popular_solidario) a la Superintendencia de Economía Popular y Solidaria sin deslinde interno en el artículo (con coordinación general posterior de la UAFE en el art. 71).",
+      "z3_formula": "SAT('Superintendencia de Bancos' != 'Superintendencia de Economía Popular y Solidaria' ∧ sector ∈ A ∧ sector ∈ B ∧ ¬coord_en_art65) -> comunes=['publico', 'privado', 'popular_solidario']",
+      "z3_resultado": "sat",
+      "norma_a": {
+        "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+        "titulo_norma": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-65",
+        "indice_corpus": 71,
+        "estado": "vigente",
+        "sha256_texto": "4a6057d3a39d",
+        "cita_literal": "c. Las empresas dedicadas al cambio de divisas del sector financiero público, privado y del popular y solidario;"
+      },
+      "norma_b": {
+        "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+        "titulo_norma": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-65",
+        "indice_corpus": 71,
+        "estado": "vigente",
+        "sha256_texto": "4a6057d3a39d",
+        "cita_literal": "f. Las empresas dedicadas al cambio de divisas del sector financiero público, privado y popular y solidario;"
+      },
+      "cita_literal_a_extra": "1. Superintendencia de Bancos:",
+      "cita_literal_b_extra": "2. Superintendencia de Economía Popular y Solidaria:",
+      "contexto_coordinacion_art71": {
+        "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+        "titulo_norma": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-71",
+        "indice_corpus": 77,
+        "estado": "vigente",
+        "sha256_texto": "8b00cf3eb78c",
+        "cita_literal": "De acuerdo al enfoque basado en riesgos, la Unidad de Análisis Financiero y Económico debe coordinar y disponer a las entidades supervisoras, realizar supervisiones focalizadas, de seguimiento o especiales a sujetos obligados con la finalidad de realizar o hacer inspecciones eficaces."
+      }
+    }
+  ],
+  "excluidos_revision_estricta": [
+    {
+      "id_previo": "CQ02 (retirado)",
+      "familia": "A",
+      "par": "ley-de-derechos-y-amparo-al-paciente:art-13 vs codigo-organico-integral-penal:art-218",
+      "motivo": "Exclusividad penal del art. 17 COIP y Disposición Derogatoria Vigésimo Sexta del COIP; residuo legislativo no certificable como vigencia penal concurrente."
+    },
+    {
+      "id_previo": "CQ03 (retirado)",
+      "familia": "A",
+      "par": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me:art-20 vs codigo-organico-integral-penal:art-217-1",
+      "motivo": "Mismo defecto de exclusividad y derogatoria general del COIP (art. 17 y DD 26.ª), más diferencias de sujeto activo y elementos típicos."
+    },
+    {
+      "id_previo": "CQ05 (retirado)",
+      "familia": "A",
+      "par": "ley-organica-que-regula-el-apoyo-complementario...:art-9 vs art-16",
+      "motivo": "El art. 16 no fija una duración autónoma de 180 días calendario; se trata de imprecisión terminológica y no de dos vencimientos incompatibles."
+    },
+    {
+      "id_previo": "CQ07 (retirado)",
+      "familia": "A",
+      "par": "ley-de-defensa-contra-incendios:art-26.5 vs codigo-organico-integral-penal:art-391.4",
+      "motivo": "Exclusividad penal del art. 17 y DD 26.ª del COIP y ámbito diferenciado entre vehículos de servicio público y automotores en general."
+    },
+    {
+      "id_previo": "CD02 (retirado)",
+      "familia": "B",
+      "par": "constitucion:art-66.29.c vs ley-organica-de-la-contraloria-general-del-estado:art-88",
+      "motivo": "Equiparación no demostrada entre coerción administrativa/testifical y privación de libertad por deudas del art. 66.29.c."
+    },
+    {
+      "id_previo": "CD03 (retirado)",
+      "familia": "B",
+      "par": "constitucion:art-66.29.c vs codigo-organico-general-de-procesos:art-140",
+      "motivo": "El apremio procesal civil requiere orden judicial previa bajo el régimen de idoneidad/proporcionalidad de los arts. 134–136 COGEP; no equivale automáticamente a prisión por deudas."
+    },
+    {
+      "id_previo": "CD05 (retirado)",
+      "familia": "B",
+      "par": "constitucion:art-66.13 vs ley-de-ejercicio-profesional-de-las-enfermeras-y-enfermeros-del-e:art-6",
+      "motivo": "Remite al derogado Código de la Salud y requiere verificación de eficacia material separada; art. 194 LOS no declara exclusividad de requisitos."
+    },
+    {
+      "id_previo": "DF01 (retirado)",
+      "familia": "C",
+      "par": "ley-organica-de-salud:art-259 vs ley-organica-de-donacion-y-trasplante:definiciones",
+      "motivo": "Definiciones circunscritas a cada ley y la ley especial reconoce expresamente el autoinjerto, banco autólogo y trasplante del mismo receptor."
+    },
+    {
+      "id_previo": "DF02 (retirado)",
+      "familia": "C",
+      "par": "codigo-civil:art-21 vs codigo-de-la-ninez-y-adolescencia:art-4",
+      "motivo": "La inclusividad de «hasta los doce años» es una hipótesis interpretativa discutible (con art. 33 CC) y el CNA es ley especial en su ámbito."
+    },
+    {
+      "id_previo": "DF03 (retirado)",
+      "familia": "C",
+      "par": "ley-organica-de-la-primera-infancia:art-6.f vs ley-organica-para-prevenir-y-erradicar-la-malnutricion:art-5",
+      "motivo": "Definiciones circunscritas a sus respectivas leyes y programas distintos (Paquete Integral vs. Paquete Priorizado) sin incompatibilidad normativa demostrada."
+    },
+    {
+      "id_previo": "CC01 (retirado)",
+      "familia": "D",
+      "par": "ley-de-hidrocarburos:art-11 vs art-78-innum-3",
+      "motivo": "Sucesión institucional DNH → ARCH en la Disposición Transitoria Tercera de la reforma hidrocarburífera de 2010; referencia orgánica residual."
+    },
+    {
+      "id_previo": "CC02 (retirado)",
+      "familia": "D",
+      "par": "ley-de-regimen-tributario-interno:art-107-c vs ley-de-pasantias-en-el-sector-empresarial:art-9",
+      "motivo": "Falta identidad de objeto jurídico: cobro de diferencia tributaria (SRI) frente a multa sancionatoria del triple de la deducción."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+[
+ {
+  "sentencia": "57-23-IN/24",
+  "veredicto": "CONFIRMA",
+  "resultado": "con-efecto",
+  "cambios": "Sin cambios de fondo. Se completa texto_expulsado con el texto del artículo 11 transcrito en el párr. 8 (la resolutiva no lo transcribe) y se añaden los campos de corpus.",
+  "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 57-23-IN. 2. Revocar la suspensión provisional de la norma ordenada por la Sala de Admisión mediante auto de 29 de septiembre de 2023. 3. Declarar la inconstitucionalidad por la forma y el fondo del artículo 11 de la Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista. En consecuencia, se expulsa la norma del ordenamiento jurídico y se dispone que la declaratoria de inconstitucionalidad surta efectos inmediatos a futuro.",
+  "efectos_en_el_tiempo": "Efectos inmediatos a futuro (resolutiva 3; párr. 54: no se difieren porque ningún trabajador autónomo accedió al régimen especial). La norma estuvo suspendida provisionalmente desde el 30 de octubre de 2023 (notificación del auto de admisión de 29-IX-2023) y la sentencia revoca esa suspensión al resolver el fondo.",
+  "efectos": [
+   {
+    "slug": "ley-de-defensa-y-desarrollo-del-trabajador-autonomo-y-del-comerci",
+    "slug_motivo": "",
+    "norma_nombre": "Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista",
+    "via": "",
+    "unidad": "art-11",
+    "alcance": "artículo",
+    "unidad_texto": "artículo 11",
+    "accion": "inconstitucional",
+    "tipo_decision": "inconstitucionalidad por la forma y por el fondo; expulsión del ordenamiento",
+    "detalle": "Se expulsa el artículo 11 (régimen especial de afiliación al IESS de trabajadores autónomos y comerciantes minoristas). Por la forma: se aprobó sin estudios actuariales; por el fondo: prestaciones sin fuente de financiamiento (arts. 34, 368 y 369 CRE). Los trabajadores autónomos pueden seguir afiliándose voluntariamente (párr. 55).",
+    "texto_expulsado": "Art. 11.- Seguridad Social. Las y los trabajadores autónomos y las y los comerciantes minoristas tendrán derecho a afiliarse al Instituto Ecuatoriano de Seguridad Social y gozarán a través de un régimen especial y gozarán de todos los beneficios que éste otorgue.",
+    "texto_modulacion": "",
+    "efectos_desde": "inmediatos a futuro (resolutiva 3)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "**Art. 11.- Seguridad Social.-** Las y los trabajadores autónomos y las y los comerciantes minoristas tendrán derecho a afiliarse al Instituto Ecuatoriano de Seguridad Social y gozarán a través de un régimen especial y gozarán de todos los beneficios que éste otorgue.",
+    "duda": "El corpus (fuente base-consolidada) aún contiene el artículo expulsado."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "Solo se demandó el artículo 11. La llamada de atención a la Asamblea (resolutiva 4) no es efecto sobre la norma."
+ },
+ {
+  "sentencia": "58-19-IN/23",
+  "veredicto": "CONFIRMA",
+  "resultado": "con-efecto",
+  "cambios": "Sin cambios de fondo. Se precisa que el «párrafo 5» es el quinto inciso del art. 25, se reduce texto_modulacion del artículo completo al quinto inciso resultante, se anota la discrepancia entre la frase citada por la resolutiva y el texto legal, y se separan las disposiciones desestimadas (arts. 243 y 244 COIP).",
+  "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad 58-19-IN. 2. Declarar la inconstitucionalidad de la frase “siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal” del párrafo 5 del artículo 25 de la Ley Orgánica de Regulación y Control del Poder de Mercado por contravenir lo dispuesto en el artículo 76.5 de la Constitución. De tal forma que esta norma dirá en lo posterior lo siguiente:",
+  "efectos_en_el_tiempo": "La resolutiva no fija efectos especiales: rige la regla general del art. 95 LOGJCC (efectos generales hacia el futuro).",
+  "efectos": [
+   {
+    "slug": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+    "slug_motivo": "",
+    "norma_nombre": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+    "via": "",
+    "unidad": "art-25",
+    "alcance": "expresión",
+    "unidad_texto": "frase del párrafo (inciso) 5 del artículo 25",
+    "accion": "inconstitucional",
+    "tipo_decision": "inconstitucionalidad parcial por el fondo (expulsión de una frase) por vulnerar el principio de favorabilidad (art. 76.5 CRE)",
+    "detalle": "Se elimina del quinto inciso del art. 25 la remisión que obligaba a aplicar la sanción mayor prevista en otra norma; el inciso queda: «Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.»",
+    "texto_expulsado": "siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal",
+    "texto_modulacion": "Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.",
+    "efectos_desde": "general hacia el futuro (art. 95 LOGJCC); la resolutiva no fija fecha",
+    "en_corpus": true,
+    "texto_corpus_coincide": "no",
+    "texto_corpus": "Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.",
+    "duda": "La frase entrecomillada en la resolutiva («siempre que en la práctica no esté…») no coincide con el texto legal transcrito en el párr. 7.2 y la nota 2 («siempre que la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal,»). La porción realmente expulsada del texto legal es esta última (con su coma). El corpus ya no contiene la frase: el quinto inciso coincide con el texto que la sentencia dice que queda, es decir, el corpus ya aplica la decisión."
+   }
+  ],
+  "desestimadas_ley": [
+   "arts. 243 y 244 del COIP (no vulneran el non bis in idem, párr. 36)"
+  ],
+  "notas": "La demanda también impugnó el párrafo 6 del art. 25 LORCPM (protesta social no es boicot), pero la Corte no formuló problema jurídico sobre él ni lo menciona en la resolutiva; queda intacto. Los arts. 243 y 244 COIP fueron analizados y no se declaró su inconstitucionalidad (aceptación parcial)."
+ },
+ {
+  "sentencia": "6-17-IN/25",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "1) accion del art. 37 pasa de «inconstitucional» a «modulado»: la inconstitucionalidad está diferida sin plazo y el inciso sigue vigente hasta que la Asamblea regule (regla 1 de las instrucciones). 2) Se sacan de efectos los arts. 46, 47 y 94 (no son efectos positivos) y pasan a desestimadas_ley. 3) Se anota que el corpus dice «convenir cambiar el orden» (coincidencia parcial).",
+  "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad propuesta dentro de la causa 6-17-IN y desestimar la acción pública de inconstitucionalidad presentada en la causa 104-23-IN. 2. Declarar que los artículos 46 y 47 de la LOGIDC no son contrarios a los artículos 11.2, 44, 45 y 67 de la Constitución, y que el artículo 94 de la LOGIDC no es contrario al artículo 66 numerales 19 y 20 de la Constitución. 3. Declarar la inconstitucionalidad, por el fondo con efectos diferidos, del artículo 37 de la LOGIDC",
+  "efectos_en_el_tiempo": "Diferidos sin plazo: la inconstitucionalidad del segundo inciso del art. 37 surte efecto cuando la Asamblea Nacional emita una regulación que garantice que, una vez realizado el registro de nacimiento, niñas, niños y adolescentes puedan, bajo razones justificadas, modificar el orden de sus apellidos (párr. 110). Resolutivas 4 y 5: la Defensoría del Pueblo prepara el proyecto y la Asamblea lo tramita de forma prioritaria, con los parámetros del párr. 111 (escucha activa, opinión determinante, protección reforzada, trazabilidad).",
+  "efectos": [
+   {
+    "slug": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+    "slug_motivo": "",
+    "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+    "via": "",
+    "unidad": "art-37",
+    "alcance": "inciso",
+    "unidad_texto": "segundo inciso del artículo 37",
+    "accion": "modulado",
+    "tipo_decision": "inconstitucionalidad por el fondo con efectos diferidos (sin plazo), condicionada a la emisión de una regulación legislativa",
+    "detalle": "El segundo inciso, que fija el orden de los apellidos solo al momento de la inscripción, es incompatible con el derecho a la identidad de NNA (arts. 45 y 66.28 CRE). Sigue vigente hasta que la Asamblea regule la posibilidad de modificar el orden de los apellidos de NNA; entonces opera la inconstitucionalidad.",
+    "texto_expulsado": "El padre y la madre de común acuerdo, podrán convenir el orden de los apellidos al momento de la inscripción. El orden de los apellidos que la pareja haya escogido para el primer hijo regirá para el resto de la descendencia de este vínculo.",
+    "texto_modulacion": "difiere los efectos de esta decisión hasta que la Asamblea Nacional emita una regulación que garantice que, una vez realizado el registro de nacimiento, las niñas, niños y adolescentes cuenten con la posibilidad, bajo razones justificadas, de modificar el orden de sus apellidos de acuerdo con la evolución de sus facultades y su desarrollo integral.",
+    "efectos_desde": "diferido hasta que la Asamblea Nacional emita la regulación que permita a NNA modificar el orden de sus apellidos (párr. 110); sin plazo en la resolutiva",
+    "en_corpus": true,
+    "texto_corpus_coincide": "parcial",
+    "texto_corpus": "El padre y la madre de común acuerdo, podrán convenir cambiar el orden de los apellidos al momento de la inscripción. El orden de los apellidos que la pareja haya escogido para el primer hijo regirá para el resto de la descendencia de este vínculo.",
+    "duda": "La resolutiva dice «artículo 37», pero el problema jurídico (párrs. 52 y 59), la conclusión (párr. 80) y los efectos (párrs. 108 y 110) limitan la inconstitucionalidad al segundo inciso; se registra como inciso. El corpus dice «convenir cambiar el orden» y la sentencia transcribe «convenir el orden» (párr. 9). Se clasifica como modulado porque la disposición sigue vigente mientras dure el diferimiento; si se prefiere la etiqueta literal de la resolutiva, sería «inconstitucional con efectos diferidos»."
+   }
+  ],
+  "desestimadas_ley": [
+   "arts. 46 y 47 LOGIDC (no contrarios a los arts. 11.2, 44, 45 y 67 CRE)",
+   "art. 94 LOGIDC, en especial el numeral 7 (estado civil en la cédula; causa acumulada 104-23-IN desestimada)"
+  ],
+  "notas": "No analizados: el último inciso del art. 94 (cambio de sexo/género «por una sola vez»), por cargo incompleto (párr. 56), y el art. 79 (cambio de apellidos por posesión notoria), sin cargo autónomo (párr. 51). Tampoco se analiza el art. 54, reformado (se eliminó la prohibición de inscribir matrimonios entre personas del mismo sexo, párr. 40), ni el requisito de dos testigos del art. 94, eliminado por la reforma (párr. 41). El índice clasifica la LOGIDC como ley-ordinaria pese a su nombre de orgánica; no afecta al alcance."
+ },
+ {
+  "sentencia": "6-22-IN/25",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "La fecha sí consta: la LFP se publicó en el R.O. Suplemento 309 de 21 de agosto de 2018 (nota 4), así que el condicionamiento tiene efecto retroactivo desde esa fecha. Se anota además que el art. 104 (numerales 1, 2 y 4) no se analizó (párr. 19).",
+  "decision_literal": "2. Declarar la constitucionalidad condicionada del numeral 5 del artículo 363 del Código Orgánico General de Procesos, de tal forma que se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto. Este condicionamiento de constitucionalidad surtirá efectos desde la expedición de la Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal, cuya disposición derogatoria segunda eliminó el régimen de homologación para los laudos arbitrales expedidos en el extranjero.",
+  "efectos_en_el_tiempo": "Retroactivo: desde la expedición de la LFP (publicada en el R.O. Suplemento 309 de 21 de agosto de 2018, nota 4), cuya disposición derogatoria segunda sacó los laudos arbitrales del régimen de homologación (párr. 40 y resolutiva 2).",
+  "efectos": [
+   {
+    "slug": "codigo-organico-general-de-procesos",
+    "slug_motivo": "",
+    "norma_nombre": "Código Orgánico General de Procesos",
+    "via": "",
+    "unidad": "art-363",
+    "alcance": "numeral",
+    "unidad_texto": "numeral 5 del artículo 363",
+    "accion": "modulado",
+    "tipo_decision": "constitucionalidad condicionada (interpretación conforme) con efecto retroactivo",
+    "detalle": "El numeral 5 sigue vigente, pero los laudos arbitrales expedidos en el extranjero se tratan como títulos de ejecución sin homologación. La exigencia de homologación era una barrera irrazonable a la tutela judicial efectiva (párr. 39, que sigue la sentencia 3232-19-EP/24).",
+    "texto_expulsado": "",
+    "texto_modulacion": "se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto",
+    "efectos_desde": "retroactivo, desde la expedición de la LFP (R.O. Suplemento 309, 21-VIII-2018)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "5. La sentencia, el laudo arbitral o el acta de mediación expedidos en el extranjero, homologados conforme con las reglas de este Código.",
+    "duda": "El condicionamiento se pronuncia solo sobre los laudos arbitrales expedidos en el extranjero; la sentencia no dice nada de las sentencias ni de las actas de mediación extranjeras que menciona el mismo numeral."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "También se demandaron los numerales 1, 2 y 4 del art. 104 COGEP. La Corte no los analizó (cuestión previa, párr. 19) porque, tras la disposición derogatoria segunda de la LFP, ya no se refieren a la homologación de laudos arbitrales extranjeros. No hay pronunciamiento de fondo y quedan intactos."
+ },
+ {
+  "sentencia": "61-18-IN/23",
+  "veredicto": "CONFIRMA",
+  "resultado": "con-efecto",
+  "cambios": "Sin cambios de fondo. Se añade en texto_modulacion la lectura del art. 383 fijada en el párr. 70, al que remite la resolutiva, y se anota que el corpus aún contiene la frase expulsada.",
+  "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 61-18-IN. 2. Declarar la inconstitucionalidad por el fondo de la frase “pena privativa de libertad de cinco a quince días” del artículo 383 del Código Orgánico Integral Penal, dejando a salvo las otras penas no privativas de libertad previstas en el mismo artículo en los términos del párrafo 70 ut supra, por lo que su incumplimiento debe continuarse vigilando y, de ser el caso, sancionando a través del procedimiento correspondiente.",
+  "efectos_en_el_tiempo": "Efectos generales hacia el futuro (art. 95 LOGJCC, párr. 69), sin diferimiento. Se mantiene la favorabilidad penal (art. 76.5 CRE) para quienes fueron condenados a pena privativa de libertad con base en la frase.",
+  "efectos": [
+   {
+    "slug": "codigo-organico-integral-penal",
+    "slug_motivo": "",
+    "norma_nombre": "Código Orgánico Integral Penal",
+    "via": "",
+    "unidad": "art-383",
+    "alcance": "expresión",
+    "unidad_texto": "frase “pena privativa de libertad de cinco a quince días” del artículo 383",
+    "accion": "inconstitucional",
+    "tipo_decision": "inconstitucionalidad por el fondo (expulsión de una frase) por desproporción de la pena",
+    "detalle": "Se expulsa la pena privativa de libertad de la contravención de conducir con llantas lisas o en mal estado. Subsisten la disminución de cinco puntos, la duplicación para transporte público y la retención del vehículo; el párr. 70 fija la nueva lectura del artículo.",
+    "texto_expulsado": "pena privativa de libertad de cinco a quince días",
+    "texto_modulacion": "La persona que conduzca un vehículo cuyas llantas se encuentren lisas o en mal estado, será sancionada con la disminución de cinco puntos en la licencia de conducir. En caso de transporte público, la pena será el doble de la prevista en el inciso anterior. Además, en ambos supuestos, se retendrá el vehículo hasta superar la causa de la infracción.",
+    "efectos_desde": "general hacia el futuro (art. 95 LOGJCC), sin diferimiento",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "**Artículo 383.- Conducción de vehículo con llantas en mal estado.-** La persona que conduzca un vehículo cuyas llantas se encuentren lisas o en mal estado, será sancionada con pena privativa de libertad de cinco a quince días y disminución de cinco puntos en la licencia de conducir. En caso de transporte público, la pena será el doble de la prevista en el inciso anterior. Además se retendrá el vehículo hasta superar la causa de la infracción.",
+    "duda": "El corpus aún contiene la frase expulsada. La lectura del párr. 70 no se limita a suprimir la frase: cambia «con pena privativa… y disminución» por «con la disminución» y añade «en ambos supuestos» a la retención del vehículo. Es la redacción que la Corte fija por remisión de la resolutiva."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "El exhorto a la Asamblea para graduar las penas del art. 383 (párr. 73) no es efecto sobre la norma."
+ },
+ {
+  "sentencia": "67-19-IN/24",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "1) unidad_texto: se usa la frase literal del art. 300 (párr. 20) en lugar de la paráfrasis. 2) texto_modulacion se completa con los parámetros a–d de la resolutiva, que forman parte del condicionamiento.",
+  "decision_literal": "1. Declarar que la norma penal sustantiva contenida en el artículo 300 del COIP, en lo atinente a la no acreditación de la legal importación o legítima adquisición de las mercancías, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente, no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación.",
+  "efectos_en_el_tiempo": "La sentencia no fija efectos en el tiempo; se infiere la regla general del art. 95 LOGJCC (hacia el futuro).",
+  "efectos": [
+   {
+    "slug": "codigo-organico-integral-penal",
+    "slug_motivo": "",
+    "norma_nombre": "Código Orgánico Integral Penal",
+    "via": "",
+    "unidad": "art-300",
+    "alcance": "expresión",
+    "unidad_texto": "frase “sin que el tenedor de las mismas acredite su legal importación o legítima adquisición en el país, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente” del artículo 300",
+    "accion": "modulado",
+    "tipo_decision": "constitucionalidad condicionada (interpretación conforme con parámetros de aplicación)",
+    "detalle": "La frase sigue vigente. No presume la culpabilidad: la falta de acreditación en 72 horas es solo un primer indicio que habilita a la Fiscalía a iniciar la acción penal. Su constitucionalidad depende de que se respeten los parámetros a–d.",
+    "texto_expulsado": "",
+    "texto_modulacion": "no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación. a. Antes de transcurridas las 72 horas desde el requerimiento de la autoridad competente, no existirá el elemento de convicción normativo esencial para poder iniciar el ejercicio de la acción penal, en consecuencia, los presuntos sujetos activos del tipo no podrán ser procesados como si se tratase de un delito flagrante. b. Por su parte, la no presentación de la documentación que acredite la legal importación o legitima adquisición de la mercancía dentro de las 72 horas constituye per se un indicio, sin que la sola falta de presentación de dichos documentos pueda ser considerada como la verificación de todos los elementos del tipo penal ni los demás elementos dogmáticos del delito. Así tampoco, la falta de presentación de estos documentos por sí sola servirá para presumir el origen ilícito de la mercancía extranjera. La falta de esta documentación faculta a la Fiscalía a iniciar el ejercicio de la acción penal. c. Iniciado el ejercicio de la acción penal, la Fiscalía deberá probar todos los elementos objetivos y subjetivos del delito; especialmente le corresponde al titular de la acción penal demostrar que el presunto responsable haya sabido o debido saber que las mercancías extranjeras han sido o son objeto de los tipos a los que se refiere el capítulo quinto, sección sexta del COIP, “Delitos contra la administración aduanera”. d. Finalmente, el investigado o procesado en cualquier momento podrá presentar la documentación justifique la legal importación o legitima adquisición de la mercancía extranjera.",
+    "efectos_desde": "no fijado en la sentencia; se infiere la regla general del art. 95 LOGJCC (hacia el futuro)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "…sabiendo o debiendo saber que han sido o son objeto de los delitos a que se refiere este título y, sin que el tenedor de las mismas acredite su legal importación o legítima adquisición en el país, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente, será sancionada con una pena privativa de libertad de uno a tres años y multa del duplo del valor en aduana de la mercancía.",
+    "duda": "La sentencia analiza el texto del art. 300 reformado por la ley publicada en el R.O. Quinto Suplemento 525 de 27-VIII-2021, porque la frase impugnada se mantuvo tras la reforma (párrs. 10, 11 y 18). Es el texto que trae el corpus."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "También se demandó el art. 301.2 COIP. La Corte declaró cosa juzgada constitucional relativa por la sentencia 14-19-CN/20 (párr. 17 y resumen) y no lo examinó de nuevo; la resolutiva no lo menciona y queda intacto. El corpus ya incorpora en el art. 301 los condicionamientos a–c de la 14-19-CN/20."
+ },
+ {
+  "sentencia": "67-23-IN/24",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "efectos_desde: la sentencia sí fija efectos inmediatos desde su notificación (párrs. 102, 104 y 107). Los plazos de 6, 2 y 12 meses son órdenes a la Defensoría, al MSP y a la Asamblea, no efectos sobre el art. 144.",
+  "decision_literal": "1. Declarar la constitucionalidad condicionada del artículo 144 del COIP. De tal forma que se determina que dicho artículo será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.",
+  "efectos_en_el_tiempo": "Efectos inmediatos desde la notificación de la sentencia (párrs. 102, 104 y 107; arts. 440 CRE y 162 LOGJCC). Órdenes, que no son efectos sobre la norma: Defensoría del Pueblo, proyecto de ley en 6 meses; MSP, reglamento en 2 meses, vigente hasta la ley; Asamblea, ley en 12 meses desde la presentación del proyecto.",
+  "efectos": [
+   {
+    "slug": "codigo-organico-integral-penal",
+    "slug_motivo": "",
+    "norma_nombre": "Código Orgánico Integral Penal",
+    "via": "",
+    "unidad": "art-144",
+    "alcance": "artículo",
+    "unidad_texto": "artículo 144",
+    "accion": "modulado",
+    "tipo_decision": "constitucionalidad condicionada",
+    "detalle": "El tipo de homicidio sigue vigente. No se sanciona al médico que lo ejecute cuando la persona, con consentimiento inequívoco, libre e informado (o por su representante), solicite eutanasia activa por intenso sufrimiento derivado de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.",
+    "texto_expulsado": "",
+    "texto_modulacion": "será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable",
+    "efectos_desde": "inmediatos, desde la notificación de la sentencia (párrs. 102, 104 y 107)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "**Artículo 144.- Homicidio.-** La persona que mate a otra será sancionada con pena privativa de libertad de diez a trece años.",
+    "duda": ""
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "La resolutiva también declara la constitucionalidad aditiva del art. 6 y la inconstitucionalidad del art. 90 del Código de Ética Médica. Ese código se emitió por acuerdo ministerial 14660 de 17 de agosto de 1992 (párr. 92): no tiene rango de ley y queda fuera de alcance."
+ },
+ {
+  "sentencia": "71-23-IN/26",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "1) accion pasa de «inconstitucional» a «modulado»: es una sentencia aditiva que no expulsa texto del art. 110; lo mantiene y le añade un tercer inciso para el supuesto de NNA refugiados o solicitantes de asilo en reasentamiento. 2) alcance pasa de «artículo» a «inciso» (inciso añadido). 3) Coincidencia con el corpus parcial: tiene los dos incisos originales, no el añadido.",
+  "decision_literal": "2. Declarar la inconstitucionalidad del procedimiento para la obtención de autorizaciones judiciales de salida del país para niños, niñas y adolescentes refugiados y solicitantes de asilo que se encuentran en proceso de reasentamiento en otro Estado, por ser incompatible con los derechos al interés superior del niño, a la protección internacional, a migrar, a la reunificación familiar y a la tutela judicial efectiva. En consecuencia, la Corte emite sentencia aditiva al artículo 110 del CNA para que, en adelante, tenga el siguiente texto: […] 3. Declarar que la presente sentencia surtirá sus efectos, de forma obligatoria, desde el día de su publicación, tanto para futuros casos como para aquellos en los que niños, niñas y adolescentes refugiados o solicitantes de asilo ya han iniciado procesos judiciales con miras al reasentamiento.",
+  "efectos_en_el_tiempo": "Desde el día de su publicación (EC 260, 16-VI-2026), de forma obligatoria para casos futuros y para procesos ya iniciados por NNA refugiados o solicitantes de asilo con miras al reasentamiento (resolutiva 3; párr. 76).",
+  "efectos": [
+   {
+    "slug": "codigo-de-la-ninez-y-adolescencia",
+    "slug_motivo": "",
+    "norma_nombre": "Código de la Niñez y Adolescencia",
+    "via": "",
+    "unidad": "art-110",
+    "alcance": "inciso",
+    "unidad_texto": "artículo 110 (se añade un tercer inciso)",
+    "accion": "modulado",
+    "tipo_decision": "inconstitucionalidad por el fondo del procedimiento (omisión normativa del art. 110, párr. 65), subsanada con sentencia aditiva (párrs. 74-75)",
+    "detalle": "Se añade al art. 110 un tercer inciso: en autorizaciones judiciales de salida de NNA extranjeros, no acompañados, separados o con un único progenitor, refugiados o solicitantes de asilo y en reasentamiento, la citación del padre o madre que no consiente depende del interés superior del niño, con análisis individualizado y motivado.",
+    "texto_expulsado": "",
+    "texto_modulacion": "En los procesos en que se tramiten autorizaciones judiciales de salida del país para (i) niños, niñas y adolescentes, (ii) extranjeros, (iii) no acompañados, separados o en compañía de un único progenitor (iv) refugiados o solicitantes de asilo y (v) que se encuentren en procesos de reasentamiento en otro Estado, la citación, o no, del o los padres que no han consentido o no puedan consentir la salida del país dependerá del interés superior del niño. Las y los jueces deberán realizar un análisis individualizado en cada caso y pronunciarse de forma motivada al respecto. Para dicho análisis, deberán tomar en cuenta los argumentos que presente el niño, niña o adolescente o quien lo represente en el proceso, así como todos los elementos que consten en el expediente o a los que pudieran acceder las y los jueces. En su análisis para determinar el interés superior del niño, las autoridades judiciales deberán tomar en cuenta, entre otros factores, la urgencia del reasentamiento de la mano con el riesgo de que la citación (per se) o la demora comprometan el acceso efectivo y oportuno a la protección internacional y a la reunificación familiar.",
+    "efectos_desde": "desde el día de su publicación, incluso para procesos ya iniciados (resolutiva 3)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "parcial",
+    "texto_corpus": "**Art. 110.- Formas de otorgar la autorización de salida.-** El o los progenitores podrán otorgar la autorización de que trata el artículo anterior ante el Juez o un Notario Público.\n\nEn casos de negativa, ausencia o incapacidad del padre o de la madre, el otro podrá solicitarla al Juez, quien la otorgará o denegará, con conocimiento de causa, en un plazo no mayor de quince días.",
+    "duda": "El texto que fija la resolutiva repite literalmente los dos incisos vigentes, que el corpus trae iguales, y añade el tercero, que el corpus no tiene. La resolutiva habla de «inconstitucionalidad del procedimiento», pero no expulsa ningún texto."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "La demanda también impugnó el art. 335 COGEP, y el resumen menciona el art. 130 de la LOMH. La Corte centró el análisis en el art. 110 CNA porque el vicio es una omisión de ese artículo (párr. 65); la resolutiva no se pronuncia sobre los arts. 335 COGEP ni 130 LOMH, que no sufren cambio textual. Las órdenes de difusión (resolutivas 4 y 5) no son efectos sobre normas."
+ },
+ {
+  "sentencia": "72-24-IN/25",
+  "veredicto": "CORRIGE",
+  "resultado": "con-efecto",
+  "cambios": "1) slug: el efecto se asigna a ley-de-seguridad-social, unidad art-28-1. El art. 7 de la Ley Reformatoria (R.O. Suplemento 605, 22-VII-2024) solo sustituyó el texto del art. 28.1 de la LSS, y el corpus tiene ese texto (regla 6); la extracción dejaba slug null. 2) texto_expulsado: el art. 28.1 completo transcrito en el párr. 10, en lugar del fragmento con «[…]». 3) efectos_desde: generales hacia el futuro (párr. 63), sin diferimiento (párr. 60).",
+  "decision_literal": "2. Declarar la inconstitucionalidad, por la forma, del artículo 7 de la Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social y, en consecuencia, expulsarla del ordenamiento jurídico.",
+  "efectos_en_el_tiempo": "Efectos generales hacia el futuro (art. 95 LOGJCC, párr. 63). La Corte se negó expresamente a diferirlos pese al vacío normativo (párr. 60). El art. 7 ya estaba suspendido provisionalmente desde el auto de admisión de 25-X-2024. Órdenes, que no son efectos sobre la norma: el presidente presenta en 6 meses un proyecto con financiamiento y la Asamblea lo tramita en 6 meses (resolutivas 4 y 5).",
+  "efectos": [
+   {
+    "slug": "ley-de-seguridad-social",
+    "slug_motivo": "",
+    "norma_nombre": "Ley de Seguridad Social",
+    "via": "art. 7 de la Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social (R.O. Suplemento 605, 22-VII-2024), que sustituyó el texto del art. 28.1 de la LSS",
+    "unidad": "art-28-1",
+    "alcance": "artículo",
+    "unidad_texto": "artículo 28.1 (De la elección), en el texto sustituido por el artículo 7 de la Ley Reformatoria",
+    "accion": "inconstitucional",
+    "tipo_decision": "inconstitucionalidad por la forma (arts. 135, 286 y 287 CRE: aumento del gasto público sin iniciativa presidencial ni estudio de factibilidad financiera); expulsión del ordenamiento",
+    "detalle": "Se expulsa el mecanismo de elección directa, organizada por el CNE, de los vocales del Consejo Directivo del IESS que representan a afiliados, jubilados y empleadores. La Corte reconoce que se genera un vacío normativo y ordena una reforma con financiamiento.",
+    "texto_expulsado": "Artículo 28.1.- De la elección.- En el marco de los principios de participación, de igualdad y de inclusión, el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas, serán elegidos mediante elección directa a través de un registro electoral de la información que proporcione el Instituto Ecuatoriano de Seguridad Social al Consejo Nacional Electoral, de su base de datos. La elección del representante de los empleadores se realizará a través de un registro electoral segmentado, de la información que proporcione el Instituto Ecuatoriano de Seguridad Social al Consejo Nacional Electoral, de su base de datos del registro de empleadores. Este proceso electoral estará a cargo del Consejo Nacional Electoral conforme el Código de la Democracia. La elección de los miembros del Consejo Directivo del Instituto Ecuatoriano de Seguridad Social es de carácter unipersonal y resultarán electos los que obtengan la mayoría de los votos. El Consejo Nacional Electoral elaborará el reglamento de elecciones, y generará los padrones electorales conforme el número de electores y por género, distribuidos por provincias de acuerdo con el registro de empleadores y el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas. Los registros electorales deberán ser proporcionados por el Director General del Instituto Ecuatoriano de Seguridad Social de manera actualizada y obligatoria, que deberá ser contrastada con las bases de datos de Registro Civil, Servicio de Rentas Internas, y el ente rector de registro de datos públicos. En los casos, en los que una persona pertenezca a más de un registro; afiliado con relación de dependencia, afiliado sin relación de dependencia, jubilado, o empleador agremiado, autónomos e independientes, corresponde que éste defina, conforme su voluntad, el sector en el que votará. El Consejo Nacional Electoral (CNE) determinará en el reglamento respectivo la normativa secundaria necesaria. El costo operativo del proceso electoral para elegir a los miembros del Consejo Directivo del Instituto Ecuatoriano de Seguridad Social será elaborado por el Consejo Nacional Electoral, el mismo que será enviado al Ministerio de Economía y Finanzas con cargo al Presupuesto General del Estado. Los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas que tengan interés en participar como candidatos para integrar el Consejo Directivo del Instituto Ecuatoriano de Seguridad Social deberán ser previamente calificados por la Superintendencia de Bancos. Una vez calificados deberán presentar el respaldo del dos por ciento (2%), del registro electoral al que corresponda conforme los formularios proporcionados por el Consejo Nacional Electoral, lo mismo se realizará en el caso de los empleadores. No podrán ser candidatas las personas que tengan conflicto de intereses con el sistema financiero y quienes estén impedidos de ejercer cargo público. El sufragio es voluntario, para la elección del vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas; y, para la elección del vocal en representación de los empleadores al Consejo Directivo del Instituto Ecuatoriano de Seguridad Social. La logística del proceso electoral será coordinada entre el Instituto Ecuatoriano de Seguridad Social y el Consejo Nacional Electoral.",
+    "texto_modulacion": "",
+    "efectos_desde": "general hacia el futuro (párr. 63), sin diferimiento (párr. 60)",
+    "en_corpus": true,
+    "texto_corpus_coincide": "sí",
+    "texto_corpus": "**Art. 28.1.- De la elección.-** En el marco de los principios de participación, de igualdad y de inclusión, el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas, serán elegidos mediante elección directa a través de un registro electoral de la información que proporcione el Instituto Ecuatoriano de Seguridad Social al Consejo Nacional Electoral, de su base de datos.",
+    "duda": "La sentencia transcribe «serán elegidos [sic]»; el «[sic]» es anotación de la Corte y se omite. El corpus coincide con el texto sustituido en todos sus incisos. La sentencia no dice que reviva el texto anterior del art. 28.1: habla de vacío normativo (párr. 60)."
+   }
+  ],
+  "desestimadas_ley": [],
+  "notas": "Los arts. 6 y 9 de la Ley Reformatoria, que sustituyeron el art. 28 y añadieron el 28.3 de la LSS, también se demandaron por el fondo. La Corte no planteó problema jurídico sobre ellos porque el cargo era una antinomia infraconstitucional (párr. 23); solo exhorta a la Asamblea a corregirla (resolutiva 8). No fueron desestimados en el fondo, pero quedan intactos. La Ley Reformatoria no está en el corpus como norma propia; sus cambios están incorporados en la LSS."
+ }
+]

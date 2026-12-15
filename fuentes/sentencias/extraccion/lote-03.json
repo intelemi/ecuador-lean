@@ -1,0 +1,233 @@
+[
+  {
+    "sentencia": "109-21-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 109-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Niñez y Adolescencia",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-de-la-ninez-y-adolescencia",
+        "slug_motivo": "El índice la titula «Código de la Niñez y Adolescencia» (CNA); la CCE la nombra «Código Orgánico de la Niñez y Adolescencia». Verificar que sea el mismo cuerpo normativo.",
+        "unidad_id": "art-159",
+        "unidad_texto": "numeral 6 del artículo 159",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el numeral 6 del artículo 159; la disposición permanece en el ordenamiento.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "11-17-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre ordenanza metropolitana (Quito, OM 0103); se desestima. Rango ordenanza, fuera de alcance.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 11-17-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "Ficha del paquete sin nombre de norma; tomado de la ficha JSON: artículos 2 y 5 de la Ordenanza Metropolitana 0103 (tasa por utilización de la Avenida Oswaldo Guayasamín, Código Municipal, Libro Tercero, Capítulo XVI)."
+  },
+  {
+    "sentencia": "11-18-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad parcial del artículo innumerado a continuación del artículo 35 de la LOCPCCS en las siguientes palabras: “organización social” y “candidato o ciudadano”. Así, el artículo permanecerá en el ordenamiento jurídico de la siguiente forma: […] Ningún funcionario público, ni un partido o movimiento político podrán realizar actos de proselitismo político de ningún candidato o candidata a consejera o consejero del Consejo de Participación Ciudadana y Control Social, lo cual será considerado infracción electoral, conforme la Ley. […]",
+    "efectos_en_el_tiempo": "Efectos hacia el futuro con relación a las normas vigentes al momento de expedir la sentencia (párr. 147, con cita del art. 95 LOGJCC). La resolutiva no fija fecha.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Consejo de Participación Ciudadana y Control Social",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social",
+        "slug_motivo": "",
+        "unidad_id": "art-35-innum-1",
+        "unidad_texto": "frases “organización social” y “candidato o ciudadano” del artículo innumerado a continuación del artículo 35",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad parcial por expulsión de expresiones",
+        "detalle": "Se expulsan las dos expresiones, de modo que la prohibición de proselitismo político no alcanza a organizaciones sociales ni a candidatos o ciudadanos. Se mantiene para funcionarios públicos y partidos o movimientos políticos.",
+        "texto_expulsado": "“organización social” y “candidato o ciudadano”",
+        "texto_modulacion": "Ningún funcionario público, ni un partido o movimiento político podrán realizar actos de proselitismo político de ningún candidato o candidata a consejera o consejero del Consejo de Participación Ciudadana y Control Social, lo cual será considerado infracción electoral, conforme la Ley.",
+        "efectos_desde": "hacia el futuro (párr. 147); la resolutiva no fija fecha",
+        "duda": "La resolutiva omite partes del texto resultante («[…]»); el texto de la columna texto_modulacion es solo la parte transcrita. La norma es la Ley Orgánica Reformatoria a la LOCPCCS (2018), que incorporó el artículo innumerado; la unidad se ubica en la LOCPCCS como manda la resolutiva. Las demás impugnaciones (arts. 3, 4, 7, 10 y 12 de la reformatoria y art. 23 de la LOCPCCS) se declaran constitucionales según el motivo, pero la resolutiva no las enumera; no se listaron como entradas."
+      }
+    ]
+  },
+  {
+    "sentencia": "11-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción (y su acumulada); el artículo queda intacto.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 11-20-IN y acumulado.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-587",
+        "unidad_texto": "numerales 1 y 2 del artículo 587",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra las frases «de existir méritos, calificará a la denuncia como maliciosa o temeraria» y «la resolución de la o el juzgador no será susceptible de impugnación»; la norma queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "",
+        "duda": ""
+      }
+    ],
+    "duda": "La ficha no trae el nombre de la norma; se tomó del resumen de la ficha JSON (artículo 587, numerales 1 y 2 del COIP)."
+  },
+  {
+    "sentencia": "11-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción; la disposición impugnada ya estaba derogada (sin unidad normativa ni ultraactividad), así que no hay efecto sobre el ordenamiento.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 11-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley del Sistema Nacional de Registro de Datos Públicos",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-sistema-nacional-de-registro-de-datos-publicos",
+        "slug_motivo": "",
+        "unidad_id": "art-32-innum-1",
+        "unidad_texto": "artículo innumerado primero de la sección segunda, agregado a continuación del artículo 32 (incisos tercero y sexto impugnados)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por derogatoria (sin unidad normativa ni efectos ultractivos)",
+        "detalle": "La disposición fue derogada por el artículo 1 de la Ley Orgánica Derogatoria a la Ley de Burós de Información Crediticia; la Corte descarta unidad normativa y ultraactividad, y desestima.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "",
+        "duda": "La norma impugnada es la Ley Orgánica Derogatoria a la Ley de Burós de Información Crediticia y Reformatoria (2012, reformada 2014), que no está en el índice; la entrada se asigna a la Ley del Sistema Nacional de Registro de Datos Públicos, donde se ubica la disposición, con rango ley-organica según el índice. Confirmar rango y slug de la LSNRDP."
+      }
+    ]
+  },
+  {
+    "sentencia": "111-20-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Declara inconstitucional una ordenanza municipal (El Pangui, impuesto de patentes); rango ordenanza, fuera de alcance.",
+    "decision_literal": "1. Declarar la inconstitucionalidad de la frase “(…) se tomará como patrimonio el saldo de su cartera local, al 31 de diciembre del año inmediato anterior (…)”, literal b) del artículo 15 de la Ordenanza Municipal No. 18, Sustitutiva a la Ordenanza para la determinación, administración, control y recaudación del Impuesto de Patentes en el Cantón El Pangui de 23 de diciembre de 2019. 2. Declarar por conexidad la inconstitucionalidad la frase “saldo de la cartera local” contenida en el artículo 16 de la Ordenanza para la determinación, administración, control y recaudación del Impuesto de Patentes en el Cantón El Pangui vigente. 3. Declarar que de conformidad con el artículo 95 de la LOGJCC, la presente sentencia produce efectos generales hacia el futuro, salvo los procesos tributarios en sede administrativa y judicial que se encuentren pendientes de resolución y aquellos que se inicien por pago indebido.",
+    "efectos_en_el_tiempo": "Efectos generales hacia el futuro, salvo los procesos tributarios en sede administrativa y judicial pendientes de resolución y los que se inicien por pago indebido (resolutiva 3, art. 95 LOGJCC).",
+    "efectos": [
+      {
+        "norma_nombre": "Ordenanza Municipal No. 18, Sustitutiva a la Ordenanza para la determinación, administración, control y recaudación del Impuesto de Patentes en el cantón El Pangui (2019)",
+        "rango": "ordenanza",
+        "slug_propuesto": null,
+        "slug_motivo": "es ordenanza",
+        "unidad_id": "art-15",
+        "unidad_texto": "literal b) del artículo 15",
+        "alcance": "literal",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad parcial por expulsión de una frase",
+        "detalle": "Se expulsa la frase sobre tomar como patrimonio el saldo de la cartera local al 31 de diciembre del año anterior.",
+        "texto_expulsado": "“(…) se tomará como patrimonio el saldo de su cartera local, al 31 de diciembre del año inmediato anterior (…)”",
+        "texto_modulacion": "",
+        "efectos_desde": "hacia el futuro, salvo procesos tributarios pendientes y pagos indebidos (resolutiva 3)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ordenanza para la determinación, administración, control y recaudación del Impuesto de Patentes en el cantón El Pangui (vigente)",
+        "rango": "ordenanza",
+        "slug_propuesto": null,
+        "slug_motivo": "es ordenanza",
+        "unidad_id": "art-16",
+        "unidad_texto": "frase «saldo de la cartera local» del artículo 16",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por conexidad",
+        "detalle": "Se declara por conexidad la inconstitucionalidad de la frase «saldo de la cartera local».",
+        "texto_expulsado": "“saldo de la cartera local”",
+        "texto_modulacion": "",
+        "efectos_desde": "hacia el futuro, salvo procesos tributarios pendientes y pagos indebidos (resolutiva 3)",
+        "duda": "La resolutiva no identifica la ordenanza vigente por título; se consigna como indica el texto."
+      }
+    ],
+    "duda": ""
+  },
+  {
+    "sentencia": "112-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre la reforma a la Ordenanza de Playas (límite urbano); se desestima. Rango ordenanza, fuera de alcance.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 112-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "112-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad 112-21-IN con efectos generales hacia el futuro. 2. Desestimar las alegaciones de inconstitucionalidad respecto del numeral 5 del artículo 3 de la LOSPEE. 3. Declarar la inconstitucionalidad del numeral 1 del artículo 25 de la LOSPEE.",
+    "efectos_en_el_tiempo": "Efectos generales hacia el futuro (resolutiva 1; arts. 95 y 96.4 LOGJCC). Rige desde la publicación en el Registro Oficial: no afecta la delegación de participación en los sectores estratégicos realizada antes (párr. 79).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público de Energía Eléctrica",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico-de-energia-electrica",
+        "slug_motivo": "",
+        "unidad_id": "art-25",
+        "unidad_texto": "numeral 1 del artículo 25",
+        "alcance": "numeral",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo (delegación excepcional, art. 316 CRE)",
+        "detalle": "Se expulsa el numeral 1 del artículo 25 (texto introducido por el art. 4 de la Ley Orgánica Reformatoria), por no identificar un caso concreto de excepcionalidad para delegar al sector privado y de economía popular y solidaria. Hacia el futuro.",
+        "texto_expulsado": "Cuando sea necesario para satisfacer el interés público, colectivo o general",
+        "texto_modulacion": "",
+        "efectos_desde": "desde la publicación en el Registro Oficial (párr. 79)",
+        "duda": "La resolutiva dice «numeral 1 del artículo 25 de la LOSPEE»; el resumen de la sentencia y el voto concurrente dicen «artículo 4 numeral 1» de la Ley Reformatoria, que sustituyó el artículo 25. Se transcribió la unidad de la resolutiva. Además, el numeral 1 del artículo 25 en el texto vigente de la reforma figura con «;» al final; se transcribió sin puntuación."
+      },
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público de Energía Eléctrica",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico-de-energia-electrica",
+        "slug_motivo": "",
+        "unidad_id": "art-3",
+        "unidad_texto": "numeral 5 del artículo 3 (definición de autogenerador)",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de las alegaciones de inconstitucionalidad",
+        "detalle": "La definición de autogenerador no es contraria a la delegación excepcional del art. 316 CRE; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "",
+        "duda": ""
+      }
+    ],
+    "duda": "La resolutiva no decide expresamente el resto de disposiciones impugnadas (art. 1 numerales 5 y 17 de la Ley Reformatoria; art. 4 numeral 1 y último inciso/numeral 3 penúltimo inciso según la ficha; art. 5; art. 12 incisos 1 y 6). El resumen de la sentencia y la ficha no coinciden en esta lista. No se listaron entradas para ellos; confirmar con la CCE si la sentencia las desestima de modo implícito."
+  },
+  {
+    "sentencia": "113-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre acuerdos ministeriales del Ministerio del Trabajo (MDT-2020-185 y MDT-2020-249); se desestima. Rango acuerdo, fuera de alcance.",
+    "decision_literal": "1. Desestimar las acciones públicas de inconstitucionalidad 113-20-IN y 20-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "115-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre el Decreto Ejecutivo No. 265 (art. 3); se desestima. Rango decreto-ejecutivo, fuera de alcance.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 115-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  }
+]

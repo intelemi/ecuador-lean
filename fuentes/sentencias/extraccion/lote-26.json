@@ -1,0 +1,143 @@
+[
+  {
+    "sentencia": "9-21-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del cantón Cascales (pliego tarifario para permisos de funcionamiento, artículos 1, 3 y 5); la acción se desestima, pero la norma no tiene rango de ley",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 9-21-IN/23. 2. Notifíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "9-23-CN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Absolver la consulta planteada en el sentido que el artículo 87.1 del COGEP es constitucional, puesto que de una visión integral y no aislada del ordenamiento jurídico ecuatoriano, incluyendo la cláusula de caso fortuito o fuerza mayor como un elemento abarcativo al derecho procesal procedente de los elementos universales del Derecho, permite observar que los operadores de justicia en el marco de la normativa procesal vigente tienen el deber de valorar si, en los casos sometidos a su conocimiento, ha ocurrido un hecho imprevisto e irresistible que justifique la ausencia de esta parte procesal. 2. Declarar que la presente sentencia tiene efectos entre las partes y para casos análogos, de acuerdo con el numeral 2 del artículo 143 de la LOGJCC.",
+    "efectos_en_el_tiempo": "Efectos entre las partes y para casos análogos (numeral 2 del artículo 143 de la LOGJCC); no hay diferimiento ni retroactividad.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico General de Procesos (COGEP)",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-general-de-procesos",
+        "slug_motivo": "",
+        "unidad_id": "art-87-1",
+        "unidad_texto": "artículo 87.1",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "absolución de consulta: constitucional en el sentido de la interpretación conforme que la sentencia fija",
+        "detalle": "El artículo 87.1 se mantiene vigente, pero debe leerse así: antes de declarar el abandono por inasistencia, el operador debe valorar si hubo caso fortuito o fuerza mayor que justifique la ausencia de la parte procesal.",
+        "texto_expulsado": "",
+        "texto_modulacion": "en el sentido que el artículo 87.1 del COGEP es constitucional, puesto que de una visión integral y no aislada del ordenamiento jurídico ecuatoriano, incluyendo la cláusula de caso fortuito o fuerza mayor como un elemento abarcativo al derecho procesal procedente de los elementos universales del Derecho, permite observar que los operadores de justicia en el marco de la normativa procesal vigente tienen el deber de valorar si, en los casos sometidos a su conocimiento, ha ocurrido un hecho imprevisto e irresistible que justifique la ausencia de esta parte procesal",
+        "efectos_desde": "inmediato; efectos entre las partes y para casos análogos (numeral 2 del artículo 143 de la LOGJCC)",
+        "duda": "La ficha de la causa está vacía; la norma se identificó por la resolutiva (artículo 87.1 del COGEP). Se clasifica como modulado porque la absolución se da con una lectura conforme que impone un deber de valoración; si se considera una absolución simple, la entrada pasaría a desestimada-sin-efecto. Fuente de la resolutiva: paquete y texto completo (sección 7, Decisión)."
+      }
+    ]
+  },
+  {
+    "sentencia": "9-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "desestimación de la acción pública de inconstitucionalidad sobre el artículo 630 numeral 1 del COIP; la norma queda intacta",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 9-23-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal (COIP)",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-630",
+        "unidad_texto": "numeral 1 del artículo 630",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "La disposición queda vigente sin cambios, sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "9-25-CP/25",
+    "fuente": "solo-sumario",
+    "resultado": "fuera-de-alcance",
+    "motivo": "consulta popular-plebiscito (dictamen sobre considerandos y preguntas); no es una norma con rango de ley. Texto completo no disponible: solo el paquete",
+    "decision_literal": "1. Emitir dictamen favorable respecto a los considerandos y pregunta 1 propuesta en la consulta popular-plebiscito 9-25-CP, con las consideraciones y modulaciones realizadas por parte de esta Corte, que se resumen a continuación: 1.1. En el considerando tercero se deberá eliminar las cifras a las que se hace referencia, quedando el siguiente texto: “Que la prohibición de casinos, salas de juegos y demás dedicados a los juegos de azar provocó la cesación de establecimientos y plazas de empleo a nivel nacional”. 1.2. En el considerando cuarto se deberá eliminar la afirmación “así como permite el impulso de la economía local y el empleo”, quedando el texto de la siguiente forma: “Que el funcionamiento de casinos o salas de juego se relaciona con sectores productivos como el hotelero y el turístico”. 2. Emitir dictamen desfavorable respecto de las preguntas 2 y 3 por no cumplir con los requisitos establecidos en el artículo 105 de la LOGJCC, según el análisis realizado en este dictamen.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "90-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento para la aplicación del régimen disciplinario del Libro I del Código Orgánico de las Entidades de Seguridad Ciudadana y Orden Público (Acuerdo Ministerial No. 120, de 13 de mayo de 2021); la acción se desestima, pero no tiene rango de ley",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 90-22-IN. 2. Notifíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "91-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Acuerdo Ministerial MDT-2020-0124 del Ministerio del Trabajo; la acción se desestima, pero el acuerdo no tiene rango de ley",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 91-20-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "915-21-EP/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección desestimada; la sentencia no declara ni condiciona ninguna norma con rango de ley",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 915-21-EP. 2. Disponer la devolución de los expedientes a las judicaturas de origen. 3. Notifíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "92-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanzas 038-2021 (de 3 de septiembre de 2021, artículo 274) y 045-2022 (de 25 de abril de 2022, artículo 1186); la demanda se desestima, pero no tienen rango de ley",
+    "decision_literal": "1. Desestimar la demanda de inconstitucionalidad 92-22-IN. 2. Notifíquese y publíquese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "94-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resoluciones CACES 037-SE-13-CACES-2020, 038-SE-13-CACES-2020 y 052-SE-16-CACES-2020, y Reglamento Transitorio del Examen de Habilitación para el ejercicio profesional; la acción se desestima, pero no tienen rango de ley",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 94-20-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "94-24-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 94-24-IN. 2. Declarar la inconstitucionalidad por la forma con efectos retroactivos de la Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos expedida por el presidente de la República mediante Decreto-ley 477, publicado en el Quinto Suplemento del Registro Oficial 700, del 10 de diciembre de 2024. 3. Revocar la medida cautelar dispuesta en el auto de admisión de 20 de diciembre de 2024. 4. Notifíquese y publíquese.",
+    "efectos_en_el_tiempo": "Retroactivos: la sentencia retrotrae cualquier efecto desde la entrada en vigencia del Decreto-ley el 10 de diciembre de 2024 (considerandos 46 y 47).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos (Decreto-ley 477, Quinto Suplemento R.O. 700, 10-XII-2024)",
+        "rango": "decreto-ley",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus; no confundir con la Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos (UAFE)",
+        "unidad_id": "",
+        "unidad_texto": "totalidad de las disposiciones de la ley",
+        "alcance": null,
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma con efectos retroactivos",
+        "detalle": "Se declara la inconstitucionalidad por la forma de la ley en su totalidad, por infracción del procedimiento legislativo del artículo 140 de la CRE y vicio originario. La sentencia también revoca la medida cautelar que suspendía la vigencia del Decreto-ley desde el 20 de diciembre de 2024.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "retroactivos: desde la entrada en vigencia del Decreto-ley, 10 de diciembre de 2024 (considerando 47)",
+        "duda": "La resolutiva no transcribe disposiciones; la expulsión es de la ley completa. La norma no figura en el índice de normas, por eso slug null. La revocatoria de la medida cautelar se registra en detalle, no como efecto sobre una disposición."
+      }
+    ]
+  }
+]

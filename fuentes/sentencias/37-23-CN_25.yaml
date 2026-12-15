@@ -1,0 +1,26 @@
+sentencia: 37-23-CN/25
+caso: 37-23-CN
+tipo: CN
+fecha: '2025-09-11'
+registro_oficial: Edición Constitucional No. 111, 2025-11-26
+fuente: pdf
+decision_literal: '1.1. La aplicación del artículo 126 del Código Civil es inconstitucional por vulnerar el derecho a la igualdad y no discriminación (arts. 11.2 y 66.4 CRE) en el siguiente supuesto fáctico: Cuando quien solicite el divorcio por la causal de abandono injustificado, por más de seis meses ininterrumpidos, sea el cónyuge que se hubiere vuelto persona con discapacidad intelectual o persona sorda, que no puede darse a entender de manera verbal, por escrito o por lengua de señas. 1.2. En tal sentido, [...] el juez pueda conceder su pretensión de disolver el vínculo conyugal, siempre que se observen los parámetros establecidos en la sección 7 supra. 2. Declarar que, en virtud del número 2 del artículo 143 de la LOGJCC, la presente sentencia tiene efectos también para casos análogos [...].'
+efectos:
+- slug: codigo-civil
+  unidad: art-126
+  alcance: artículo
+  accion: modulado
+  detalle: 'La prohibición de divorcio no se aplica cuando quien demanda por abandono injustificado de más de seis meses es el propio cónyuge con discapacidad intelectual o sordo que no puede darse a entender. El juez puede concederlo observando los parámetros de los párrs. 88-89: curador sin conflicto de intereses, condición actual comprobada, ratificación del curador, y voluntad y preferencias de la persona.'
+  texto_expulsado: ''
+  texto_modulacion: ante la demanda de divorcio por abandono injustificado por más de seis meses ininterrumpidos planteada por el cónyuge que se hubiere vuelto persona con discapacidad intelectual o persona sorda, que no puede darse a entender de manera verbal, por escrito o por lengua de señas, el juez pueda conceder su pretensión de disolver el vínculo conyugal, siempre que se observen los parámetros establecidos en la sección 7 supra.
+  efectos_desde: no fijado (caso concreto y casos análogos)
+  unidad_texto: artículo 126
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad de la aplicación en un supuesto fáctico (control concreto, casos análogos), con parámetros para el juez
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'La resolutiva dice «es inconstitucional» la aplicación en el supuesto, pero el artículo no se expulsa y sigue vigente fuera de él: se clasifica como modulado.'
+efectos_en_el_tiempo: Efectos para el caso concreto y casos análogos (art. 143.2 LOGJCC). Sin fecha de inicio fijada.
+fecha_registro_oficial: '2025-11-26'
+notas: Ficha CCE vacía; norma identificada en la resolutiva y en el párr. 11. Los parámetros de la sección 7 (párrs. 88.1-88.3 y 89.1-89.2) están resumidos fielmente en la extracción.

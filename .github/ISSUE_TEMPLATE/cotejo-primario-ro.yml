@@ -1,0 +1,46 @@
+name: Cotejo primario del Registro Oficial
+description: Aportar verificación verbatim contra un facsímil oficial del Registro Oficial para un hallazgo pendiente.
+title: "[Cotejo R.O.] "
+labels: ["requiere-cotejo-ro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Puede ejecutar localmente:
+        `python3 -O scripts/verificar_fuentes_oficiales.py --pdf-local <facsimil.pdf> --hallazgo <ID> --json`
+        y pegar el resultado abajo. Prohibido usar copias de plataformas comerciales privadas.
+  - type: input
+    id: hallazgo_id
+    attributes:
+      label: ID del hallazgo e Issue relacionado
+      placeholder: "p. ej. R01 (#1)"
+    validations:
+      required: true
+  - type: input
+    id: cita_ro
+    attributes:
+      label: Edición exacta del Registro Oficial cotejada
+      placeholder: "p. ej. R.O. Suplemento 46, 24-06-2005"
+    validations:
+      required: true
+  - type: input
+    id: url_oficial
+    attributes:
+      label: URL oficial HTTPS del facsímil (.gob.ec / .fin.ec)
+      placeholder: "https://esacc.corteconstitucional.gob.ec/..."
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256 del PDF oficial (64 caracteres hex)
+      placeholder: "e3b0c44298fc1c149afbf4c8996fb924..."
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Salida de `verificar_fuentes_oficiales.py` y observaciones
+      description: Indique si el texto coincide verbatim (>= 70 % shingles, 0 marcas comerciales) o si existe divergencia con el R.O.
+    validations:
+      required: true

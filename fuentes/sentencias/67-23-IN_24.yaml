@@ -1,0 +1,27 @@
+sentencia: 67-23-IN/24
+caso: 67-23-IN
+tipo: IN
+fecha: '2024-02-05'
+registro_oficial: Edición Constitucional No. 341, 2024-04-04
+fuente: pdf
+decision_literal: 1. Declarar la constitucionalidad condicionada del artículo 144 del COIP. De tal forma que se determina que dicho artículo será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-144
+  alcance: artículo
+  accion: modulado
+  detalle: El tipo de homicidio sigue vigente. No se sanciona al médico que lo ejecute cuando la persona, con consentimiento inequívoco, libre e informado (o por su representante), solicite eutanasia activa por intenso sufrimiento derivado de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.
+  texto_expulsado: ''
+  texto_modulacion: será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable
+  efectos_desde: inmediatos, desde la notificación de la sentencia (párrs. 102, 104 y 107)
+  unidad_texto: artículo 144
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+efectos_en_el_tiempo: 'Efectos inmediatos desde la notificación de la sentencia (párrs. 102, 104 y 107; arts. 440 CRE y 162 LOGJCC). Órdenes, que no son efectos sobre la norma: Defensoría del Pueblo, proyecto de ley en 6 meses; MSP, reglamento en 2 meses, vigente hasta la ley; Asamblea, ley en 12 meses desde la presentación del proyecto.'
+fecha_registro_oficial: '2024-04-05'
+notas: 'La resolutiva también declara la constitucionalidad aditiva del art. 6 y la inconstitucionalidad del art. 90 del Código de Ética Médica. Ese código se emitió por acuerdo ministerial 14660 de 17 de agosto de 1992 (párr. 92): no tiene rango de ley y queda fuera de alcance.'
+correcciones_revision: 'efectos_desde: la sentencia sí fija efectos inmediatos desde su notificación (párrs. 102, 104 y 107). Los plazos de 6, 2 y 12 meses son órdenes a la Defensoría, al MSP y a la Asamblea, no efectos sobre el art. 144.'

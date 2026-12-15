@@ -1,0 +1,1666 @@
+{
+  "bloque": "3A",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "particion": {
+    "total_normas": 420,
+    "total_areas": 6,
+    "areas": [
+      {
+        "id": "A1_tributario_financiero",
+        "nombre": "Tributario, Financiero y Monetario",
+        "total_normas": 58,
+        "total_unidades": 4431
+      },
+      {
+        "id": "A2_laboral_seguridad_social",
+        "nombre": "Laboral y Seguridad Social",
+        "total_normas": 49,
+        "total_unidades": 2772
+      },
+      {
+        "id": "A3_societario_mercantil_civil",
+        "nombre": "Societario, Mercantil y Civil",
+        "total_normas": 37,
+        "total_unidades": 7033
+      },
+      {
+        "id": "A4_procesal_penal_administrativo",
+        "nombre": "Procesal, Penal y Administrativo",
+        "total_normas": 44,
+        "total_unidades": 5619
+      },
+      {
+        "id": "A5_constitucional_territorial_derechos",
+        "nombre": "Constitucional, Territorial y Derechos",
+        "total_normas": 137,
+        "total_unidades": 5521
+      },
+      {
+        "id": "A6_sectorial_economico_social",
+        "nombre": "Sectorial Económico y Social",
+        "total_normas": 95,
+        "total_unidades": 6004
+      }
+    ]
+  },
+  "area_a1": {
+    "total_normas": 58,
+    "shards": 6,
+    "motores_profundos": [
+      "ley-de-regimen-tributario-interno",
+      "codigo-tributario",
+      "codigo-organico-monetario-y-financiero",
+      "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi"
+    ],
+    "unidades": {
+      "totalCorpus": 4431,
+      "totalVigentes": 4035,
+      "ejecutables": 1585,
+      "l4": 1875,
+      "estructurales": 575,
+      "totalReglas": 2596,
+      "reglasDirectas": 1178,
+      "reglasContextuales": 1418
+    },
+    "anclas_verificadas": 117,
+    "anclas_vigentes": 107,
+    "anclas_inconstitucionales_documentadas": 10,
+    "anomalias_nuevas": [
+      {
+        "id": "EA01",
+        "norma": "codigo-organico-monetario-y-financiero",
+        "articulo_id": "art-264",
+        "titulo": "Intervalo sancionatorio vacío (piso 30 SBU > techo porcentual de activos) en entidades financieras medianas/pequeñas del segmento 1 o banca privada/pública",
+        "resumen": "El art. 264 COMF fija techos de multa de 0,01 % (muy grave), 0,005 % (grave) y 0,001 % (leve) de los activos, y simultáneamente exige un piso mínimo absoluto de 30 SBU para entidades públicas, privadas o SFPS segmento 1. Con SBU = USD 460 (piso USD 13.800), toda entidad con activos inferiores a USD 138M (muy grave), USD 276M (grave) o USD 1.380M (leve) queda con piso > techo.",
+        "testigo_activos_centavos": 10000000000,
+        "testigo_sbu_centavos": 46000
+      }
+    ],
+    "normas": [
+      {
+        "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+        "total_corpus": 355,
+        "total_vigentes": 329,
+        "ejecutables": 107,
+        "l4": 191,
+        "estructurales": 31,
+        "reglas": 160,
+        "reglas_directas": 81,
+        "reglas_contextuales": 79
+      },
+      {
+        "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+        "total_corpus": 301,
+        "total_vigentes": 297,
+        "ejecutables": 106,
+        "l4": 163,
+        "estructurales": 28,
+        "reglas": 139,
+        "reglas_directas": 88,
+        "reglas_contextuales": 51
+      },
+      {
+        "slug": "codigo-organico-monetario-y-financiero",
+        "total_corpus": 1116,
+        "total_vigentes": 1055,
+        "ejecutables": 482,
+        "l4": 500,
+        "estructurales": 73,
+        "reglas": 689,
+        "reglas_directas": 372,
+        "reglas_contextuales": 317
+      },
+      {
+        "slug": "codigo-tributario",
+        "total_corpus": 392,
+        "total_vigentes": 305,
+        "ejecutables": 104,
+        "l4": 198,
+        "estructurales": 3,
+        "reglas": 138,
+        "reglas_directas": 80,
+        "reglas_contextuales": 58
+      },
+      {
+        "slug": "decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi",
+        "total_corpus": 16,
+        "total_vigentes": 16,
+        "ejecutables": 4,
+        "l4": 10,
+        "estructurales": 2,
+        "reglas": 4,
+        "reglas_directas": 4,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-condonacion-de-tributos-intereses-de-mora-y-multas-por-ob",
+        "total_corpus": 9,
+        "total_vigentes": 9,
+        "ejecutables": 3,
+        "l4": 5,
+        "estructurales": 1,
+        "reglas": 8,
+        "reglas_directas": 1,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-de-condonacion-del-pago-de-los-intereses-normales-y-de-mora-d",
+        "total_corpus": 2,
+        "total_vigentes": 2,
+        "ejecutables": 0,
+        "l4": 2,
+        "estructurales": 0,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-control-tributario-y-financiero",
+        "total_corpus": 92,
+        "total_vigentes": 92,
+        "ejecutables": 24,
+        "l4": 47,
+        "estructurales": 21,
+        "reglas": 46,
+        "reglas_directas": 18,
+        "reglas_contextuales": 28
+      },
+      {
+        "slug": "ley-de-creacion-de-fondos-de-desarrollo-gremial-agropecuario",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 4,
+        "l4": 6,
+        "estructurales": 1,
+        "reglas": 5,
+        "reglas_directas": 2,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-de-creacion-de-fondos-para-el-desarrollo-de-la-infancia",
+        "total_corpus": 10,
+        "total_vigentes": 9,
+        "ejecutables": 1,
+        "l4": 7,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-fondo-nacional-de-modernizacion-y-ampliacion",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 5,
+        "l4": 1,
+        "estructurales": 0,
+        "reglas": 5,
+        "reglas_directas": 5,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-fondo-nacional-para-la-nutricion-y-proteccion",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-impuesto-para-la-vivienda-rural-de-interes-so",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 3,
+        "l4": 1,
+        "estructurales": 1,
+        "reglas": 11,
+        "reglas_directas": 0,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-de-creacion-del-servicio-de-rentas-internas",
+        "total_corpus": 31,
+        "total_vigentes": 28,
+        "ejecutables": 9,
+        "l4": 12,
+        "estructurales": 7,
+        "reglas": 10,
+        "reglas_directas": 8,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-derechos-consulares",
+        "total_corpus": 14,
+        "total_vigentes": 14,
+        "ejecutables": 3,
+        "l4": 9,
+        "estructurales": 2,
+        "reglas": 3,
+        "reglas_directas": 3,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-fortalecimiento-y-sostenibilidad-crediticia",
+        "total_corpus": 9,
+        "total_vigentes": 9,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 5,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-incentivos-tributarios-por-la-conservacion-de-las-areas-hi",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 3,
+        "l4": 1,
+        "estructurales": 1,
+        "reglas": 5,
+        "reglas_directas": 1,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-de-incremento-de-rentas-para-la-junta-de-recursos-hidraulicos",
+        "total_corpus": 2,
+        "total_vigentes": 2,
+        "ejecutables": 1,
+        "l4": 0,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-reforma-tributaria",
+        "total_corpus": 28,
+        "total_vigentes": 25,
+        "ejecutables": 11,
+        "l4": 9,
+        "estructurales": 5,
+        "reglas": 15,
+        "reglas_directas": 8,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-de-regimen-tributario-interno",
+        "total_corpus": 252,
+        "total_vigentes": 210,
+        "ejecutables": 112,
+        "l4": 90,
+        "estructurales": 8,
+        "reglas": 355,
+        "reglas_directas": 65,
+        "reglas_contextuales": 290
+      },
+      {
+        "slug": "ley-de-regulacion-del-costo-maximo-efectivo-del-credito",
+        "total_corpus": 24,
+        "total_vigentes": 24,
+        "ejecutables": 10,
+        "l4": 5,
+        "estructurales": 9,
+        "reglas": 10,
+        "reglas_directas": 10,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+        "total_corpus": 70,
+        "total_vigentes": 68,
+        "ejecutables": 16,
+        "l4": 26,
+        "estructurales": 26,
+        "reglas": 21,
+        "reglas_directas": 12,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-del-registro-unico-de-contribuyentes",
+        "total_corpus": 25,
+        "total_vigentes": 24,
+        "ejecutables": 13,
+        "l4": 10,
+        "estructurales": 1,
+        "reglas": 14,
+        "reglas_directas": 12,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-especial-el-estado-ecuatoriano-asume-deudas-internas-y-extern",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 0,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-especial-en-favor-de-los-damnificados-por-el-fenomeno-del-nin",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-especial-que-asigna-recursos-adicionales-al-fondo-de-desarrol",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 2,
+        "l4": 0,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 2,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-especial-que-reincorpora-al-personal-de-la-ex-policia-militar",
+        "total_corpus": 2,
+        "total_vigentes": 2,
+        "ejecutables": 1,
+        "l4": 1,
+        "estructurales": 0,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-no-69-17",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 2,
+        "l4": 1,
+        "estructurales": 1,
+        "reglas": 5,
+        "reglas_directas": 1,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-organica-de-educacion-financiera",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 7,
+        "l4": 7,
+        "estructurales": 4,
+        "reglas": 7,
+        "reglas_directas": 7,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-organica-de-eficiencia-economica-y-generacion-de-empleo",
+        "total_corpus": 185,
+        "total_vigentes": 185,
+        "ejecutables": 74,
+        "l4": 76,
+        "estructurales": 35,
+        "reglas": 94,
+        "reglas_directas": 65,
+        "reglas_contextuales": 29
+      },
+      {
+        "slug": "ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud",
+        "total_corpus": 58,
+        "total_vigentes": 57,
+        "ejecutables": 10,
+        "l4": 27,
+        "estructurales": 20,
+        "reglas": 12,
+        "reglas_directas": 9,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera",
+        "total_corpus": 47,
+        "total_vigentes": 26,
+        "ejecutables": 5,
+        "l4": 7,
+        "estructurales": 14,
+        "reglas": 9,
+        "reglas_directas": 3,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-de-la-contraloria-general-del-estado",
+        "total_corpus": 117,
+        "total_vigentes": 115,
+        "ejecutables": 33,
+        "l4": 75,
+        "estructurales": 7,
+        "reglas": 46,
+        "reglas_directas": 24,
+        "reglas_contextuales": 22
+      },
+      {
+        "slug": "ley-organica-de-redistribucion-de-los-ingresos-para-el-gasto-soci",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 4,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 4,
+        "reglas_directas": 4,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-organica-de-remision-de-intereses-multas-y-recargos",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 8,
+        "l4": 7,
+        "estructurales": 3,
+        "reglas": 21,
+        "reglas_directas": 4,
+        "reglas_contextuales": 17
+      },
+      {
+        "slug": "ley-organica-de-simplificacion-y-progresividad-tributaria",
+        "total_corpus": 88,
+        "total_vigentes": 88,
+        "ejecutables": 40,
+        "l4": 29,
+        "estructurales": 19,
+        "reglas": 65,
+        "reglas_directas": 32,
+        "reglas_contextuales": 33
+      },
+      {
+        "slug": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+        "total_corpus": 57,
+        "total_vigentes": 56,
+        "ejecutables": 26,
+        "l4": 20,
+        "estructurales": 10,
+        "reglas": 58,
+        "reglas_directas": 12,
+        "reglas_contextuales": 46
+      },
+      {
+        "slug": "ley-organica-para-el-ahorro-y-la-monetizacion-de-recursos-economi",
+        "total_corpus": 17,
+        "total_vigentes": 17,
+        "ejecutables": 3,
+        "l4": 4,
+        "estructurales": 10,
+        "reglas": 7,
+        "reglas_directas": 2,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+        "total_corpus": 39,
+        "total_vigentes": 39,
+        "ejecutables": 18,
+        "l4": 7,
+        "estructurales": 14,
+        "reglas": 55,
+        "reglas_directas": 8,
+        "reglas_contextuales": 47
+      },
+      {
+        "slug": "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+        "total_corpus": 54,
+        "total_vigentes": 54,
+        "ejecutables": 28,
+        "l4": 20,
+        "estructurales": 6,
+        "reglas": 58,
+        "reglas_directas": 19,
+        "reglas_contextuales": 39
+      },
+      {
+        "slug": "ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal",
+        "total_corpus": 233,
+        "total_vigentes": 207,
+        "ejecutables": 48,
+        "l4": 92,
+        "estructurales": 67,
+        "reglas": 59,
+        "reglas_directas": 43,
+        "reglas_contextuales": 16
+      },
+      {
+        "slug": "ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech",
+        "total_corpus": 24,
+        "total_vigentes": 24,
+        "ejecutables": 9,
+        "l4": 9,
+        "estructurales": 6,
+        "reglas": 9,
+        "reglas_directas": 9,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+        "total_corpus": 23,
+        "total_vigentes": 22,
+        "ejecutables": 14,
+        "l4": 0,
+        "estructurales": 8,
+        "reglas": 23,
+        "reglas_directas": 9,
+        "reglas_contextuales": 14
+      },
+      {
+        "slug": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+        "total_corpus": 105,
+        "total_vigentes": 94,
+        "ejecutables": 44,
+        "l4": 27,
+        "estructurales": 23,
+        "reglas": 90,
+        "reglas_directas": 28,
+        "reglas_contextuales": 62
+      },
+      {
+        "slug": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+        "total_corpus": 22,
+        "total_vigentes": 22,
+        "ejecutables": 8,
+        "l4": 10,
+        "estructurales": 4,
+        "reglas": 18,
+        "reglas_directas": 5,
+        "reglas_contextuales": 13
+      },
+      {
+        "slug": "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+        "total_corpus": 47,
+        "total_vigentes": 46,
+        "ejecutables": 31,
+        "l4": 9,
+        "estructurales": 6,
+        "reglas": 44,
+        "reglas_directas": 25,
+        "reglas_contextuales": 19
+      },
+      {
+        "slug": "ley-organica-para-la-reactivacion-economica-de-las-provincias-de",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 5,
+        "l4": 11,
+        "estructurales": 2,
+        "reglas": 5,
+        "reglas_directas": 5,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p",
+        "total_corpus": 37,
+        "total_vigentes": 37,
+        "ejecutables": 21,
+        "l4": 9,
+        "estructurales": 7,
+        "reglas": 37,
+        "reglas_directas": 15,
+        "reglas_contextuales": 22
+      },
+      {
+        "slug": "ley-organica-para-la-regulacion-de-los-creditos-para-vivienda-y-vehiculos",
+        "total_corpus": 15,
+        "total_vigentes": 15,
+        "ejecutables": 1,
+        "l4": 9,
+        "estructurales": 5,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-organica-que-regula-a-las-companias-que-financien-servicios-d",
+        "total_corpus": 81,
+        "total_vigentes": 81,
+        "ejecutables": 38,
+        "l4": 38,
+        "estructurales": 5,
+        "reglas": 60,
+        "reglas_directas": 28,
+        "reglas_contextuales": 32
+      },
+      {
+        "slug": "ley-para-la-reforma-de-las-finanzas-publicas",
+        "total_corpus": 85,
+        "total_vigentes": 71,
+        "ejecutables": 23,
+        "l4": 21,
+        "estructurales": 27,
+        "reglas": 46,
+        "reglas_directas": 14,
+        "reglas_contextuales": 32
+      },
+      {
+        "slug": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+        "total_corpus": 148,
+        "total_vigentes": 67,
+        "ejecutables": 27,
+        "l4": 24,
+        "estructurales": 16,
+        "reglas": 46,
+        "reglas_directas": 17,
+        "reglas_contextuales": 29
+      },
+      {
+        "slug": "ley-que-crea-el-fondo-de-ayuda-emergente-para-la-rehabilitacion-s",
+        "total_corpus": 10,
+        "total_vigentes": 10,
+        "ejecutables": 4,
+        "l4": 5,
+        "estructurales": 1,
+        "reglas": 11,
+        "reglas_directas": 0,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-que-crea-el-fondo-de-desarrollo-de-las-provincias-de-la-regio",
+        "total_corpus": 6,
+        "total_vigentes": 3,
+        "ejecutables": 1,
+        "l4": 1,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-que-crea-el-fondo-permanente-de-desarrollo-universitario-y-po",
+        "total_corpus": 3,
+        "total_vigentes": 3,
+        "ejecutables": 2,
+        "l4": 0,
+        "estructurales": 1,
+        "reglas": 12,
+        "reglas_directas": 1,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-que-favorece-a-la-poblacion-y-sectores-turistico-artesanal",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 3,
+        "l4": 1,
+        "estructurales": 2,
+        "reglas": 4,
+        "reglas_directas": 2,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete",
+        "total_corpus": 51,
+        "total_vigentes": 49,
+        "ejecutables": 18,
+        "l4": 14,
+        "estructurales": 17,
+        "reglas": 34,
+        "reglas_directas": 10,
+        "reglas_contextuales": 24
+      },
+      {
+        "slug": "ley-sustitutiva-a-la-ley-de-creacion-del-fondo-de-vialidad-para-l",
+        "total_corpus": 8,
+        "total_vigentes": 6,
+        "ejecutables": 3,
+        "l4": 3,
+        "estructurales": 0,
+        "reglas": 4,
+        "reglas_directas": 2,
+        "reglas_contextuales": 2
+      }
+    ]
+  },
+  "lean": {
+    "modulos_generados": 15,
+    "teoremas_nuevos": 70,
+    "teoremas_totales_repo": 3855,
+    "sembradas_negativas": 13
+  },
+  "anclas": [
+    {
+      "id": "LRTI-ART10-ET01-6M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "| 6 meses consecutivos durante el respectivo ejercicio | 100% adicional |"
+    },
+    {
+      "id": "LRTI-ART10-ET01-7M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "| 7 meses consecutivos durante el respectivo ejercicio | 120% adicional |"
+    },
+    {
+      "id": "LRTI-ART10-ET01-8M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "| 8 meses consecutivos durante el respectivo ejercicio | 130% adicional |"
+    },
+    {
+      "id": "LRTI-ART10-ET01-10M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "| 10 meses consecutivos durante el respectivo ejercicio | 140% adicional |"
+    },
+    {
+      "id": "LRTI-ART10-VIG-12M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "entre el 10% y el 25% de la nómina total, el beneficio se aplicará por 12 meses"
+    },
+    {
+      "id": "LRTI-ART10-VIG-24M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "entre el 25.01% y el 50% de la nómina total, el beneficio se ampliará a 24 meses"
+    },
+    {
+      "id": "LRTI-ART10-VIG-36M",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "superan el 50% de la nómina total, el beneficio se ampliará a 36 meses"
+    },
+    {
+      "id": "LRTI-ART10-EXCLUSION",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "7ff61c525348",
+      "cita": "no será aplicable en el caso de contratación de trabajadoras que hayan sido dependientes del mismo empleador"
+    },
+    {
+      "id": "LRTI-ART36-T01",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 0 | 11.722 | 0 | 0% |"
+    },
+    {
+      "id": "LRTI-ART36-T02",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 11.722 | 14.930 | 0 | 5% |"
+    },
+    {
+      "id": "LRTI-ART36-T03",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 14.930 | 19.385 | 160 | 10% |"
+    },
+    {
+      "id": "LRTI-ART36-T04",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 19.385 | 25.638 | 606 | 12% |"
+    },
+    {
+      "id": "LRTI-ART36-T05",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 25.638 | 33.738 | 1.356 | 15% |"
+    },
+    {
+      "id": "LRTI-ART36-T06",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 33.738 | 44.721 | 2.571 | 20% |"
+    },
+    {
+      "id": "LRTI-ART36-T07",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 44.721 | 59.537 | 4.768 | 25% |"
+    },
+    {
+      "id": "LRTI-ART36-T08",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 59.537 | 79.388 | 8.472 | 30% |"
+    },
+    {
+      "id": "LRTI-ART36-T09",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 79.388 | 105.580 | 14.427 | 35% |"
+    },
+    {
+      "id": "LRTI-ART36-T10",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-36",
+      "estado": "inconstitucional",
+      "sha256_texto": "e8d8d6714404",
+      "cita": "| 105.580 | En adelante | 23.594 | 37% |"
+    },
+    {
+      "id": "LRTI-ART37-SOC-25",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "aplicarán la tarifa del 25% sobre su base imponible"
+    },
+    {
+      "id": "LRTI-ART37-SOC-MAS3",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "más tres (3) puntos porcentuales"
+    },
+    {
+      "id": "LRTI-ART37-PARAISO-BE",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "amparado en un paraíso fiscal, jurisdicción de menor imposición o régimen fiscal preferente y el beneficiario efectivo es residente fiscal del Ecuador"
+    },
+    {
+      "id": "LRTI-ART37-SOC-50",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "sea igual o superior al 50% del capital social"
+    },
+    {
+      "id": "LRTI-ART37-REINV-10",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "descuento de los 10 puntos porcentuales"
+    },
+    {
+      "id": "LRTI-ART37-HIDRO",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "3b7f3d7a33b3",
+      "cita": "Las empresas de exploración y explotación de hidrocarburos estarán sujetas al impuesto mínimo establecido para sociedades"
+    },
+    {
+      "id": "LRTI-ART45-RET-10",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-45",
+      "estado": "vigente",
+      "sha256_texto": "0e1df8bfe2fa",
+      "cita": "no podrán ser superiores al 10% del pago o crédito realizado"
+    },
+    {
+      "id": "LRTI-ART45-INTERBANC-1",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-45",
+      "estado": "vigente",
+      "sha256_texto": "0e1df8bfe2fa",
+      "cita": "sujetos a la retención en la fuente del uno por ciento (1%)"
+    },
+    {
+      "id": "LRTI-ART50-PLAZO-5D",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-50",
+      "estado": "vigente",
+      "sha256_texto": "2988865c13fa",
+      "cita": "dentro del término no mayor de cinco días de recibido el comprobante de venta"
+    },
+    {
+      "id": "LRTI-ART50-MULTA-5PCT",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-50",
+      "estado": "vigente",
+      "sha256_texto": "2988865c13fa",
+      "cita": "multa equivalente al cinco por ciento (5%) del monto de la retención"
+    },
+    {
+      "id": "LRTI-ART55I1-IVA-5",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-55-innum-1",
+      "estado": "vigente",
+      "sha256_texto": "f22c32a7e6ca",
+      "cita": "La tarifa del Impuesto al Valor Agregado será del 5% en las transferencias locales de materiales de construcción."
+    },
+    {
+      "id": "LRTI-ART65-IVA-13",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-65",
+      "estado": "vigente",
+      "sha256_texto": "41c6ccfb2144",
+      "cita": "La tarifa del impuesto al valor agregado es del 13%"
+    },
+    {
+      "id": "LRTI-ART65-IVA-RANGO",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-65",
+      "estado": "vigente",
+      "sha256_texto": "41c6ccfb2144",
+      "cita": "En ningún caso la tarifa podrá ser inferior al 13% ni mayor al 15%"
+    },
+    {
+      "id": "LRTI-ART97-6-NP1",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 0,00 | 2.500,00 | 0,00 |"
+    },
+    {
+      "id": "LRTI-ART97-6-NP2",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 2.500,01 | 5.000,00 | 5,00 |"
+    },
+    {
+      "id": "LRTI-ART97-6-NP3",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 5.000,01 | 10.000,00 | 15,00 |"
+    },
+    {
+      "id": "LRTI-ART97-6-NP4",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 10.000,01 | 15.000,00 | 35,00 |"
+    },
+    {
+      "id": "LRTI-ART97-6-NP5",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 15.000,01 | 20.000,00 | 60,00 |"
+    },
+    {
+      "id": "LRTI-ART97-6-E1",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 20.000 | 50.000 | 60,00 | 1,00% |"
+    },
+    {
+      "id": "LRTI-ART97-6-E2",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 50.000 | 75.000 | 360,00 | 1,25% |"
+    },
+    {
+      "id": "LRTI-ART97-6-E3",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 75.000 | 100.000 | 672,50 | 1,50% |"
+    },
+    {
+      "id": "LRTI-ART97-6-E4",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 100.000 | 200.000 | 1.047,50 | 1,75% |"
+    },
+    {
+      "id": "LRTI-ART97-6-E5",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-97-6",
+      "estado": "vigente",
+      "sha256_texto": "505948ebb9a1",
+      "cita": "| 200.000 | 300.000 | 2.797,52 | 2,00% |"
+    },
+    {
+      "id": "LRTI-ART100-MULTA-3",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "multa equivalente al 3% por cada mes o fracción de mes de retraso"
+    },
+    {
+      "id": "LRTI-ART100-IVA-CRED",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "la multa se calculará sobre el valor a pagar después de deducir el valor del crédito tributario"
+    },
+    {
+      "id": "LRTI-ART100-TOPE-100",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "multa que no excederá del 100% de dicho impuesto"
+    },
+    {
+      "id": "LRTI-ART100-SIN-IMP",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "equivalente al 0.1% de las ventas o de los ingresos brutos"
+    },
+    {
+      "id": "LRTI-ART100-TOPE-5",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "sin exceder el 5% de dichas ventas o ingresos"
+    },
+    {
+      "id": "LRTI-ART100-REC-20",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "275285b688fc",
+      "cita": "el Servicio de Rentas Internas las cobrará aumentadas en un 20%"
+    },
+    {
+      "id": "CT-ART12-DIAS-HABILES",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-12",
+      "estado": "vigente",
+      "sha256_texto": "42feca0f8f3e",
+      "cita": "Los plazos o términos establecidos por días se entenderán siempre referidos a días hábiles."
+    },
+    {
+      "id": "CT-ART12-PRORROGA",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-12",
+      "estado": "vigente",
+      "sha256_texto": "42feca0f8f3e",
+      "cita": "se entenderán prorrogados hasta el primer día hábil siguiente"
+    },
+    {
+      "id": "CT-ART21-MORA-13",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "67b9d0cac084",
+      "cita": "el interés anual será equivalente a 1.3 veces la tasa activa referencial"
+    },
+    {
+      "id": "CT-ART55-PRESC-5A",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "130df4a2f8f2",
+      "cita": "prescribirá en el plazo de cinco años"
+    },
+    {
+      "id": "CT-ART55-PRESC-ALEGADA",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "130df4a2f8f2",
+      "cita": "La prescripción debe ser alegada expresamente por quien pretende beneficiarse de ella"
+    },
+    {
+      "id": "CT-ART90-RECARGO-20",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-90",
+      "estado": "vigente",
+      "sha256_texto": "8779178ced9b",
+      "cita": "causará un recargo del 20% sobre el principal, el mismo que se calculará después de realizada la imputación de los pagos previos"
+    },
+    {
+      "id": "CT-ART94-CADUC-4A",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-94",
+      "estado": "vigente",
+      "sha256_texto": "1d76c248cc06",
+      "cita": "en cuatro años contados desde la fecha en que se presentó la declaración"
+    },
+    {
+      "id": "CT-ART94-CADUC-6A",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-94",
+      "estado": "vigente",
+      "sha256_texto": "1d76c248cc06",
+      "cita": "el plazo de caducidad será de seis años"
+    },
+    {
+      "id": "CT-ART94-CADUC-1A",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-94",
+      "estado": "vigente",
+      "sha256_texto": "1d76c248cc06",
+      "cita": "la facultad determinadora caducará en un año"
+    },
+    {
+      "id": "CT-ART115-RECLAMO-20D",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-115",
+      "estado": "vigente",
+      "sha256_texto": "e4505f0d9daf",
+      "cita": "dentro del plazo de veinte días, contados desde el día hábil siguiente"
+    },
+    {
+      "id": "CT-ART115-REMISION-48H",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-115",
+      "estado": "vigente",
+      "sha256_texto": "e4505f0d9daf",
+      "cita": "en cuarenta y ocho horas lo remitirá al Servicio de Rentas Internas"
+    },
+    {
+      "id": "CT-ART132-RES-120D",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-132",
+      "estado": "vigente",
+      "sha256_texto": "4c3c7f9d01b0",
+      "cita": "plazo máximo de ciento veinte (120) días hábiles"
+    },
+    {
+      "id": "CT-ART132-REQ-60D",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-132",
+      "estado": "vigente",
+      "sha256_texto": "4c3c7f9d01b0",
+      "cita": "deberá formular el requerimiento en un plazo máximo de sesenta (60) días contados desde la presentación del reclamo"
+    },
+    {
+      "id": "CT-ART132-SUSP-90D",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-132",
+      "estado": "vigente",
+      "sha256_texto": "4c3c7f9d01b0",
+      "cita": "En ningún caso el plazo podrá suspenderse por más de noventa (90) días contados desde la presentación del reclamo. Tampoco será admisible la suspensión del plazo por esta causa más de una vez"
+    },
+    {
+      "id": "CT-ART132-ADUANA-30D",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-132",
+      "estado": "vigente",
+      "sha256_texto": "4c3c7f9d01b0",
+      "cita": "la resolución se expedirá en treinta (30) días hábiles"
+    },
+    {
+      "id": "CT-ART349-CONTRAV",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-349",
+      "estado": "vigente",
+      "sha256_texto": "129b4a37cc01",
+      "cita": "no sea inferior al seis por ciento (6%) de una remuneración básica unificada del trabajador en general ni exceda de tres remuneraciones básicas unificadas"
+    },
+    {
+      "id": "CT-ART349-ESPECIFICA",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-349",
+      "estado": "vigente",
+      "sha256_texto": "129b4a37cc01",
+      "cita": "Los límites antes referidos no serán aplicables en los casos de contravenciones en los que la norma legal prevea sanciones específicas."
+    },
+    {
+      "id": "CT-ART351I1-FALTA",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-351-innum-1",
+      "estado": "vigente",
+      "sha256_texto": "9578bd7a2e13",
+      "cita": "no sea inferior al seis por ciento (6%) de una remuneración básica unificada del trabajador en general ni exceda de dos remuneraciones básicas unificadas"
+    },
+    {
+      "id": "COMF-ART160-SECTORES",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-160",
+      "estado": "vigente",
+      "sha256_texto": "827fb17d4e03",
+      "cita": "integrado por el sector financiero público, el sector financiero privado y el sector financiero popular y solidario"
+    },
+    {
+      "id": "COMF-ART161-PUBLICO",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-161",
+      "estado": "vigente",
+      "sha256_texto": "bef5a3b76c01",
+      "cita": "El sector financiero público está compuesto por:"
+    },
+    {
+      "id": "COMF-ART162-PRIVADO",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-162",
+      "estado": "vigente",
+      "sha256_texto": "fc013f324c63",
+      "cita": "El sector financiero privado está conformado por las siguientes entidades:"
+    },
+    {
+      "id": "COMF-ART163-SFPS",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-163",
+      "estado": "vigente",
+      "sha256_texto": "e7463753910b",
+      "cita": "El sector financiero popular y solidario está compuesto por:"
+    },
+    {
+      "id": "COMF-ART163-AUX-SFPS",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-163",
+      "estado": "vigente",
+      "sha256_texto": "e7463753910b",
+      "cita": "4. De servicios auxiliares del sistema financiero"
+    },
+    {
+      "id": "COMF-ART210-LIM10",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "b157a2076f7b",
+      "cita": "el 10% del patrimonio técnico de la entidad"
+    },
+    {
+      "id": "COMF-ART210-LIM20",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "b157a2076f7b",
+      "cita": "Este límite se elevará al 20%"
+    },
+    {
+      "id": "COMF-ART210-LIM200",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "b157a2076f7b",
+      "cita": "doscientos por ciento (200%) del patrimonio del sujeto de crédito"
+    },
+    {
+      "id": "COMF-ART210-GAR120",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "b157a2076f7b",
+      "cita": "por lo menos el ciento veinte por ciento (120%)"
+    },
+    {
+      "id": "COMF-ART210-EXC-INCISO",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "b157a2076f7b",
+      "cita": "Los límites determinados en el inciso precedente no se aplicarán respecto de las operaciones activas y contingentes con títulos emitidos por el Estado ecuatoriano y el Banco Central del Ecuador."
+    },
+    {
+      "id": "COMF-ART260-CALIF",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-260",
+      "estado": "vigente",
+      "sha256_texto": "7c0ab2d6d549",
+      "cita": "Las infracciones se califican como muy graves, graves y leves."
+    },
+    {
+      "id": "COMF-ART264-MG",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "de8fb9b75e14",
+      "cita": "multa de hasta 0,01% de los activos de la entidad infractora"
+    },
+    {
+      "id": "COMF-ART264-G",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "de8fb9b75e14",
+      "cita": "multas de hasta 0,005% de los activos de la entidad infractora"
+    },
+    {
+      "id": "COMF-ART264-L",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "de8fb9b75e14",
+      "cita": "multas de hasta 0,001% de los activos de la entidad infractora"
+    },
+    {
+      "id": "COMF-ART264-PISO30",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "de8fb9b75e14",
+      "cita": "En ningún caso una sanción pecuniaria para una entidad financiera infractora pública, privada o popular y solidaria perteneciente al segmento 1 podrá ser inferior a treinta salarios básicos unificados."
+    },
+    {
+      "id": "COMF-ART264-PISO1",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "de8fb9b75e14",
+      "cita": "no podrá ser inferior a un salario básico unificado"
+    },
+    {
+      "id": "COMF-L3-ART42-30D",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-iii-ley-general-de-seguros-codific--art-42",
+      "estado": "vigente",
+      "sha256_texto": "66eb0b3f1616",
+      "cita": "dentro del plazo de treinta (30) días siguientes de presentada la reclamación"
+    },
+    {
+      "id": "COMF-L3-ART42-10D-RES",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-iii-ley-general-de-seguros-codific--art-42",
+      "estado": "vigente",
+      "sha256_texto": "66eb0b3f1616",
+      "cita": "ordenando del pago del siniestro en el plazo de 10 días de notificada la resolución"
+    },
+    {
+      "id": "COMF-L3-ART42-10D-POL",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-iii-ley-general-de-seguros-codific--art-42",
+      "estado": "vigente",
+      "sha256_texto": "66eb0b3f1616",
+      "cita": "pólizas de seguros de fiel cumplimiento del contrato y de buen uso del anticipo"
+    },
+    {
+      "id": "COMF-L3-ART42-10D-PED",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-iii-ley-general-de-seguros-codific--art-42",
+      "estado": "vigente",
+      "sha256_texto": "66eb0b3f1616",
+      "cita": "dentro del plazo de diez (10) días siguientes al pedido por escrito"
+    },
+    {
+      "id": "COPLAFIP-ART106-30D",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-106",
+      "estado": "vigente",
+      "sha256_texto": "635f83509aff",
+      "cita": "enviará la proforma 30 días después de proclamados los resultados de la segunda vuelta"
+    },
+    {
+      "id": "COPLAFIP-ART118-5PCT",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-118",
+      "estado": "vigente",
+      "sha256_texto": "36a259509c0f",
+      "cita": "hasta por un total del 5% respecto de las cifras aprobadas por la Asamblea Nacional"
+    },
+    {
+      "id": "COPLAFIP-ART118-60D",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-118",
+      "estado": "vigente",
+      "sha256_texto": "36a259509c0f",
+      "cita": "en el plazo de 60 días de terminado cada semestre"
+    },
+    {
+      "id": "COPLAFIP-ART177I2-ORO",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-2",
+      "estado": "vigente",
+      "sha256_texto": "03da1d460808",
+      "cita": "los egresos permanentes se financiarán única y exclusivamente con ingresos permanentes"
+    },
+    {
+      "id": "COPLAFIP-ART177I2-EXC",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-2",
+      "estado": "vigente",
+      "sha256_texto": "03da1d460808",
+      "cita": "para salud, educación y justicia, previa calificación de la situación excepcional"
+    },
+    {
+      "id": "COPLAFIP-ART177I3-40PCT",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-3",
+      "estado": "vigente",
+      "sha256_texto": "20ab58b5e750",
+      "cita": "no podrá superar el equivalente al 40% del PIB"
+    },
+    {
+      "id": "COPLAFIP-ART177I4-GAD200",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-4",
+      "estado": "vigente",
+      "sha256_texto": "720f364aee34",
+      "cita": "no deberá ser superior al doscientos por ciento (200%)"
+    },
+    {
+      "id": "COPLAFIP-ART177I4-GAD25",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-4",
+      "estado": "vigente",
+      "sha256_texto": "720f364aee34",
+      "cita": "no deberá superar el veinte y cinco por ciento (25%)"
+    },
+    {
+      "id": "COPLAFIP-ART177I4-AGUA",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-4",
+      "estado": "vigente",
+      "sha256_texto": "720f364aee34",
+      "cita": "estos límites podrán incrementarse en los numerales 1 y 2 a 300% y 40% respectivamente"
+    },
+    {
+      "id": "COPLAFIP-ART177I25-95",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-25",
+      "estado": "vigente",
+      "sha256_texto": "ee345ad5aace",
+      "cita": "por encima del 95% de los limites establecidos"
+    },
+    {
+      "id": "COPLAFIP-ART177I25-RIESGO",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-25",
+      "estado": "vigente",
+      "sha256_texto": "ee345ad5aace",
+      "cita": "cuando la política de gestión de riesgos fiscales lo determine pertinente"
+    },
+    {
+      "id": "COPLAFIP-ART177I25-360D",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-25",
+      "estado": "vigente",
+      "sha256_texto": "ee345ad5aace",
+      "cita": "operaciones de manejo de tesorería no superiores a trescientos sesenta (360) días"
+    },
+    {
+      "id": "COPLAFIP-ART177I30-30D",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-177-innum-30",
+      "estado": "vigente",
+      "sha256_texto": "ec4645eeba34",
+      "cita": "en el plazo máximo de 30 días"
+    },
+    {
+      "id": "COPLAFIP-DT26-57",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "disposicion-transitoria-vigesima-sexta",
+      "estado": "vigente",
+      "sha256_texto": "48fad27b0c6a",
+      "cita": "57% del PIB hasta el año 2025"
+    },
+    {
+      "id": "COPLAFIP-DT26-45",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "disposicion-transitoria-vigesima-sexta",
+      "estado": "vigente",
+      "sha256_texto": "48fad27b0c6a",
+      "cita": "45% del PIB hasta el año 2030"
+    },
+    {
+      "id": "COPLAFIP-DT26-40",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "disposicion-transitoria-vigesima-sexta",
+      "estado": "vigente",
+      "sha256_texto": "48fad27b0c6a",
+      "cita": "40% del PIB hasta el año 2032 y en adelante"
+    },
+    {
+      "id": "CAI-ART2-24-25",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-2",
+      "estado": "vigente",
+      "sha256_texto": "eeb998160cb8",
+      "cita": "contribución temporal por los ejercicios fiscales 2024 y 2025"
+    },
+    {
+      "id": "CAI-ART3-EXCL",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-3",
+      "estado": "vigente",
+      "sha256_texto": "bf9b70daa6ee",
+      "cita": "Se excluyen a las micro, pequeñas empresas. Bancos y Cooperativas de Ahorro y Crédito."
+    },
+    {
+      "id": "CAI-ART5-CTS-325",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-5",
+      "estado": "vigente",
+      "sha256_texto": "43d880198e32",
+      "cita": "La tarifa de esta contribución es del 3,25%."
+    },
+    {
+      "id": "CAI-ART7-MARZO31",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "69139f86fc92",
+      "cita": "no podrán ser posteriores al 31 de marzo de 2024 y 2025"
+    },
+    {
+      "id": "CAI-ART8-NODEDUC",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-8",
+      "estado": "vigente",
+      "sha256_texto": "3751cacbd0e5",
+      "cita": "Esta contribución no será deducible del impuesto a la renta."
+    },
+    {
+      "id": "CAI-ART9-MULTA-3",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-9",
+      "estado": "vigente",
+      "sha256_texto": "9e1c2d40c621",
+      "cita": "multa equivalente al 3% de la obligación generada, por cada mes o fracción de mes de retraso"
+    },
+    {
+      "id": "CAI-ART13-G1",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "368316212dde",
+      "cita": "| Grupo 1 | Inferiores a USD 5'000.000,00 | 5% |"
+    },
+    {
+      "id": "CAI-ART13-G2",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "368316212dde",
+      "cita": "| Grupo 2 | Superiores a USD 5'000.000,00 hasta 10'000.000,00 | 10% |"
+    },
+    {
+      "id": "CAI-ART13-G3",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "368316212dde",
+      "cita": "| Grupo 3 | Superiores a USD 10'000.000,00 hasta USD 50'000.000,00 | 15% |"
+    },
+    {
+      "id": "CAI-ART13-G4",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "368316212dde",
+      "cita": "| Grupo 4 | Superiores a USD 50'000.000,00 hasta USD 100'000.000,00 | 20% |"
+    },
+    {
+      "id": "CAI-ART13-G5",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "368316212dde",
+      "cita": "| Grupo 5 | Superiores a USD 100'000.000,00 | 25% |"
+    },
+    {
+      "id": "CAI-ART15-MAYO31",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "art-15",
+      "estado": "vigente",
+      "sha256_texto": "e1b99b9b21d0",
+      "cita": "no podrán ser posteriores al 31 de mayo de 2024"
+    },
+    {
+      "id": "CAI-DR1-IVA",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "disposicion-reformatoria-primera",
+      "estado": "vigente",
+      "sha256_texto": "a8d56b23f3c5",
+      "cita": "En ningún caso la tarifa podrá ser inferior al 13% ni mayor al 15%"
+    },
+    {
+      "id": "CAI-DR1-MAT5",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "disposicion-reformatoria-primera",
+      "estado": "vigente",
+      "sha256_texto": "a8d56b23f3c5",
+      "cita": "tarifa del Impuesto al Valor Agregado será del 5% en las transferencias locales de materiales de construcción"
+    },
+    {
+      "id": "CAI-DR3-ISD5",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "disposicion-reformatoria-tercera",
+      "estado": "vigente",
+      "sha256_texto": "b82c6b6503d9",
+      "cita": "La tarifa del Impuesto a la Salida de Divisas es del 5%"
+    },
+    {
+      "id": "CAI-DTU-30D",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "articulo_id": "disposicion-transitoria-unica",
+      "estado": "vigente",
+      "sha256_texto": "b768ea78fe71",
+      "cita": "en un plazo no mayor a 30 días"
+    }
+  ]
+}

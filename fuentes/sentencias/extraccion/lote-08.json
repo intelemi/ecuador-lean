@@ -1,0 +1,175 @@
+[
+  {
+    "sentencia": "2-23-RC/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "propuestas de enmienda por referéndum (preguntas 1 a 12): dictamen sobre el procedimiento de enmienda, no norma con rango de ley (rango otro)",
+    "decision_literal": "1. Declarar que el procedimiento de enmienda, establecido en el artículo 441 numeral 1 de la Constitución, es apto para las modificaciones constitucionales contenidas en las preguntas 2, 3 y 4. 2. Declarar que el procedimiento de enmienda, establecido en el artículo 441 numeral 1 de la Constitución, no es apto para las modificaciones constitucionales contenidas en las preguntas 1, 5, 6, 7, 8, 9, 10, 11 y 12.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2-23-RC/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "propuestas de referéndum (consulta popular) y pedido de enmienda constitucional: no son normas con rango de ley (rango otro)",
+    "decision_literal": "1. Declarar la inconstitucionalidad de las propuestas de referéndum al no cumplir los requisitos previstos en los artículos 103 y 104 de la LOGJCC para garantizar la libertad de las y los electores. 2. Desestimar el pedido de enmienda a la Constitución presentado por Gabriel Santiago Pereira Gómez.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2-24-IC/24",
+    "fuente": "solo-sumario",
+    "resultado": "sin-efecto",
+    "motivo": "acción de interpretación constitucional sobre artículos de la Constitución (146, 149, 150 y 154): desestimada, no recae sobre disposición legal",
+    "decision_literal": "1. Desestimar la acción de interpretación constitucional formulada por la Asamblea Nacional en relación a los artículos 146 última parte de su primer inciso, 149 primer inciso, 150 segundo inciso y 154 número 1 de la Constitución; pues, de las consideraciones expuestas, el sentido de las disposiciones analizadas es claro y, en consecuencia, no requieren que este Organismo emita un dictamen interpretativo.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "20-18-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "demanda rechazada por falta de objeto: el artículo 1 ya fue declarado inconstitucional y expulsado por la sentencia 56-21-IN/23",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad presentada en la causa 20-18-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-1",
+        "unidad_texto": "artículo 1",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "rechazo por falta de objeto (norma ya expulsada)",
+        "detalle": "La Corte constata que el artículo 1 ya fue declarado inconstitucional con efectos inmediatos y hacia el futuro en la sentencia 56-21-IN/23 y, por eso, rechaza la demanda sin control de fondo.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (la disposición ya fue expulsada por 56-21-IN/23)",
+        "duda": "El slug del índice está truncado (…-industria-de); se copió tal cual. La expulsión es de 56-21-IN/23, no de esta sentencia."
+      }
+    ]
+  },
+  {
+    "sentencia": "20-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Decreto Ejecutivo No. 1053 (art. 1 demandado) y acuerdo ministerial MDT2020-117, declarados inconstitucionales por la forma; son decreto ejecutivo y acuerdo, no normas con rango de ley. Causa acumulada: todas las demandas recaen sobre el mismo decreto y acuerdo",
+    "decision_literal": "1. Declarar la inconstitucionalidad por la forma del decreto ejecutivo 1053, publicado en el Suplemento del Registro Oficial 207 de 20 de mayo de 2020. 2. Declarar la inconstitucionalidad por la forma del acuerdo ministerial MDT2020-117, de 20 de mayo de 2020.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "20-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del cantón San Cristóbal que norma el sistema de participación ciudadana (arts. 10, 29 y 34 demandados), declarada inconstitucional; fuera de alcance",
+    "decision_literal": "2. Declarar la inconstitucionalidad, por el fondo, con efectos inmediatos y a futuro de los artículos 29 literales b y 34 de la “Ordenanza que norma el sistema de participación ciudadana en el cantón San Cristóbal” publicada en el Registro 641 de 15 de febrero de 2012, por contravenir los artículos 61 numeral 2 y 101 de la Constitución.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "20-24-CN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "consulta sobre el artículo 2 del Acuerdo Ministerial MDT 2024-175 (reformado por MDT-2024-187), que es un acuerdo ministerial y no tiene rango de ley; fuera de alcance",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad presentada por la Sala Especializada Penal para el Juzgamiento de Delitos Relacionados con Corrupción y Crimen Organizado de la Corte Provincial de Justicia de Pichincha en los siguientes términos: … 2. Declarar la inconstitucionalidad del artículo 2 del Acuerdo Ministerial MDT 2024-175, reformado por el Acuerdo Ministerial MDT-2024-187, y, con el fin de favorecer la permanencia de la norma en el ordenamiento jurídico, emitir sentencia aditiva en los siguientes términos: …",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "21-18-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "demanda desestimada: los incisos impugnados del artículo 42 de la Ley General de Seguros (libro III del COMF) son constitucionales y la norma queda intacta",
+    "decision_literal": "1. Desestimar demanda de inconstitucionalidad de la causa 21-18-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Monetario y Financiero (libro III, Ley General de Seguros)",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-monetario-y-financiero",
+        "slug_motivo": "",
+        "unidad_id": "art-42",
+        "unidad_texto": "artículo 42 de la Ley General de Seguros (libro III del COMF); incisos impugnados: tercero, cuarto, quinto (primera sección), sexto, séptimo, octavo y décimo segundo",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Los incisos impugnados no contravienen el principio de unidad jurisdiccional (arts. 167 y 168 numeral 3 CRE) ni el principio de proporcionalidad en materia sancionadora (art. 76 numeral 6 CRE).",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha del paquete estaba vacía; la norma se identificó desde el resumen y la sección de disposiciones impugnadas del texto completo. El art. 42 pertenece a la Ley General de Seguros, no al articulado principal del COMF: art-42 bajo este slug puede confundirse con otro art. 42 del código. La resolutiva no enumera los incisos."
+      }
+    ]
+  },
+  {
+    "sentencia": "21-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Resolución No. 102-2020 de 5 de noviembre de 2020 (rango resolución); la acción se desestima y no es norma con rango de ley",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 21-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "21-23-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad y declarar la inconstitucionalidad de la disposición transitoria novena. Por lo tanto, se la expulsa del ordenamiento jurídico y, como consecuencia, a partir de la emisión de esta decisión, todos los sujetos obligados por la LOTAIP deben prescindir de forma inmediata de los formularios web con los datos de los solicitantes, pues la información detallada en el artículo 19 de la LOTAIP debe encontrarse disponible en sus canales de información sin necesidad de un requisito previo.",
+    "efectos_en_el_tiempo": "Inmediato, sin diferimiento: a partir de la emisión de la sentencia, los sujetos obligados deben prescindir de los formularios web con datos personales del solicitante.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Transparencia y Acceso a la Información Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-transitoria-novena",
+        "unidad_texto": "disposición transitoria novena",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con expulsión",
+        "detalle": "Se expulsa la disposición que obligaba a los sujetos obligados a crear un formulario web de datos personales del solicitante antes de acceder al portal de información, por contrariar el derecho de acceso a la información pública.",
+        "texto_expulsado": "Disposición Transitoria Novena.- Los sujetos obligados según lo dispuesto en el artículo 19 de esta Ley, contarán con el plazo máximo de noventa (90) días desde la publicación de la presente Ley en el Registro Oficial, para desarrollar un formulario web de datos personales para el solicitante, previo a acceder al portal informático web de información, en aras de prevenir el mal uso de la información.",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato (a partir de la emisión de la sentencia)",
+        "duda": "El índice marca la ley como ley-ordinaria; su título es Ley Orgánica, y se usó ley-organica. El resumen de la sentencia la llama «disposición general transitoria novena»; la resolutiva y el texto citado dicen «disposición transitoria novena», y se usó esa forma."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Transparencia y Acceso a la Información Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "slug_motivo": "",
+        "unidad_id": "art-13",
+        "unidad_texto": "numeral 14 del artículo 13",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación del cargo (motivación)",
+        "detalle": "Informes vinculantes a la Contraloría General del Estado sobre incumplimiento de la ley para determinar sanciones: la Corte considera que no contraría las funciones de la Defensoría del Pueblo (art. 215 CRE).",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva no nombra el numeral 14; la desestimación consta en la motivación (§5.1.1) y en el resumen de la sentencia, no en la parte decisoria."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Transparencia y Acceso a la Información Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "slug_motivo": "",
+        "unidad_id": "art-13",
+        "unidad_texto": "numeral 15 del artículo 13",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación del cargo (motivación)",
+        "detalle": "Dictaminar correctivos de aplicación obligatoria a la información que se difunde: la Corte considera que no es incompatible con las funciones de la Defensoría del Pueblo (art. 215 CRE).",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva no nombra el numeral 15; la desestimación consta en la motivación (§5.1.2) y en el resumen de la sentencia, no en la parte decisoria."
+      }
+    ]
+  }
+]

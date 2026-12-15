@@ -1,0 +1,27 @@
+sentencia: 71-23-IN/26
+caso: 71-23-IN
+tipo: IN
+fecha: '2026-05-21'
+registro_oficial: Edición Constitucional No. 260, 2026-06-16
+fuente: pdf
+decision_literal: '2. Declarar la inconstitucionalidad del procedimiento para la obtención de autorizaciones judiciales de salida del país para niños, niñas y adolescentes refugiados y solicitantes de asilo que se encuentran en proceso de reasentamiento en otro Estado, por ser incompatible con los derechos al interés superior del niño, a la protección internacional, a migrar, a la reunificación familiar y a la tutela judicial efectiva. En consecuencia, la Corte emite sentencia aditiva al artículo 110 del CNA para que, en adelante, tenga el siguiente texto: […] 3. Declarar que la presente sentencia surtirá sus efectos, de forma obligatoria, desde el día de su publicación, tanto para futuros casos como para aquellos en los que niños, niñas y adolescentes refugiados o solicitantes de asilo ya han iniciado procesos judiciales con miras al reasentamiento.'
+efectos:
+- slug: codigo-de-la-ninez-y-adolescencia
+  unidad: art-110
+  alcance: inciso
+  accion: modulado
+  detalle: 'Se añade al art. 110 un tercer inciso: en autorizaciones judiciales de salida de NNA extranjeros, no acompañados, separados o con un único progenitor, refugiados o solicitantes de asilo y en reasentamiento, la citación del padre o madre que no consiente depende del interés superior del niño, con análisis individualizado y motivado.'
+  texto_expulsado: ''
+  texto_modulacion: En los procesos en que se tramiten autorizaciones judiciales de salida del país para (i) niños, niñas y adolescentes, (ii) extranjeros, (iii) no acompañados, separados o en compañía de un único progenitor (iv) refugiados o solicitantes de asilo y (v) que se encuentren en procesos de reasentamiento en otro Estado, la citación, o no, del o los padres que no han consentido o no puedan consentir la salida del país dependerá del interés superior del niño. Las y los jueces deberán realizar un análisis individualizado en cada caso y pronunciarse de forma motivada al respecto. Para dicho análisis, deberán tomar en cuenta los argumentos que presente el niño, niña o adolescente o quien lo represente en el proceso, así como todos los elementos que consten en el expediente o a los que pudieran acceder las y los jueces. En su análisis para determinar el interés superior del niño, las autoridades judiciales deberán tomar en cuenta, entre otros factores, la urgencia del reasentamiento de la mano con el riesgo de que la citación (per se) o la demora comprometan el acceso efectivo y oportuno a la protección internacional y a la reunificación familiar.
+  efectos_desde: desde el día de su publicación, incluso para procesos ya iniciados (resolutiva 3)
+  unidad_texto: artículo 110 (se añade un tercer inciso)
+  norma_nombre: Código de la Niñez y Adolescencia
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo del procedimiento (omisión normativa del art. 110, párr. 65), subsanada con sentencia aditiva (párrs. 74-75)
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El texto que fija la resolutiva repite literalmente los dos incisos vigentes, que el corpus trae iguales, y añade el tercero, que el corpus no tiene. La resolutiva habla de «inconstitucionalidad del procedimiento», pero no expulsa ningún texto.
+efectos_en_el_tiempo: Desde el día de su publicación (EC 260, 16-VI-2026), de forma obligatoria para casos futuros y para procesos ya iniciados por NNA refugiados o solicitantes de asilo con miras al reasentamiento (resolutiva 3; párr. 76).
+fecha_registro_oficial: '2026-06-16'
+notas: La demanda también impugnó el art. 335 COGEP, y el resumen menciona el art. 130 de la LOMH. La Corte centró el análisis en el art. 110 CNA porque el vicio es una omisión de ese artículo (párr. 65); la resolutiva no se pronuncia sobre los arts. 335 COGEP ni 130 LOMH, que no sufren cambio textual. Las órdenes de difusión (resolutivas 4 y 5) no son efectos sobre normas.
+correcciones_revision: '1) accion pasa de «inconstitucional» a «modulado»: es una sentencia aditiva que no expulsa texto del art. 110; lo mantiene y le añade un tercer inciso para el supuesto de NNA refugiados o solicitantes de asilo en reasentamiento. 2) alcance pasa de «artículo» a «inciso» (inciso añadido). 3) Coincidencia con el corpus parcial: tiene los dos incisos originales, no el añadido.'

@@ -1,0 +1,45 @@
+sentencia: 28-23-IN/26
+caso: 28-23-IN
+tipo: IN
+fecha: '2026-05-07'
+registro_oficial: Edición Constitucional No. 257, 2026-06-15
+fuente: pdf
+decision_literal: '1. Desestimar la acción pública de inconstitucionalidad en los siguientes términos: 1.1. Declarar la constitucionalidad condicionada del artículo 13 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral, en el sentido de que dicha disposición será compatible con la Constitución siempre que se entienda y aplique de conformidad con el artículo 158 reformado de la Constitución. [...] En cuanto al artículo 14 de la misma ley reformatoria, desestimar el cargo formulado en su contra [...]. 1.2. Declarar que el artículo 67 [...] no es incompatible con la Constitución. 1.3. Declarar la constitucionalidad condicionada del artículo 85 [...], que sustituyó el artículo 529.1 del Código Orgánico Integral Penal [...].'
+efectos:
+- slug: ley-de-seguridad-publica-y-del-estado
+  unidad: art-11
+  alcance: literal
+  accion: modulado
+  detalle: Toda intervención de las Fuerzas Armadas al amparo de este literal sobre protección interna, orden público o combate a la criminalidad se sujeta al art. 158 reformado de la CRE, sin habilitar una actuación ordinaria, autónoma, principal o sustitutiva de la Policía Nacional.
+  texto_expulsado: ''
+  texto_modulacion: dicha disposición será compatible con la Constitución siempre que se entienda y aplique de conformidad con el artículo 158 reformado de la Constitución. En consecuencia, cualquier intervención de las Fuerzas Armadas que, al amparo del artículo 13, se proyecte sobre tareas vinculadas con la protección interna, el mantenimiento del orden público o el combate a la criminalidad deberá sujetarse al procedimiento, presupuestos, límites materiales, límites temporales, controles constitucionales y estándares de excepcionalidad, complementariedad, subsidiariedad, proporcionalidad, razonabilidad, regulación y fiscalización previstos en el referido artículo 158, sin que pueda entenderse que dicha norma habilita una actuación ordinaria, autónoma, principal o sustitutiva de las Fuerzas Armadas respecto de las competencias constitucionales de la Policía Nacional.
+  efectos_desde: no fijado en la resolutiva
+  unidad_texto: literal a) del artículo 11
+  norma_nombre: Ley de Seguridad Pública y del Estado
+  via: art. 13 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral (R.O. 279-1S, 29-03-2023), que sustituyó el literal a) del art. 11 de la LSPE
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El texto de la reformatoria citado en la sentencia (párr. 12) empieza «a) Defensa nacional: Ente rector de la defensa nacional...»; el corpus omite «Defensa nacional:». El resto del literal coincide.'
+- slug: codigo-organico-integral-penal
+  unidad: art-529-1
+  alcance: artículo
+  accion: modulado
+  detalle: 'La identificación física del aprehendido ante la comunidad y los medios solo es constitucional si: la pide fundamentadamente la Fiscalía; la acepta el juez de garantías penales con decisión motivada tras calificar la aprehensión; se justifica en un fin legítimo concreto; y se hace solo en calidad de aprehendido, sin sugerir culpabilidad.'
+  texto_expulsado: ''
+  texto_modulacion: 'la identificación física de la persona aprehendida ante la comunidad y ante los medios de comunicación solo será compatible con la Constitución cuando: i) sea solicitada fundamentadamente por la Fiscalía General del Estado; ii) sea aceptada mediante decisión motivada por el juez de garantías penales, una vez calificada la legalidad de la aprehensión; iii) se justifique su vinculación concreta con fines de investigación penal, protección de víctimas, recepción de información relevante, esclarecimiento de hechos conexos u otros fines constitucionalmente legítimos descritos en esta sentencia; y, iv) se realice única y exclusivamente en calidad de persona aprehendida, sin expresiones, formatos o actuaciones que sugieran culpabilidad, peligrosidad o responsabilidad penal antes de sentencia ejecutoriada.'
+  efectos_desde: no fijado en la resolutiva
+  unidad_texto: artículo 529.1 (Identificación en caso de delito flagrante)
+  norma_nombre: Código Orgánico Integral Penal
+  via: art. 85 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral, que sustituyó el art. 529.1 del COIP
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+efectos_en_el_tiempo: 'La resolutiva no fija fecha ni diferimiento (regla general de control abstracto: hacia el futuro).'
+fecha_registro_oficial: '2026-06-15'
+desestimadas_ley:
+- 'art. 14 de la Ley Orgánica Reformatoria de Seguridad Integral (sustituyó el literal b del art. 11 de la LSPE): cargo desestimado'
+- 'art. 67 de la misma ley (sustituyó el art. 477.1 del COIP, rotulado «471.1 (sic)»): declarado no incompatible'
+notas: 'La ficha CCE clasifica DESESTIMAR, pero los decisorios 1.1 y 1.3 condicionan dos disposiciones con rango de ley: son efectos positivos (modulado). La reformatoria no está en el corpus; el efecto va a las leyes vivas. La sentencia 33-23-IN/26 reconoce cosa juzgada relativa sobre los arts. 67 y 85.'
+correcciones_revision: 'Se sacan de «efectos» las dos entradas desestimadas (art. 14 → literal b del art. 11 LSPE; art. 67 → art. 477.1 COIP) y se pasan a desestimadas_ley. Se fija «via» en los dos efectos positivos. LSPE art. 11 lit. a: el corpus omite el rótulo «Defensa nacional:» → coincidencia parcial.'

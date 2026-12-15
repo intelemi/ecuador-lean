@@ -1,0 +1,30 @@
+sentencia: 6-17-IN/25
+caso: 6-17-IN
+tipo: IN
+fecha: '2025-12-04'
+registro_oficial: Edición Constitucional No. 176, 2026-03-09
+fuente: pdf
+decision_literal: 1. Aceptar parcialmente la acción pública de inconstitucionalidad propuesta dentro de la causa 6-17-IN y desestimar la acción pública de inconstitucionalidad presentada en la causa 104-23-IN. 2. Declarar que los artículos 46 y 47 de la LOGIDC no son contrarios a los artículos 11.2, 44, 45 y 67 de la Constitución, y que el artículo 94 de la LOGIDC no es contrario al artículo 66 numerales 19 y 20 de la Constitución. 3. Declarar la inconstitucionalidad, por el fondo con efectos diferidos, del artículo 37 de la LOGIDC
+efectos:
+- slug: ley-organica-de-gestion-de-la-identidad-y-datos-civiles
+  unidad: art-37
+  alcance: inciso
+  accion: modulado
+  detalle: El segundo inciso, que fija el orden de los apellidos solo al momento de la inscripción, es incompatible con el derecho a la identidad de NNA (arts. 45 y 66.28 CRE). Sigue vigente hasta que la Asamblea regule la posibilidad de modificar el orden de los apellidos de NNA; entonces opera la inconstitucionalidad.
+  texto_expulsado: El padre y la madre de común acuerdo, podrán convenir el orden de los apellidos al momento de la inscripción. El orden de los apellidos que la pareja haya escogido para el primer hijo regirá para el resto de la descendencia de este vínculo.
+  texto_modulacion: difiere los efectos de esta decisión hasta que la Asamblea Nacional emita una regulación que garantice que, una vez realizado el registro de nacimiento, las niñas, niños y adolescentes cuenten con la posibilidad, bajo razones justificadas, de modificar el orden de sus apellidos de acuerdo con la evolución de sus facultades y su desarrollo integral.
+  efectos_desde: diferido hasta que la Asamblea Nacional emita la regulación que permita a NNA modificar el orden de sus apellidos (párr. 110); sin plazo en la resolutiva
+  unidad_texto: segundo inciso del artículo 37
+  norma_nombre: Ley Orgánica de Gestión de la Identidad y Datos Civiles
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con efectos diferidos (sin plazo), condicionada a la emisión de una regulación legislativa
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: La resolutiva dice «artículo 37», pero el problema jurídico (párrs. 52 y 59), la conclusión (párr. 80) y los efectos (párrs. 108 y 110) limitan la inconstitucionalidad al segundo inciso; se registra como inciso. El corpus dice «convenir cambiar el orden» y la sentencia transcribe «convenir el orden» (párr. 9). Se clasifica como modulado porque la disposición sigue vigente mientras dure el diferimiento; si se prefiere la etiqueta literal de la resolutiva, sería «inconstitucional con efectos diferidos».
+efectos_en_el_tiempo: 'Diferidos sin plazo: la inconstitucionalidad del segundo inciso del art. 37 surte efecto cuando la Asamblea Nacional emita una regulación que garantice que, una vez realizado el registro de nacimiento, niñas, niños y adolescentes puedan, bajo razones justificadas, modificar el orden de sus apellidos (párr. 110). Resolutivas 4 y 5: la Defensoría del Pueblo prepara el proyecto y la Asamblea lo tramita de forma prioritaria, con los parámetros del párr. 111 (escucha activa, opinión determinante, protección reforzada, trazabilidad).'
+fecha_registro_oficial: '2026-03-09'
+desestimadas_ley:
+- arts. 46 y 47 LOGIDC (no contrarios a los arts. 11.2, 44, 45 y 67 CRE)
+- art. 94 LOGIDC, en especial el numeral 7 (estado civil en la cédula; causa acumulada 104-23-IN desestimada)
+notas: 'No analizados: el último inciso del art. 94 (cambio de sexo/género «por una sola vez»), por cargo incompleto (párr. 56), y el art. 79 (cambio de apellidos por posesión notoria), sin cargo autónomo (párr. 51). Tampoco se analiza el art. 54, reformado (se eliminó la prohibición de inscribir matrimonios entre personas del mismo sexo, párr. 40), ni el requisito de dos testigos del art. 94, eliminado por la reforma (párr. 41). El índice clasifica la LOGIDC como ley-ordinaria pese a su nombre de orgánica; no afecta al alcance.'
+correcciones_revision: '1) accion del art. 37 pasa de «inconstitucional» a «modulado»: la inconstitucionalidad está diferida sin plazo y el inciso sigue vigente hasta que la Asamblea regule (regla 1 de las instrucciones). 2) Se sacan de efectos los arts. 46, 47 y 94 (no son efectos positivos) y pasan a desestimadas_ley. 3) Se anota que el corpus dice «convenir cambiar el orden» (coincidencia parcial).'

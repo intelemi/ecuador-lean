@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "agencia-de-garantia-de-depositos",
+    "nombre": "Agencia de Garantía de Depósitos (AGD)",
+    "patrones": [
+      "\\bagencia de garantia de depositos\\b",
+      "\\bagd\\b"
+    ],
+    "sucesora": "Corporación del Seguro de Depósitos (COSEDE) para la garantía de depósitos; la UGEDEP y sus sucesoras para la recuperación de activos",
+    "acto": "Ley de Creación de la Red de Seguridad Financiera (R.O. 498, Tercer Suplemento, 31-12-2008)",
+    "desde": "2008-12-31",
+    "confianza": "media"
+  },
+  {
+    "id": "arch",
+    "nombre": "Agencia de Regulación y Control Hidrocarburífero (ARCH)",
+    "patrones": [
+      "\\bagencia de regulacion y control hidrocarburifer[oa]\\b",
+      "\\bagencia de regulacion y control de hidrocarburos\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control de Energía y Recursos Naturales No Renovables (ARCERNNR)",
+    "acto": "Decreto Ejecutivo 1036 (R.O. Suplemento, 22-05-2020)",
+    "desde": "2020-05-22",
+    "confianza": "alta"
+  },
+  {
+    "id": "arconel",
+    "nombre": "Agencia de Regulación y Control de Electricidad (ARCONEL)",
+    "patrones": [
+      "\\barconel\\b",
+      "\\bagencia de regulacion y control de electricidad\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control de Energía y Recursos Naturales No Renovables (ARCERNNR); la ley dice «Agencia de Regulación y Control competente»",
+    "acto": "Decreto Ejecutivo 1036 (R.O. Suplemento, 22-05-2020); Ley Orgánica de Competitividad Energética, disposición reformatoria quinta (R.O. 475, Segundo Suplemento, 11-01-2024)",
+    "desde": "2020-05-22",
+    "confianza": "alta"
+  },
+  {
+    "id": "banco-ecuatoriano-de-la-vivienda",
+    "nombre": "Banco Ecuatoriano de la Vivienda (BEV)",
+    "patrones": [
+      "\\bbanco ecuatoriano de la vivienda\\b",
+      "\\bbev\\b"
+    ],
+    "sucesora": "En liquidación; activos al Banco del Estado (hoy Banco de Desarrollo del Ecuador B.P.) y remanentes al ente rector de las finanzas públicas",
+    "acto": "Código Orgánico Monetario y Financiero, disposiciones transitorias (R.O. 332, Segundo Suplemento, 12-09-2014)",
+    "desde": "2014-09-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "banco-nacional-de-fomento",
+    "nombre": "Banco Nacional de Fomento (BNF)",
+    "patrones": [
+      "\\bbanco nacional de fomento\\b",
+      "\\bbnf\\b"
+    ],
+    "sucesora": "BanEcuador B.P.",
+    "acto": "Decreto Ejecutivo 677 (R.O. 512-S, 01-06-2015)",
+    "desde": "2015-06-01",
+    "confianza": "media"
+  },
+  {
+    "id": "ceaaces",
+    "nombre": "Consejo de Evaluación, Acreditación y Aseguramiento de la Calidad de la Educación Superior (CEAACES)",
+    "patrones": [
+      "\\bceaaces\\b",
+      "\\bconsejo de evaluacion,? acreditacion y aseguramiento de la calidad de la educacion superior\\b"
+    ],
+    "sucesora": "Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES)",
+    "acto": "Ley Orgánica Reformatoria a la Ley Orgánica de Educación Superior (R.O. 297-S, 02-08-2018)",
+    "desde": "2018-08-02",
+    "confianza": "baja"
+  },
+  {
+    "id": "cedege",
+    "nombre": "Comisión de Estudios para el Desarrollo de la Cuenca del Río Guayas (CEDEGE)",
+    "patrones": [
+      "\\bcedege\\b",
+      "\\bcomision de estudios para el desarrollo de la cuenca del rio guayas\\b"
+    ],
+    "sucesora": "SENAGUA (Subsecretaría de la Demarcación Hidrográfica del Guayas) → hoy Ministerio de Ambiente y Energía",
+    "acto": "Decreto Ejecutivo 57 (R.O. 40, 05-10-2009); ley de creación derogada por la LORHUyA (R.O. 305-2S, 06-08-2014)",
+    "desde": "2009-10-05",
+    "confianza": "media"
+  },
+  {
+    "id": "cnrh",
+    "nombre": "Consejo Nacional de Recursos Hídricos (CNRH)",
+    "patrones": [
+      "\\bcnrh\\b",
+      "\\bconsejo nacional de recursos hidricos\\b"
+    ],
+    "sucesora": "SENAGUA (2008) → … → Ministerio de Ambiente y Energía (2025)",
+    "acto": "Decreto Ejecutivo 1088 (R.O. 346, 27-05-2008)",
+    "desde": "2008-05-27",
+    "confianza": "media"
+  },
+  {
+    "id": "codenpe-codae-codepmoc",
+    "nombre": "CODENPE, Corporación de Desarrollo Afroecuatoriano (CODAE) y Consejo de Desarrollo del Pueblo Montubio (CODEPMOC)",
+    "patrones": [
+      "\\bcodenpe\\b",
+      "\\bconsejo de desarrollo de (las|los) (nacionalidades y pueblos|pueblos y nacionalidades)\\b",
+      "\\bcodae\\b",
+      "\\bcorporacion de desarrollo (del pueblo )?afroecuatoriano\\b",
+      "\\bcodepmoc\\b",
+      "\\bconsejo de desarrollo del pueblo montubio\\b"
+    ],
+    "sucesora": "Consejo Nacional para la Igualdad de Pueblos y Nacionalidades",
+    "acto": "Ley Orgánica de los Consejos Nacionales para la Igualdad, disposiciones transitorias (Registro Oficial, Suplemento; expedida el 01-07-2014)",
+    "desde": "2014-07-01",
+    "confianza": "alta"
+  },
+  {
+    "id": "comexi",
+    "nombre": "Consejo de Comercio Exterior e Inversiones (COMEXI)",
+    "patrones": [
+      "\\bcomexi\\b",
+      "\\bconsejo de comercio exterior e inversiones\\b"
+    ],
+    "sucesora": "Comité de Comercio Exterior (COMEX); secretaría técnica en el ministerio de comercio exterior (hoy Ministerio de Desarrollo Económico y Productivo)",
+    "acto": "Código Orgánico de la Producción, Comercio e Inversiones, disposición transitoria vigésima tercera (R.O. 351-S, 29-12-2010)",
+    "desde": "2010-12-29",
+    "confianza": "alta"
+  },
+  {
+    "id": "comision-de-control-civico",
+    "nombre": "Comisión de Control Cívico de la Corrupción y Secretaría Nacional Anticorrupción",
+    "patrones": [
+      "\\bcomision de control civico( de la corrupcion)?\\b",
+      "\\bcccc\\b",
+      "\\bsecretaria nacional anticorrupcion\\b"
+    ],
+    "sucesora": "Consejo de Participación Ciudadana y Control Social",
+    "acto": "Constitución de la República, disposición transitoria tercera (R.O. 449, 20-10-2008)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "comision-de-transito-del-guayas",
+    "nombre": "Comisión de Tránsito del Guayas (CTG)",
+    "patrones": [
+      "\\bcomision de transito (de la provincia )?del guayas\\b",
+      "\\bctg\\b"
+    ],
+    "sucesora": "Comisión de Tránsito del Ecuador (CTE)",
+    "acto": "Ley Reformatoria a la LOTTTSV, art. 113 (R.O. 415-S, 29-03-2011), que agrega la disposición general vigésima sexta",
+    "desde": "2011-03-29",
+    "confianza": "alta"
+  },
+  {
+    "id": "conade",
+    "nombre": "Consejo Nacional de Desarrollo (CONADE)",
+    "patrones": [
+      "\\bconade\\b",
+      "\\bconsejo nacional de desarrollo\\b"
+    ],
+    "sucesora": "ODEPLAN (1998) → SENPLADES (2004) → hoy el Consejo Nacional de Planificación (art. 279 de la Constitución) y el ente rector de la planificación",
+    "acto": "Constitución Política de 1998 (R.O. 1, 11-08-1998), que no previó el CONADE; Constitución de 2008, art. 279",
+    "desde": "1998-08-11",
+    "confianza": "baja"
+  },
+  {
+    "id": "conam",
+    "nombre": "Consejo Nacional de Modernización del Estado (CONAM)",
+    "patrones": [
+      "\\bconam\\b",
+      "\\bconsejo nacional de modernizacion( del estado)?\\b"
+    ],
+    "sucesora": "SENPLADES (2007) → hoy Secretaría General de la Administración Pública, Planificación y Gabinete",
+    "acto": "Decreto Ejecutivo 103 (R.O. 26-S, 22-02-2007)",
+    "desde": "2007-02-22",
+    "confianza": "media"
+  },
+  {
+    "id": "conamu",
+    "nombre": "Consejo Nacional de las Mujeres (CONAMU)",
+    "patrones": [
+      "\\bconamu\\b",
+      "\\bconsejo nacional de (las )?mujeres\\b"
+    ],
+    "sucesora": "Comisión de Transición (2009) → Consejo Nacional para la Igualdad de Género",
+    "acto": "Constitución de la República, disposición transitoria sexta (R.O. 449, 20-10-2008); Ley Orgánica de los Consejos Nacionales para la Igualdad (2014)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "conartel",
+    "nombre": "Consejo Nacional de Radiodifusión y Televisión (CONARTEL)",
+    "patrones": [
+      "\\bconartel\\b",
+      "\\bconsejo nacional de radio(difusion)? y television\\b"
+    ],
+    "sucesora": "CONATEL (fusión por D.E. 8, 13-08-2009) → ARCOTEL",
+    "acto": "Decreto Ejecutivo 8 de 13-08-2009; Ley Orgánica de Telecomunicaciones, disposición transitoria quinta (R.O. 439, Tercer Suplemento, 18-02-2015)",
+    "desde": "2009-08-13",
+    "confianza": "alta"
+  },
+  {
+    "id": "conatel",
+    "nombre": "Consejo Nacional de Telecomunicaciones (CONATEL)",
+    "patrones": [
+      "\\bconatel\\b",
+      "\\bconsejo nacional de telecomunicaciones\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control de las Telecomunicaciones (ARCOTEL)",
+    "acto": "Ley Orgánica de Telecomunicaciones, disposiciones transitorias quinta y séptima (R.O. 439, Tercer Suplemento, 18-02-2015)",
+    "desde": "2015-02-18",
+    "confianza": "alta"
+  },
+  {
+    "id": "conazofra",
+    "nombre": "Consejo Nacional de Zonas Francas (CONAZOFRA)",
+    "patrones": [
+      "\\bconazofra\\b",
+      "\\bconsejo nacional de zonas francas\\b"
+    ],
+    "sucesora": "Institución de control de las Zonas Especiales de Desarrollo Económico (ZEDE)",
+    "acto": "Código Orgánico de la Producción, Comercio e Inversiones, disposición transitoria décima séptima (R.O. 351-S, 29-12-2010)",
+    "desde": "2010-12-29",
+    "confianza": "alta"
+  },
+  {
+    "id": "conea",
+    "nombre": "Consejo Nacional de Evaluación y Acreditación (CONEA)",
+    "patrones": [
+      "\\bconea\\b",
+      "\\bconsejo nacional de evaluacion y acreditacion\\b"
+    ],
+    "sucesora": "Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES); antes CEAACES",
+    "acto": "Ley Orgánica de Educación Superior, disposiciones transitorias (R.O. 298-S, 12-10-2010)",
+    "desde": "2010-10-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "conelec",
+    "nombre": "Consejo Nacional de Electricidad (CONELEC)",
+    "patrones": [
+      "\\bconelec\\b",
+      "\\bconsejo nacional de electricidad\\b"
+    ],
+    "sucesora": "ARCONEL (2015) → Agencia de Regulación y Control de Energía y Recursos Naturales No Renovables (ARCERNNR, 2020)",
+    "acto": "Ley Orgánica del Servicio Público de Energía Eléctrica (R.O. 418, Tercer Suplemento, 16-01-2015); D.E. 1036 (R.O. Suplemento, 22-05-2020)",
+    "desde": "2015-01-16",
+    "confianza": "alta"
+  },
+  {
+    "id": "conesup",
+    "nombre": "Consejo Nacional de Educación Superior (CONESUP)",
+    "patrones": [
+      "\\bconesup\\b",
+      "\\bconsejo nacional de educacion superior\\b"
+    ],
+    "sucesora": "Consejo de Educación Superior (CES)",
+    "acto": "Ley Orgánica de Educación Superior, disposiciones transitorias (R.O. 298-S, 12-10-2010)",
+    "desde": "2010-10-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "congreso-nacional",
+    "nombre": "Congreso Nacional (H. Congreso Nacional)",
+    "patrones": [
+      "\\bcongreso nacional\\b",
+      "\\bh\\.\\s*congreso\\b"
+    ],
+    "sucesora": "Asamblea Nacional",
+    "acto": "Constitución de la República, art. 118 y disposición transitoria cuarta (R.O. 449, 20-10-2008)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-de-seguridad-nacional",
+    "nombre": "Consejo de Seguridad Nacional (COSENA)",
+    "patrones": [
+      "\\bconsejo de seguridad nacional\\b",
+      "\\bcosena\\b"
+    ],
+    "sucesora": "Consejo de Seguridad Pública y del Estado; la ley remitía al Ministerio de Coordinación de Seguridad, suprimido en 2017",
+    "acto": "Ley de Seguridad Pública y del Estado, disposición general primera (R.O. 35-S, 28-09-2009)",
+    "desde": "2009-09-28",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-nacional-de-discapacidades",
+    "nombre": "Consejo Nacional de Discapacidades (CONADIS, denominación anterior)",
+    "patrones": [
+      "\\bconsejo nacional de discapacidades\\b"
+    ],
+    "sucesora": "Consejo Nacional para la Igualdad de Discapacidades (conserva la sigla CONADIS)",
+    "acto": "Constitución de la República, disposición transitoria sexta (R.O. 449, 20-10-2008); Ley Orgánica de los Consejos Nacionales para la Igualdad (2014)",
+    "desde": "2014-07-01",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-nacional-de-la-judicatura",
+    "nombre": "Consejo Nacional de la Judicatura",
+    "patrones": [
+      "\\bconsejo nacional de la judicatura\\b"
+    ],
+    "sucesora": "Consejo de la Judicatura",
+    "acto": "Constitución de la República, disposición transitoria séptima (R.O. 449, 20-10-2008); Código Orgánico de la Función Judicial, disposiciones reformatorias (R.O. 544-S, 09-03-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-nacional-de-la-ninez-y-adolescencia",
+    "nombre": "Consejo Nacional de la Niñez y Adolescencia (CNNA)",
+    "patrones": [
+      "\\bconsejo nacional de la ninez y (la )?adolescencia\\b",
+      "\\bcnna\\b"
+    ],
+    "sucesora": "Consejo Nacional para la Igualdad Intergeneracional",
+    "acto": "Constitución de la República, disposición transitoria sexta (R.O. 449, 20-10-2008); Ley Orgánica de los Consejos Nacionales para la Igualdad (2014)",
+    "desde": "2014-07-01",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-nacional-de-transito",
+    "nombre": "Consejo Nacional de Tránsito y Transporte Terrestres (CNTTT), consejos provinciales de tránsito y Comisión Nacional del Transporte Terrestre",
+    "patrones": [
+      "\\bconsejo nacional de transito\\b",
+      "\\bcnttt\\b",
+      "\\bconsejos? provincial(es)? de transito\\b",
+      "\\bcomision nacional (del|de) transporte terrestre\\b"
+    ],
+    "sucesora": "Agencia Nacional de Regulación y Control del Transporte Terrestre, Tránsito y Seguridad Vial (ANT)",
+    "acto": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial, disposición transitoria sexta (R.O. 398-S, 07-08-2008); reforma de la Comisión Nacional en Agencia Nacional (R.O. 415-S, 29-03-2011)",
+    "desde": "2008-08-07",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-nacional-de-valores",
+    "nombre": "Consejo Nacional de Valores (CNV)",
+    "patrones": [
+      "\\bconsejo nacional de valores\\b",
+      "\\bc\\.n\\.v\\."
+    ],
+    "sucesora": "Junta de Regulación del Mercado de Valores (2014) → Junta de Política y Regulación Financiera y Monetaria",
+    "acto": "Ley Orgánica para el Fortalecimiento y Optimización del Sector Societario y Bursátil (R.O. 249-S, 20-05-2014), que agrega la disposición general décima novena a la Ley de Mercado de Valores (hoy Libro II del COMF)",
+    "desde": "2014-05-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "consejo-provincial-de-galapagos-ingala",
+    "nombre": "Consejo Provincial de Galápagos e Instituto Nacional Galápagos (INGALA)",
+    "patrones": [
+      "\\bingala\\b",
+      "\\binstituto nacional galapagos\\b",
+      "\\bconsejo provincial de galapagos\\b"
+    ],
+    "sucesora": "Consejo de Gobierno del Régimen Especial de la Provincia de Galápagos",
+    "acto": "Constitución de la República, art. 258 y disposición transitoria décimo quinta (R.O. 449, 20-10-2008); Ley Orgánica de Régimen Especial de la Provincia de Galápagos (R.O. 520-2S, 11-06-2015)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "consep",
+    "nombre": "Consejo Nacional de Control de Sustancias Estupefacientes y Psicotrópicas (CONSEP)",
+    "patrones": [
+      "\\bconsep\\b",
+      "\\bconsejo nacional de control de sustancias\\b"
+    ],
+    "sucesora": "Secretaría Técnica de Drogas (2015), suprimida en 2018; competencias repartidas entre el Ministerio de Salud Pública, el Ministerio del Interior y otras entidades",
+    "acto": "Ley Orgánica de Prevención Integral del Fenómeno Socio Económico de las Drogas, disposición transitoria tercera (R.O. 615-S, 26-10-2015)",
+    "desde": "2015-10-26",
+    "confianza": "alta"
+  },
+  {
+    "id": "cordicom",
+    "nombre": "Consejo de Regulación, Desarrollo y Promoción de la Información y Comunicación (CORDICOM)",
+    "patrones": [
+      "\\bconsejo de regulacion,? desarrollo y promocion de la informacion\\b",
+      "\\bcordicom\\b"
+    ],
+    "sucesora": "Consejo de Desarrollo y Promoción de la Información y Comunicación",
+    "acto": "Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación (R.O. 432-S, 20-02-2019)",
+    "desde": "2019-02-20",
+    "confianza": "baja"
+  },
+  {
+    "id": "corporacion-aduanera-ecuatoriana",
+    "nombre": "Corporación Aduanera Ecuatoriana (CAE)",
+    "patrones": [
+      "\\bcorporacion aduanera ecuatoriana\\b",
+      "\\bcae\\b"
+    ],
+    "sucesora": "Servicio Nacional de Aduana del Ecuador (SENAE)",
+    "acto": "Código Orgánico de la Producción, Comercio e Inversiones, disposición general tercera (R.O. 351-S, 29-12-2010)",
+    "desde": "2010-12-29",
+    "confianza": "alta"
+  },
+  {
+    "id": "corte-suprema-de-justicia",
+    "nombre": "Corte Suprema de Justicia",
+    "patrones": [
+      "\\bcorte suprema( de justicia)?\\b",
+      "\\bministros? jue(z|ces) de la corte suprema\\b"
+    ],
+    "sucesora": "Corte Nacional de Justicia",
+    "acto": "Constitución de la República, disposición transitoria octava y Régimen de Transición, art. 21 (R.O. 449, 20-10-2008); Código Orgánico de la Función Judicial (R.O. 544-S, 09-03-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "cortes-superiores",
+    "nombre": "Cortes Superiores de Justicia",
+    "patrones": [
+      "\\bcortes? superior(es)?( de justicia)?\\b",
+      "\\bfuero de corte superior\\b"
+    ],
+    "sucesora": "Cortes Provinciales de Justicia",
+    "acto": "Constitución de la República, disposición transitoria séptima (R.O. 449, 20-10-2008); Código Orgánico de la Función Judicial, disposiciones reformatorias (R.O. 544-S, 09-03-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "crea",
+    "nombre": "Centro de Reconversión Económica del Azuay, Cañar y Morona Santiago (CREA)",
+    "patrones": [
+      "\\bcentro de reconversion economica del azuay\\b"
+    ],
+    "sucesora": "SENPLADES (2009) → hoy Secretaría General de la Administración Pública, Planificación y Gabinete",
+    "acto": "Decreto Ejecutivo 1689 (R.O. 586-S, 08-05-2009)",
+    "desde": "2009-05-08",
+    "confianza": "media"
+  },
+  {
+    "id": "diputados",
+    "nombre": "Diputados (legisladores del Congreso Nacional)",
+    "patrones": [
+      "\\bdiputad[oa]s?\\b"
+    ],
+    "sucesora": "Asambleístas",
+    "acto": "Constitución de la República, Régimen de Transición (R.O. 449, 20-10-2008)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "direccion-general-de-rentas",
+    "nombre": "Dirección General de Rentas",
+    "patrones": [
+      "\\bdireccion general de rentas\\b",
+      "\\bdirector general de rentas\\b"
+    ],
+    "sucesora": "Servicio de Rentas Internas (SRI)",
+    "acto": "Ley de Creación del Servicio de Rentas Internas (R.O. 206, 02-12-1997)",
+    "desde": "1997-12-02",
+    "confianza": "alta"
+  },
+  {
+    "id": "direccion-nacional-de-hidrocarburos",
+    "nombre": "Dirección Nacional de Hidrocarburos (DNH)",
+    "patrones": [
+      "\\bdireccion nacional de hidrocarburos\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control Hidrocarburífero (2010) → ARCERNNR (2020)",
+    "acto": "Decreto Ley s/n, Ley Reformatoria a la Ley de Hidrocarburos y a la Ley de Régimen Tributario Interno (R.O. 244-S, 27-07-2010)",
+    "desde": "2010-07-27",
+    "confianza": "media"
+  },
+  {
+    "id": "direccion-nacional-de-rehabilitacion-social",
+    "nombre": "Dirección Nacional y Consejo Nacional de Rehabilitación Social",
+    "patrones": [
+      "\\bdireccion nacional de rehabilitacion social\\b",
+      "\\bconsejo nacional de rehabilitacion social\\b"
+    ],
+    "sucesora": "Servicio Nacional de Atención Integral a Personas Adultas Privadas de la Libertad y a Adolescentes Infractores (SNAI), adscrito desde 2025 al Ministerio del Interior",
+    "acto": "Código Orgánico Integral Penal (R.O. 180-S, 10-02-2014); Decreto Ejecutivo 560 de 14-11-2018 (R.O. 387-S, 13-12-2018)",
+    "desde": "2018-11-14",
+    "confianza": "media"
+  },
+  {
+    "id": "fondo-de-solidaridad",
+    "nombre": "Fondo de Solidaridad",
+    "patrones": [
+      "\\bfondo de solidaridad\\b"
+    ],
+    "sucesora": "Liquidado; sus empresas pasaron al régimen de empresas públicas",
+    "acto": "Constitución de la República, disposición transitoria trigésima (R.O. 449, 20-10-2008); Ley Orgánica de Empresas Públicas (R.O. 48-S, 16-10-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "iece-ifth",
+    "nombre": "Instituto Ecuatoriano de Crédito Educativo y Becas (IECE) e Instituto de Fomento al Talento Humano (IFTH)",
+    "patrones": [
+      "\\biece\\b",
+      "\\binstituto ecuatoriano de credito educativo( y becas)?\\b",
+      "\\binstituto de fomento al talento humano\\b",
+      "\\bifth\\b"
+    ],
+    "sucesora": "IFTH (2015), suprimido en 2020; competencias a la SENESCYT (desde 2025, Ministerio de Educación, Deporte y Cultura)",
+    "acto": "Decreto Ejecutivo 555 (R.O. 439, 18-02-2015); Decreto Ejecutivo 1040 de 08-05-2020",
+    "desde": "2020-05-08",
+    "confianza": "alta"
+  },
+  {
+    "id": "iepi",
+    "nombre": "Instituto Ecuatoriano de la Propiedad Intelectual (IEPI)",
+    "patrones": [
+      "\\biepi\\b",
+      "\\binstituto ecuatoriano de (la )?propiedad intelectual\\b"
+    ],
+    "sucesora": "Servicio Nacional de Derechos Intelectuales (SENADI)",
+    "acto": "Código Orgánico de la Economía Social de los Conocimientos, disposición transitoria tercera (R.O. 899-S, 09-12-2016); Decreto Ejecutivo 356 (R.O. 224, Primer Suplemento, 18-04-2018)",
+    "desde": "2018-04-18",
+    "confianza": "alta"
+  },
+  {
+    "id": "ierac",
+    "nombre": "Instituto Ecuatoriano de Reforma Agraria y Colonización (IERAC)",
+    "patrones": [
+      "\\bierac\\b",
+      "\\binstituto ecuatoriano de reforma agraria( y colonizacion)?\\b"
+    ],
+    "sucesora": "INDA (1994) → Subsecretaría de Tierras → Autoridad Agraria Nacional",
+    "acto": "Ley de Desarrollo Agrario (R.O. 461-S, 14-06-1994)",
+    "desde": "1994-06-14",
+    "confianza": "media"
+  },
+  {
+    "id": "incop",
+    "nombre": "Instituto Nacional de Contratación Pública (INCOP)",
+    "patrones": [
+      "\\bincop\\b",
+      "\\binstituto nacional de contratacion publica\\b"
+    ],
+    "sucesora": "Servicio Nacional de Contratación Pública (SERCOP)",
+    "acto": "Ley Orgánica Reformatoria a la Ley Orgánica del Sistema Nacional de Contratación Pública (R.O. 100-S, 14-10-2013)",
+    "desde": "2013-10-14",
+    "confianza": "baja"
+  },
+  {
+    "id": "inda",
+    "nombre": "Instituto Nacional de Desarrollo Agrario (INDA)",
+    "patrones": [
+      "\\binda\\b",
+      "\\binstituto (nacional )?de desarrollo agrario\\b"
+    ],
+    "sucesora": "Subsecretaría de Tierras y Reforma Agraria (MAGAP) → Autoridad Agraria Nacional (MAG; desde 2026, Ministerio de Desarrollo Económico y Productivo)",
+    "acto": "Decreto Ejecutivo 373 (R.O. 206, 07-06-2010), que declaró la extinción el 28-05-2010; Ley Orgánica de Tierras Rurales y Territorios Ancestrales (R.O. 711-S, 14-03-2016)",
+    "desde": "2010-05-28",
+    "confianza": "alta"
+  },
+  {
+    "id": "inecel",
+    "nombre": "Instituto Ecuatoriano de Electrificación (INECEL)",
+    "patrones": [
+      "\\binecel\\b",
+      "\\binstituto ecuatoriano de electrificacion\\b"
+    ],
+    "sucesora": "Extinguido; sus causas judiciales pasaron a la Procuraduría General del Estado. Regulación: CONELEC → ARCONEL → ARCERNNR",
+    "acto": "Ley 98-14 (R.O. 37-S, 30-09-1998); Ley de Régimen del Sector Eléctrico (1996)",
+    "desde": "1999-03-31",
+    "confianza": "media"
+  },
+  {
+    "id": "inefan",
+    "nombre": "Instituto Ecuatoriano Forestal y de Áreas Naturales y Vida Silvestre (INEFAN)",
+    "patrones": [
+      "\\binefan\\b",
+      "\\binstituto ecuatoriano forestal\\b"
+    ],
+    "sucesora": "Ministerio del Ambiente (2000) → … → Ministerio de Ambiente y Energía (2025)",
+    "acto": "Ley para la Promoción de la Inversión y la Participación Ciudadana (Decreto Ley 2000-1, R.O. 144-S, 18-08-2000), disposición transitoria primera",
+    "desde": "2000-08-18",
+    "confianza": "media"
+  },
+  {
+    "id": "inerhi",
+    "nombre": "Instituto Ecuatoriano de Recursos Hidráulicos (INERHI)",
+    "patrones": [
+      "\\binerhi\\b",
+      "\\binstituto ecuatoriano de recursos hidr(aulic|ic)os\\b"
+    ],
+    "sucesora": "CNRH (1994) → SENAGUA → … → Ministerio de Ambiente y Energía",
+    "acto": "Ley de creación del INERHI derogada por la LORHUyA, disposición derogatoria cuarta (R.O. 305, Segundo Suplemento, 06-08-2014); extinción administrativa en 1994 (no verificada)",
+    "desde": "2014-08-06",
+    "confianza": "alta"
+  },
+  {
+    "id": "innfa-infa",
+    "nombre": "Instituto Nacional del Niño y la Familia (INNFA) / Instituto de la Niñez y la Familia (INFA)",
+    "patrones": [
+      "\\binn?fa\\b",
+      "\\binstituto nacional (de la ninez y la familia|del nino y la familia)\\b",
+      "\\binstituto de la ninez y la familia\\b"
+    ],
+    "sucesora": "MIES (2012) → Ministerio de Trabajo y Desarrollo Humano (2026)",
+    "acto": "Decreto Ejecutivo 1356 (2012), que integra el INFA al MIES; el INNFA había sido asumido por el INFA en 2008",
+    "desde": "2012-11-01",
+    "confianza": "alta"
+  },
+  {
+    "id": "junta-bancaria",
+    "nombre": "Junta Bancaria",
+    "patrones": [
+      "\\bjunta bancaria\\b"
+    ],
+    "sucesora": "Junta de Política y Regulación Financiera (2014) → Junta de Política y Regulación Financiera y Monetaria (2025)",
+    "acto": "Código Orgánico Monetario y Financiero, disposición general segunda (R.O. 332, Segundo Suplemento, 12-09-2014)",
+    "desde": "2014-09-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "junta-de-defensa-nacional",
+    "nombre": "H. Junta de Defensa Nacional",
+    "patrones": [
+      "\\bjunta de defensa nacional\\b"
+    ],
+    "sucesora": "Ministerio de Defensa Nacional",
+    "acto": "Decreto Ejecutivo 1484 (R.O. 497, 30-12-2008), con efecto desde el 01-01-2009",
+    "desde": "2009-01-01",
+    "confianza": "media"
+  },
+  {
+    "id": "junta-monetaria",
+    "nombre": "Junta Monetaria",
+    "patrones": [
+      "\\bjunta monetaria\\b"
+    ],
+    "sucesora": "Directorio del Banco Central del Ecuador (1992) → Junta de Política y Regulación Monetaria y Financiera (2014) → Junta de Política y Regulación Financiera y Monetaria (2025)",
+    "acto": "Ley de Régimen Monetario y Banco del Estado (R.O. 930-S, 07-05-1992)",
+    "desde": "1992-05-07",
+    "confianza": "media"
+  },
+  {
+    "id": "junta-nacional-de-planificacion",
+    "nombre": "Junta Nacional de Planificación y Coordinación Económica",
+    "patrones": [
+      "\\bjunta nacional de planificacion\\b"
+    ],
+    "sucesora": "CONADE (1979) → … → Consejo Nacional de Planificación y ente rector de la planificación",
+    "acto": "Constitución de 1979 (creó el CONADE); Constitución de 2008, art. 279",
+    "desde": "1979-08-10",
+    "confianza": "media"
+  },
+  {
+    "id": "juntas-de-politica-2014-2021",
+    "nombre": "Junta de Política y Regulación Monetaria y Financiera; Junta de Política y Regulación Monetaria; Junta de Política y Regulación Financiera",
+    "patrones": [
+      "\\bjunta de politica y regulacion monetaria\\b",
+      "\\bjunta de politica y regulacion financiera\\b(?! y monetaria)"
+    ],
+    "sucesora": "Junta de Política y Regulación Financiera y Monetaria",
+    "acto": "Ley Orgánica Reformatoria del Código Orgánico Monetario y Financiero (R.O. 142, Sexto Suplemento, 13-10-2025); COMF, disposición general vigésima novena",
+    "desde": "2025-10-13",
+    "confianza": "alta"
+  },
+  {
+    "id": "juntas-de-regulacion-2008-2014",
+    "nombre": "Junta de Regulación del Mercado de Valores y Junta de Regulación del Sector Financiero Popular y Solidario",
+    "patrones": [
+      "\\bjunta de regulacion del mercado de valores\\b",
+      "\\bjunta de regulacion del sector financiero popular y solidario\\b"
+    ],
+    "sucesora": "Junta de Política y Regulación Financiera y Monetaria",
+    "acto": "Código Orgánico Monetario y Financiero, disposición general segunda (R.O. 332, Segundo Suplemento, 12-09-2014)",
+    "desde": "2014-09-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "miduvi",
+    "nombre": "Ministerio de Desarrollo Urbano y Vivienda (MIDUVI)",
+    "patrones": [
+      "\\bministerio de desarrollo urbano y vivienda\\b",
+      "\\bmiduvi\\b"
+    ],
+    "sucesora": "Ministerio de Infraestructura y Transporte (2025) → Ministerio de Infraestructura y Tecnología (2026)",
+    "acto": "Decreto Ejecutivo 102 de 15-08-2025; D.E. 426 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2025-08-15",
+    "confianza": "alta"
+  },
+  {
+    "id": "mies",
+    "nombre": "Ministerio de Inclusión Económica y Social (MIES) / Ministerio de Desarrollo Humano",
+    "patrones": [
+      "\\bministerio de inclusion economica y social\\b",
+      "\\bmies\\b",
+      "\\bministerio de desarrollo humano\\b"
+    ],
+    "sucesora": "Ministerio de Trabajo y Desarrollo Humano",
+    "acto": "D.E. 96 de 14-08-2025 (MIES → Ministerio de Desarrollo Humano); D.E. 427 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-agricultura",
+    "nombre": "Ministerio de Agricultura y Ganadería (MAG/MAGAP) / Ministerio de Agricultura, Ganadería y Pesca",
+    "patrones": [
+      "\\bministerio de agricultura(,| y) ganaderia\\b",
+      "\\bmagap?\\b",
+      "\\bministerio de agricultura y pesca\\b",
+      "\\bministerio de acuacultura y pesca\\b"
+    ],
+    "sucesora": "Ministerio de Desarrollo Económico y Productivo",
+    "acto": "D.E. 6 (2017) (MAGAP → MAG y Ministerio de Acuacultura y Pesca); D.E. 99 (14-08-2025) (MAG → Agricultura, Ganadería y Pesca); D.E. 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-bienestar-social",
+    "nombre": "Ministerio de Bienestar Social",
+    "patrones": [
+      "\\bministerio de bienestar social\\b"
+    ],
+    "sucesora": "MIES (2007) → Ministerio de Desarrollo Humano (2025) → Ministerio de Trabajo y Desarrollo Humano (2026)",
+    "acto": "Decreto Ejecutivo 580 (R.O. 158-S, 29-08-2007)",
+    "desde": "2007-08-29",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-cultura-y-deporte",
+    "nombre": "Ministerio de Cultura y Patrimonio y Ministerio del Deporte",
+    "patrones": [
+      "\\bministerio de cultura( y patrimonio)?\\b",
+      "\\bministerio del deporte\\b",
+      "\\bsecretaria del deporte\\b"
+    ],
+    "sucesora": "Ministerio de Educación, Deporte y Cultura",
+    "acto": "Decreto Ejecutivo 60 de 24-07-2025 y decreto de ejecución de agosto de 2025 (número no verificado)",
+    "desde": "2025-08-15",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-economia-y-finanzas",
+    "nombre": "Ministerio de Economía y Finanzas (MEF)",
+    "patrones": [
+      "\\bministerio de economia y finanzas\\b"
+    ],
+    "sucesora": "Ministerio de Desarrollo Económico y Productivo",
+    "acto": "Decreto Ejecutivo 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-educacion",
+    "nombre": "Ministerio de Educación (denominación anterior a 2025)",
+    "patrones": [
+      "\\bministerio de educacion\\b(?!,? deporte y cultura)(?! y cultura)(?!,? cultura)"
+    ],
+    "sucesora": "Ministerio de Educación, Deporte y Cultura",
+    "acto": "Decreto de ejecución de agosto de 2025 del D.E. 60 (número no verificado)",
+    "desde": "2025-08-15",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-educacion-y-cultura",
+    "nombre": "Ministerio de Educación y Cultura / Ministerio de Educación, Cultura, Deportes y Recreación",
+    "patrones": [
+      "\\bministerio de educacion y cultura\\b",
+      "\\bministerio de educacion,? cultura,? deportes? y recreacion\\b"
+    ],
+    "sucesora": "Ministerio de Educación (2007) → Ministerio de Educación, Deporte y Cultura (2025)",
+    "acto": "Decreto Ejecutivo 5 (R.O. 22, 14-02-2007)",
+    "desde": "2007-02-14",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-electricidad",
+    "nombre": "Ministerio de Electricidad y Energía Renovable (MEER)",
+    "patrones": [
+      "\\bministerio de electricidad y energia renovable\\b",
+      "\\bmeer\\b"
+    ],
+    "sucesora": "«Ministerio del ramo»: hoy Ministerio de Ambiente y Energía",
+    "acto": "Ley Orgánica de Competitividad Energética, disposición reformatoria quinta (R.O. 475, Segundo Suplemento, 11-01-2024); fusiones de 2018, 2020 y 2025",
+    "desde": "2024-01-11",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-energia-y-minas",
+    "nombre": "Ministerio de Energía y Minas",
+    "patrones": [
+      "\\bministerio de energia y minas\\b"
+    ],
+    "sucesora": "Ministerio de Ambiente y Energía",
+    "acto": "Decreto Ejecutivo 94 de 14-08-2025 (fusión por absorción del Ministerio del Ambiente, Agua y Transición Ecológica)",
+    "desde": "2025-08-14",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-finanzas",
+    "nombre": "Ministerio de Finanzas / Ministerio de Finanzas y Crédito Público",
+    "patrones": [
+      "\\bministerio de finanzas\\b(?! y credito)",
+      "\\bministerio de finanzas y credito publico\\b"
+    ],
+    "sucesora": "Ministerio de Economía y Finanzas (2017) → Ministerio de Desarrollo Económico y Productivo (2026)",
+    "acto": "Decreto Ejecutivo 7 de 24-05-2017 (R.O. 16, Segundo Suplemento, 16-06-2017); D.E. 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2017-05-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-gobierno-y-policia",
+    "nombre": "Ministerio de Gobierno, Policía, Cultos y Municipalidades",
+    "patrones": [
+      "\\bministerio de gobierno,? policia\\b",
+      "\\bministerio de gobierno y policia\\b",
+      "\\bministerio de gobierno,? cultos\\b"
+    ],
+    "sucesora": "Ministerio de Gobierno; seguridad interna y policía: Ministerio del Interior",
+    "acto": "Decreto Ejecutivo 410 (R.O. 235, 14-07-2010)",
+    "desde": "2010-07-14",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-industrias-y-comercio-exterior",
+    "nombre": "Ministerio de Industrias y Productividad (MIPRO), Ministerio de Comercio Exterior y denominaciones anteriores",
+    "patrones": [
+      "\\bministerio de industrias( y (productividad|competitividad))?\\b",
+      "\\bmipro\\b",
+      "\\bministerio de comercio exterior\\b",
+      "\\bministerio de industrializacion y competitividad\\b"
+    ],
+    "sucesora": "MPCEIP (2018) → Ministerio de Producción, Comercio Exterior e Inversiones (2025) → Ministerio de Desarrollo Económico y Productivo (2026)",
+    "acto": "Decreto Ejecutivo 559 (2018); D.E. 99 (14-08-2025); D.E. 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2018-11-14",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-justicia",
+    "nombre": "Ministerio de Justicia, Derechos Humanos y Cultos / Secretaría de Derechos Humanos / Ministerio de la Mujer y Derechos Humanos",
+    "patrones": [
+      "\\bministerio de justicia(,| y) derechos humanos( y cultos)?\\b",
+      "\\bsecretaria de derechos humanos\\b",
+      "\\bministerio de la mujer y (los )?derechos humanos\\b"
+    ],
+    "sucesora": "Ministerio de Gobierno (derechos humanos; desde 2025) y SNAI (rehabilitación social)",
+    "acto": "D.E. 560 de 14-11-2018 (transforma el Ministerio de Justicia en Secretaría de Derechos Humanos y crea el SNAI); decreto de agosto de 2025 que fusiona el Ministerio de la Mujer y Derechos Humanos al Ministerio de Gobierno",
+    "desde": "2025-08-15",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-relaciones-laborales",
+    "nombre": "Ministerio de Relaciones Laborales (MRL)",
+    "patrones": [
+      "\\bministerio de relaciones laborales\\b"
+    ],
+    "sucesora": "Ministerio del Trabajo (2014) → Ministerio de Trabajo y Desarrollo Humano (2026)",
+    "acto": "Decreto Ejecutivo 500 de 26-11-2014",
+    "desde": "2014-11-26",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-trabajo-y-empleo",
+    "nombre": "Ministerio de Trabajo y Empleo / Ministerio de Trabajo y Recursos Humanos",
+    "patrones": [
+      "\\bministerio de trabajo y (empleo|recursos humanos)\\b"
+    ],
+    "sucesora": "Ministerio de Relaciones Laborales (2009) → Ministerio del Trabajo (2014) → Ministerio de Trabajo y Desarrollo Humano (2026)",
+    "acto": "D.E. 2371 (R.O. 491, 28-12-2004); D.E. 10 (R.O. 10, 24-08-2009)",
+    "desde": "2009-08-24",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-de-transporte-y-obras-publicas",
+    "nombre": "Ministerio de Transporte y Obras Públicas (MTOP), Ministerio de Obras Públicas y Ministerio de Infraestructura y Transporte",
+    "patrones": [
+      "\\bministerio de transporte y obras publicas\\b",
+      "\\bmtop\\b",
+      "\\bministerio de obras publicas( y (comunicaciones|telecomunicaciones))?\\b",
+      "\\bministerio de infraestructura y transporte\\b"
+    ],
+    "sucesora": "Ministerio de Infraestructura y Tecnología",
+    "acto": "D.E. 102 de 15-08-2025 (MTOP → Ministerio de Infraestructura y Transporte); D.E. 426 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-de-turismo",
+    "nombre": "Ministerio de Turismo",
+    "patrones": [
+      "\\bministerio de turismo\\b"
+    ],
+    "sucesora": "Ministerio de Producción, Comercio Exterior e Inversiones (2025) → Ministerio de Desarrollo Económico y Productivo (2026)",
+    "acto": "Decreto Ejecutivo 99 de 14-08-2025; D.E. 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2025-08-14",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-del-ambiente",
+    "nombre": "Ministerio del Ambiente / Ministerio del Ambiente y Agua / Ministerio del Ambiente, Agua y Transición Ecológica (MAATE)",
+    "patrones": [
+      "\\bministerio del (medio )?ambiente\\b",
+      "\\bministerio de (medio )?ambiente\\b(?! y energia)",
+      "\\bmaate\\b",
+      "\\bministerio del ambiente,? agua y transicion ecologica\\b"
+    ],
+    "sucesora": "Ministerio de Ambiente y Energía",
+    "acto": "Decreto Ejecutivo 94 de 14-08-2025",
+    "desde": "2025-08-14",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerio-del-trabajo",
+    "nombre": "Ministerio del Trabajo",
+    "patrones": [
+      "\\bministerio (del|de) trabajo\\b(?! y (desarrollo humano|empleo|recursos humanos|bienestar))"
+    ],
+    "sucesora": "Ministerio de Trabajo y Desarrollo Humano",
+    "acto": "Decreto Ejecutivo 427 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-produccion-comercio-exterior",
+    "nombre": "Ministerio de Producción, Comercio Exterior, Inversiones y Pesca (MPCEIP) / Ministerio de Producción, Comercio Exterior e Inversiones",
+    "patrones": [
+      "\\bministerio de produccion,? comercio exterior,? inversiones y pesca\\b",
+      "\\bministerio de produccion,? comercio exterior e inversiones\\b",
+      "\\bmpceip\\b"
+    ],
+    "sucesora": "Ministerio de Desarrollo Económico y Productivo",
+    "acto": "D.E. 99 de 14-08-2025 (absorbe Turismo; pasa a «… e Inversiones»); D.E. 425 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-publico",
+    "nombre": "Ministerio Público / Ministro Fiscal General",
+    "patrones": [
+      "\\bministerio publico\\b",
+      "\\bministros? fiscal(es)?( general(es)?| distrital(es)?)?\\b"
+    ],
+    "sucesora": "Fiscalía General del Estado (Fiscal General del Estado; fiscales)",
+    "acto": "Constitución de la República, arts. 194-195 (R.O. 449, 20-10-2008); Código Orgánico de la Función Judicial, disposiciones reformatorias (R.O. 544-S, 09-03-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "ministerio-recursos-naturales-no-renovables",
+    "nombre": "Ministerio de Minas y Petróleos / de Recursos Naturales No Renovables / de Hidrocarburos / de Energía y Recursos Naturales No Renovables",
+    "patrones": [
+      "\\bministerio de recursos naturales no renovables\\b",
+      "\\bministerio de minas y petroleos\\b",
+      "\\bministerio de hidrocarburos\\b",
+      "\\bministerio de energia y recursos naturales no renovables\\b",
+      "\\bministerio de recursos naturales y energeticos\\b",
+      "\\bministerio de mineria\\b"
+    ],
+    "sucesora": "Ministerio de Energía y Minas (2020) → Ministerio de Ambiente y Energía (2025)",
+    "acto": "D.E. 475 (R.O. 132, 23-07-2007); D.E. 46 (R.O. 36, 29-09-2009); fusiones posteriores; D.E. 94 de 14-08-2025 (Ministerio de Ambiente y Energía)",
+    "desde": "2025-08-14",
+    "confianza": "media"
+  },
+  {
+    "id": "ministerios-coordinadores",
+    "nombre": "Ministerios de Coordinación (ministerios coordinadores)",
+    "patrones": [
+      "\\bministerios? (de coordinacion|coordinador(es)?)\\b"
+    ],
+    "sucesora": "Suprimidos. Política Económica: Ministerio de Economía y Finanzas (hoy Ministerio de Desarrollo Económico y Productivo); Desarrollo Social: Secretaría Técnica «Plan Toda una Vida»; demás funciones: consejos sectoriales y Presidencia de la República",
+    "acto": "Decreto Ejecutivo 7 de 24-05-2017 (R.O. 16, Segundo Suplemento, 16-06-2017)",
+    "desde": "2017-05-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "mintel",
+    "nombre": "Ministerio de Telecomunicaciones y de la Sociedad de la Información (MINTEL)",
+    "patrones": [
+      "\\bministerio de telecomunicaciones y (de la )?sociedad de la informacion\\b",
+      "\\bmintel\\b"
+    ],
+    "sucesora": "Ministerio de Infraestructura y Tecnología",
+    "acto": "Decreto Ejecutivo 426 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "odeplan",
+    "nombre": "Oficina de Planificación de la Presidencia (ODEPLAN)",
+    "patrones": [
+      "\\bodeplan\\b",
+      "\\boficina de planificacion( de la presidencia)?( de la republica)?\\b"
+    ],
+    "sucesora": "SENPLADES (2004) → hoy Secretaría General de la Administración Pública, Planificación y Gabinete",
+    "acto": "Decreto Ejecutivo 1372 (R.O. 278, 20-02-2004)",
+    "desde": "2004-02-20",
+    "confianza": "baja"
+  },
+  {
+    "id": "secretaria-nacional-de-planificacion",
+    "nombre": "Secretaría Nacional de Planificación (2021-2025)",
+    "patrones": [
+      "\\bsecretaria nacional de planificacion\\b(?! y desarrollo)"
+    ],
+    "sucesora": "Secretaría General de la Administración Pública, Planificación y Gabinete (Presidencia de la República)",
+    "acto": "Decreto Ejecutivo 60 de 24-07-2025 (inicio de la fase de decisión estratégica) y decreto de ejecución de agosto de 2025 (número no verificado)",
+    "desde": "2025-08-15",
+    "confianza": "media"
+  },
+  {
+    "id": "secretaria-pueblos-y-nacionalidades",
+    "nombre": "Secretaría de Gestión y Desarrollo de Pueblos y Nacionalidades",
+    "patrones": [
+      "\\bsecretaria de gestion y desarrollo de pueblos y nacionalidades\\b"
+    ],
+    "sucesora": "Ministerio de Trabajo y Desarrollo Humano",
+    "acto": "Decreto Ejecutivo 427 (R.O. 312, Cuarto Suplemento, 24-06-2026)",
+    "desde": "2026-06-24",
+    "confianza": "alta"
+  },
+  {
+    "id": "secretaria-tecnica-de-drogas",
+    "nombre": "Secretaría Técnica de Drogas / de Prevención Integral de Drogas (SETED)",
+    "patrones": [
+      "\\bsecretaria tecnica de (prevencion integral de )?drogas\\b",
+      "\\bseted\\b"
+    ],
+    "sucesora": "Suprimida; competencias asumidas por el Comité Interinstitucional y los ministerios del ramo (Salud Pública, Interior, entre otros)",
+    "acto": "Decreto Ejecutivo 376",
+    "desde": "2018-05-04",
+    "confianza": "media"
+  },
+  {
+    "id": "senagua",
+    "nombre": "Secretaría Nacional del Agua (SENAGUA) / Secretaría del Agua",
+    "patrones": [
+      "\\bsenagua\\b",
+      "\\bsecretaria (nacional )?del agua\\b"
+    ],
+    "sucesora": "Ministerio del Ambiente y Agua (2020) → MAATE (2021) → Ministerio de Ambiente y Energía (2025)",
+    "acto": "Decreto Ejecutivo 1007 de 04-03-2020",
+    "desde": "2020-03-04",
+    "confianza": "alta"
+  },
+  {
+    "id": "senatel",
+    "nombre": "Secretaría Nacional de Telecomunicaciones (SENATEL)",
+    "patrones": [
+      "\\bsenatel\\b",
+      "\\bsecretaria nacional de telecomunicaciones\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control de las Telecomunicaciones (ARCOTEL)",
+    "acto": "Ley Orgánica de Telecomunicaciones, disposición transitoria séptima (R.O. 439, Tercer Suplemento, 18-02-2015)",
+    "desde": "2015-02-18",
+    "confianza": "alta"
+  },
+  {
+    "id": "senescyt",
+    "nombre": "Secretaría de Educación Superior, Ciencia, Tecnología e Innovación (SENESCYT)",
+    "patrones": [
+      "\\bsecretaria (nacional )?de educacion superior,? ciencia,? tecnologia e innovacion\\b",
+      "\\bsenescyt\\b"
+    ],
+    "sucesora": "Ministerio de Educación, Deporte y Cultura",
+    "acto": "Decreto Ejecutivo 60 de 24-07-2025 y decreto de ejecución de agosto de 2025 (número no verificado)",
+    "desde": "2025-08-15",
+    "confianza": "media"
+  },
+  {
+    "id": "senplades",
+    "nombre": "Secretaría Nacional de Planificación y Desarrollo (SENPLADES) y Planifica Ecuador",
+    "patrones": [
+      "\\bsenplades\\b",
+      "\\bsecretaria nacional de planificacion y desarrollo\\b",
+      "\\bplanifica ecuador\\b",
+      "\\bsecretaria tecnica de planificacion\\b"
+    ],
+    "sucesora": "Planifica Ecuador (2019) → Secretaría Nacional de Planificación (2021) → fusionada en 2025 a la Presidencia como Secretaría General de la Administración Pública, Planificación y Gabinete",
+    "acto": "Decreto Ejecutivo 732 de 13-05-2019 (supresión de SENPLADES); D.E. 3 de 24-05-2021; D.E. 60 de 24-07-2025 y decretos de ejecución de agosto de 2025",
+    "desde": "2019-05-13",
+    "confianza": "alta"
+  },
+  {
+    "id": "senres-senda-oscidi-conarem",
+    "nombre": "SENRES, SENDA, OSCIDI, CONAREM y Dirección Nacional de Personal",
+    "patrones": [
+      "\\bsenres\\b",
+      "\\bsecretaria nacional tecnica de desarrollo de recursos humanos\\b",
+      "\\bsecretaria nacional de desarrollo administrativo\\b",
+      "(,|\\(|-)\\s*senda\\b",
+      "\\boscidi\\b",
+      "\\boficina de servicio civil y desarrollo institucional\\b",
+      "\\bconarem\\b",
+      "\\bconsejo nacional de remuneraciones\\b",
+      "\\bdireccion nacional de personal\\b"
+    ],
+    "sucesora": "Ministerio del Trabajo (desde 2026, Ministerio de Trabajo y Desarrollo Humano)",
+    "acto": "Ley Orgánica del Servicio Público, disposición final tercera (R.O. 294, Segundo Suplemento, 06-10-2010); D.E. 41 (R.O. 11, 25-08-1998) suprimió la SENDA; D.E. 10 (R.O. 10, 24-08-2009) fusionó SENRES",
+    "desde": "2010-10-06",
+    "confianza": "alta"
+  },
+  {
+    "id": "sesa",
+    "nombre": "Servicio Ecuatoriano de Sanidad Agropecuaria (SESA)",
+    "patrones": [
+      "\\bsesa\\b",
+      "\\bservicio ecuatoriano de sanidad agropecuaria\\b"
+    ],
+    "sucesora": "AGROCALIDAD (2008) → Agencia de Regulación y Control Fito y Zoosanitario (Ley Orgánica de Sanidad Agropecuaria)",
+    "acto": "Decreto Ejecutivo 1449 (R.O. 479, 02-12-2008)",
+    "desde": "2008-12-02",
+    "confianza": "media"
+  },
+  {
+    "id": "supercom",
+    "nombre": "Superintendencia de la Información y Comunicación (SUPERCOM)",
+    "patrones": [
+      "\\bsuperintenden(cia|te) de la informacion y comunicacion\\b",
+      "\\bsupercom\\b"
+    ],
+    "sucesora": "Suprimida; competencias redistribuidas (Consejo de Desarrollo y Promoción de la Información y Comunicación, Defensoría del Pueblo, entre otros)",
+    "acto": "Ley Orgánica Reformatoria a la Ley Orgánica de Comunicación (R.O. 432-S, 20-02-2019)",
+    "desde": "2019-02-20",
+    "confianza": "baja"
+  },
+  {
+    "id": "superintendencia-de-bancos-y-seguros",
+    "nombre": "Superintendencia de Bancos y Seguros",
+    "patrones": [
+      "\\bsuperintenden(cia|te) de bancos y seguros\\b"
+    ],
+    "sucesora": "Superintendencia de Bancos (los seguros pasaron a la Superintendencia de Compañías, Valores y Seguros)",
+    "acto": "Código Orgánico Monetario y Financiero, disposición reformatoria primera, numeral 1 (R.O. 332, Segundo Suplemento, 12-09-2014)",
+    "desde": "2014-09-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "superintendencia-de-companias-y-valores",
+    "nombre": "Superintendencia de Compañías y Valores",
+    "patrones": [
+      "\\bsuperintenden(cia|te) de companias y valores\\b"
+    ],
+    "sucesora": "Superintendencia de Compañías, Valores y Seguros",
+    "acto": "Código Orgánico Monetario y Financiero, disposición reformatoria primera, numeral 2 (R.O. 332, Segundo Suplemento, 12-09-2014)",
+    "desde": "2014-09-12",
+    "confianza": "alta"
+  },
+  {
+    "id": "superintendencia-de-control-del-poder-de-mercado",
+    "nombre": "Superintendencia de Control del Poder de Mercado (SCPM)",
+    "patrones": [
+      "\\bsuperintenden(cia|te) de control del poder de mercado\\b",
+      "\\bscpm\\b"
+    ],
+    "sucesora": "Superintendencia de Competencia Económica (SCE)",
+    "acto": "Ley s/n, R.O. 311, Suplemento, 16-05-2023 (reforma a la Ley Orgánica de Regulación y Control del Poder de Mercado)",
+    "desde": "2023-05-16",
+    "confianza": "media"
+  },
+  {
+    "id": "supertel",
+    "nombre": "Superintendencia de Telecomunicaciones (SUPERTEL)",
+    "patrones": [
+      "\\bsupertel\\b",
+      "\\bsuperintenden(cia|te) de telecomunicaciones\\b"
+    ],
+    "sucesora": "Agencia de Regulación y Control de las Telecomunicaciones (ARCOTEL)",
+    "acto": "Ley Orgánica de Telecomunicaciones, disposición transitoria séptima (R.O. 439, Tercer Suplemento, 18-02-2015)",
+    "desde": "2015-02-18",
+    "confianza": "alta"
+  },
+  {
+    "id": "tribunal-constitucional",
+    "nombre": "Tribunal Constitucional",
+    "patrones": [
+      "\\btribunal constitucional\\b"
+    ],
+    "sucesora": "Corte Constitucional",
+    "acto": "Constitución de la República, disposición transitoria quinta (R.O. 449, 20-10-2008); Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional, disposición reformatoria primera (R.O. 52, Segundo Suplemento, 22-10-2009)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "tribunal-distrital-fiscal",
+    "nombre": "Tribunal Distrital de lo Fiscal / tribunales de lo fiscal",
+    "patrones": [
+      "\\btribunal(es)? distrital(es)? (de lo )?fiscal(es)?\\b",
+      "\\btribunal(es)? de lo fiscal\\b",
+      "\\btribunal fiscal de la republica\\b"
+    ],
+    "sucesora": "Tribunales Distritales de lo Contencioso Tributario (jueza o juez de lo contencioso tributario)",
+    "acto": "Código Orgánico de la Función Judicial, disposiciones reformatorias, Código Tributario (R.O. 544-S, 09-03-2009)",
+    "desde": "2009-03-09",
+    "confianza": "alta"
+  },
+  {
+    "id": "tribunal-supremo-electoral",
+    "nombre": "Tribunal Supremo Electoral y tribunales provinciales electorales",
+    "patrones": [
+      "\\btribunal supremo electoral\\b",
+      "\\btribunal(es)? provincial(es)? electoral(es)?\\b",
+      "\\btribunal(es)? electoral(es)? provincial(es)?\\b"
+    ],
+    "sucesora": "Consejo Nacional Electoral (administración electoral; juntas provinciales electorales) y Tribunal Contencioso Electoral (justicia electoral)",
+    "acto": "Constitución de la República, art. 217 y Régimen de Transición, art. 19 (R.O. 449, 20-10-2008)",
+    "desde": "2008-10-20",
+    "confianza": "alta"
+  },
+  {
+    "id": "vigilancia-aduanera",
+    "nombre": "Unidad de Vigilancia Aduanera (UVA) / Policía Militar Aduanera / Servicio de Vigilancia Aduanera",
+    "patrones": [
+      "\\bunidad de vigilancia aduanera\\b",
+      "\\bpolicia militar aduanera\\b",
+      "\\bservicio de vigilancia aduanera\\b"
+    ],
+    "sucesora": "Cuerpo de Vigilancia Aduanera (CVA)",
+    "acto": "Código Orgánico de las Entidades de Seguridad Ciudadana y Orden Público, disposición reformatoria tercera (R.O. 19-S, 21-06-2017); antes, COPCI disposición general tercera (2010)",
+    "desde": "2017-06-21",
+    "confianza": "alta"
+  }
+]

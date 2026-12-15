@@ -1,0 +1,355 @@
+{
+  "bloque": "3C",
+  "area": "A3_societario_mercantil_civil",
+  "huella_corpus": "2f1dd56f5159",
+  "z3_version": "5.5.0",
+  "total_normas_a3": 37,
+  "total_unidades_a3": 7033,
+  "no_duplicacion_previa": {
+    "artefactos_historicos_verificados": 5,
+    "no_duplicacion_previa_verificada": true
+  },
+  "hallazgos_confirmados": 3,
+  "mutaciones_z3_verificadas": 3,
+  "escalas_limpias_verificadas": 6,
+  "candidatos_descartados_total": 14,
+  "candidatos_descartados_por_metodo": {
+    "comprobacion_z3_sat": 4,
+    "hipotesis_interpretativa_descartada": 3,
+    "revision_juridica_textual": 7
+  },
+  "contramodelos_z3_retirados": {
+    "loeps_art54_no_financiera_100pct": "SAT",
+    "pagos_mypes_30d_vs_losncp_2meses_civiles_59d": "SAT",
+    "eurl_art48_trimestre_mas_90d_en_semestre_comun_y_bisiesto": "SAT",
+    "lc_art297_emisores_bolsa_100pct": "SAT"
+  },
+  "anomalias": [
+    {
+      "id": "EA05",
+      "familia": "inviabilidad_aritmetica_condicionada_intervalo_sancionatorio",
+      "alcance": "mismo_articulo",
+      "normas": [
+        "ley-organica-del-sistema-nacional-de-contratacion-publica"
+      ],
+      "articulos": [
+        "art-114",
+        "disposicion-transitoria-primera"
+      ],
+      "rango_jerarquico": 3,
+      "calificacion": "inviabilidad_aritmetica_condicionada_intervalo_sancionatorio",
+      "titulo": "Inviabilidad aritmética condicionada del intervalo sancionatorio del artículo 114 de la LOSNCP (piso 10 SBU frente a techo 10 % del valor indebidamente retenido para montos < 100 SBU)",
+      "resumen": "Si la expresión 'multa no menor de diez (10) salarios básicos unificados, que podrá llegar al diez (10%) por ciento del valor indebidamente retenido' del art. 114 de la LOSNCP se interpreta como un límite superior obligatorio y resulta aplicable el régimen examinado (respetando la DT 1.ª para procedimientos y contratos anteriores), no existe multa que satisfaga simultáneamente ambas cotas para valores indebidamente retenidos inferiores a 100 SBU (USD 46.000,00 tomando SBU = USD 460 como parámetro ilustrativo). Bajo una lectura correctiva separada de multa fija max(10 SBU, 10 % V), la sanción resulta satisfacible (USD 4.600 en el testigo de USD 10.000), pero el tope porcentual del 10 % deja de operar por debajo de 100 SBU; la determinación del criterio sancionatorio aplicable requiere interpretación jurídica adicional.",
+      "supuestos_juridicos": [
+        "Premisa interpretativa explícita: lectura de 'que podrá llegar al diez (10%) por ciento' como límite superior obligatorio del rango sancionatorio [10 SBU, 10 % V].",
+        "Ámbito acotado al régimen vigente de la LOSNCP reformada (R.O. 140 4S, 07-10-2025), excluyendo contratos/procedimientos previos sujetos a normativa anterior conforme a la Disposición Transitoria Primera y suponiendo retención o retardo indebido acreditado.",
+        "SBU = USD 460 se emplea como parámetro ilustrativo (la relación universal V < 100 * SBU rige para todo SBU > 0); se modela separadamente la lectura correctiva max(10 SBU, 10 % V) sin confundirla con la supresión del techo."
+      ],
+      "citas": [
+        {
+          "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+          "articulo_id": "art-114",
+          "estado": "vigente",
+          "sha256_texto": "32637360c581",
+          "cita": "El servidor bajo cuya responsabilidad se encuentre el pago debido a los contratistas o consultores de una entidad contratante, incluyendo a las personas que ejercen administración o fiscalización, que retenga o retarde indebidamente el pago de los valores correspondientes, en relación al procedimiento de pago establecido en los contratos respectivos, será destituido de su cargo por la autoridad nominadora y sancionado con una multa no menor de diez (10) salarios básicos unificados, que podrá llegar al diez (10%) por ciento del valor indebidamente retenido, sin perjuicio de las acciones civiles y penales a que hubiere lugar."
+        },
+        {
+          "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+          "articulo_id": "disposicion-transitoria-primera",
+          "estado": "vigente",
+          "sha256_texto": "11ad41057006",
+          "cita": "los contratos iniciados antes de la vigencia de esta Ley, se les continuará aplicando la normativa vigente a la fecha de su inicio, presentación o su suscripción según corresponda."
+        }
+      ],
+      "z3": {
+        "testigo_10k_usd_intervalo_literal": "UNSAT",
+        "unsat_core_10k": [
+          "piso_10_sbu_art114",
+          "techo_10pct_retenido_art114"
+        ],
+        "frontera_45999_99_usd": "UNSAT",
+        "frontera_exacta_46000_00_usd": "SAT",
+        "testigo_50k_usd": "SAT",
+        "lectura_correctiva_max_10k_usd": "SAT",
+        "multa_correctiva_10k_centavos": 460000,
+        "prueba_universal_menor_100_sbu": "UNSAT",
+        "mutacion_sin_premisa_techo_obligatorio": "SAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "valor_retenido_centavos": 1000000,
+        "sbu_ilustrativo_centavos": 46000,
+        "piso_centavos": 460000,
+        "techo_literal_centavos": 100000,
+        "umbral_quiebre_centavos": 4600000
+      }
+    },
+    {
+      "id": "EA06",
+      "familia": "divergencia_criterios_reincidencia_misma_norma",
+      "alcance": "misma_norma",
+      "normas": [
+        "ley-del-sistema-ecuatoriano-de-la-calidad"
+      ],
+      "articulos": [
+        "art-56",
+        "art-56-3",
+        "art-53-3",
+        "codigo-civil:art-33"
+      ],
+      "rango_jerarquico": 4,
+      "calificacion": "divergencia_criterios_temporales_y_materiales_reincidencia",
+      "titulo": "Divergencia de criterios temporales y materiales de reincidencia en los artículos 56 y 56-3 de la Ley del Sistema Ecuatoriano de la Calidad",
+      "resumen": "El artículo 56 utiliza el mismo año calendario y la identidad de infracción (con clausura temporal o definitiva del establecimiento). El artículo 56-3 incorpora un año cronológico contado desde la expedición de la primera resolución sancionatoria, exige identidad de Reglamento Técnico y precisa que la reincidencia opera independientemente de los locales donde se realice el hallazgo (en conexión con el art. 53-3, que distingue primera y segunda reincidencia). Ambos criterios producen resultados distintos sobre fechas civiles reales, en particular en sanciones que atraviesan el cambio de año (incluso respetando años bisiestos conforme a CC art. 33) y, bajo el supuesto infractor concreto de un tipo abierto aplicable a distintos reglamentos técnicos (p. ej. etiquetado o rotulado del art. 53.1.d bajo dos RTE distintos), en el mismo año calendario. La determinación de su ámbito respectivo y de una eventual derogación tácita requiere análisis de especialidad, antecedentes reformatorios y compatibilidad de las consecuencias sancionatorias.",
+      "supuestos_juridicos": [
+        "Modelado sobre fechas civiles gregorianas exactas conforme al art. 33 del Código Civil (incluyendo aniversario exacto de 366 días en año bisiesto 2023-03-01 -> 2024-03-01).",
+        "Para la segunda dirección (mismo año calendario con distinto Reglamento Técnico), el supuesto infractor concreto corresponde a infracciones tipificadas de manera transversal sobre reglamentos técnicos (p. ej. art. 53 num. 1 lit. c o d sobre unidades o etiquetado en dos RTE distintos).",
+        "Se evita afirmar derogación tácita jurídicamente demostrada: la determinación del ámbito respectivo de arts. 56, 56-3 y 53-3 requiere análisis de especialidad, historial reformatorio y compatibilidad sancionatoria."
+      ],
+      "citas": [
+        {
+          "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+          "articulo_id": "art-56",
+          "estado": "vigente",
+          "sha256_texto": "49f23fc21bbd",
+          "cita": "La reincidencia a las infracciones que establece la presente Ley dará lugar al cobro del doble de la multa establecida en cada caso, además de la clausura temporal o definitiva del establecimiento. Será considerado reincidente el que sea sancionado, dos veces o más dentro del mismo año calendario, por la comisión de una misma infracción."
+        },
+        {
+          "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+          "articulo_id": "art-56-3",
+          "estado": "vigente",
+          "sha256_texto": "262d1b21c2eb",
+          "cita": "Será considerado reincidente el que sea sancionado, dos veces o más dentro de un año cronológico, por la comisión de una misma infracción y por el mismo Reglamento Técnico. El año cronológico se contará desde la fecha de expedición de la primera Resolución sancionatoria. La reincidencia operará independientemente de las distintas locales en que se realice el hallazgo."
+        },
+        {
+          "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+          "articulo_id": "art-53-3",
+          "estado": "vigente",
+          "sha256_texto": "42222ce08996",
+          "cita": "La primera reincidencia de cualquier infracción se sancionará con el doble de la multa impuesta y se ordenará la prohibición de comercialización a nivel nacional del producto sancionado hasta que se demuestre el cumplimiento a la Reglamentación Técnica Ecuatoriana."
+        },
+        {
+          "norma": "codigo-civil",
+          "articulo_id": "art-33",
+          "estado": "vigente",
+          "sha256_texto": "b1627ea31173",
+          "cita": "El primero y el último día de un plazo de meses o años deberán tener una misma fecha en los respectivos meses. El plazo de un mes podrá ser, por consiguiente, de veintiocho, veintinueve, treinta o treinta y un días, y el plazo de un año de trescientos sesenta y cinco o trescientos sesenta y seis días, según los casos."
+        }
+      ],
+      "z3": {
+        "original_dir1_cruce_anio": "SAT",
+        "original_dir2_distinto_rt": "SAT",
+        "testigo_2025_11_01_a_2026_02_01_mismo_rt": "SAT",
+        "testigo_2026_02_01_a_2026_05_01_distinto_rt": "SAT",
+        "testigo_bisiesto_2023_03_01_a_2024_03_01": "SAT",
+        "mutacion_solo_ventana_dir1": "UNSAT",
+        "mutacion_solo_ventana_dir2": "SAT",
+        "mutacion_solo_rt_dir1": "SAT",
+        "mutacion_solo_rt_dir2": "UNSAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "cruce_anio_mismo_rt": {
+          "fecha1": "2025-11-01",
+          "fecha2": "2026-02-01",
+          "dias": 92
+        },
+        "mismo_anio_distinto_rt": {
+          "fecha1": "2026-02-01",
+          "fecha2": "2026-05-01",
+          "dias": 89
+        },
+        "aniversario_bisiesto_exacto": {
+          "fecha1": "2023-03-01",
+          "fecha2": "2024-03-01",
+          "dias": 366
+        }
+      }
+    },
+    {
+      "id": "EA07",
+      "familia": "solapamiento_aparente_plazos_prescripcion_misma_norma",
+      "alcance": "misma_norma",
+      "normas": [
+        "ley-de-inquilinato"
+      ],
+      "articulos": [
+        "art-19",
+        "art-50"
+      ],
+      "rango_jerarquico": 4,
+      "calificacion": "solapamiento_aparente_plazos_prescripcion_conciliable_por_especialidad",
+      "titulo": "Solapamiento aparente de plazos prescriptivos para la devolución de pensiones de arrendamiento en la Ley de Inquilinato (art. 19: 2 años vs. art. 50: 6 meses salvo <= 2.000 sucres)",
+      "resumen": "El artículo 19 establece dos años para la devolución del exceso sobre la pensión máxima fijada por la autoridad municipal. El artículo 50 establece seis meses para las acciones del arrendatario para el reintegro de pensiones indebidamente pagadas y percepción de sanciones, salvo su excepción de dos años para pensiones que no excedan de 2.000 sucres (USD 0,08). Si ambas disposiciones se aplican al mismo supuesto y desde el mismo momento inicial, sus plazos divergen desde el día siguiente al aniversario de seis meses hasta cumplir los dos años civiles. No constituye una contradicción jurídica irresoluble porque la interpretación del artículo 19 como regla especial (frente a otros reintegros de arts. 25–26 y sanciones regulados de modo general por el art. 50) permite una conciliación razonable.",
+      "supuestos_juridicos": [
+        "Premisa formal: aplicación simultánea de arts. 19 y 50 al mismo supuesto de devolución de exceso y con idéntico dies a quo, sobre fechas civiles exactas (CC art. 33).",
+        "Conciliación jurídica razonable documentada: lectura de especialidad intra-norma del art. 19 para exceso sobre certificado municipal frente a otros reintegros (arts. 25–26) y sanciones en art. 50.",
+        "Se evita inferir idéntica historia legislativa por la sola codificación conjunta de 2000; persiste en todo caso el anacronismo literal del umbral de 2.000 sucres (USD 0,08)."
+      ],
+      "citas": [
+        {
+          "norma": "ley-de-inquilinato",
+          "articulo_id": "art-19",
+          "estado": "vigente",
+          "sha256_texto": "9ce00ebf8446",
+          "cita": "Quien cobrare una pensión mayor de la fijada por la Oficina Municipal de Arrendamientos o la Jefatura de Catastros, según el caso, será sancionado por el Juez de Inquilinato con una multa equivalente al valor del canon de arrendamiento mensual cobrado, sin perjuicio de la devolución al inquilino de lo cobrado en exceso, que deberá liquidarse con el interés legal vigente a la fecha en que se ordene la devolución. Esta acción se tramitará en procedimiento sumario, por cuerda separada. La acción para demandar la devolución de lo cobrado en exceso y el derecho a recabar dicha devolución, prescribirá en dos años."
+        },
+        {
+          "norma": "ley-de-inquilinato",
+          "articulo_id": "art-50",
+          "estado": "vigente",
+          "sha256_texto": "0ba9f69bfe41",
+          "cita": "Las acciones y derechos del arrendatario contra el arrendador y titular del inmueble, para el reintegro de lo indebidamente pagado por pensiones de arrendamiento y percepción de las sanciones establecidas en esta Ley prescriben en seis meses. Mas en caso de que se tratare de pensiones de arrendamiento que no excedan de dos mil sucres, la prescripción será la de dos años."
+        }
+      ],
+      "z3": {
+        "divergencia_original": "SAT",
+        "modelo_z3_ejemplo": {
+          "canon_sucres": 2001,
+          "fecha_inicio": "2025-01-15",
+          "fecha_demanda": "2025-07-16"
+        },
+        "frontera_aniversario_6m_2025_07_15_divergencia": "UNSAT",
+        "dia_siguiente_6m_2025_07_16_divergencia": "SAT",
+        "testigo_usd_300_2026_01_15_en_solver": "SAT",
+        "frontera_umbral_2000_sucres_divergencia": "UNSAT",
+        "mutacion_art50_24_meses": "UNSAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "canon_usd_ilustrativo": 300,
+        "canon_sucres_equivalente": 7500000,
+        "fecha_inicio": "2025-01-15",
+        "fecha_demanda": "2026-01-15",
+        "prescrito_art19": false,
+        "prescrito_art50": true
+      }
+    }
+  ],
+  "escalas_limpias": [
+    {
+      "escala": "COESCCI art-32-2 garantías créditos educativos (tabla ordinaria >= 1 ctv)",
+      "origen_datos": "tabla_parseada_corpus",
+      "tramos_parseados_corpus": 3,
+      "propiedades_z3": [
+        "cobertura_UNSAT",
+        "sin_solapes_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    },
+    {
+      "escala": "COESCCI art-32-4 plazos convenios de pago (tabla ordinaria >= 1 ctv)",
+      "origen_datos": "tabla_parseada_corpus",
+      "tramos_parseados_corpus": 12,
+      "propiedades_z3": [
+        "cobertura_UNSAT",
+        "sin_solapes_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    },
+    {
+      "escala": "Código Civil art-1207 reparto sucesorio en cuartos (con descendientes / solo padres / sin legitimarios)",
+      "origen_datos": "formula_anclada_corpus",
+      "reglas_verificadas": 3,
+      "propiedades_z3": [
+        "conservacion_4_cuartos_UNSAT"
+      ]
+    },
+    {
+      "escala": "LOSNCP arts. 101-103 modificaciones ordinarias de obra (8 % comp. + 5 % dif. + 2 % ord. <= 15 %)",
+      "origen_datos": "formula_anclada_corpus",
+      "reglas_verificadas": 3,
+      "propiedades_z3": [
+        "techo_suma_15pct_UNSAT"
+      ]
+    },
+    {
+      "escala": "LOEPS art-54 distribución de excedentes de cooperativas no financieras (excluye COAC)",
+      "origen_datos": "formula_anclada_corpus",
+      "reglas_verificadas": 5,
+      "propiedades_z3": [
+        "conservacion_100pct_y_rigidez_b_30_35_UNSAT"
+      ]
+    },
+    {
+      "escala": "Ley del Sistema Ecuatoriano de la Calidad art-53 escala de multas (niveles 1..4 -> 15/40/80/150 SBU)",
+      "origen_datos": "formula_anclada_corpus",
+      "reglas_verificadas": 4,
+      "propiedades_z3": [
+        "monotonicidad_estricta_simbolica_UNSAT"
+      ]
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "candidato": "LOEPS art-54 vs. art-50 (reserva legal 'al menos 30 %' en cooperativas no financieras junto a 20 % + 40 % + 5 % y <= 5 % SEPS)",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT: existe solución válida exacta (b = 30 %, d = 5 % o b ∈ [30 %, 35 %] con d = 35 % - b) sumando 100 %; además, las COAC están expresamente excepcionadas del art. 54."
+    },
+    {
+      "candidato": "Ley Orgánica de Pagos en Plazos Justos MYPES (2022) art-4 (45/30 días) vs. LOSNCP (2025) art-114 (máx. 2 meses civiles)",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT sobre fechas civiles reales (incluso en bimestres cortos de 59 días con febrero): pagar a una MYPE en <= 30 días sin interrupción satisface simultáneamente ambos techos; además, Pagos en Plazos Justos rige como lex specialis para MYPES/EPS/AFC."
+    },
+    {
+      "candidato": "Ley de Empresas Unipersonales de Responsabilidad Limitada (EURL) art-48 (acta en 1.er trimestre + protocolización en 90 días vs. sanción fuera del 1.er semestre)",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT en fechas calendario reales (años comunes y bisiestos): incluso suscribiendo el acta el 31 de marzo, sumar 90 días lleva al 29 de junio <= 30 de junio, dentro del primer semestre."
+    },
+    {
+      "candidato": "Ley de Compañías art-297 (emisores en bolsa: >= 10 % reserva legal + >= 30 % dividendos + <= 30 % reserva facultativa + remanente capitalizado)",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT: 10 % + 30 % + 30 % = 70 % <= 100 %, dejando un remanente capitalizable de 30 % plenamente compatible."
+    },
+    {
+      "candidato": "Ley de Compañías art-317-innum-37 (S.A.S.: 'la mitad más uno' con n = 1 acción presente en 2.ª convocatoria)",
+      "metodo_descarte": "hipotesis_interpretativa_descartada",
+      "razon_descarte": "Giro idiomático legislativo ecuatoriano equivalente a mayoría absoluta entera floor(n/2) + 1 (con n = 1 acción da 1 voto), además de la regla expresa para sociedades de accionista único."
+    },
+    {
+      "candidato": "Código Civil art-1727 ('más de 80 dólares' vs. 'menos de 80 dólares' en demanda de parte/resto de crédito)",
+      "metodo_descarte": "hipotesis_interpretativa_descartada",
+      "razon_descarte": "El punto exacto USD 80,00 no genera vacío de consecuencia jurídica porque el art. 1725 del mismo Código Civil establece la regla general de inadmisibilidad de prueba testimonial respecto de toda obligación que haya debido consignarse por escrito."
+    },
+    {
+      "candidato": "Ley del Sistema Ecuatoriano de la Calidad art-53-2 (multa fija 100 SBU por múltiples RT en una misma inspección vs. 150 SBU por una falta muy grave en art-53.4)",
+      "metodo_descarte": "hipotesis_interpretativa_descartada",
+      "razon_descarte": "Regla especial de concurso real en una misma inspección (lex specialis de tasación), que aunque produce una anomalía de política sancionatoria respecto a dos faltas muy graves, no configura imposibilidad lógica UNSAT."
+    },
+    {
+      "candidato": "Ley de Compañías art-215 (impugnación 1 año / 5 años orden público) vs. art-249 (apelación 30 días término)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "El propio art. 249 distingue expresamente tres acciones societarias ('acciones de apelación, impugnación y nulidad') con remisión procesal recíproca al art. 215, por lo que los plazos corresponden a vías distintas."
+    },
+    {
+      "candidato": "Ley de Compañías art-377 num. 7 (disolución de oficio por 2 años incumplimiento art. 20) vs. art-317-innum-59 num. 1 (disolución de pleno derecho S.A.S. por 3 ejercicios)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Mecanismos jurídicos diferenciados (disolución administrativa de oficio vs. disolución automática de pleno derecho) y régimen especial (lex specialis) para S.A.S."
+    },
+    {
+      "candidato": "Ley de Cámaras de Comercio art-13 (Matrícula de Comercio indispensable) vs. Código de Comercio 2019 (DG 2.ª y DD 1.ª)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Obsolescencia / derogación tácita derivada de la derogatoria integral del Código de Comercio de 1960 por la DD 1.ª del Código de Comercio de 2019 (DG 2.ª conserva solo matrículas previas)."
+    },
+    {
+      "candidato": "Ley de Corredores de Bienes Raíces art-3 lit. d (remisión al art. 77 del Código de Comercio, hoy contratos inteligentes)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Desplazamiento de remisión externa tras sustituirse el Código de Comercio de 1960 por el de 2019 (defecto de técnica legislativa referencial, no contradicción cuantitativa/lógica)."
+    },
+    {
+      "candidato": "LORCPM art-78 vs. Ley Orgánica de Regulación contra la Competencia Desleal (LORCD, 2025)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "La Disposición Derogatoria Primera de la LORCD (2025) derogó expresamente arts. 25, 26, 27, 27.2, inc. final art. 28, art. 78.1.a/b/i/j y art. 78.2.c de la LORCPM, evitando duplicación de tipos."
+    },
+    {
+      "candidato": "Ley de Centros Agrícolas art-20 (contribución obligatoria 2‰) vs. Constitución art-66 num. 13 (libertad de asociación)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "El art. 2 de la misma Ley consagra la afiliación voluntaria ('Tiene derecho de pertenecer'), por lo que la cuota del art. 20 obliga únicamente a quienes eligen ser miembros."
+    },
+    {
+      "candidato": "Ley Orgánica de Empresas Públicas (LOEP) art-23 (retiro voluntario hasta 7 SBU/año, tope 210 SBU) vs. LOSEP art-129 (5 SBU desde el 5.º año, tope 150 SBU)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Regímenes laborales legalmente separados (talento humano de empresas públicas bajo LOEP frente a servicio público general bajo LOSEP)."
+    }
+  ]
+}

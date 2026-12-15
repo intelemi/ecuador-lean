@@ -1,0 +1,423 @@
+{
+  "bloque": "5B",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "z3_version": "5.5.0",
+  "resumen": {
+    "total_desbloqueadas_auditadas_z3": 4612,
+    "bandas_satisfacibles_sat": 4612,
+    "bandas_vacias_o_invertidas": 0,
+    "total_nuevos_5b": 1,
+    "propiedades_limpias_verificadas": 10,
+    "descartados_documentados_5b": 10,
+    "hallazgos_previos_verificados": 151,
+    "claves_historicas_previas_verificadas": 284,
+    "duplicados_contra_151_previos": 0,
+    "solapes_clave_contra_151_previos": 0,
+    "descartados_historicos_verificados": 202,
+    "regresiones_contra_202_descartes": 0,
+    "total_acumulado_proyecto": 152
+  },
+  "verificacion_bandas": {
+    "total_desbloqueadas_verificadas_z3": 4612,
+    "bandas_satisfacibles_sat": 4612,
+    "bandas_vacias_o_invertidas": 0
+  },
+  "hallazgos": [
+    {
+      "id": "HB01",
+      "frente": "F5B_MOTOR_HIBRIDO_Z3",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-279",
+      "estado_articulo": "vigente",
+      "tipo_defecto": "discontinuidad_aritmetica_penal_en_frontera_estricta",
+      "severidad": "ALTA",
+      "resumen": "En el delito de enriquecimiento ilícito (COIP art. 279). los tres tramos cuantitativos literales cubren respectivamente incremento 0 < x ≤ 200 SBU (3–5 años). 200 < x < 400 SBU (5–7 años) y x > 400 SBU (7–10 años). dejando una discontinuidad aritmética literal exacta en x = 400 SBU (p. ej. USD 184.000 con SBU = USD 460) que entra en tensión directa con la prohibición de analogía del art. 13 COIP.",
+      "alcance_juridico": "Lean 4 y Z3 demuestran de manera irrefutable la discontinuidad aritmética literal en el punto exacto x = 400 SBU y constatan verbatim la vigencia de la prohibición de analogía del art. 13 COIP. Esto acredita un defecto real de técnica legislativa penal en el tipo graduado; el modelo formal no excluye que en sede judicial un tribunal invoque una interpretación sistemática o in dubio pro reo (p. ej. subsunción en el tramo menos gravoso).",
+      "reglas_hibridas_desbloqueadas": [
+        "codigo-organico-integral-penal:art-279:001",
+        "codigo-organico-integral-penal:art-279:002",
+        "codigo-organico-integral-penal:art-279:003",
+        "codigo-organico-integral-penal:art-279:004",
+        "codigo-organico-integral-penal:art-279:005",
+        "codigo-organico-integral-penal:art-279:006"
+      ],
+      "citas_literales": {
+        "tramo_3": "Las o los servidores públicos y las personas que actúen en virtud de una potestad estatal en alguna de las instituciones del Estado, determinadas en la Constitución de la República, que hayan obtenido para sí o para terceros un incremento patrimonial injustificado a su nombre o mediante persona interpuesta, producto de su cargo o función, superior a cuatrocientos salarios básicos unificados del trabajador en general, serán sancionados con pena privativa de libertad de siete a diez años.",
+        "tramo_2": "Si el incremento del patrimonio es superior a doscientos y menor a cuatrocientos salarios básicos unificados del trabajador en general, la pena privativa de libertad será de cinco a siete años.",
+        "tramo_1": "Si el incremento del patrimonio es hasta doscientos salarios básicos unificados del trabajador en general, la pena privativa de libertad será de tres a cinco años.",
+        "legalidad_art13": "Queda prohibida la utilización de la analogía para crear infracciones penales, ampliar los límites de los presupuestos legales que permiten la aplicación de una sanción o medida cautelar o para establecer excepciones o restricciones de derechos."
+      },
+      "z3": {
+        "clausulas_sbu_detectadas": 3,
+        "parametros_extraidos_en_vivo": {
+          "techo_t1_sbu": 200,
+          "op_techo_t1": "le",
+          "piso_t2_sbu": 200,
+          "op_piso_t2": "gt",
+          "techo_t2_sbu": 400,
+          "op_techo_t2": "lt",
+          "piso_t3_sbu": 400,
+          "op_piso_t3": "gt"
+        },
+        "base_hueco": "SAT",
+        "testigo_sbu": 400,
+        "testigo_usd_sbu460": 184000,
+        "unicidad_hueco_400_sbu": "UNSAT",
+        "mutacion_saneada": "UNSAT",
+        "contramutacion_segundo_hueco_200": "SAT"
+      }
+    }
+  ],
+  "propiedades_limpias": [
+    {
+      "id": "LP5B_01",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-208",
+      "clase_garantia": "particion_entera_tramos",
+      "dominio": "Int (SBU enteros en [6, 418])",
+      "ancla_literal": "Multa de 6 a 12 salarios básicos unificados.",
+      "anclas_completas": [
+        "Multa de 6 a 12 salarios básicos unificados.",
+        "Multa de trece a doscientos ocho salarios básicos unificados.",
+        "Multa de doscientos nueve hasta cuatrocientos dieciocho salarios básicos unificados."
+      ],
+      "parametros_extraidos_en_vivo": {
+        "tramos": [
+          [
+            6,
+            12
+          ],
+          [
+            13,
+            208
+          ],
+          [
+            209,
+            418
+          ]
+        ]
+      },
+      "propiedad": "Escala entera de multas SBU [(6, 12), (13, 208), (209, 418)]: cobertura exacta sobre enteros sin huecos ni solapes.",
+      "alcance_y_exclusiones": "Dominio entero discreto de SBU (`z3.Int`); montos fraccionarios entre 12 y 13 o entre 208 y 209 SBU quedan fuera del dominio entero discreto.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_02",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-317",
+      "clase_garantia": "particion_exhaustiva_disjunta",
+      "dominio": "Real (monto > 0, SBU > 0)",
+      "ancla_literal": "inferior a cien salarios básicos unificados del trabajador en general.",
+      "anclas_completas": [
+        "inferior a cien salarios básicos unificados del trabajador en general.",
+        "igual o superior a cien salarios básicos unificados del trabajador en general."
+      ],
+      "parametros_extraidos_en_vivo": {
+        "op1": "lt",
+        "v1": 100,
+        "op2": "ge",
+        "v2": 100,
+        "v3_agravado": 200
+      },
+      "propiedad": "Partición exhaustiva y disjunta en 100 SBU (lt 100 vs ge 100 SBU) en lavado de activos sin hueco ni solape en la frontera base.",
+      "alcance_y_exclusiones": "Verifica cobertura y disjunción en la frontera base de 100 SBU; el tercer nivel agravado (> 200 SBU) se superpone por especialidad sobre el segundo tramo.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_03",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-276",
+      "clase_garantia": "particion_exhaustiva_disjunta",
+      "dominio": "Real (capital > 0, SBU > 0)",
+      "ancla_literal": "capital igual o menor a cien salarios básicos unificados del trabajador en general",
+      "anclas_completas": [
+        "capital superior a cien salarios básicos unificados del trabajador en general",
+        "capital igual o menor a cien salarios básicos unificados del trabajador en general"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "op_lo": "le",
+        "v_lo": 100,
+        "op_hi": "gt",
+        "v_hi": 100
+      },
+      "propiedad": "Partición exhaustiva y disjunta de capital en 100 SBU (le vs gt) en restricciones de facilidades de pago.",
+      "alcance_y_exclusiones": "Cubre únicamente la partición cuantitativa del capital en numerales 1 y 2; la idoneidad de garantía/garante es cualitativa.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_04",
+      "norma": "ley-organica-para-el-fortalecimiento-de-las-areas-protegidas",
+      "articulo_id": "disposicion-transitoria-primera",
+      "clase_garantia": "particion_exhaustiva_disjunta",
+      "dominio": "Real (deuda > 0 USD)",
+      "ancla_literal": "no mayor a 36 meses para deudas iguales o superiores a dos millones de dólares de los Estados Unidos de América",
+      "anclas_completas": [
+        "plazo no mayor a 24 meses para deudas inferiores a dos millones de dólares de los Estados Unidos de América",
+        "no mayor a 36 meses para deudas iguales o superiores a dos millones de dólares de los Estados Unidos de América"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "plazo_lo": 24,
+        "op_lo": "lt",
+        "v_lo": 2000000,
+        "plazo_hi": 36,
+        "op_hi": "ge",
+        "v_hi": 2000000
+      },
+      "propiedad": "Partición exacta en USD 2.000.000 (< 2M plazo 24m vs ≥ 2M plazo 36m) sin hueco ni solape.",
+      "alcance_y_exclusiones": "Verifica la partición del saldo de capital pendiente; las condiciones financieras operativas del convenio dependen de CFN B.P.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_05",
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "articulo_id": "disposicion-transitoria-decima-novena",
+      "clase_garantia": "suma_porcentual_exacta",
+      "dominio": "Int (porcentajes enteros)",
+      "ancla_literal": "El 10% de dichos recursos serán entregados a la Comisión Especial Interinstitucional del Puerto de Manta",
+      "anclas_completas": [
+        "El 10% de dichos recursos serán entregados a la Comisión Especial Interinstitucional del Puerto de Manta",
+        "El otro 90% de aquellos recursos serán entregados a la Autoridad Portuaria de Manta"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "tramo_1_pct": 10,
+        "tramo_2_pct": 90
+      },
+      "propiedad": "Distribución porcentual exacta 10 % + 90 % = 100 % sin déficit ni excedente.",
+      "alcance_y_exclusiones": "Verifica únicamente conservación aritmética de la asignación porcentual de recursos generados hasta la entrada en vigencia del COPCI.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_06",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-111",
+      "clase_garantia": "no_vaciedad_banda_unica",
+      "dominio": "Int (centavos USD)",
+      "ancla_literal": "sancionada con multa de 23,68 USD a 473,68 USD",
+      "anclas_completas": [
+        "sancionada con multa de 23,68 USD a 473,68 USD"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "min_centavos_usd": 2368,
+        "max_centavos_usd": 47368
+      },
+      "propiedad": "Banda de multa en dólares exactos [USD 23.68; USD 473.68] no vacía (min ≤ max).",
+      "alcance_y_exclusiones": "Garantiza solo orden no invertido de la banda sancionatoria base; la duplicación por reincidencia se aplica multiplicativamente sobre el rango.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_07",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-42",
+      "clase_garantia": "no_vaciedad_banda_unica",
+      "dominio": "Int (centavos USD diarios)",
+      "ancla_literal": "sancionados con multa de 4 a 20 dólares de los Estados Unidos de América diarios",
+      "anclas_completas": [
+        "sancionados con multa de 4 a 20 dólares de los Estados Unidos de América diarios"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "min_centavos_usd": 400,
+        "max_centavos_usd": 2000
+      },
+      "propiedad": "Banda sancionatoria diaria [USD 4; USD 20] consistente y no vacía.",
+      "alcance_y_exclusiones": "Garantiza únicamente no-vaciedad del intervalo diario [4, 20] USD; la graduación interna atiende a capacidad económica y número de trabajadores.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_08",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-43",
+      "clase_garantia": "no_vaciedad_banda_unica",
+      "dominio": "Int (días)",
+      "ancla_literal": "sancionados con prisión de treinta a noventa días",
+      "anclas_completas": [
+        "sancionados con prisión de treinta a noventa días"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "min_dias": 30,
+        "max_dias": 90
+      },
+      "propiedad": "Banda temporal [30; 90] días consistente y no vacía.",
+      "alcance_y_exclusiones": "Garantiza únicamente no-vaciedad de la banda de días; no prejuzga la pena alternativa de multa remitida a la Ley de Servicio Militar.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_09",
+      "norma": "ley-de-derechos-y-amparo-al-paciente",
+      "articulo_id": "art-13",
+      "clase_garantia": "no_vaciedad_banda_unica",
+      "dominio": "Int (meses)",
+      "ancla_literal": "sancionados con prisión de 12 a 18 meses",
+      "anclas_completas": [
+        "sancionados con prisión de 12 a 18 meses"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "min_meses": 12,
+        "max_meses": 18
+      },
+      "propiedad": "Banda de prisión [12; 18] meses consistente y no vacía.",
+      "alcance_y_exclusiones": "Verifica únicamente la banda base por negativa en emergencia; la agravante por fallecimiento (4 a 6 años) es un supuesto separado.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    },
+    {
+      "id": "LP5B_10",
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "articulo_id": "art-50-26+art-50-27",
+      "clase_garantia": "continuidad_inter_articulo",
+      "dominio": "Real (multa SBU en [10, 200])",
+      "ancla_literal": "mínimo equivalente a cincuenta (50) salarios básicos unificados y un máximo equivalente a doscientos (200) salarios básicos unificados",
+      "anclas_completas": [
+        "mínimo de diez (10) y un máximo de cincuenta (50) Salarios Básicos Unificados",
+        "mínimo equivalente a cincuenta (50) salarios básicos unificados y un máximo equivalente a doscientos (200) salarios básicos unificados"
+      ],
+      "parametros_extraidos_en_vivo": {
+        "leve": [
+          10,
+          50
+        ],
+        "grave": [
+          50,
+          200
+        ]
+      },
+      "propiedad": "Continuidad de bandas sancionatorias Zonas Francas [10, 50] SBU (art. 50-26) y [50, 200] SBU (art. 50-27) sin hueco en 50 SBU.",
+      "alcance_y_exclusiones": "Verifica continuidad cerrada entre el techo de infracciones leves y el piso de infracciones graves (ambos textos parseados en vivo); el punto 50 SBU pertenece a ambas bandas por diseño gradual.",
+      "z3_base": "UNSAT",
+      "z3_mutacion_adversarial": "SAT"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D5B_01",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-164",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "conciliable_clausula_alternativa",
+      "ancla_literal": "participación accionaria, directa o indirecta, inferior al 50% y no menor al 20%",
+      "motivo": "Aunque Subsidiaria exige > 50 % y Afiliada < 50 % y ≥ 20 %, la definición de Afiliada contiene disyunción cualitativa expresa («o en la que ejerce una influencia en su gestión por la presencia de accionistas, directores, administradores o empleados comunes»), por lo que un 50 % exacto puede resultar jurídicamente conciliable."
+    },
+    {
+      "id": "D5B_02",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-95",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "categoria": "clave_ya_certificada_y_continuidad_temporal",
+      "ancla_literal": "Si al momento de notificarse con la orden de determinación faltare menos de un año para que opere la caducidad",
+      "motivo": "La clave `(codigo-tributario, art-95)` ya está certificada en `RM15` (0 solape de clave) y además el cómputo del remanente de caducidad en días/meses exactos admite integración doctrinaria."
+    },
+    {
+      "id": "D5B_03",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-9",
+      "clase_descarte": "refutacion_estructural",
+      "categoria": "supuestos_normativos_distintos",
+      "ancla_literal": "En caso de que la o las enajenaciones superen el 25% del capital suscrito y pagado",
+      "motivo": "Las menciones al 25 % en distintos numerales del art. 9 LRTI regulan supuestos de exoneración independientes y no forman una partición excluyente única."
+    },
+    {
+      "id": "D5B_04",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-170",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "umbral_etario_y_opcion_regimen",
+      "ancla_literal": "A los actuales trabajadores afiliados menores de cuarenta (40) años, los comprendidos entre cuarenta (40) y cuarenta y nueve (49) años",
+      "motivo": "El literal a) incluye a los comprendidos entre 40 y 49 años que ejerciten la opción, mientras que para quienes tienen exactamente 40 años y no ejercitan la opción existe ambigüedad literal frente a la cláusula «mayores de cuarenta (40)»; se descarta prudencialmente por régimen transitorio de opción e interpretación etaria continua (edad 40 cumplida).",
+      "modelo_dual_z3": {
+        "umbral_edad_anios": 40,
+        "modelo_punto_estricto": "SAT",
+        "testigo_punto_estricto": 40,
+        "modelo_anios_cumplidos": "UNSAT"
+      }
+    },
+    {
+      "id": "D5B_05",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-105",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "umbral_etario_continuo",
+      "ancla_literal": "Cuando en estos se utilice a niñas, niños o adolescentes menores a quince años de edad.",
+      "motivo": "Los numerales 2 y 3 distinguen «menores a quince años» frente a «mayores de quince años» en trabajos peligrosos; bajo lectura estricta hay punto exacto en 15, pero bajo lectura etaria continua de años cumplidos no existe laguna indiscutible, por lo que se descarta prudencialmente.",
+      "modelo_dual_z3": {
+        "umbral_edad_anios": 15,
+        "modelo_punto_estricto": "SAT",
+        "testigo_punto_estricto": 15,
+        "modelo_anios_cumplidos": "UNSAT"
+      }
+    },
+    {
+      "id": "D5B_06",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-167",
+      "clase_descarte": "refutacion_estructural",
+      "categoria": "sujetos_distintos",
+      "ancla_literal": "La persona mayor de dieciocho años que recurriendo al engaño tenga relaciones sexuales",
+      "motivo": "La cota > 18 años aplica al sujeto activo del delito de estupro y la cota < 18 años a la víctima (sujetos distintos, no existe hueco sobre la misma variable)."
+    },
+    {
+      "id": "D5B_07",
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-72",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "umbral_etario_continuo",
+      "ancla_literal": "Tener más de 18 años de edad cumplidos a la fecha de la solicitud;",
+      "motivo": "La frase «18 años de edad cumplidos» frente a «menores de 18 años» corresponde a la mayoría de edad civil estándar (art. 21 Código Civil), jurídicamente conciliable."
+    },
+    {
+      "id": "D5B_08",
+      "norma": "ley-organica-de-proteccion-de-datos-personales",
+      "articulo_id": "art-24",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "umbral_etario_continuo",
+      "ancla_literal": "Los adolescentes mayores de doce (12) años y menores de quince (15) años",
+      "motivo": "Aunque usa «menores de quince (15)» y «mayores de quince (15)», la edad se interpreta de forma continua conforme al Código de la Niñez y Adolescencia (15 años cumplidos habilita ejercicio directo); se documenta doble modelo Z3 y se descarta prudencialmente.",
+      "modelo_dual_z3": {
+        "umbral_edad_anios": 15,
+        "modelo_punto_estricto": "SAT",
+        "testigo_punto_estricto": 15,
+        "modelo_anios_cumplidos": "UNSAT"
+      }
+    },
+    {
+      "id": "D5B_09",
+      "norma": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+      "articulo_id": "art-170",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "categoria": "umbral_etario_continuo",
+      "ancla_literal": "Se prohíbe la participación en competencias o torneos de deportes electrónicos de niñas, niños y adolescentes menores de doce años de edad.",
+      "motivo": "Misma clasificación prudencial con doble modelo Z3: bajo punto estricto existe frontera en 12 años exactos, conciliable mediante lectura de 12 años cumplidos bajo CNA.",
+      "modelo_dual_z3": {
+        "umbral_edad_anios": 12,
+        "modelo_punto_estricto": "SAT",
+        "testigo_punto_estricto": 12,
+        "modelo_anios_cumplidos": "UNSAT"
+      }
+    },
+    {
+      "id": "D5B_10",
+      "norma": "ley-organica-de-simplificacion-y-progresividad-tributaria",
+      "articulo_id": "art-13",
+      "clase_descarte": "refutacion_estructural",
+      "categoria": "norma_reformatoria_historica_superada",
+      "ancla_literal": "ingresos netos inferiores a cien mil dólares de los Estados Unidos de América (USD$100.000,00)",
+      "motivo": "Disposición reformatoria de 2019 sobre el art. 10 num. 16 de la LRTI, cuyo régimen de gastos personales fue posteriormente sustituido por las reformas tributarias de 2021–2023."
+    }
+  ],
+  "deduplicacion": {
+    "ids_previos_151_verificados": 151,
+    "claves_previas_126_verificadas": 259,
+    "claves_previas_5a_verificadas": 25,
+    "claves_historicas_previas_verificadas": 284,
+    "descartados_historicos_pre5a": 177,
+    "descartados_historicos_5a": 25,
+    "total_descartados_historicos": 202
+  }
+}

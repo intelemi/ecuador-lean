@@ -1,0 +1,616 @@
+{
+  "bloque": "3F",
+  "area": "A6_sectorial_economico_social",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "z3_version": "5.5.0",
+  "total_normas_area": 95,
+  "total_unidades_area": 6004,
+  "hallazgos_confirmados": 3,
+  "mutaciones_z3_verificadas": 3,
+  "escalas_limpias_verificadas": 6,
+  "candidatos_descartados_total": 20,
+  "no_duplicacion_previa": {
+    "ids_historicos_verificados": 94,
+    "ids_con_pares_no_vacios": 94,
+    "colisiones_detectadas": 0,
+    "no_duplicacion_previa_verificada": true
+  },
+  "anomalias": [
+    {
+      "id": "EA15",
+      "categoria": "hueco_correspondencia_sancionatoria",
+      "severidad": "alta",
+      "normas": [
+        "ley-organica-de-educacion-intercultural"
+      ],
+      "articulos": [
+        "ley-organica-de-educacion-intercultural:art-211",
+        "ley-organica-de-educacion-intercultural:art-212"
+      ],
+      "titulo": "Hueco de correspondencia directa en LOEI art. 212: la falta estudiantil art. 211 lit. d no recibe sanción en el catálogo sancionatorio del art. 212",
+      "resumen": "El art. 211 LOEI enumera 7 faltas estudiantiles (literales a–g) cognoscibles por la Junta Distrital en conflictos no resueltos por MASC o vinculados con violencia/acoso escolar, incluyendo lit. d) «Deteriorar o destruir en forma voluntaria las instalaciones institucionales y los bienes públicos y privados». El catálogo directo del art. 212 asigna sanción únicamente a {b} (amonestación escrita), {e, f} (suspensión temporal + reincidencia de amonestación) y {a, c, g} (separación definitiva + reincidencia de suspensión), omitiendo por completo el literal d) ({a,b,c,d,e,f,g} \\ {a,b,c,e,f,g} = {d}) en la correspondencia directa del art. 212.",
+      "parseo_literal": {
+        "faltas_211": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g"
+        ],
+        "amonestacion": [
+          "b"
+        ],
+        "suspension": [
+          "e",
+          "f"
+        ],
+        "separacion": [
+          "a",
+          "c",
+          "g"
+        ]
+      },
+      "veredicto_z3": "SAT",
+      "testigo_z3": {
+        "falta_indice": 3,
+        "falta_literal": "d"
+      },
+      "citas": [
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-211",
+          "estado": "vigente",
+          "sha256_texto": "1e263c32e34b",
+          "cita": "d. Deteriorar o destruir en forma voluntaria las instalaciones institucionales y los bienes públicos y privados;"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-212",
+          "estado": "vigente",
+          "sha256_texto": "657c7c576d68",
+          "cita": "a. Serán sancionados con amonestación escrita de la autoridad competente, la falta contenida en la letra b) del Art. 211 de esta Ley;"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-212",
+          "estado": "vigente",
+          "sha256_texto": "657c7c576d68",
+          "cita": "b. Serán sancionados con la suspensión temporal de asistencia a 1 institución educativa, las faltas contenidas en las letras e) y f) del Art. 211 de esta Ley"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-212",
+          "estado": "vigente",
+          "sha256_texto": "657c7c576d68",
+          "cita": "c. Serán sancionados con la separación definitiva de la institución educativa, las faltas contenidas en las letras a), c) y g) del Art. 211 de esta Ley"
+        }
+      ]
+    },
+    {
+      "id": "EA16",
+      "categoria": "remision_relativa_rota_y_solapamiento_tipificador",
+      "severidad": "alta",
+      "normas": [
+        "ley-organica-de-educacion-intercultural"
+      ],
+      "articulos": [
+        "ley-organica-de-educacion-intercultural:art-207",
+        "ley-organica-de-educacion-intercultural:art-209",
+        "ley-organica-de-educacion-intercultural:art-210",
+        "ley-organica-de-educacion-intercultural:art-213"
+      ],
+      "titulo": "Remisión relativa desfasada en LOEI art. 210.a hacia art. 209 (muy graves) y solapamiento textual en retención deliberada de documentos académicos (art. 207.c vs. art. 209.b)",
+      "resumen": "Componente indiscutible: art. 210 lit. a (previo sumario administrativo en establecimientos públicos, municipales y fiscomisionales de promotor público) remite literalmente para faltas «catalogadas como leves» a «las infracciones contempladas en el artículo precedente» (= art. 209, muy graves, confirmado por art. 210.c), dejando vacía (UNSAT) la intersección literal para las faltas estrictamente leves del art. 207. Componente de solapamiento textual (recalificado reconociendo que *lex specialis* permite armonización interpretativa frente a Const. art. 76.5): retener deliberadamente documentos académicos de estudiantes satisface literalmente art. 207.c («bajo cualquier consideración», leve: multa 10 % o reincidencia 30 días de suspensión sin sueldo; no listada en art. 213) y art. 209.b («deliberadamente», muy grave: destitución; 21–50 RBU solidaria en art. 213).",
+      "veredicto_z3": {
+        "alcanzabilidad_literal_210a_en_207": "UNSAT",
+        "solapamiento_textual_literal_207c_209b": "SAT"
+      },
+      "testigo_z3": {
+        "retiene_doc_academicos": true,
+        "deliberada": true,
+        "previo_sumario_administrativo": true,
+        "reincidente": false,
+        "en_art207c_leve": true,
+        "en_art209b_muy_grave": true,
+        "incluida_en_art213_solidaria_por_209b": true,
+        "articulo_destino_literal_art210a": 209
+      },
+      "citas": [
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-207",
+          "estado": "vigente",
+          "sha256_texto": "cfcc8da36a9e",
+          "cita": "c. Retener bajo cualquier consideración los documentos académicos de los estudiantes;"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-209",
+          "estado": "vigente",
+          "sha256_texto": "4b5e7cdef954",
+          "cita": "b. Retener, destruir o desaparecer deliberadamente documentos oficiales de la institución educativa o documentos académicos de los estudiantes;"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-210",
+          "estado": "vigente",
+          "sha256_texto": "11d0a479698e",
+          "cita": "a. Multa equivalente al diez por ciento de su remuneración, para las catalogadas como leves, cuya imposición estará a cargo del Rector o Director de la institución educativa, a quienes incurran en las infracciones contempladas en el artículo precedente, no especificadas en los incisos siguientes."
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-210",
+          "estado": "vigente",
+          "sha256_texto": "11d0a479698e",
+          "cita": "En caso de reincidencia, el infractor será sancionado con suspensión sin sueldo por treinta días."
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-210",
+          "estado": "vigente",
+          "sha256_texto": "11d0a479698e",
+          "cita": "c. Destitución a quienes incurran en las infracciones catalogadas como muy graves, así como a las relacionadas con actos o delitos de violencia sexual previstos en el artículo precedente"
+        },
+        {
+          "norma": "ley-organica-de-educacion-intercultural",
+          "articulo_id": "art-213",
+          "estado": "vigente",
+          "sha256_texto": "5b055d5ebd14",
+          "cita": "En caso de infracciones muy graves de acuerdo al artículo 209 de esta Ley, con una multa entre veintiuno a cincuenta remuneraciones básicas unificadas"
+        }
+      ]
+    },
+    {
+      "id": "EA17",
+      "categoria": "contradiccion_clasificacion_interna",
+      "severidad": "alta",
+      "normas": [
+        "ley-organica-para-fomentar-la-produccion-comercializacion-indust"
+      ],
+      "articulos": [
+        "ley-organica-para-fomentar-la-produccion-comercializacion-indust:art-43",
+        "ley-organica-para-fomentar-la-produccion-comercializacion-indust:art-45",
+        "ley-organica-para-fomentar-la-produccion-comercializacion-indust:art-46",
+        "ley-organica-para-fomentar-la-produccion-comercializacion-indust:art-47"
+      ],
+      "titulo": "Contradicción normativa interna de clasificación en Ley de la Leche: art. 46 encabeza 'faltas graves' pero su numeral 3 tipifica expresamente 'infracción leve' (3 SBU)",
+      "resumen": "Anomalía textual indiscutible: el art. 46 encabeza «Serán consideradas faltas graves las siguientes:», pero su propio numeral 3 dispone literalmente «Incurrirán en infracción leve...» con multa de 3 SBU, asignando a la misma conducta dos categorías excluyentes (grave ∧ leve -> UNSAT). Observación cuantitativa derivada (sin afirmar que el art. 43 exija monotonía monetaria estricta por clase): bajo lectura literal de num. 3 como leve, su multa (3 SBU) excede 15x el techo leve del art. 45 (0,20 SBU) y supera la falta grave art. 46.1 (2 SBU), produciendo que en concurrencia (art. 43) la falta grave (2 SBU) sea menos gravosa económicamente que la calificada como leve (3 SBU).",
+      "parseo_literal": {
+        "clase_header_lbl": "graves",
+        "clase_header_ord": 2,
+        "clase_num3_lbl": "leve",
+        "clase_num3_ord": 1,
+        "multa_46_1_sbu": 2,
+        "multa_46_3_sbu": 3
+      },
+      "veredicto_z3": {
+        "consistencia_clasificacion_46_3": "UNSAT",
+        "observacion_cuantitativa_art43_46_1_vs_46_3": "SAT"
+      },
+      "testigo_z3": {
+        "sbu_centavos": 46000,
+        "multa_art46_1_centavos": 92000,
+        "multa_art46_3_centavos": 138000,
+        "clase_art46_1": "grave",
+        "clase_literal_art46_3": "leve",
+        "clase_encabezado_art46": "grave"
+      },
+      "citas": [
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-43",
+          "estado": "vigente",
+          "sha256_texto": "7020d8b3f630",
+          "cita": "En caso de concurrencia de faltas se sancionará con la falta mas grave."
+        },
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-45",
+          "estado": "vigente",
+          "sha256_texto": "5280aeccbc26",
+          "cita": "Será sancionado con multa del 20% de un salario básico del trabajador en general"
+        },
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-46",
+          "estado": "vigente",
+          "sha256_texto": "fb51d2872888",
+          "cita": "Serán consideradas faltas graves las siguientes:"
+        },
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-46",
+          "estado": "vigente",
+          "sha256_texto": "fb51d2872888",
+          "cita": "3. Incurrirán en infracción leve las personas naturales que no verifiquen el registro del hato ganadero productor de leche"
+        },
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-46",
+          "estado": "vigente",
+          "sha256_texto": "fb51d2872888",
+          "cita": "Será sancionado con multa de tres salarios básicos del trabajador en general."
+        },
+        {
+          "norma": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+          "articulo_id": "art-47",
+          "estado": "vigente",
+          "sha256_texto": "3ab4a43cd9bd",
+          "cita": "Será sancionado con multa de cinco salarios básicos del trabajador en general, decomiso o destrucción de dichos alimentos"
+        }
+      ]
+    }
+  ],
+  "mutaciones_z3": [
+    {
+      "id": "EA15",
+      "original": "SAT",
+      "mutacion_correctiva": "UNSAT",
+      "contramutacion_restaurada": "SAT",
+      "descripcion": "Mutar el texto fuente de LOEI art. 212 añadiendo literal d) en inciso b) voltea el parser + Z3 de SAT a UNSAT; restaurar el texto oficial devuelve SAT (testigo único d)."
+    },
+    {
+      "id": "EA16",
+      "original": {
+        "remision_210a": "UNSAT",
+        "solapamiento_textual": "SAT"
+      },
+      "mutacion_correctiva": {
+        "remision_210a": "SAT",
+        "solapamiento_textual": "UNSAT"
+      },
+      "contramutacion_restaurada": {
+        "remision_210a": "UNSAT",
+        "solapamiento_textual": "SAT"
+      },
+      "descripcion": "Corregir destino de art. 210.a a art. 207 y aplicar lectura lex specialis en art. 207.c voltea ambos veredictos (UNSAT/SAT -> SAT/UNSAT); revertir restaura UNSAT/SAT."
+    },
+    {
+      "id": "EA17",
+      "original": {
+        "clasificacion": "UNSAT",
+        "observacion_cuantitativa": "SAT"
+      },
+      "mutacion_correctiva": {
+        "clasificacion": "SAT",
+        "observacion_cuantitativa": "UNSAT"
+      },
+      "contramutacion_restaurada": {
+        "clasificacion": "UNSAT",
+        "observacion_cuantitativa": "SAT"
+      },
+      "descripcion": "Mutar el texto fuente de art. 46 num. 3 de «infracción leve» a «infracción grave» voltea el parser + Z3 de UNSAT/SAT a SAT/UNSAT; restaurar el texto oficial devuelve UNSAT/SAT."
+    }
+  ],
+  "escalas_limpias": [
+    {
+      "id": "ESCALA_A6_01",
+      "norma": "ley-organica-de-recursos-hidricos-usos-y-aprovechamiento-del-agua",
+      "articulo_id": "art-162",
+      "descripcion": "Escala pecuniaria LORHUAA [1,10], [11,50], [51,150] SBU: partición entera exacta de [1,150]",
+      "z3_hueco": "UNSAT",
+      "z3_solape": "UNSAT",
+      "mutacion_hueco": "SAT",
+      "restauracion_hueco": "UNSAT"
+    },
+    {
+      "id": "ESCALA_A6_02",
+      "norma": "ley-organica-de-telecomunicaciones",
+      "articulo_id": "art-121 / art-122",
+      "descripcion": "Escalas LOTEL: 3 clases porcentuales (0,001%-0,1% en cienmilésimas) y 4 clases supletorias SBU [1,2000]",
+      "z3_pct_particion": "hueco=UNSAT, solape=UNSAT, mut_hueco=SAT, rest=UNSAT",
+      "z3_sbu_particion": "hueco=UNSAT, solape=UNSAT, mut_solape=SAT, rest=UNSAT"
+    },
+    {
+      "id": "ESCALA_A6_03",
+      "norma": "ley-organica-de-comunicacion",
+      "articulo_id": "art-106",
+      "descripcion": "Reparto progresivo del espectro: comunitario <= 34 %, público <= 10 %, pub+priv >= 66 %, cierre 100 %",
+      "z3_factible_progresivo_com20": "SAT",
+      "z3_factible_techo_com34": "SAT",
+      "mutacion_com35_rechazada": "UNSAT",
+      "mutacion_pub11_rechazada": "UNSAT",
+      "mutacion_sistema_inconsistente": "UNSAT",
+      "restauracion_factible": "SAT"
+    },
+    {
+      "id": "ESCALA_A6_04",
+      "norma": "ley-de-desarrollo-de-puerto-bolivar",
+      "articulo_id": "art-1 / art-2",
+      "descripcion": "Repartos Puerto Bolívar: 50/50 (art. 1), GAD El Oro 70+10+10+10=100 % y GAD Machala 90+10=100 % (art. 2)",
+      "z3_art1": "orig=UNSAT, mut=SAT, rest=UNSAT",
+      "z3_art2_el_oro": "orig=UNSAT, mut=SAT, rest=UNSAT",
+      "z3_art2_machala": "orig=UNSAT, mut=SAT, rest=UNSAT"
+    },
+    {
+      "id": "ESCALA_A6_05",
+      "norma": "ley-organica-de-salud-mental",
+      "articulo_id": "art-70 / art-72 / art-74",
+      "descripcion": "Salud Mental: multas no decrecientes [5,10],[10,20],[20,40] SBU y suspensiones partición exacta [1,30],[31,90],[91,180] d",
+      "z3_multas": "hueco=UNSAT, viol_mon=UNSAT, mut_hueco=SAT, rest=UNSAT",
+      "z3_suspensiones": "hueco=UNSAT, solape=UNSAT, mut_hueco=SAT, rest=UNSAT"
+    },
+    {
+      "id": "ESCALA_A6_06",
+      "norma": "ley-organica-de-sanidad-agropecuaria / ley-general-de-los-servicios-postales",
+      "articulo_id": "arts. 76–78 / arts. 45–47",
+      "descripcion": "Particiones pecuniarias limpias: Sanidad Agropecuaria [1,2]∪[3,4]∪[5,6] y Servicios Postales [1,3]∪[4,6]∪[7,9] SBU",
+      "z3_sanidad": "hueco=UNSAT, solape=UNSAT, mut_hueco=SAT, rest=UNSAT",
+      "z3_postales": "hueco=UNSAT, solape=UNSAT, mut_solape=SAT, rest=UNSAT"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "DESCARTE_A6_01",
+      "norma": "ley-organica-del-servicio-publico-de-energia-electrica",
+      "articulos": [
+        "art-66",
+        "art-68"
+      ],
+      "metodo": "z3_sat",
+      "motivo": "Art. 66 fija rango general [2, 40] SBU y art. 68 fija «hasta 2 SBU» para consumidor final no reincidente (hasta 4 SBU en reincidencia): bajo lectura conjuntiva art. 66∧68 la intersección es {2 SBU} (SAT en Z3); bajo especialidad de art. 68 rige el techo <= 2 SBU sin piso inventado.",
+      "evidencia_z3": {
+        "veredicto": "SAT",
+        "interseccion_conjuntiva_sbu": [
+          2
+        ],
+        "nota_especialidad": "Bajo lectura conjuntiva art. 66∧68 el rango colapsa a {2 SBU} (reincidencia [2,4] SBU); bajo especialidad de art. 68 el techo es <= 2 SBU sin piso de 1 SBU inventado."
+      }
+    },
+    {
+      "id": "DESCARTE_A6_02",
+      "norma": "ley-organica-de-educacion-superior",
+      "articulos": [
+        "art-60",
+        "art-62"
+      ],
+      "metodo": "z3_sat",
+      "motivo": "Los porcentajes de cogobierno se calculan sobre denominadores diferenciados y no como partición de 100 %: art. 60 (modulado) fija 25–50 % excluyendo rector y vicerrectores del padrón académico; art. 62 fija 1–5 % sobre el total del personal académico con voto (SAT en Z3, ej. 100 académicos, 4 autoridades excluidas, 24 estudiantes = 25 % de 96, 3 servidores = 3 % de 100).",
+      "evidencia_z3": {
+        "veredicto": "SAT",
+        "testigo": {
+          "docentes_art62": 100,
+          "autoridades_excluidas_art60": 4,
+          "denominador_est_art60": 96,
+          "estudiantes": 24,
+          "servidores": 3
+        }
+      }
+    },
+    {
+      "id": "DESCARTE_A6_03",
+      "norma": "ley-de-mineria",
+      "articulos": [
+        "art-133-innum-3",
+        "art-134-innum-1",
+        "art-138-innum-1"
+      ],
+      "metodo": "z3_particion_entera_unsat",
+      "motivo": "Las 6 subcategorías de producción entre pequeña y mediana minería (300/301, 1000/1001 cielo abierto, 1500/1501 aluvial, 1000/1001 no metálicos, 800/801 terrazas, 500/501 cantera) son particiones enteras contiguas sin huecos ni solapes (UNSAT en Z3); minería artesanal es régimen habilitante diferenciado.",
+      "evidencia_z3": {
+        "veredicto": "UNSAT_6_FRONTERAS_LIMPIAS",
+        "fronteras": {
+          "metalicos_subterranea": "hueco=UNSAT, solape=UNSAT",
+          "metalicos_cielo_abierto": "hueco=UNSAT, solape=UNSAT",
+          "metalicos_aluvial": "hueco=UNSAT, solape=UNSAT",
+          "no_metalicos": "hueco=UNSAT, solape=UNSAT",
+          "construccion_terrazas_aluviales": "hueco=UNSAT, solape=UNSAT",
+          "construccion_roca_dura_cantera": "hueco=UNSAT, solape=UNSAT"
+        }
+      }
+    },
+    {
+      "id": "DESCARTE_A6_04",
+      "norma": "ley-organica-de-comunicacion",
+      "articulos": [
+        "art-97"
+      ],
+      "metodo": "z3_sat",
+      "motivo": "El 60 % de producción nacional se mide sobre el horario apto para todo público y el 10 % independiente (incluido dentro de la producción nacional) sobre la programación total diaria excluyendo publicidad/televenta: sistema de bases diferenciadas factible (SAT en Z3).",
+      "evidencia_z3": {
+        "veredicto": "SAT",
+        "testigo": {
+          "min_total_sin_publi": 1200,
+          "min_apto_todo_publico": 900,
+          "min_nacional": 540,
+          "min_independiente": 120
+        }
+      }
+    },
+    {
+      "id": "DESCARTE_A6_05",
+      "norma": "ley-organica-para-la-transformacion-digital-y-audiovisual",
+      "articulos": [
+        "art-20-s",
+        "art-20-t",
+        "art-20-u"
+      ],
+      "metodo": "z3_monotonia_debil_unsat",
+      "motivo": "Ambas escalas (1–10, 10–20, 20–40 SBU en sector público; 0,1–0,7 %, 0,7–1,0 %, 1,0–1,5 % volumen de negocio en privado/EP) son no decrecientes (monotonía débil con extremos compartidos 10/20 SBU y 0,7 %/1,0 %), sin huecos ni inversiones (UNSAT en Z3).",
+      "evidencia_z3": {
+        "veredicto": "UNSAT_SIN_INVERSION_NI_HUECO",
+        "publico_sbu": "hueco=UNSAT, viol_mon=UNSAT",
+        "privado_decimas_pct": "hueco=UNSAT, viol_mon=UNSAT"
+      }
+    },
+    {
+      "id": "DESCARTE_A6_06",
+      "norma": "ley-organica-de-navegacion-gestion-de-la-seguridad-y-proteccion-maritima-y-fluvial-en-los-espacios-acuaticos",
+      "articulos": [
+        "art-129",
+        "art-131"
+      ],
+      "metodo": "z3_inclusion_rango_unsat",
+      "motivo": "Las 5 multas tasadas de tercera clase (10, 15, 20, 25, 100 SBU) caen todas dentro del rango [10, 100] SBU (UNSAT en Z3 para existencia fuera de rango) y art. 131 consagra absorción expresa por la más grave.",
+      "evidencia_z3": {
+        "veredicto": "UNSAT",
+        "multas_sbu": [
+          10,
+          15,
+          20,
+          25,
+          100
+        ]
+      }
+    },
+    {
+      "id": "DESCARTE_A6_07",
+      "norma": "ley-organica-de-telecomunicaciones",
+      "articulos": [
+        "art-118",
+        "art-119"
+      ],
+      "metodo": "sujetos_disjuntos",
+      "motivo": "Incumplir disposiciones de compartición de infraestructura en art. 118 lit. b num. 27 (2.ª clase) aplica a poseedores de títulos habilitantes, mientras art. 119 lit. a num. 2 (3.ª clase) aplica a no poseedores."
+    },
+    {
+      "id": "DESCARTE_A6_08",
+      "norma": "ley-organica-de-aviacion-civil",
+      "articulos": [
+        "art-161",
+        "art-162",
+        "art-164",
+        "art-165",
+        "art-167",
+        "art-170"
+      ],
+      "metodo": "sujetos_disjuntos",
+      "motivo": "Conductas análogas (búsqueda y salvamento, registros, inspección) tipifican sujetos distintos: explotadores (arts. 161–163), comandante (164–166), tripulación (167–169) y personal técnico de tierra (170–172)."
+    },
+    {
+      "id": "DESCARTE_A6_09",
+      "norma": "ley-organica-para-el-desarrollo-de-la-acuicultura-y-pesca",
+      "articulos": [
+        "art-207",
+        "art-215"
+      ],
+      "metodo": "ambitos_distintos",
+      "motivo": "Art. 207 (1–100 RBU) rige sanciones acuícolas y art. 215 (1–1500 SBU) rige sanciones pesqueras; ámbitos sectoriales separados."
+    },
+    {
+      "id": "DESCARTE_A6_10",
+      "norma": "ley-organica-de-salud",
+      "articulos": [
+        "art-241",
+        "art-243",
+        "art-246",
+        "art-249"
+      ],
+      "metodo": "subunidades_disjuntas",
+      "motivo": "Las citas repetidas a art. 74 (inc. 1 vs. inc. 2) y art. 202 (literales a, b, c, d) recaen sobre subunidades distintas; las remisiones a derogados ya están certificadas en DD24–DD30."
+    },
+    {
+      "id": "DESCARTE_A6_11",
+      "norma": "ley-general-de-los-servicios-postales",
+      "articulos": [
+        "art-42",
+        "art-43",
+        "art-47",
+        "art-48"
+      ],
+      "metodo": "consecuencias_distintas",
+      "motivo": "Art. 43 (1 año desde cometimiento) agrava la multa pecuniaria al máximo de la clase, mientras art. 47 (mismo año calendario) cancela el título habilitante por reincidencia muy grave: consecuencias jurídicas distintas."
+    },
+    {
+      "id": "DESCARTE_A6_12",
+      "norma": "codigo-organico-del-ambiente",
+      "articulos": [
+        "art-323",
+        "art-324",
+        "art-325",
+        "art-326",
+        "art-327",
+        "art-328"
+      ],
+      "metodo": "ya_certificado_historico",
+      "motivo": "La ambigüedad de fronteras 1, 5 y 10 FB del art. 323 ya fue certificada en Bloque 1 como ET06 (se integra en motor A6 con abstención, sin duplicar hallazgo); atenuantes/agravantes ±50 % y pronto pago -10 % son consistentes."
+    },
+    {
+      "id": "DESCARTE_A6_13",
+      "norma": "ley-organica-para-la-regulacion-y-control-del-tabaco",
+      "articulos": [
+        "art-32",
+        "art-33",
+        "art-34",
+        "art-35",
+        "art-36",
+        "disposicion-transitoria-tercera"
+      ],
+      "metodo": "ya_certificado_historico",
+      "motivo": "Arts. 32–36 diferencian regímenes por sujeto/conducta con escalamiento de multa a clausura temporal (1–8 d / 15 d) y exención expresa de clausura para instituciones de salud, educativas y sector público (sin contradicción lógica); la discrepancia letras/cifras de DT Tercera ya está certificada como D02."
+    },
+    {
+      "id": "DESCARTE_A6_14",
+      "norma": "ley-para-prevenir-y-reducir-la-perdida-y-el-desperdicio-de-alimen",
+      "articulos": [
+        "art-26"
+      ],
+      "metodo": "ya_certificado_historico",
+      "motivo": "La autorreferencia circular en art. 26 («literal b) del artículo 26») ya fue certificada en Bloque 1 como RC03."
+    },
+    {
+      "id": "DESCARTE_A6_15",
+      "norma": "ley-organica-de-comunicacion",
+      "articulos": [
+        "art-106"
+      ],
+      "metodo": "escala_limpia_verificada",
+      "motivo": "Reparto progresivo del espectro radioeléctrico verificado limpio en Z3 (ESCALA_A6_03: comunitario <= 34 %, público <= 10 %, público+privado >= 66 %, cierre 100 %)."
+    },
+    {
+      "id": "DESCARTE_A6_16",
+      "norma": "ley-de-desarrollo-de-puerto-bolivar",
+      "articulos": [
+        "art-1",
+        "art-2"
+      ],
+      "metodo": "escala_limpia_verificada",
+      "motivo": "Repartos de ingresos portuarios verificados exactos al 100 % en Z3 con mutación y restauración de los 3 repartos (ESCALA_A6_04)."
+    },
+    {
+      "id": "DESCARTE_A6_17",
+      "norma": "ley-organica-de-recursos-hidricos-usos-y-aprovechamiento-del-agua",
+      "articulos": [
+        "art-160",
+        "art-162"
+      ],
+      "metodo": "escala_limpia_verificada",
+      "motivo": "Escala [1,10], [11,50], [51,150] SBU verificada limpia en Z3 (ESCALA_A6_01) con regla de absorción expresa en art. 160."
+    },
+    {
+      "id": "DESCARTE_A6_18",
+      "norma": "ley-organica-de-salud-mental",
+      "articulos": [
+        "art-70",
+        "art-72",
+        "art-74"
+      ],
+      "metodo": "escala_limpia_verificada",
+      "motivo": "Tanto las multas no decrecientes [5,10], [10,20], [20,40] SBU como las suspensiones [1,30], [31,90], [91,180] días están verificadas limpias en Z3 con mutación y restauración (ESCALA_A6_05)."
+    },
+    {
+      "id": "DESCARTE_A6_19",
+      "norma": "ley-organica-del-sistema-nacional-de-infraestructura-vial-del-tra",
+      "articulos": [
+        "art-52",
+        "art-53"
+      ],
+      "metodo": "lex_specialis",
+      "motivo": "Art. 53 lit. a (destruir elementos de orientación y seguridad de la circulación, 5–10 SBU) especializa expresamente a art. 52 lit. b (destruir obra o instalación general, 2–4 SBU)."
+    },
+    {
+      "id": "DESCARTE_A6_20",
+      "norma": "ley-organica-del-sistema-nacional-de-infraestructura-vial-del-tra",
+      "articulos": [
+        "art-49",
+        "art-51",
+        "art-52"
+      ],
+      "metodo": "remision_reglamentaria_y_condicion_art49",
+      "motivo": "Retirado de anomalías certificadas tras revisión independiente: art. 49 condiciona las infracciones a acciones u omisiones que causen perjuicio o daño a la infraestructura vial, ambos literales 51.f y 52.f remiten expresamente al Reglamento General (fuera del corpus) y art. 51 fija techo «hasta un SBU» (cota superior, no multa fija de 1 SBU)."
+    }
+  ]
+}

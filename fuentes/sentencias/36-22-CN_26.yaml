@@ -1,0 +1,26 @@
+sentencia: 36-22-CN/26
+caso: 36-22-CN
+tipo: CN
+fecha: '2026-05-14'
+registro_oficial: Edición Constitucional No. 257, 2026-06-15
+fuente: pdf
+decision_literal: '1. Absolver la consulta de constitucionalidad de norma en el marco de los casos en concreto, en los siguientes términos: La aplicación de la disposición de la terminación por el cumplimiento de plazo de un año del contrato especial emergente establecido en el artículo 19 de la LOAH, requiere de una interpretación conforme a la Constitución. [...] 2. Declarar que la presente sentencia tiene efectos para el caso concreto y para casos análogos, de conformidad con el numeral 2 del artículo 143 de la LOGJCC.'
+efectos:
+- slug: ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar
+  unidad: art-19
+  alcance: artículo
+  accion: modulado
+  detalle: Si al vencer el plazo la trabajadora está embarazada o en lactancia, se extiende el contrato hasta el fin de la lactancia, sin volverlo indefinido, o se usa otra modalidad con continuidad y condiciones iguales o mejores.
+  texto_expulsado: ''
+  texto_modulacion: 'requiere de una interpretación conforme a la Constitución. Esto es que, en atención a la protección laboral y reforzada de las mujeres embarazadas y en periodo de lactancia, así como los derechos relacionados (en particular, artículos 43, 331 y 332 de la CRE), corresponde: i) la extensión del contrato laboral hasta que finalice el periodo de lactancia, sin que esto implique dar el carácter de estabilidad indefinida al contrato especial emergente; o, ii) que se acuda a otras modalidades de contratación que garantice continuidad y las mismas o mejores condiciones laborales de cargo o remuneración hasta la culminación del periodo de lactancia. Esto en el siguiente supuesto fáctico: cuando la terminación se realizó por cumplimiento del plazo, y la persona trabajadora se encuentra en estado de embarazo o en periodo de lactancia.'
+  efectos_desde: no fijado (caso concreto y casos análogos)
+  unidad_texto: artículo 19 (regla de terminación del contrato especial emergente por cumplimiento del plazo máximo de un año)
+  norma_nombre: Ley Orgánica de Apoyo Humanitario para Combatir la Crisis Sanitaria derivada del Covid-19 (LOAH)
+  via: ''
+  tipo_decision: consulta absuelta con interpretación conforme (control concreto, efectos inter partes y para casos análogos)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'La sentencia no individualiza un inciso: la regla juzgada combina el inciso segundo (plazo máximo de un año) y el de terminación al vencer el plazo; se mantiene «artículo».'
+efectos_en_el_tiempo: Efectos para el caso concreto y casos análogos (art. 143.2 LOGJCC). Sin fecha de inicio fijada.
+fecha_registro_oficial: '2026-06-15'
+notas: 'Ficha CCE vacía; norma identificada en los párrs. 11 y 29 (LOAH, R.O. 229-S, 22-06-2020). Ajeno a esta sentencia: el párr. 11 recuerda que la 49-20-IN/25 expulsó la frase «o si la terminación se da por decisión unilateral del empleador» del art. 19, pero el corpus (base 2025-03) aún la conserva.'

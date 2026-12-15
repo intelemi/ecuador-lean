@@ -1,0 +1,258 @@
+[
+  {
+    "sentencia": "392-22-EP/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección contra autos judiciales; la resolutiva no declara inconstitucional ni condiciona ninguna norma con rango de ley",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 392-22-EP. 2. Declarar que los autos de 14 de octubre y 17 de noviembre de 2021, dictados por la Unidad Judicial de Trabajo con sede en el cantón Guayaquil, provincia del Guayas, vulneraron el derecho a la defensa y al debido proceso en la garantía de la motivación, previstos en el artículo 76 numeral 7 y 76 numeral 7 literal l de la Constitución.",
+    "efectos_en_el_tiempo": "Medidas de reparación integral (resolutiva 3): dejar sin efecto los autos y las actuaciones posteriores; devolución de montos en el plazo máximo de noventa días desde la notificación (3.3). No son efectos sobre normas.",
+    "efectos": []
+  },
+  {
+    "sentencia": "4-21-IA/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución de la SEPS (SEPS-IFPS-IGPJ-2013-036), acto administrativo de efectos generales; se desestima la acción",
+    "decision_literal": "(i) Desestimar la acción pública de inconstitucionalidad 4-21-IA respecto de la resolución SEPS-IFPS-IGPJ-2013-036.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "4-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 110 de la Ley Orgánica de las Personas con Discapacidad ... 3. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 111 de la Ley Orgánica de las Personas con Discapacidad ... 4. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 94 numeral 17 de la Ley Orgánica de Gestión de la Identidad y Datos Civiles ... 5. Diferir los efectos de esta sentencia un plazo de 6 meses contados a partir de la fecha de publicación de la sentencia en el Registro Oficial. Por tanto, los textos normativos referidos en los decisorios 2, 3 y 4 supra entrarán en vigencia al cabo de dicho plazo.",
+    "efectos_en_el_tiempo": "Diferidos 6 meses contados desde la publicación de la sentencia en el Registro Oficial; los textos de los decisorios 2, 3 y 4 entran en vigencia al cabo de ese plazo. Además, el decisorio 6 ordena emitir en 6 meses la regulación del mecanismo de ocultamiento y del mecanismo alternativo (informe a la Corte al cabo de 6 meses).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de las Personas con Discapacidad",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-las-personas-con-discapacidad",
+        "slug_motivo": "",
+        "unidad_id": "art-110",
+        "unidad_texto": "artículo 110",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad aditiva con efectos diferidos",
+        "detalle": "Se añade al procedimiento de acreditación que la cédula de identidad incluya la condición de discapacidad, su tipo o nivel, salvo que el titular manifieste expresamente su voluntad de ocultarla; y que las personas con discapacidad residentes en el exterior acreditadas puedan solicitar su retorno al país.",
+        "texto_expulsado": "",
+        "texto_modulacion": "Art. 110.- Procedimiento de acreditación.- Una vez realizada la calificación de la discapacidad y el registro por parte de la unidad competente, el ente rector del Sistema Nacional de Salud remitirá la información a la Dirección General de Registro Civil, Identificación y Cedulación, para que se incluya en la cédula de identidad la condición de discapacidad, su tipo o nivel, salvo que el titular, de forma directa o a través de su representante legal, manifieste de forma expresa su voluntad de ocultar del documento dicha información. Las personas con discapacidad residentes en el exterior que han sido acreditadas, podrán solicitar su retorno al país, donde recibirán el apoyo económico y social de conformidad con el reglamento de esta Ley.",
+        "efectos_desde": "diferido 6 meses desde publicación en el R.O.",
+        "duda": "La ficha y el escrito de demanda citan el «artículo 11» de la Ley Orgánica de Discapacidades; la resolutiva numera 110 y 111 de la «Ley Orgánica de las Personas con Discapacidad». No verifiqué en el texto completo la correspondencia 11 a 110. Slug alternativo en el índice: ley-organica-de-discapacidades."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de las Personas con Discapacidad",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-las-personas-con-discapacidad",
+        "slug_motivo": "",
+        "unidad_id": "art-111",
+        "unidad_texto": "artículo 111",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad aditiva con efectos diferidos",
+        "detalle": "Se añade que la cédula que acredita la discapacidad es el único documento requerido para todo trámite público o privado, salvo que la información haya sido ocultada a solicitud del titular, en cuyo caso se acredita por el mecanismo alternativo del Registro Civil; y que el certificado de votación no será exigido para ningún trámite.",
+        "texto_expulsado": "",
+        "texto_modulacion": "Art. 111.- Documento habilitante.- La cédula de identidad que acredite la condición de discapacidad, de acuerdo con la calificación y el registro correspondiente, es suficiente para acogerse a los derechos y medidas de acción afirmativa de esta Ley. Así mismo es el único documento requerido para todo trámite en los sectores público y privado, salvo que la información sobre discapacidad haya sido ocultada por solicitud del titular o de su representante legal, en cuyo caso podrá acreditar su condición mediante el mecanismo alternativo implementado por la Dirección General del Registro Civil, Identificación y Cedulación. El certificado de votación no será exigido para ningún trámite público o privado.",
+        "efectos_desde": "diferido 6 meses desde publicación en el R.O.",
+        "duda": "Misma observación que el artículo 110 sobre la numeración respecto del artículo 11 demandado."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-94",
+        "unidad_texto": "numeral 17 del artículo 94",
+        "alcance": "numeral",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad aditiva con efectos diferidos",
+        "detalle": "La cédula de identidad debe incluir, como numeral 17 del contenido, la condición de discapacidad y porcentaje, salvo que el titular haya manifestado expresamente su voluntad de ocultarlo.",
+        "texto_expulsado": "",
+        "texto_modulacion": "Art. 94.- Contenido. La cédula de identidad contendrá en su encabezamiento la leyenda: “República del Ecuador. Dirección General de Registro Civil, Identificación y Cedulación” y, al menos, los siguientes datos: […] 17. Condición de discapacidad y porcentaje, salvo que el titular, de forma directa o a través de su representante legal, haya manifestado de forma expresa su voluntad de ocultar del documento dicha información.",
+        "efectos_desde": "diferido 6 meses desde publicación en el R.O.",
+        "duda": "El índice clasifica esta ley como ley-ordinaria; la sentencia la llama Ley Orgánica. Se propone ley-organica según el nombre citado en la resolutiva."
+      }
+    ]
+  },
+  {
+    "sentencia": "4-24-CN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma 4-24-CN, en el marco del caso concreto, en los siguientes términos: La aplicación de la regla normativa que establece el requisito de mayoría de edad para la rectificación del dato relativo a la identidad de género, reproducida en los artículos 94 de la LOGIDC y 32 del Reglamento, resulta inconstitucional en el siguiente supuesto fáctico: i) cuando la solicitud de rectificación de la mención del género en los documentos de identidad es presentada por una persona adolescente; ii) con el acompañamiento de sus representantes legales, y, iii) se encuentra respaldada por informes psicosociales que acreditan, a partir de una evaluación individualizada, que cuenta con un grado suficiente de madurez para adoptar decisiones libres, informadas y voluntarias en relación con su identidad de género. 2. Declarar que la presente sentencia tiene efectos para el caso concreto y para casos análogos, de conformidad con el numeral 2 del artículo 143 de la LOGJCC.",
+    "efectos_en_el_tiempo": "No se establece diferimiento en la resolutiva. Efectos para el caso concreto y para casos análogos (numeral 2 del artículo 143 de la LOGJCC); difusión al Registro Civil y al Consejo de la Judicatura en 15 días.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-94",
+        "unidad_texto": "artículo 94 (requisito de mayoría de edad para la rectificación del dato de género; la resolutiva no identifica el inciso o numeral)",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "consulta absuelta: aplicación inconstitucional en un supuesto fáctico, con requisitos para adolescentes",
+        "detalle": "El requisito de mayoría de edad para rectificar la mención de género no se aplica a una persona adolescente que cumple los tres requisitos concurrentes (acompañamiento de sus representantes legales, informes psicosociales y madurez suficiente acreditada individualmente). Es un condicionamiento de la aplicación, no una expulsión del texto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "el acompañamiento de sus representantes legales y el respaldo de informes psicosociales provenientes de profesionales acreditados o de órganos técnicos públicos competentes que sean considerados por dicha autoridad administrativa de conformidad con lo dispuesto en la sección 6 supra.",
+        "efectos_desde": "no especificado en la resolutiva (efectos para el caso concreto y casos análogos)",
+        "duda": "No pude identificar el inciso o numeral exacto del artículo 94 que contiene el requisito de mayoría de edad (la resolutiva lo describe como regla reproducida en el art. 94); habría que ver el texto completo. El índice clasifica esta ley como ley-ordinaria; se propone ley-organica según el nombre citado. La resolutiva también alcanza al artículo 32 del Reglamento, que no se lista por ser reglamento."
+      }
+    ]
+  },
+  {
+    "sentencia": "40-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad sustitutiva del inciso cuarto del artículo 281 del Código Orgánico Administrativo. 3. La disposición jurídica cuya inconstitucionalidad sustitutiva se ha declarado, deberá quedar configurada en el siguiente sentido: La o el coactivado puede hacer que cesen las medidas cautelares presentando, a satisfacción del órgano ejecutor, una póliza o garantía bancaria, incondicional y de cobro inmediato, por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo y los intereses devengados hasta la fecha de su emisión.",
+    "efectos_en_el_tiempo": "No se establece diferimiento en la resolutiva.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Administrativo",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-administrativo",
+        "slug_motivo": "",
+        "unidad_id": "art-281",
+        "unidad_texto": "inciso cuarto del artículo 281",
+        "alcance": "inciso",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad sustitutiva",
+        "detalle": "Se sustituye el inciso cuarto: la garantía bancaria para levantar las medidas cautelares cubre el valor del título de crédito y los intereses devengados hasta su emisión, y no el capital, los intereses que se generen el siguiente año ni las costas.",
+        "texto_expulsado": "por el valor total del capital, los intereses devengados y aquellos que se generen en el siguiente año y las costas del procedimiento",
+        "texto_modulacion": "La o el coactivado puede hacer que cesen las medidas cautelares presentando, a satisfacción del órgano ejecutor, una póliza o garantía bancaria, incondicional y de cobro inmediato, por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo y los intereses devengados hasta la fecha de su emisión.",
+        "efectos_desde": "no indicado en la resolutiva (sin diferimiento expreso)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "40-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la acción y la norma queda intacta; las resoluciones MDT-2022-002 y MDT-2022-003 son resoluciones, fuera de rango de ley",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 40-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de las Entidades de Seguridad Ciudadana y Orden Público",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+        "slug_motivo": "",
+        "unidad_id": "art-89",
+        "unidad_texto": "artículo 89",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "La norma demandada se mantiene vigente sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "41-19-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la acción y las normas quedan intactas",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 41-19-IN. 2. Notifíquese, publíquese y archívese.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-298",
+        "unidad_texto": "numerales 6, 13, 14, 15, 16, 18, 19 y 20 del artículo 298",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "La acción se desestima respecto de los numerales impugnados, que se mantienen vigentes.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha está vacía; la norma se identificó por el resumen y los antecedentes del texto completo. La resolutiva no distingue por disposición. Quedan fuera por ser reglamento el artículo 6.2 del Reglamento de comprobantes de venta, retención y documentos complementarios."
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-299",
+        "unidad_texto": "numerales 3, 5 y 6 del artículo 299",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "La acción se desestima respecto de los numerales impugnados, que se mantienen vigentes.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Misma observación sobre la resolutiva genérica."
+      },
+      {
+        "norma_nombre": "Código Tributario",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-tributario",
+        "slug_motivo": "",
+        "unidad_id": "art-164",
+        "unidad_texto": "artículo 164 (medidas precautelatorias)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "La acción se desestima respecto del artículo 164, que se mantiene vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Misma observación sobre la resolutiva genérica."
+      }
+    ]
+  },
+  {
+    "sentencia": "41-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del GAD Municipal de Ambato (Ordenanza de Organización y Funcionamiento del Concejo Municipal, artículo 31); se desestima la acción",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 41-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "41-22-CN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "consulta absuelta: la norma es compatible con la Constitución y queda intacta, sin condiciones ni interpretación conforme",
+    "decision_literal": "1. Absolver las consultas de constitucionalidad de norma 41-22-CN, 16-24-CN y 15 24-CN en el siguiente término: 1.1. La aplicación del artículo 587 numeral 1 del COIP en los tres casos sometidos a consulta, no contraviene la tutela judicial efectiva de las víctimas ni el derecho al debido al proceso en la garantía de motivación.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-587",
+        "unidad_texto": "numeral 1 del artículo 587",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "consulta absuelta: norma compatible con la Constitución",
+        "detalle": "La aplicación del numeral 1 del artículo 587 en los tres casos consultados no vulnera la tutela judicial efectiva de las víctimas ni la garantía de motivación; la norma se mantiene sin cambios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva absuelve la consulta y no usa la palabra desestimar; se clasifica como desestimada-sin-efecto porque no impone condición ni interpretación. Las consultas 16-24-CN y 15-24-CN son acumuladas y recaen sobre la misma norma."
+      }
+    ]
+  },
+  {
+    "sentencia": "42-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo No. 1036 de 6 de mayo de 2020; se desestima la acción",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 42-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

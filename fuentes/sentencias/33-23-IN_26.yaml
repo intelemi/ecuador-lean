@@ -1,0 +1,37 @@
+sentencia: 33-23-IN/26
+caso: 33-23-IN
+tipo: IN
+fecha: '2026-08-27'
+registro_oficial: Edición Constitucional No. 314, 2026-10-02
+fuente: pdf
+decision_literal: '1. Aceptar parcialmente la acción pública de inconstitucionalidad 33-23-IN/26. 2. Declarar la inconstitucionalidad sustitutiva del artículo 84 de la Ley Reformatoria de Seguridad por ser incompatible con el artículo 77 numeral 1 de la Constitución. Los efectos de esta decisión son a futuro a partir de la publicación de esta sentencia en el Registro Oficial. De tal manera que no pueden reabrirse procedimientos judiciales ejecutoriados con base en esta decisión. 3. El artículo 84 de la Ley Reformatoria de Seguridad, cuya inconstitucionalidad sustitutiva se ha declarado, deberá quedar configurado con el siguiente texto en relación con su vigencia: [...]'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-529
+  alcance: inciso
+  accion: inconstitucional
+  detalle: Se suprime el plazo de 48 horas para zonas fronterizas de difícil acceso, que queda subsumido en «zonas de difícil acceso». Para caso fortuito o fuerza mayor la audiencia se hace dentro de 24 horas desde que se supera el impedimento, y el juez debe verificarlo.
+  texto_expulsado: |-
+    En los casos de aprehensiones en situación de flagrancia en zonas de difícil acceso o en altamar, la audiencia de calificación de flagrancia tendrá lugar dentro de las veinte y cuatro horas subsiguientes del arribo a un centro poblado o puerto seguro.
+    En este caso, el juzgador verificará que la intervención de los funcionarios aprehensores se haya dado en cumplimiento del plazo que razonablemente se requiere para su desplazamiento desde el lugar de aprehensión hasta el centro poblado o puerto seguro, con observancia de los derechos y garantías consagrados en la Constitución e instrumentos internacionales, conservando la escena del hecho tal como fue encontrada al momento de la intervención en lo que fuere posible, así como los indicios encontrados.
+    La audiencia oral se realizará hasta cuarenta y ocho horas posteriores a la aprehensión cuando esta se realice en zonas fronterizas de difícil acceso o en caso fortuito o fuerza mayor debidamente comprobados que imposibilite el traslado de la persona aprehendida.
+  texto_modulacion: |-
+    En los casos de aprehensiones en situación de flagrancia en zonas de difícil acceso o en altamar, la audiencia de calificación de flagrancia tendrá lugar dentro de las veinte y cuatro horas subsiguientes del arribo a un centro poblado o puerto seguro.
+    En caso fortuito o fuerza mayor debidamente comprobados que imposibilite el traslado de la persona aprehendida, la audiencia oral se realizará hasta en veinticuatro horas desde que se supere el caso fortuito o fuerza mayor.
+    En estos casos, el juzgador verificará que la intervención de los funcionarios aprehensores se haya dado en cumplimiento del plazo que razonablemente se requiere para su desplazamiento desde el lugar de aprehensión hasta el centro poblado, puerto seguro o desde que se supere el caso fortuito o fuerza mayor, con observancia de los derechos y garantías consagradas en la Constitución e instrumentos internacionales, conservando la escena del hecho tal como fue encontrada al momento de la intervención en lo que fuere posible, así como los indicios encontrados.
+  efectos_desde: a futuro, desde la publicación de la sentencia en el Registro Oficial
+  unidad_texto: párrafos agregados al artículo 529 por el art. 84 de la LRS (tras el inciso sobre la audiencia en 24 horas); el vicio está en el inciso final («hasta cuarenta y ocho horas posteriores a la aprehensión...»)
+  norma_nombre: Código Orgánico Integral Penal
+  via: art. 84 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral (R.O. 279-1S, 29-03-2023), que agregó párrafos al art. 529 del COIP
+  tipo_decision: inconstitucionalidad sustitutiva con efectos a futuro
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'Coincide salvo «consagradas» (corpus) / «consagrados» (Tabla 1). El primer párrafo agregado no cambia; cambian el segundo (reordenado, «En estos casos», «o desde que se supere...») y el último. El art. 529 fue sustituido por la disp. reformatoria segunda de la Ley Orgánica de Integridad Pública, declarada inconstitucional en su totalidad por la 52-25-IN/25: rige el texto de la LRS (párr. 35). Decisorio 4 (acreditación del caso fortuito) solo enfatiza, no es una modulación adicional.'
+efectos_en_el_tiempo: A futuro desde la publicación de la sentencia en el R.O. (EC 314, 2026-10-02 según el paquete). No pueden reabrirse procedimientos ejecutoriados.
+fecha_registro_oficial: '2026-10-02'
+desestimadas_ley:
+- 'arts. 67 y 85 de la LRS: cosa juzgada relativa con la 28-23-IN/26'
+- 'art. 103 de la LRS (art. 668.2 COIP): sustituido por la Ley Orgánica Reformatoria para el Fortalecimiento Penitenciario; sin unidad normativa ni ultractividad, no se analiza'
+- 'arts. 21, 22, 53, 60, 68-71, 73-79, 83 y 127 de la LRS: sin cargo claro, no se plantea problema jurídico'
+notas: La Ley Reformatoria de Seguridad es ley orgánica (R.O. 279-1S, 29-03-2023) y no está en el corpus; el efecto va al COIP vivo. La sentencia está fechada el 27-08-2026.
+correcciones_revision: Slug null → codigo-organico-integral-penal, unidad art-84 de la LRS → art-529 del COIP, con via (el art. 84 agregó párrafos al art. 529 COIP, regla 6 de las instrucciones). Alcance artículo → inciso (párrafos agregados; el vicio está en el inciso final de las 48 horas). texto_expulsado ajustado al literal de la Tabla 1 con saltos de párrafo. Se llena desestimadas_ley.

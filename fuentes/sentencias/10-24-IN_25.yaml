@@ -1,0 +1,402 @@
+sentencia: 10-24-IN/25
+caso: 10-24-IN
+tipo: IN
+fecha: '2025-01-30'
+registro_oficial: Edición Constitucional No. 529, 2025-03-13
+fuente: pdf
+decision_literal: '2. Declarar la inconstitucionalidad por el fondo de la disposición reformatoria segunda de la Ley Orgánica de Salud Mental y en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409 del Código Civil la expresión “demente” y “demencia”, con efectos inmediatos. Por las consideraciones realizadas en el párrafo 57 supra de esta sentencia, se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda. Entiéndase que la referencia a “efectos inmediatos” significa desde la publicación de la sentencia en el Registro Oficial.'
+efectos:
+- slug: ley-organica-de-salud-mental
+  unidad: disposicion-reformatoria-segunda
+  alcance: disposición
+  accion: inconstitucional
+  detalle: 'Se expulsa la disposición reformatoria segunda, que había reemplazado en el Código Civil «demente» por «persona con trastorno mental» y variantes (párr. 51). La Corte no revive el texto anterior: fija directamente «persona con demencia» en el Código Civil (párrs. 53-59).'
+  texto_expulsado: 'Segunda. - Refórmese en el Código Civil las siguientes disposiciones: 1. Reemplácese en el Título XXII del Libro I; y, en los artículos: 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409, los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “persona con trastorno mental”, “la persona con trastorno mental”, “de la persona con trastorno mental” o “las personas con trastornos mentales”, según corresponda.'
+  texto_modulacion: ''
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025), según la propia resolutiva'
+  unidad_texto: disposición reformatoria segunda
+  norma_nombre: Ley Orgánica de Salud Mental
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: codigo-civil
+  unidad: art-192
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 192, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-266
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 266, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-478
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 478, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-479
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 479, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-480
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 480, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-481
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 481, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-482
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 482, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-483
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 483, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-484
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 484, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-485
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 485, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-486
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 486, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-487
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 487, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-489
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 489, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-496
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 496, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-518
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 518, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-530
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 530, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-738
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 738, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-1010
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1010, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-1012
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1012, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-1043
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1043, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-1231
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1231, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-1463
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1463, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-1602
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 1602, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+- slug: codigo-civil
+  unidad: art-2219
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 2219, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+- slug: codigo-civil
+  unidad: art-2409
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+  texto_expulsado: “demente” y “demencia”
+  texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+  efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+  unidad_texto: artículo 2409, expresión «demente»/«demencia»
+  norma_nombre: Código Civil
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+efectos_en_el_tiempo: Inmediatos, que la resolutiva define como desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025).
+fecha_registro_oficial: '2025-03-13'
+notas: La reforma expulsada también cambió el título del Título XXII del Libro I del Código Civil. En el corpus se lee «REGLAS ESPECIALES RELATIVAS A LA CURADURÍA DE LA PERSONA CON TRASTORNO MENTAL». La resolutiva no incluye ese título en la lista de sustitución. Al caer la reforma, lo coherente sería «…DE LA PERSONA CON DEMENCIA», pero la sentencia no lo dice. La accionante 1 impugnó también el art. 488 CC, que no está en la reforma ni en la resolutiva (sin pronunciamiento). Los resolutivos 3 y 4 (reproche y recordatorio a la Asamblea) no tienen efecto normativo.
+correcciones_revision: 'Disposición reformatoria segunda de la LOSM: alcance «artículo» → «disposición», con su texto literal. Código Civil: el corpus no dice «demente» sino «persona con trastorno mental» (texto de la reforma expulsada), así que texto_corpus_coincide pasa a «no» en 18 artículos. En 7 artículos (266, 483, 530, 1010, 1043, 1231, 1602) solo aparece «demencia» y no hay nada que sustituir («parcial»). texto_modulacion ahora lleva la cláusula de sustitución literal completa.'

@@ -1,0 +1,27 @@
+sentencia: 67-19-IN/24
+caso: 67-19-IN
+tipo: IN
+fecha: '2024-04-11'
+registro_oficial: Edición Constitucional No. 374, 2024-06-10
+fuente: pdf
+decision_literal: 1. Declarar que la norma penal sustantiva contenida en el artículo 300 del COIP, en lo atinente a la no acreditación de la legal importación o legítima adquisición de las mercancías, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente, no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación.
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-300
+  alcance: expresión
+  accion: modulado
+  detalle: 'La frase sigue vigente. No presume la culpabilidad: la falta de acreditación en 72 horas es solo un primer indicio que habilita a la Fiscalía a iniciar la acción penal. Su constitucionalidad depende de que se respeten los parámetros a–d.'
+  texto_expulsado: ''
+  texto_modulacion: no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación. a. Antes de transcurridas las 72 horas desde el requerimiento de la autoridad competente, no existirá el elemento de convicción normativo esencial para poder iniciar el ejercicio de la acción penal, en consecuencia, los presuntos sujetos activos del tipo no podrán ser procesados como si se tratase de un delito flagrante. b. Por su parte, la no presentación de la documentación que acredite la legal importación o legitima adquisición de la mercancía dentro de las 72 horas constituye per se un indicio, sin que la sola falta de presentación de dichos documentos pueda ser considerada como la verificación de todos los elementos del tipo penal ni los demás elementos dogmáticos del delito. Así tampoco, la falta de presentación de estos documentos por sí sola servirá para presumir el origen ilícito de la mercancía extranjera. La falta de esta documentación faculta a la Fiscalía a iniciar el ejercicio de la acción penal. c. Iniciado el ejercicio de la acción penal, la Fiscalía deberá probar todos los elementos objetivos y subjetivos del delito; especialmente le corresponde al titular de la acción penal demostrar que el presunto responsable haya sabido o debido saber que las mercancías extranjeras han sido o son objeto de los tipos a los que se refiere el capítulo quinto, sección sexta del COIP, “Delitos contra la administración aduanera”. d. Finalmente, el investigado o procesado en cualquier momento podrá presentar la documentación justifique la legal importación o legitima adquisición de la mercancía extranjera.
+  efectos_desde: no fijado en la sentencia; se infiere la regla general del art. 95 LOGJCC (hacia el futuro)
+  unidad_texto: frase “sin que el tenedor de las mismas acredite su legal importación o legítima adquisición en el país, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente” del artículo 300
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: constitucionalidad condicionada (interpretación conforme con parámetros de aplicación)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La sentencia analiza el texto del art. 300 reformado por la ley publicada en el R.O. Quinto Suplemento 525 de 27-VIII-2021, porque la frase impugnada se mantuvo tras la reforma (párrs. 10, 11 y 18). Es el texto que trae el corpus.
+efectos_en_el_tiempo: La sentencia no fija efectos en el tiempo; se infiere la regla general del art. 95 LOGJCC (hacia el futuro).
+fecha_registro_oficial: '2024-06-11'
+notas: También se demandó el art. 301.2 COIP. La Corte declaró cosa juzgada constitucional relativa por la sentencia 14-19-CN/20 (párr. 17 y resumen) y no lo examinó de nuevo; la resolutiva no lo menciona y queda intacto. El corpus ya incorpora en el art. 301 los condicionamientos a–c de la 14-19-CN/20.
+correcciones_revision: '1) unidad_texto: se usa la frase literal del art. 300 (párr. 20) en lugar de la paráfrasis. 2) texto_modulacion se completa con los parámetros a–d de la resolutiva, que forman parte del condicionamiento.'

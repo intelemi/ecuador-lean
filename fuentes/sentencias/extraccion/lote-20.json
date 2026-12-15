@@ -1,0 +1,242 @@
+[
+  {
+    "sentencia": "59-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del Gobierno Autónomo Descentralizado Provincial del Guayas que regula la pensión jubilar patronal (art. 6 y disposición transitoria segunda); la acción se desestima",
+    "decision_literal": "1. Desestimar la demanda de acción pública de inconstitucionalidad por el fondo 59-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "6-17-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "3. Declarar la inconstitucionalidad, por el fondo con efectos diferidos, del artículo 37 de la LOGIDC. | 2. Declarar que los artículos 46 y 47 de la LOGIDC no son contrarios a los artículos 11.2, 44, 45 y 67 de la Constitución, y que el artículo 94 de la LOGIDC no es contrario al artículo 66 numerales 19 y 20 de la Constitución.",
+    "efectos_en_el_tiempo": "Diferidos: la inconstitucionalidad del segundo inciso del artículo 37 surte efecto cuando la Asamblea Nacional emita una regulación que permita modificar el orden de los apellidos de niñas, niños y adolescentes con razones justificadas (párr. 110). La resolutiva no fija plazo. Los puntos 4 y 5 ordenan al Defensor del Pueblo preparar un proyecto de reforma y a la Asamblea tramitarlo de forma prioritaria.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-37",
+        "unidad_texto": "segundo inciso del artículo 37",
+        "alcance": "inciso",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos diferidos",
+        "detalle": "Declara inconstitucional que el orden de los apellidos se fije al inscribir el nacimiento sin posibilidad de modificarlo para niñas, niños y adolescentes (derecho a la identidad, art. 45 en relación con el art. 66.28 CRE). La declaratoria se difiere hasta que la Asamblea regule ese procedimiento.",
+        "texto_expulsado": "El padre y la madre de común acuerdo, podrán convenir el orden de los apellidos al momento de la inscripción. El orden de los apellidos que la pareja haya escogido para el primer hijo regirá para el resto de la descendencia de este vínculo.",
+        "texto_modulacion": "",
+        "efectos_desde": "diferido hasta que la Asamblea Nacional emita la regulación que reconozca la posibilidad de modificar el orden de apellidos de niñas, niños y adolescentes (sin plazo fijo en la resolutiva)",
+        "duda": "La resolutiva dice «artículo 37», pero el análisis (párrs. 80 y 108-110) limita la inconstitucionalidad al segundo inciso; lo registro como inciso. El texto expulsado es la cita del segundo inciso que hace la sentencia y debe confirmarse con el texto vigente de la ley. El nombre de la ley dice «Orgánica» y el índice la clasifica como ley-ordinaria."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-46",
+        "unidad_texto": "artículo 46",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "declaración de no contrariedad",
+        "detalle": "Se declara que el artículo 46 no es contrario a los arts. 11.2, 44, 45 y 67 de la Constitución. Queda intacto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-47",
+        "unidad_texto": "artículo 47",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "declaración de no contrariedad",
+        "detalle": "Se declara que el artículo 47 no es contrario a los arts. 11.2, 44, 45 y 67 de la Constitución. Queda intacto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "slug_motivo": "",
+        "unidad_id": "art-94",
+        "unidad_texto": "artículo 94",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "declaración de no contrariedad y desestimación en causa acumulada",
+        "detalle": "La resolutiva declara que el artículo 94 no es contrario al art. 66 numerales 19 y 20 CRE. La causa acumulada 104-23-IN, que impugnaba el numeral 7 del artículo 94 (estado civil en la cédula), se desestima. Queda intacto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": "La resolutiva habla del artículo 94 en general; el cuerpo lo analiza en el numeral 7 (causa 104-23-IN) y en su último inciso. No separé cada parte; conviene revisar si el último inciso se trata aparte."
+      }
+    ]
+  },
+  {
+    "sentencia": "6-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la demanda; el inciso tercero del artículo 146 del COIP queda intacto",
+    "decision_literal": "1. Desestimar la demanda de inconstitucionalidad 6-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-146",
+        "unidad_texto": "inciso tercero del artículo 146",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el inciso tercero del artículo 146. La norma queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "6-22-IA/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo ministerial 0069 de 25 de febrero de 2019 (Reglamento para la Intervención de las y los Intendentes Generales de Policía, Subintendentes de Policía y Comisarios de Policía del País); es acto administrativo con efectos generales (acción IA), no norma de rango de ley. La Corte lo declara inconstitucional por la forma con efectos diferidos hasta la ley de la Asamblea",
+    "decision_literal": "2. Declarar la inconstitucionalidad por la forma los artículos 4, literal l), 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 y 45 del Acuerdo Ministerial 0069 de 25 de febrero de 2019 [...]. | 3. Declarar que, de conformidad con el artículo 95 de la LOGJCC, esta declaratoria de inconstitucionalidad tiene efectos diferidos en el tiempo, hasta que la Asamblea Nacional emita la ley correspondiente.",
+    "efectos_en_el_tiempo": "Diferidos hasta que la Asamblea Nacional emita la ley correspondiente; mientras tanto el Acuerdo Ministerial 0069 continúa vigente (punto 3).",
+    "efectos": []
+  },
+  {
+    "sentencia": "6-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la constitucionalidad condicionada del numeral 5 del artículo 363 del Código Orgánico General de Procesos, de tal forma que se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto. Este condicionamiento de constitucionalidad surtirá efectos desde la expedición de la Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal, cuya disposición derogatoria segunda eliminó el régimen de homologación para los laudos arbitrales expedidos en el extranjero.",
+    "efectos_en_el_tiempo": "El condicionamiento surte efecto desde la expedición de la Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal. La resolutiva no indica la fecha de esa expedición.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico General de Procesos",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-general-de-procesos",
+        "slug_motivo": "",
+        "unidad_id": "art-363",
+        "unidad_texto": "numeral 5 del artículo 363",
+        "alcance": "numeral",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada (interpretación conforme)",
+        "detalle": "Se interpreta que los laudos arbitrales expedidos en el extranjero son títulos de ejecución que no requieren homologación. La Corte dice que el requisito de homologación es una barrera injustificada a la tutela judicial efectiva.",
+        "texto_expulsado": "",
+        "texto_modulacion": "se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto",
+        "efectos_desde": "desde la expedición de la Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal",
+        "duda": "El art. 104 numerales 1, 2 y 4 del COGEP también se impugnaron. El cuerpo dice que, tras la LFP, ya no se refieren a la homologación de laudos extranjeros, y solo analiza el numeral 5 del art. 363. La resolutiva no los menciona, así que no los listé. La fecha de expedición de la LFP no consta en la sentencia."
+      }
+    ]
+  },
+  {
+    "sentencia": "60-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del Distrito Metropolitano de Quito (Código Municipal, tasa por autorización de funcionamiento). La ficha cita los arts. 1436 y 1437 y la resolutiva los arts. 1557 y 1558 de la codificación de 2023; la acción es aceptada",
+    "decision_literal": "2. Declarar la inconstitucionalidad de los actuales artículos 1557 y 1558 de la codificación del Código Municipal para el Distrito Metropolitano de Quito, publicada en la Edición Especial 860 del Registro Oficial del 08 de mayo de 2023, relativos a la tasa por autorización de funcionamiento. | 3. ... la presente declaratoria de inconstitucionalidad tiene efecto diferido, esto es, una vez finalizado el ejercicio fiscal dentro del cual se expide la presente sentencia constitucional.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "61-18-IN/23",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad por el fondo de la frase “pena privativa de libertad de cinco a quince días” del artículo 383 del Código Orgánico Integral Penal, dejando a salvo las otras penas no privativas de libertad previstas en el mismo artículo en los términos del párrafo 70 ut supra, por lo que su incumplimiento debe continuarse vigilando y, de ser el caso, sancionando a través del procedimiento correspondiente.",
+    "efectos_en_el_tiempo": "Efectos generales hacia el futuro (art. 95 LOGJCC; párr. 69), sin diferimiento. Ninguna autoridad puede aplicar la frase declarada inconstitucional. Se mantiene la favorabilidad penal.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-383",
+        "unidad_texto": "frase “pena privativa de libertad de cinco a quince días” del artículo 383",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo (expulsión de una frase)",
+        "detalle": "Expulsa la pena privativa de libertad de la contravención por llantas lisas o en mal estado. Siguen vigentes las demás penas no privativas de libertad del artículo y la retención del vehículo (párr. 70). Tras la expulsión, la infracción se lee con sanción de disminución de cinco puntos en la licencia de conducir.",
+        "texto_expulsado": "pena privativa de libertad de cinco a quince días",
+        "texto_modulacion": "",
+        "efectos_desde": "efectos generales hacia el futuro (art. 95 LOGJCC), sin diferimiento",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "61-21-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del Distrito Metropolitano de Quito (Código Municipal, tasas de peaje: acceso Centro Norte, Vía Pintag-El Volcán y vía a Lloa). La resolutiva cita los arts. 1675, 1682 y 1689 de la edición del RO Edición Especial 1046 de 25 de septiembre de 2023; la ficha cita los arts. 1548, 1555 y 1562",
+    "decision_literal": "2. Declarar la inconstitucionalidad, por el fondo con efectos diferidos, por seis meses, de los artículos 1675, 1682 y 1689 del Código Municipal para el Distrito Metropolitano de Quito, publicado en el Registro Oficial Edición Especial 1046 de 25 de septiembre de 2023.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "62-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la acción; los artículos 4 y 7 de la ley quedan intactos",
+    "decision_literal": "1.Desestimar la acción pública de constitucionalidad 62-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley para estimular y controlar la producción y comercialización del banano (barraganete) y otras musáceas afines, destinadas a la explotación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-para-estimular-y-controlar-la-produccion-y-comercializacion-d",
+        "slug_motivo": "",
+        "unidad_id": "art-4",
+        "unidad_texto": "artículo 4",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el artículo 4 (sanciones por incumplimiento y reincidencias). Queda intacto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": "El nombre de la ley viene de la ficha; la fecha de 16 de abril de 2004 coincide con el R.O. Suplemento 315 citado en el texto. El slug del índice está truncado en «…-d»; confirmar que coincide con el directorio de normas."
+      },
+      {
+        "norma_nombre": "Ley para estimular y controlar la producción y comercialización del banano (barraganete) y otras musáceas afines, destinadas a la explotación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-para-estimular-y-controlar-la-produccion-y-comercializacion-d",
+        "slug_motivo": "",
+        "unidad_id": "art-7",
+        "unidad_texto": "artículo 7",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el artículo 7 (prohibiciones especiales). Queda intacto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": "El slug del índice está truncado en «…-d»; confirmar."
+      }
+    ]
+  },
+  {
+    "sentencia": "63-19-IN/19",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza del GAD Municipal del cantón Atacames que reglamenta el impuesto del 1.5 por mil sobre activos totales (arts. 1, 3, 14 y 18), declarada inconstitucional por reserva de ley tributaria",
+    "decision_literal": "2. Declarar la inconstitucionalidad de los artículos 1, 3, 14 y 18 de la Ordenanza que reglamenta la determinación, procedimiento, control, recaudación y cobro del impuesto del 1.5 por mil, sobre los activos totales en el Gobierno Autónomo Descentralizado Municipal del cantón Atacames, publicada en el Registro Oficial edición especial 995 de 3 de julio de 2019, por ser contrarios al principio de reserva de ley en materia tributaria previsto en los artículos 132 numeral 3 y 301 de la CRE.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "El sumario y la ficha dicen 63-19-IN/19 y la fecha de decisión está vacía. El texto completo dice «Sentencia 63-19-IN/24», Quito, D.M., 11 de enero de 2024 (coherente con EC 312 de 2024-02-20). El número real es 63-19-IN/24; confirmar antes de cruzar."
+  }
+]

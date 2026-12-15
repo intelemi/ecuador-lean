@@ -1,0 +1,29 @@
+sentencia: 58-19-IN/23
+caso: 58-19-IN
+tipo: IN
+fecha: '2023-11-15'
+registro_oficial: Edición Constitucional No. 301, 2024-01-22
+fuente: pdf
+decision_literal: '1. Aceptar parcialmente la acción pública de inconstitucionalidad 58-19-IN. 2. Declarar la inconstitucionalidad de la frase “siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal” del párrafo 5 del artículo 25 de la Ley Orgánica de Regulación y Control del Poder de Mercado por contravenir lo dispuesto en el artículo 76.5 de la Constitución. De tal forma que esta norma dirá en lo posterior lo siguiente:'
+efectos:
+- slug: ley-organica-de-regulacion-y-control-del-poder-de-mercado
+  unidad: art-25
+  alcance: expresión
+  accion: inconstitucional
+  detalle: 'Se elimina del quinto inciso del art. 25 la remisión que obligaba a aplicar la sanción mayor prevista en otra norma; el inciso queda: «Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.»'
+  texto_expulsado: siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal
+  texto_modulacion: Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.
+  efectos_desde: general hacia el futuro (art. 95 LOGJCC); la resolutiva no fija fecha
+  unidad_texto: frase del párrafo (inciso) 5 del artículo 25
+  norma_nombre: Ley Orgánica de Regulación y Control del Poder de Mercado
+  via: ''
+  tipo_decision: inconstitucionalidad parcial por el fondo (expulsión de una frase) por vulnerar el principio de favorabilidad (art. 76.5 CRE)
+  en_corpus: true
+  texto_corpus_coincide: 'no'
+  duda: 'La frase entrecomillada en la resolutiva («siempre que en la práctica no esté…») no coincide con el texto legal transcrito en el párr. 7.2 y la nota 2 («siempre que la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal,»). La porción realmente expulsada del texto legal es esta última (con su coma). El corpus ya no contiene la frase: el quinto inciso coincide con el texto que la sentencia dice que queda, es decir, el corpus ya aplica la decisión.'
+efectos_en_el_tiempo: 'La resolutiva no fija efectos especiales: rige la regla general del art. 95 LOGJCC (efectos generales hacia el futuro).'
+fecha_registro_oficial: '2024-01-23'
+desestimadas_ley:
+- arts. 243 y 244 del COIP (no vulneran el non bis in idem, párr. 36)
+notas: La demanda también impugnó el párrafo 6 del art. 25 LORCPM (protesta social no es boicot), pero la Corte no formuló problema jurídico sobre él ni lo menciona en la resolutiva; queda intacto. Los arts. 243 y 244 COIP fueron analizados y no se declaró su inconstitucionalidad (aceptación parcial).
+correcciones_revision: Sin cambios de fondo. Se precisa que el «párrafo 5» es el quinto inciso del art. 25, se reduce texto_modulacion del artículo completo al quinto inciso resultante, se anota la discrepancia entre la frase citada por la resolutiva y el texto legal, y se separan las disposiciones desestimadas (arts. 243 y 244 COIP).

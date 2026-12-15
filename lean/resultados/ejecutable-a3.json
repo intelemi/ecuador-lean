@@ -1,0 +1,1840 @@
+{
+  "bloque": "3C",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "area_a3": {
+    "total_normas": 37,
+    "shards": 6,
+    "motores_profundos": [
+      "codigo-civil",
+      "codigo-de-comercio",
+      "ley-de-companias",
+      "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "ley-organica-de-economia-popular-y-solidaria",
+      "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "ley-de-inquilinato",
+      "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "ley-organica-de-defensa-del-consumidor",
+      "ley-de-propiedad-horizontal",
+      "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "ley-de-concurso-preventivo"
+    ],
+    "unidades": {
+      "totalCorpus": 7033,
+      "totalVigentes": 6840,
+      "ejecutables": 1936,
+      "l4": 4615,
+      "estructurales": 289,
+      "totalReglas": 2456,
+      "reglasDirectas": 1124,
+      "reglasContextuales": 1332
+    },
+    "anclas_verificadas": 172,
+    "anomalias_nuevas": [
+      "EA05",
+      "EA06",
+      "EA07"
+    ],
+    "hallazgos_confirmados": 3,
+    "candidatos_descartados": 14,
+    "normas": [
+      {
+        "slug": "codigo-civil",
+        "total_corpus": 2430,
+        "total_vigentes": 2359,
+        "ejecutables": 401,
+        "l4": 1935,
+        "estructurales": 23,
+        "reglas": 452,
+        "reglas_directas": 245,
+        "reglas_contextuales": 207
+      },
+      {
+        "slug": "codigo-de-comercio",
+        "total_corpus": 1367,
+        "total_vigentes": 1367,
+        "ejecutables": 342,
+        "l4": 995,
+        "estructurales": 30,
+        "reglas": 374,
+        "reglas_directas": 246,
+        "reglas_contextuales": 128
+      },
+      {
+        "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+        "total_corpus": 710,
+        "total_vigentes": 709,
+        "ejecutables": 243,
+        "l4": 422,
+        "estructurales": 44,
+        "reglas": 339,
+        "reglas_directas": 154,
+        "reglas_contextuales": 185
+      },
+      {
+        "slug": "ley-de-camaras-de-comercio",
+        "total_corpus": 56,
+        "total_vigentes": 47,
+        "ejecutables": 13,
+        "l4": 31,
+        "estructurales": 3,
+        "reglas": 17,
+        "reglas_directas": 2,
+        "reglas_contextuales": 15
+      },
+      {
+        "slug": "ley-de-camaras-de-mineria-del-ecuador",
+        "total_corpus": 8,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-camaras-provinciales-de-turismo-y-de-su-federacion-nacional",
+        "total_corpus": 30,
+        "total_vigentes": 23,
+        "ejecutables": 8,
+        "l4": 13,
+        "estructurales": 2,
+        "reglas": 9,
+        "reglas_directas": 2,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores",
+        "total_corpus": 24,
+        "total_vigentes": 24,
+        "ejecutables": 6,
+        "l4": 17,
+        "estructurales": 1,
+        "reglas": 10,
+        "reglas_directas": 0,
+        "reglas_contextuales": 10
+      },
+      {
+        "slug": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+        "total_corpus": 72,
+        "total_vigentes": 71,
+        "ejecutables": 22,
+        "l4": 46,
+        "estructurales": 3,
+        "reglas": 25,
+        "reglas_directas": 20,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-companias",
+        "total_corpus": 727,
+        "total_vigentes": 718,
+        "ejecutables": 319,
+        "l4": 387,
+        "estructurales": 12,
+        "reglas": 432,
+        "reglas_directas": 160,
+        "reglas_contextuales": 272
+      },
+      {
+        "slug": "ley-de-concurso-preventivo",
+        "total_corpus": 57,
+        "total_vigentes": 57,
+        "ejecutables": 25,
+        "l4": 31,
+        "estructurales": 1,
+        "reglas": 42,
+        "reglas_directas": 10,
+        "reglas_contextuales": 32
+      },
+      {
+        "slug": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+        "total_corpus": 72,
+        "total_vigentes": 71,
+        "ejecutables": 36,
+        "l4": 34,
+        "estructurales": 1,
+        "reglas": 38,
+        "reglas_directas": 22,
+        "reglas_contextuales": 16
+      },
+      {
+        "slug": "ley-de-facilitacion-de-las-exportaciones-y-del-transporte-acuatic",
+        "total_corpus": 29,
+        "total_vigentes": 29,
+        "ejecutables": 6,
+        "l4": 21,
+        "estructurales": 2,
+        "reglas": 6,
+        "reglas_directas": 1,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-inquilinato",
+        "total_corpus": 66,
+        "total_vigentes": 65,
+        "ejecutables": 38,
+        "l4": 26,
+        "estructurales": 1,
+        "reglas": 54,
+        "reglas_directas": 7,
+        "reglas_contextuales": 47
+      },
+      {
+        "slug": "ley-de-la-camara-nacional-de-acuacultura",
+        "total_corpus": 9,
+        "total_vigentes": 9,
+        "ejecutables": 1,
+        "l4": 7,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-la-camara-nacional-de-pesqueria",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 1,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-las-camaras-de-la-construccion",
+        "total_corpus": 13,
+        "total_vigentes": 9,
+        "ejecutables": 4,
+        "l4": 2,
+        "estructurales": 3,
+        "reglas": 5,
+        "reglas_directas": 2,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-de-legalizacion-de-la-tenencia-de-tierras-a-favor-de-los-mora",
+        "total_corpus": 10,
+        "total_vigentes": 6,
+        "ejecutables": 3,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 5,
+        "reglas_directas": 0,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-legalizacion-de-terrenos-a-favor-de-los-moradores-de-los-p",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 3,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 4,
+        "reglas_directas": 1,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-de-los-corredores-de-bienes-raices",
+        "total_corpus": 19,
+        "total_vigentes": 17,
+        "ejecutables": 2,
+        "l4": 12,
+        "estructurales": 3,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-propiedad-horizontal",
+        "total_corpus": 26,
+        "total_vigentes": 26,
+        "ejecutables": 9,
+        "l4": 16,
+        "estructurales": 1,
+        "reglas": 11,
+        "reglas_directas": 5,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-de-regimen-de-maquila",
+        "total_corpus": 61,
+        "total_vigentes": 53,
+        "ejecutables": 20,
+        "l4": 30,
+        "estructurales": 3,
+        "reglas": 26,
+        "reglas_directas": 11,
+        "reglas_contextuales": 15
+      },
+      {
+        "slug": "ley-de-registro",
+        "total_corpus": 61,
+        "total_vigentes": 52,
+        "ejecutables": 8,
+        "l4": 41,
+        "estructurales": 3,
+        "reglas": 9,
+        "reglas_directas": 4,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-ventas-por-sorteo",
+        "total_corpus": 16,
+        "total_vigentes": 16,
+        "ejecutables": 7,
+        "l4": 8,
+        "estructurales": 1,
+        "reglas": 16,
+        "reglas_directas": 4,
+        "reglas_contextuales": 12
+      },
+      {
+        "slug": "ley-del-sistema-ecuatoriano-de-la-calidad",
+        "total_corpus": 87,
+        "total_vigentes": 81,
+        "ejecutables": 27,
+        "l4": 43,
+        "estructurales": 11,
+        "reglas": 38,
+        "reglas_directas": 15,
+        "reglas_contextuales": 23
+      },
+      {
+        "slug": "ley-especial-de-reestructuracion-del-programa-de-vivienda-de-inte",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 2,
+        "l4": 2,
+        "estructurales": 0,
+        "reglas": 4,
+        "reglas_directas": 0,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-organica-de-defensa-del-consumidor",
+        "total_corpus": 112,
+        "total_vigentes": 98,
+        "ejecutables": 49,
+        "l4": 44,
+        "estructurales": 5,
+        "reglas": 60,
+        "reglas_directas": 33,
+        "reglas_contextuales": 27
+      },
+      {
+        "slug": "ley-organica-de-economia-popular-y-solidaria",
+        "total_corpus": 232,
+        "total_vigentes": 196,
+        "ejecutables": 59,
+        "l4": 113,
+        "estructurales": 24,
+        "reglas": 79,
+        "reglas_directas": 31,
+        "reglas_contextuales": 48
+      },
+      {
+        "slug": "ley-organica-de-emprendimiento-e-innovacion",
+        "total_corpus": 89,
+        "total_vigentes": 89,
+        "ejecutables": 47,
+        "l4": 27,
+        "estructurales": 15,
+        "reglas": 57,
+        "reglas_directas": 31,
+        "reglas_contextuales": 26
+      },
+      {
+        "slug": "ley-organica-de-empresas-publicas",
+        "total_corpus": 85,
+        "total_vigentes": 85,
+        "ejecutables": 27,
+        "l4": 46,
+        "estructurales": 12,
+        "reglas": 41,
+        "reglas_directas": 22,
+        "reglas_contextuales": 19
+      },
+      {
+        "slug": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 5,
+        "l4": 12,
+        "estructurales": 1,
+        "reglas": 8,
+        "reglas_directas": 2,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+        "total_corpus": 81,
+        "total_vigentes": 81,
+        "ejecutables": 30,
+        "l4": 45,
+        "estructurales": 6,
+        "reglas": 37,
+        "reglas_directas": 10,
+        "reglas_contextuales": 27
+      },
+      {
+        "slug": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+        "total_corpus": 131,
+        "total_vigentes": 124,
+        "ejecutables": 40,
+        "l4": 49,
+        "estructurales": 35,
+        "reglas": 69,
+        "reglas_directas": 15,
+        "reglas_contextuales": 54
+      },
+      {
+        "slug": "ley-organica-de-vivienda-de-interes-social",
+        "total_corpus": 84,
+        "total_vigentes": 84,
+        "ejecutables": 25,
+        "l4": 47,
+        "estructurales": 12,
+        "reglas": 31,
+        "reglas_directas": 15,
+        "reglas_contextuales": 16
+      },
+      {
+        "slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "total_corpus": 139,
+        "total_vigentes": 139,
+        "ejecutables": 79,
+        "l4": 53,
+        "estructurales": 7,
+        "reglas": 123,
+        "reglas_directas": 32,
+        "reglas_contextuales": 91
+      },
+      {
+        "slug": "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+        "total_corpus": 42,
+        "total_vigentes": 42,
+        "ejecutables": 18,
+        "l4": 13,
+        "estructurales": 11,
+        "reglas": 19,
+        "reglas_directas": 13,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-para-la-defensa-y-desarrollo-de-la-economia-familiar",
+        "total_corpus": 34,
+        "total_vigentes": 34,
+        "ejecutables": 6,
+        "l4": 23,
+        "estructurales": 5,
+        "reglas": 6,
+        "reglas_directas": 4,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-para-la-construccion-y-mantenimiento-de-obras-publicas",
+        "total_corpus": 16,
+        "total_vigentes": 16,
+        "ejecutables": 4,
+        "l4": 10,
+        "estructurales": 2,
+        "reglas": 4,
+        "reglas_directas": 3,
+        "reglas_contextuales": 1
+      }
+    ]
+  },
+  "lean": {
+    "modulos_generados_a3": 12,
+    "modulos_totales_ejecutable": 38,
+    "teoremas_nuevos_a3": 53,
+    "teoremas_totales_repo": 3959,
+    "sembradas_negativas_a3": 22,
+    "sembradas_totales_ejecutable": 48
+  },
+  "anclas": [
+    {
+      "id": "CC-ART21-EDADES",
+      "norma": "codigo-civil",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "0ff8dddbb7a0",
+      "cita": "Llámese infante, niña o niño hasta los siete años; impúber, a la niña o niño hasta los doce años; adolescente, el que ha dejado de ser impúber hasta los dieciocho años; mayor de edad, o simplemente mayor, el que ha cumplido dieciocho años"
+    },
+    {
+      "id": "CC-ART33-PLAZOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "b1627ea31173",
+      "cita": "Todos los plazos de días, meses o años de que se haga mención en las leyes, o en los decretos del Presidente de la República o de los tribunales o juzgados, se entenderá que han de ser completos; y correrán, además, hasta la media noche del último día del plazo."
+    },
+    {
+      "id": "CC-ART33-BISIESTO",
+      "norma": "codigo-civil",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "b1627ea31173",
+      "cita": "el plazo de un año de trescientos sesenta y cinco o trescientos sesenta y seis días, según los casos."
+    },
+    {
+      "id": "CC-ART34-MEDIANOCHE",
+      "norma": "codigo-civil",
+      "articulo_id": "art-34",
+      "estado": "vigente",
+      "sha256_texto": "7061ea6a9e1b",
+      "cita": "Cuando se dice que un acto debe ejecutarse en o dentro de cierto plazo, se entenderá que vale si se ejecuta antes de la media noche en que termina el último día del plazo"
+    },
+    {
+      "id": "CC-ART37-DEROG-TACITA",
+      "norma": "codigo-civil",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "a93f238b597a",
+      "cita": "Es tácita cuando la nueva ley contiene disposiciones que no pueden conciliarse con las de la ley anterior."
+    },
+    {
+      "id": "CC-ART38-DEROG-TACITA",
+      "norma": "codigo-civil",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "f9e21880174b",
+      "cita": "La derogación tácita deja vigente en las leyes anteriores, aunque versen sobre la misma materia, todo aquello que no pugna con las disposiciones de la nueva ley."
+    },
+    {
+      "id": "CC-ART83-MATRIM-18",
+      "norma": "codigo-civil",
+      "articulo_id": "art-83",
+      "estado": "vigente",
+      "sha256_texto": "a102afc6e65b",
+      "cita": "Las personas que no hubieren cumplido dieciocho años no podrán casarse."
+    },
+    {
+      "id": "CC-ART1028-HIJOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1028",
+      "estado": "vigente",
+      "sha256_texto": "d38c68836494",
+      "cita": "Los hijos excluyen a los demás herederos, sin perjuicio de la porción conyugal."
+    },
+    {
+      "id": "CC-ART1030-ASC-CONY",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1030",
+      "estado": "vigente",
+      "sha256_texto": "7ff174204a74",
+      "cita": "Si el difunto no ha dejado posteridad, le sucederán sus ascendientes de grado más próximo, y el cónyuge. La herencia se dividirá en dos partes, una para los ascendientes y otra para el cónyuge."
+    },
+    {
+      "id": "CC-ART1031-HERMANOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1031",
+      "estado": "vigente",
+      "sha256_texto": "125295d40ecd",
+      "cita": "cada uno de los primeros recibirá una cuota igual al doble de la de cada uno de los segundos."
+    },
+    {
+      "id": "CC-ART1032-ESTADO-SOB",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1032",
+      "estado": "vigente",
+      "sha256_texto": "a0dd60610182",
+      "cita": "La cuota del Estado será la mitad de esa porción, si hubiere un solo sobrino; un tercio, si hubiere dos; y un cuarto, si hubiere tres o más."
+    },
+    {
+      "id": "CC-ART1205-LEGITIMARIOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1205",
+      "estado": "vigente",
+      "sha256_texto": "104536fe7c27",
+      "cita": "Son legitimarios:\n\n1o.- Los hijos; y,\n\n2o.- Los padres."
+    },
+    {
+      "id": "CC-ART1207-CUARTAS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1207",
+      "estado": "vigente",
+      "sha256_texto": "c7ed8c9f771e",
+      "cita": "dos de ellas, o sea la mitad del acervo, para las legítimas rigorosas; una cuarta, para las mejoras con que el difunto haya querido favorecer a uno o más de sus descendientes, sean o no legitimarios; y otra cuarta, de que ha podido disponer a su arbitrio."
+    },
+    {
+      "id": "CC-ART1709-NULIDAD-15A",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1709",
+      "estado": "vigente",
+      "sha256_texto": "024ab124869d",
+      "cita": "no se podrá pedir la declaración de nulidad, pasados quince años desde la celebración del acto o contrato."
+    },
+    {
+      "id": "CC-ART1725-TESTIGOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1725",
+      "estado": "vigente",
+      "sha256_texto": "d752738ef32f",
+      "cita": "No se admitirá prueba de testigos respecto de una obligación que haya debido consignarse por escrito."
+    },
+    {
+      "id": "CC-ART1726-80-USD",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1726",
+      "estado": "vigente",
+      "sha256_texto": "adfd0ca2bde1",
+      "cita": "Deberán constar por escrito los actos o contratos que contienen la entrega o promesa de una cosa que valga más de ochenta dólares de los Estados Unidos de América."
+    },
+    {
+      "id": "CC-ART1726-ADIC-ALT",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1726",
+      "estado": "vigente",
+      "sha256_texto": "adfd0ca2bde1",
+      "cita": "No será admisible la prueba de testigos en cuanto adicione o altere de algún modo lo que se exprese en el acto o contrato"
+    },
+    {
+      "id": "CC-ART1726-FRUTOS",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1726",
+      "estado": "vigente",
+      "sha256_texto": "adfd0ca2bde1",
+      "cita": "No se incluirán en esta cantidad los frutos, intereses u otros accesorios de la especie o cantidad debida."
+    },
+    {
+      "id": "CC-ART1728-IMPOSIB",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1728",
+      "estado": "vigente",
+      "sha256_texto": "a39f8db33495",
+      "cita": "Exceptúanse también los casos en que haya sido imposible obtener una prueba escrita, y los demás expresamente exceptuados en este Código y en los códigos especiales."
+    },
+    {
+      "id": "CC-ART1829-LESION",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1829",
+      "estado": "vigente",
+      "sha256_texto": "297e3601b3bb",
+      "cita": "El vendedor sufre lesión enorme cuando el precio que recibe es inferior a la mitad del justo precio de la cosa que vende; y el comprador, a su vez, sufre lesión enorme cuando el justo precio de la cosa que compra es inferior a la mitad del precio que paga por ella."
+    },
+    {
+      "id": "CC-ART1831-EXCEP-MUEBLES",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1831",
+      "estado": "vigente",
+      "sha256_texto": "ba286607d208",
+      "cita": "No habrá lugar a la acción rescisoria por lesión enorme en las ventas de bienes muebles, ni en las que se hubieren hecho por ministerio de la justicia."
+    },
+    {
+      "id": "CC-ART1836-LESION-4A",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1836",
+      "estado": "vigente",
+      "sha256_texto": "6a7ed91cc0b2",
+      "cita": "La acción rescisoria por lesión enorme expira en cuatro años, contados desde la fecha del contrato."
+    },
+    {
+      "id": "CC-ART1855-9D",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1855",
+      "estado": "vigente",
+      "sha256_texto": "b5fa45dd3c59",
+      "cita": "El deudor no puede oponer al cesionario el beneficio que por el artículo precedente se le concede, después de transcurridos nueve días"
+    },
+    {
+      "id": "CC-ART1971-3M",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1971",
+      "estado": "vigente",
+      "sha256_texto": "1d627aae7e52",
+      "cita": "si han transcurrido tres meses desde que fue conocido del reclamante"
+    },
+    {
+      "id": "CC-ART2109-INTERES",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2109",
+      "estado": "vigente",
+      "sha256_texto": "6b007a8c16dc",
+      "cita": "El interés convencional, civil o mercantil, no podrá exceder de los tipos máximos que se fijaren de acuerdo con la ley; y en lo que excediere, lo reducirán los tribunales aún sin solicitud del deudor."
+    },
+    {
+      "id": "CC-ART2408-ORD-3-5",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2408",
+      "estado": "vigente",
+      "sha256_texto": "ea22e2393d1f",
+      "cita": "El tiempo necesario en la prescripción ordinaria es de tres años para los bienes muebles, y de cinco, para los raíces.\n\nCada dos días se cuenta entre ausentes por uno solo, para el cómputo de los años."
+    },
+    {
+      "id": "CC-ART2411-EXT-15",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2411",
+      "estado": "vigente",
+      "sha256_texto": "1e6fbdbddd98",
+      "cita": "El tiempo necesario para adquirir por esta especie de prescripción es de quince años, contra toda persona"
+    },
+    {
+      "id": "CC-ART2415-EJEC-ORD",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2415",
+      "estado": "vigente",
+      "sha256_texto": "af228a29a801",
+      "cita": "Este tiempo es, en general, de cinco años para las acciones ejecutivas y de diez para las ordinarias."
+    },
+    {
+      "id": "CC-ART2421-HON-3A",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2421",
+      "estado": "vigente",
+      "sha256_texto": "8eedd5f71269",
+      "cita": "Prescriben en tres años los honorarios de abogados, procuradores; los de médicos y cirujanos"
+    },
+    {
+      "id": "CC-ART2422-MEN-2A",
+      "norma": "codigo-civil",
+      "articulo_id": "art-2422",
+      "estado": "vigente",
+      "sha256_texto": "38148bcf80b6",
+      "cita": "Prescriben en dos años: la acción de los mercaderes, proveedores y artesanos, por el precio de los artículos que despachan al menudeo."
+    },
+    {
+      "id": "CCOM-ART11-NO-COM",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-11",
+      "estado": "vigente",
+      "sha256_texto": "55d36f85ff31",
+      "cita": "No son comerciantes o empresarios:"
+    },
+    {
+      "id": "CCOM-ART45-ADOL-EMANC",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-45",
+      "estado": "vigente",
+      "sha256_texto": "ab097d6be95e",
+      "cita": "Los niños, niñas o adolescentes emancipados que cumpla la edad mínima establecida en la ley para trabajar, puede ejercer el comercio"
+    },
+    {
+      "id": "CCOM-ART163-AVISO-4DH",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-163",
+      "estado": "vigente",
+      "sha256_texto": "8dff961baafb",
+      "cita": "dentro de los cuatro días hábiles que siguen al del protesto"
+    },
+    {
+      "id": "CCOM-ART179-LETRA-5A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-179",
+      "estado": "vigente",
+      "sha256_texto": "c26e2286d91e",
+      "cita": "Todas las acciones que de la letra de cambio resultan contra el aceptante, prescriben en cinco años contados desde la fecha del vencimiento."
+    },
+    {
+      "id": "CCOM-ART202-FACT-8D",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-202",
+      "estado": "vigente",
+      "sha256_texto": "70c605e0185e",
+      "cita": "Se considerará a la factura como tácitamente aceptada si dentro del plazo de ocho días siguientes a su fecha de recibo, no hubiera sido reclamada"
+    },
+    {
+      "id": "CCOM-ART203-FACT-EJEC",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-203",
+      "estado": "vigente",
+      "sha256_texto": "f6388b0196c4",
+      "cita": "Las facturas comerciales constituyen títulos negociables (factura comercial negociable) y ejecutivos cuando contengan una orden incondicional de pago"
+    },
+    {
+      "id": "CCOM-ART210-PROH-RESTR",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "ab34fa69959b",
+      "cita": "Se prohíbe todo acuerdo, convenio, estipulación o actuación de cualquier naturaleza que limite, restrinja o prohíba la libre circulación de un crédito que conste en una factura comercial negociable"
+    },
+    {
+      "id": "CCOM-ART293-NO-OFICIO",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-293",
+      "estado": "vigente",
+      "sha256_texto": "91ed714e8666",
+      "cita": "En ningún caso el juez declarará de oficio la prescripción. Es preciso que la parte interesada la oponga."
+    },
+    {
+      "id": "CCOM-ART368-RESDOM-3A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-368",
+      "estado": "vigente",
+      "sha256_texto": "4e9feb2eb0c6",
+      "cita": "Las acciones previstas en esta sección prescribirán en el plazo de tres años contados a partir de la fecha del vencimiento del pago del precio de la cosa vendida con reserva de dominio. La prescripción se interrumpirá con la presentación de la demanda."
+    },
+    {
+      "id": "CCOM-ART479-COMIS-1A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-479",
+      "estado": "vigente",
+      "sha256_texto": "0db21f63a0db",
+      "cita": "Las reclamaciones del comitente contra el comisionista por el mal desempeño de la comisión, prescriben en un año."
+    },
+    {
+      "id": "CCOM-ART520-CORR-1A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-520",
+      "estado": "vigente",
+      "sha256_texto": "7ba62da04fcb",
+      "cita": "Las acciones por operaciones de correduría, entre el corredor y el que lo contrata, prescriben en un año"
+    },
+    {
+      "id": "CCOM-ART648-PRENDA-2A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-648",
+      "estado": "vigente",
+      "sha256_texto": "e078c6e7c6d3",
+      "cita": "Los derechos del acreedor prendario prescriben en dos años contados desde el vencimiento del plazo."
+    },
+    {
+      "id": "CCOM-ART726-SEG-30-10",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-726",
+      "estado": "vigente",
+      "sha256_texto": "dda8a80f4e79",
+      "cita": "en el plazo de treinta (30) días, contados a partir de la presentación de la formalización de la solicitud de pago del siniestro"
+    },
+    {
+      "id": "CCOM-ART726-PAGO-10D",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-726",
+      "estado": "vigente",
+      "sha256_texto": "dda8a80f4e79",
+      "cita": "El asegurador deberá proceder al pago dentro del plazo de los diez (10) días posteriores a la aceptación."
+    },
+    {
+      "id": "CCOM-ART726-PARAM",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-726",
+      "estado": "vigente",
+      "sha256_texto": "dda8a80f4e79",
+      "cita": "En el caso de seguros paramétricos, el pago se efectuará según los términos previstos en el contrato."
+    },
+    {
+      "id": "CCOM-ART729-SEG-3A-5A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-729",
+      "estado": "vigente",
+      "sha256_texto": "9a84becc4cb1",
+      "cita": "Las acciones derivadas del contrato de seguro, prescriben en tres (3) años, contados a partir del acontecimiento que les dio origen, a menos que el beneficiario o asegurado demuestre no haber tenido conocimiento del hecho o que han estado impedidos de ejercer sus derechos, caso en los que el plazo se contará desde que se tuvo conocimiento, o se suspenderá mientras persistió el impedimento, respectivamente, pero en ningún caso excederá de cinco años desde ocurrido el siniestro."
+    },
+    {
+      "id": "CCOM-ART779-PRIMA-30D",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-779",
+      "estado": "vigente",
+      "sha256_texto": "b36dacefead6",
+      "cita": "la falta de pago de la prima por más de treinta días, producirá la caducidad del contrato"
+    },
+    {
+      "id": "CCOM-ART780-VIDA-2A-3M",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-780",
+      "estado": "vigente",
+      "sha256_texto": "438ff0797e8e",
+      "cita": "Los seguros de vida no se considerarán caducados, por falta del pago de la prima mensual cuando se hayan pagado las primas correspondientes a los dos primeros años, en cuyo caso los asegurados tendrán la posibilidad de cancelar los valores impagos hasta por el plazo de tres meses contados desde el último pago realizado; en el caso de seguros de vida que contemplen planes de ahorro, el contrato de seguro se considerará caducado cuando el valor de las primas atrasadas, o el de los préstamos efectuados con sus intereses excedan el valor de rescate de la póliza."
+    },
+    {
+      "id": "CCOM-ART780-EXC-TEMP",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-780",
+      "estado": "vigente",
+      "sha256_texto": "438ff0797e8e",
+      "cita": "Se exceptúan de esta disposición los seguros temporales en caso de muerte, sean individuales o de grupo, y otros que fueren expresamente autorizados por la entidad competente del control y vigilancia de los seguros."
+    },
+    {
+      "id": "CCOM-ART780-SALUD",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-780",
+      "estado": "vigente",
+      "sha256_texto": "438ff0797e8e",
+      "cita": "En el caso de los seguros de asistencia médica y contratos de salud integral prepagada, el plazo para la caducidad de los contratos se sujetará a lo previsto en la ley de la materia."
+    },
+    {
+      "id": "CCOM-ART786-REHAB-5A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-786",
+      "estado": "vigente",
+      "sha256_texto": "81a54d7c893d",
+      "cita": "Dentro de los cinco años posteriores a la fecha en que caduca la póliza, el asegurado puede obtener la rehabilitación"
+    },
+    {
+      "id": "CCOM-ART1210-MAR-1A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-1210",
+      "estado": "vigente",
+      "sha256_texto": "1ceb15b930a7",
+      "cita": "Las acciones para el cobro del pasaje y del flete, incluyendo sus accesorios, como demorajes y sobre-estadías, prescriben en el plazo de un año."
+    },
+    {
+      "id": "CCOM-ART1211-AVERIA-6M",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-1211",
+      "estado": "vigente",
+      "sha256_texto": "c68b4cd35e93",
+      "cita": "La acción para que se declare una avería gruesa o común, prescribe en el plazo de seis meses"
+    },
+    {
+      "id": "CCOM-ART1213-MAR-2A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-1213",
+      "estado": "vigente",
+      "sha256_texto": "2f2a222d6056",
+      "cita": "Prescriben en dos años todas las demás acciones que procedan de las obligaciones de que trata este capítulo"
+    },
+    {
+      "id": "CCOM-ART1348-MULTIM-1A",
+      "norma": "codigo-de-comercio",
+      "articulo_id": "art-1348",
+      "estado": "vigente",
+      "sha256_texto": "8db1761b00a4",
+      "cita": "Toda acción relativa al transporte multimodal en la que no se ha iniciado un procedimiento judicial o arbitral, prescribirá en el plazo de un año"
+    },
+    {
+      "id": "LC-ART1-UNILATERAL",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-1",
+      "estado": "vigente",
+      "sha256_texto": "734731048fc6",
+      "cita": "o por acto unilateral, por una sola persona natural o jurídica que destina aportes de capital"
+    },
+    {
+      "id": "LC-ART2-SEIS-ESPECIES",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-2",
+      "estado": "vigente",
+      "sha256_texto": "bb0c0b049a0c",
+      "cita": "hay seis especies de sociedades mercantiles"
+    },
+    {
+      "id": "LC-ART17B-VELO-6A",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-17-b",
+      "estado": "vigente",
+      "sha256_texto": "3c4ad7bc8c0c",
+      "cita": "La acción de levantamiento del velo societario prescribirá en seis años"
+    },
+    {
+      "id": "LC-ART92-CIALTDA-UNIP",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-92",
+      "estado": "vigente",
+      "sha256_texto": "44543ab77d87",
+      "cita": "La compañía de responsabilidad limitada se puede constituir mediante contrato o acto unilateral."
+    },
+    {
+      "id": "LC-ART95-CIALTDA-MAX15",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-95",
+      "estado": "vigente",
+      "sha256_texto": "ecf83779f358",
+      "cita": "La compañía de responsabilidad limitada no podrá funcionar como tal si sus socios exceden del número de quince"
+    },
+    {
+      "id": "LC-ART102-CIALTDA-50-CADA",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-102",
+      "estado": "vigente",
+      "sha256_texto": "ddb413fec937",
+      "cita": "pagado por lo menos en el cincuenta por ciento de cada participación"
+    },
+    {
+      "id": "LC-ART102-SALDO-12M",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-102",
+      "estado": "vigente",
+      "sha256_texto": "ddb413fec937",
+      "cita": "El saldo del capital deberá integrarse en un plazo no mayor de doce meses"
+    },
+    {
+      "id": "LC-ART109-RESERVA-5-20",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-109",
+      "estado": "vigente",
+      "sha256_texto": "9b1d199ff02c",
+      "cita": "hasta que éste alcance por lo menos al veinte por ciento del capital social. En cada anualidad la compañía segregará, de las utilidades líquidas y realizadas, un cinco por ciento"
+    },
+    {
+      "id": "LC-ART116-QUORUM-LTDA",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-116",
+      "estado": "vigente",
+      "sha256_texto": "56c17c045ba1",
+      "cita": "no representan más de la mitad del capital social. La junta general se reunirá, en segunda convocatoria, con el número de socios presentes"
+    },
+    {
+      "id": "LC-ART134-REMOC-3M",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-134",
+      "estado": "vigente",
+      "sha256_texto": "2bb637e982b4",
+      "cita": "Toda acción contra los gerentes o administradores prescribirá en el plazo de tres meses"
+    },
+    {
+      "id": "LC-ART143-SA-UNIP",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-143",
+      "estado": "vigente",
+      "sha256_texto": "a4e6b4e7dc6c",
+      "cita": "La compañía anónima se podrá constituir a través de contrato o mediante acto unilateral."
+    },
+    {
+      "id": "LC-ART147-SA-CUARTA",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-147",
+      "estado": "vigente",
+      "sha256_texto": "2510bca4933a",
+      "cita": "deberá ser pagado en una cuarta parte, por lo menos"
+    },
+    {
+      "id": "LC-ART215-IMPUG-1A-5A",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-215",
+      "estado": "vigente",
+      "sha256_texto": "966c2607d6ad",
+      "cita": "deberá ejercitarse en el plazo de un año a partir de la fecha del acuerdo o resolución, salvo que tenga por objeto acuerdos que por sus circunstancias, causa o contenido resultaren contrarios al orden público, en cuyo caso la acción prescribirá en cinco años. El plazo de caducidad se computará"
+    },
+    {
+      "id": "LC-ART236-CONV-5D-21D",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-236",
+      "estado": "vigente",
+      "sha256_texto": "4dda20eea278",
+      "cita": "con cinco días de anticipación por lo menos, al fijado para la reunión"
+    },
+    {
+      "id": "LC-ART236-BOLSA-21D",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-236",
+      "estado": "vigente",
+      "sha256_texto": "4dda20eea278",
+      "cita": "En las sociedades que cotizan sus acciones en bolsa, las juntas generales serán convocadas con, al menos, veintiún días de anticipación"
+    },
+    {
+      "id": "LC-ART237-SA-QUORUM",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-237",
+      "estado": "vigente",
+      "sha256_texto": "8b1d3e95ea85",
+      "cita": "no podrá demorarse más de treinta días de la fecha fijada para la primera reunión. La junta general no podrá considerarse constituida para deliberar en primera convocatoria si no está representada por los concurrentes a ella, por lo menos la mitad del capital pagado."
+    },
+    {
+      "id": "LC-ART240-SA-ESP",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-240",
+      "estado": "vigente",
+      "sha256_texto": "6d5cee1698c4",
+      "cita": "En segunda convocatoria bastará la representación de la tercera parte del capital pagado"
+    },
+    {
+      "id": "LC-ART240-SA-3RA-60D",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-240",
+      "estado": "vigente",
+      "sha256_texto": "6d5cee1698c4",
+      "cita": "tercera convocatoria, la que no podrá demorar más de sesenta días contados a partir de la fecha fijada para la primera reunión"
+    },
+    {
+      "id": "LC-ART249-APEL-30D",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-249",
+      "estado": "vigente",
+      "sha256_texto": "28c677a57263",
+      "cita": "dentro del término de treinta días contado a partir de la fecha de la clausura de la junta general"
+    },
+    {
+      "id": "LC-ART249-2-OPRES-1A",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-249-2",
+      "estado": "vigente",
+      "sha256_texto": "2a80b763776c",
+      "cita": "La acción de opresión de accionistas minoritarios prescribirá en el plazo de un año"
+    },
+    {
+      "id": "LC-ART297-RESERVA-10-50",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-297",
+      "estado": "vigente",
+      "sha256_texto": "e9184bb80028",
+      "cita": "un porcentaje no menor de un diez por ciento, destinado o formar el fondo de reserva legal, hasta que éste alcance por lo menos el cincuenta por ciento del capital social."
+    },
+    {
+      "id": "LC-ART297-BOLSA-30-70",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-297",
+      "estado": "vigente",
+      "sha256_texto": "e9184bb80028",
+      "cita": "obligatoriamente se repartirá como dividendos a favor de los accionistas por lo menos el 30% de las utilidades liquidas y realizadas"
+    },
+    {
+      "id": "LC-ART297-BOLSA-FAC-50",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-297",
+      "estado": "vigente",
+      "sha256_texto": "e9184bb80028",
+      "cita": "Las reservas facultativas que constituyan los emisores cuyas acciones se encuentren inscritas en el Catastro Público del Mercado de Valores, no podrán exceder del 50% del capital social, salvo resolución en contrato de la Junta General, adoptada con el voto favorable de al menos el 70%"
+    },
+    {
+      "id": "LC-SAS-2-UNIP",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-2",
+      "estado": "vigente",
+      "sha256_texto": "3b5e730567b0",
+      "cita": "La sociedad por acciones simplificada podrá constituirse por una o varias personas naturales o jurídicas"
+    },
+    {
+      "id": "LC-SAS-15-24M",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-15",
+      "estado": "vigente",
+      "sha256_texto": "2164eae19297",
+      "cita": "en ningún caso el plazo para el pago de las acciones excederá de 24 meses."
+    },
+    {
+      "id": "LC-SAS-17-SIN-MIN",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-17",
+      "estado": "vigente",
+      "sha256_texto": "b90219ed33ac",
+      "cita": "Las acciones de una sociedad por acciones simplificada tendrán el valor nominal de un dólar o múltiplos de un dólar de los Estados Unidos de América. La sociedad por acciones simplificada no tendrá un requerimiento de capital mínimo."
+    },
+    {
+      "id": "LC-SAS-18-ESPECIE-100",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-18",
+      "estado": "vigente",
+      "sha256_texto": "f6459c288f3e",
+      "cita": "Los aportes en especie deberán integrarse en un 100% al momento de la suscripción."
+    },
+    {
+      "id": "LC-SAS-33-CONV-5D",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-33",
+      "estado": "vigente",
+      "sha256_texto": "025ac562fdf8",
+      "cita": "con cinco días de anticipación, por lo menos, al fijado para la reunión"
+    },
+    {
+      "id": "LC-SAS-35-2DA-10-30DH",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-35",
+      "estado": "vigente",
+      "sha256_texto": "48d9e9cd339b",
+      "cita": "no podrá ser fijada para una fecha anterior a los diez (10) días hábiles siguientes a la primera reunión, ni posterior a los treinta (30) días hábiles"
+    },
+    {
+      "id": "LC-SAS-37-QUORUM",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-37",
+      "estado": "vigente",
+      "sha256_texto": "1ad50517da9a",
+      "cita": "cuando menos, la mitad del capital social con derecho a voto. En segunda convocatoria, la junta se instalará con los accionistas presentes y que estuvieren habilitados para votar, inclusive con uno solo."
+    },
+    {
+      "id": "LC-SAS-70-RESERVA-OPT",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-317-innum-70",
+      "estado": "vigente",
+      "sha256_texto": "789855f15ad1",
+      "cita": "En las sociedades por acciones simplificadas, la constitución de reserva legal, en el documento constitutivo, no es obligatoria."
+    },
+    {
+      "id": "LC-ART420-PRESC-5A",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-420",
+      "estado": "vigente",
+      "sha256_texto": "be2c8297d141",
+      "cita": "prescribirá a los cinco años contados desde fecha de inscripción de la resolución de cancelación"
+    },
+    {
+      "id": "LC-ART429-3-SUBORD-50",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-429-3",
+      "estado": "vigente",
+      "sha256_texto": "3d7cc4f3f2bf",
+      "cita": "Cuando más del cincuenta por ciento (50%) del capital pertenezca a la matriz"
+    },
+    {
+      "id": "LC-ART457-MULTA-12SMV",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-457",
+      "estado": "vigente",
+      "sha256_texto": "99db9c403ab3",
+      "cita": "hasta por un monto de doce salarios mínimos vitales generales"
+    },
+    {
+      "id": "LC-ART460-MULTA-50SBU",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-460",
+      "estado": "vigente",
+      "sha256_texto": "320ae336334c",
+      "cita": "con una multa de 50 salarios básicos unificados"
+    },
+    {
+      "id": "EURL-ART4-UNICA",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-4",
+      "estado": "vigente",
+      "sha256_texto": "ecf16e9ba3ff",
+      "cita": "La empresa unipersonal de responsabilidad limitada deberá siempre pertenecer a una sola persona"
+    },
+    {
+      "id": "EURL-ART20-NUMERARIO",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-20",
+      "estado": "vigente",
+      "sha256_texto": "500df8c0d6be",
+      "cita": "Para conformar el capital antedicho sólo podrá aportarse efectivo o numerario."
+    },
+    {
+      "id": "EURL-ART21-CAP-10SBU",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "2b45b313c816",
+      "cita": "no podrá ser inferior al producto de la multiplicación de la remuneración básica mínima unificada del trabajador en general, por diez."
+    },
+    {
+      "id": "EURL-ART25-100PCT",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "8a6e9a3c74f2",
+      "cita": "en el cien por ciento de su valor, al momento del otorgamiento de la escritura"
+    },
+    {
+      "id": "EURL-ART47-RESERVA-10-50",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-47",
+      "estado": "vigente",
+      "sha256_texto": "4796f63fb098",
+      "cita": "debiendo asignar para la formación o incremento del fondo de reserva legal de la empresa por lo menos un diez por ciento de dichas utilidades, hasta que dicho fondo alcance por lo menos el cincuenta por ciento del capital empresarial."
+    },
+    {
+      "id": "EURL-ART48-TRIM-90D",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-48",
+      "estado": "vigente",
+      "sha256_texto": "41cd45796211",
+      "cita": "dentro del primer trimestre del calendario."
+    },
+    {
+      "id": "EURL-ART62-PRESC-3A",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-62",
+      "estado": "vigente",
+      "sha256_texto": "30ecbd55b986",
+      "cita": "prescribirá en tres años, salvo norma legal en contrario"
+    },
+    {
+      "id": "EURL-ART63-QUIEBRA-5A",
+      "norma": "ley-de-empresas-unipersonales-de-responsabilidad-limitada",
+      "articulo_id": "art-63",
+      "estado": "vigente",
+      "sha256_texto": "29232f70ba07",
+      "cita": "En dicho caso la prescripción será de cinco años"
+    },
+    {
+      "id": "LOSNCP-ART20-RUP-5-3",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-20",
+      "estado": "vigente",
+      "sha256_texto": "e993b6067277",
+      "cita": "durante el tiempo de cinco (5) años y tres (3) años, respectivamente"
+    },
+    {
+      "id": "LOSNCP-ART85-FIEL-5PCT",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-85",
+      "estado": "vigente",
+      "sha256_texto": "696bfcaf13d2",
+      "cita": "garantías por un monto equivalente al cinco (5%) por ciento del valor de aquel"
+    },
+    {
+      "id": "LOSNCP-ART85-BAJA-10-20",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-85",
+      "estado": "vigente",
+      "sha256_texto": "696bfcaf13d2",
+      "cita": "inferior al presupuesto referencial en un porcentaje igual o superior al diez (10%) por ciento de éste, la garantía de fiel cumplimiento deberá incrementarse en un monto equivalente al veinte (20%) por ciento de la diferencia"
+    },
+    {
+      "id": "LOSNCP-ART85-EXENCION",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-85",
+      "estado": "vigente",
+      "sha256_texto": "696bfcaf13d2",
+      "cita": "No se exigirá este tipo de garantía en los contratos de compraventa de bienes inmuebles y de adquisición de bienes muebles que se entreguen al momento de efectuarse el pago."
+    },
+    {
+      "id": "LOSNCP-ART91-SUBC-30",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-91",
+      "estado": "vigente",
+      "sha256_texto": "80ed7bdd23ed",
+      "cita": "ni podrán superar el treinta (30%) por ciento del monto del contrato reajustado."
+    },
+    {
+      "id": "LOSNCP-ART101-COMP-8-15-35",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-101",
+      "estado": "vigente",
+      "sha256_texto": "5e2366980ddf",
+      "cita": "La suma total de las cuantías de los contratos complementarios no podrá exceder del ocho por ciento (8%) del valor del contrato principal."
+    },
+    {
+      "id": "LOSNCP-ART101-TOPE-15",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-101",
+      "estado": "vigente",
+      "sha256_texto": "5e2366980ddf",
+      "cita": "para el caso de obras, en ningún caso excederá del quince por ciento (15%) del valor del contrato principal."
+    },
+    {
+      "id": "LOSNCP-ART101-EXC-35",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-101",
+      "estado": "vigente",
+      "sha256_texto": "5e2366980ddf",
+      "cita": "podrán alcanzar hasta el treinta y cinco por ciento (35%) del valor del contrato principal."
+    },
+    {
+      "id": "LOSNCP-ART102-DIF-5PCT",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-102",
+      "estado": "vigente",
+      "sha256_texto": "fb7331d7fa73",
+      "cita": "hasta el cinco por ciento (5%) del valor del contrato principal"
+    },
+    {
+      "id": "LOSNCP-ART103-ORD-2PCT",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-103",
+      "estado": "vigente",
+      "sha256_texto": "3a842277cb74",
+      "cita": "hasta del dos por ciento (2%) del valor del contrato principal"
+    },
+    {
+      "id": "LOSNCP-ART113-CONS-5A-35",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-113",
+      "estado": "vigente",
+      "sha256_texto": "4902f711ec38",
+      "cita": "Esta responsabilidad prescribe en el plazo de cinco años"
+    },
+    {
+      "id": "LOSNCP-ART114-PAGO-2M",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-114",
+      "estado": "vigente",
+      "sha256_texto": "32637360c581",
+      "cita": "se realizarán en el plazo máximo de dos (2) meses, una vez cumplida la condición de pago"
+    },
+    {
+      "id": "LOSNCP-ART114-EA05-MULTA",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-114",
+      "estado": "vigente",
+      "sha256_texto": "32637360c581",
+      "cita": "sancionado con una multa no menor de diez (10) salarios básicos unificados, que podrá llegar al diez (10%) por ciento del valor indebidamente retenido"
+    },
+    {
+      "id": "LOSNCP-DT1-REGIMEN-ANT",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "disposicion-transitoria-primera",
+      "estado": "vigente",
+      "sha256_texto": "11ad41057006",
+      "cita": "los contratos iniciados antes de la vigencia de esta Ley, se les continuará aplicando la normativa vigente a la fecha de su inicio, presentación o su suscripción según corresponda."
+    },
+    {
+      "id": "LOSNCP-ART120-SUSP-60-360",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-120",
+      "estado": "vigente",
+      "sha256_texto": "531898644343",
+      "cita": "suspensión en el Registro Único de Proveedores por un plazo entre sesenta (60) y ciento ochenta (180) días calendario"
+    },
+    {
+      "id": "LOSNCP-ART120-REINC-181-360",
+      "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_id": "art-120",
+      "estado": "vigente",
+      "sha256_texto": "531898644343",
+      "cita": "suspensión en el mismo Registro de entre ciento ochenta y un (181) y trescientos sesenta (360) días calendario"
+    },
+    {
+      "id": "LOEPS-ART44-DIETA-4SBU-10",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-44",
+      "estado": "vigente",
+      "sha256_texto": "9a72dd67bbfa",
+      "cita": "de hasta cuatro salarios básicos unificados sin que exceda el diez por ciento (10%) de los gastos de administración"
+    },
+    {
+      "id": "LOEPS-ART49-APORT-5-10",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-49",
+      "estado": "vigente",
+      "sha256_texto": "329f999fd310",
+      "cita": "cinco por ciento (5%) del capital social en las cooperativas de ahorro y crédito y hasta el diez por ciento (10%) en los otros grupos."
+    },
+    {
+      "id": "LOEPS-ART50-RES-30",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-50",
+      "estado": "vigente",
+      "sha256_texto": "8ce44308df00",
+      "cita": "al menos el treinta (30%) de los excedentes anuales obtenidos por la organización."
+    },
+    {
+      "id": "LOEPS-ART54-EXCED",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-54",
+      "estado": "vigente",
+      "sha256_texto": "066e4556a031",
+      "cita": "a) El 20%, que se destinará para incrementar el capital social"
+    },
+    {
+      "id": "LOEPS-ART54-EXCED-C",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-54",
+      "estado": "vigente",
+      "sha256_texto": "066e4556a031",
+      "cita": "c) El 40 % para distribución entre los socios"
+    },
+    {
+      "id": "LOEPS-ART54-COAC-EXCEP",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-54",
+      "estado": "vigente",
+      "sha256_texto": "066e4556a031",
+      "cita": "Las cooperativas de ahorro y crédito, se excepcionan de la forma de distribución de excedentes contenida en el presente artículo."
+    },
+    {
+      "id": "LOEPS-ART171-MULTA-100",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-171",
+      "estado": "vigente",
+      "sha256_texto": "9d9375389f04",
+      "cita": "Multas pecuniarias, de hasta cien salarios básicos unificadas"
+    },
+    {
+      "id": "LOEPS-ART177-PRESC-3A",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-177",
+      "estado": "vigente",
+      "sha256_texto": "13d8717606a7",
+      "cita": "Todas las infracciones previstas en esta Ley, prescribirán en tres años"
+    },
+    {
+      "id": "LORCPM-ART70-PRESC-4-8",
+      "norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "9e0f2be9ecfa",
+      "cita": "prescribe en el plazo de cuatro años"
+    },
+    {
+      "id": "LORCPM-ART71-DANOS-5A",
+      "norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "articulo_id": "art-71",
+      "estado": "vigente",
+      "sha256_texto": "3b90d57cb377",
+      "cita": "prescribirá en cinco años contados desde la ejecutoria de la resolución"
+    },
+    {
+      "id": "LORCPM-ART79-MULTAS-8-10-12",
+      "norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "articulo_id": "art-79",
+      "estado": "vigente",
+      "sha256_texto": "b30d5b08eebf",
+      "cita": "multa de hasta el 12% del volumen de negocios total"
+    },
+    {
+      "id": "LORCD-ART40-CAD-4A",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-40",
+      "estado": "vigente",
+      "sha256_texto": "22172603b1ba",
+      "cita": "caduca en el plazo de cuatro (4) años"
+    },
+    {
+      "id": "LORCD-ART54-MULTA-12",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-54",
+      "estado": "vigente",
+      "sha256_texto": "e3473472f874",
+      "cita": "multa de hasta el doce (12%) de los ingresos brutos"
+    },
+    {
+      "id": "LORCD-ART56-MULTA-10-1",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-56",
+      "estado": "vigente",
+      "sha256_texto": "7dbca4041f6e",
+      "cita": "multa de hasta el diez por ciento (10%) de los ingresos brutos"
+    },
+    {
+      "id": "LORCD-ART57-COERC-200",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-57",
+      "estado": "vigente",
+      "sha256_texto": "8df478dbe349",
+      "cita": "multas coercitivas de hasta doscientos remuneraciones básicas unificadas (200 RBU) al día"
+    },
+    {
+      "id": "LORCD-ART61-SANC-8A",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-61",
+      "estado": "vigente",
+      "sha256_texto": "c092b1d111d6",
+      "cita": "prescribirán a los ocho (8) años contados desde el día siguiente a la imposición de la sanción."
+    },
+    {
+      "id": "MYPES-ART4-45-30D",
+      "norma": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "articulo_id": "art-4",
+      "estado": "vigente",
+      "sha256_texto": "44bd3e74301c",
+      "cita": "1. Dentro del plazo de 45 días, a partir del primer año.\n\n2. Dentro del plazo de 30 días a partir del segundo año."
+    },
+    {
+      "id": "MYPES-ART6-DOBLE",
+      "norma": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "articulo_id": "art-6",
+      "estado": "vigente",
+      "sha256_texto": "51df24609e65",
+      "cita": "sin que la indemnización sea mayor al doble del monto adeudado."
+    },
+    {
+      "id": "MYPES-DG1-SUBSAN-15D",
+      "norma": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "articulo_id": "disposicion-general-primera",
+      "estado": "vigente",
+      "sha256_texto": "fe504035df6c",
+      "cita": "el cómputo del plazo para pago se interrumpirá hasta la fecha de subsanación, que no podrá ser mayor a 15 días calendario."
+    },
+    {
+      "id": "CAL-ART53-15",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53",
+      "estado": "vigente",
+      "sha256_texto": "78c5a154c9cd",
+      "cita": "Estas infracciones serán sancionadas con una multa pecuniaria de hasta 15 salarios básicos unificados."
+    },
+    {
+      "id": "CAL-ART53-40",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53",
+      "estado": "vigente",
+      "sha256_texto": "78c5a154c9cd",
+      "cita": "Estas infracciones serán sancionadas con una multa pecuniaria de hasta 40 salarios básicos unificados."
+    },
+    {
+      "id": "CAL-ART53-80",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53",
+      "estado": "vigente",
+      "sha256_texto": "78c5a154c9cd",
+      "cita": "Estas infracciones serán sancionadas con una multa pecuniaria de hasta 80 salarios básicos unificados."
+    },
+    {
+      "id": "CAL-ART53-150",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53",
+      "estado": "vigente",
+      "sha256_texto": "78c5a154c9cd",
+      "cita": "será sancionada con multa de 150 Salarios Básicos Unificados."
+    },
+    {
+      "id": "CAL-ART53-1-GRAD",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53-1",
+      "estado": "vigente",
+      "sha256_texto": "593b1314399b",
+      "cita": "diez por ciento (10%) del monto total correspondiente a la infracción cometida"
+    },
+    {
+      "id": "CAL-ART53-3-REINC",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-53-3",
+      "estado": "vigente",
+      "sha256_texto": "42222ce08996",
+      "cita": "La primera reincidencia de cualquier infracción se sancionará con el doble de la multa impuesta y se ordenará la prohibición de comercialización a nivel nacional del producto sancionado"
+    },
+    {
+      "id": "CAL-ART56-EA06-CALEND",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-56",
+      "estado": "vigente",
+      "sha256_texto": "49f23fc21bbd",
+      "cita": "Será considerado reincidente el que sea sancionado, dos veces o más dentro del mismo año calendario, por la comisión de una misma infracción."
+    },
+    {
+      "id": "CAL-ART56-3-EA06-CRONO",
+      "norma": "ley-del-sistema-ecuatoriano-de-la-calidad",
+      "articulo_id": "art-56-3",
+      "estado": "vigente",
+      "sha256_texto": "262d1b21c2eb",
+      "cita": "Será considerado reincidente el que sea sancionado, dos veces o más dentro de un año cronológico, por la comisión de una misma infracción y por el mismo Reglamento Técnico. El año cronológico se contará desde la fecha de expedición de la primera Resolución sancionatoria. La reincidencia operará independientemente de las distintas locales en que se realice el hallazgo."
+    },
+    {
+      "id": "INQ-ART17-TOPE-10PCT",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-17",
+      "estado": "vigente",
+      "sha256_texto": "be342b9d5ac8",
+      "cita": "La pensión mensual de arrendamiento de un inmueble no podrá exceder de la doceava parte del diez por ciento del avalúo comercial"
+    },
+    {
+      "id": "INQ-ART19-EA07-2A",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-19",
+      "estado": "vigente",
+      "sha256_texto": "9ce00ebf8446",
+      "cita": "La acción para demandar la devolución de lo cobrado en exceso y el derecho a recabar dicha devolución, prescribirá en dos años."
+    },
+    {
+      "id": "INQ-ART24-MUEB-25",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-24",
+      "estado": "vigente",
+      "sha256_texto": "285728cfbc8a",
+      "cita": "el valor de uso de los muebles corresponde al 25% de la pensión de arrendamiento estipulada."
+    },
+    {
+      "id": "INQ-ART28-MIN-2A",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-28",
+      "estado": "vigente",
+      "sha256_texto": "a93acba99080",
+      "cita": "tendrá derecho el arrendatario a una duración mínima de dos años"
+    },
+    {
+      "id": "INQ-ART29-ESCR-1SBU-30D",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-29",
+      "estado": "vigente",
+      "sha256_texto": "42ab1180d336",
+      "cita": "Los contratos cuyo canon de arrendamiento exceda de un salario básico unificado del trabajador en general mensual, se celebrarán por escrito, debiendo el arrendador registrarlos, dentro de los treinta días siguientes"
+    },
+    {
+      "id": "INQ-ART50-EA07-6M-2000S",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-50",
+      "estado": "vigente",
+      "sha256_texto": "0ba9f69bfe41",
+      "cita": "Las acciones y derechos del arrendatario contra el arrendador y titular del inmueble, para el reintegro de lo indebidamente pagado por pensiones de arrendamiento y percepción de las sanciones establecidas en esta Ley prescriben en seis meses. Mas en caso de que se tratare de pensiones de arrendamiento que no excedan de dos mil sucres, la prescripción será la de dos años."
+    },
+    {
+      "id": "COESCCI-ART32-2-T1",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-2",
+      "estado": "vigente",
+      "sha256_texto": "75af97348332",
+      "cita": "| $0,01 - $20.000,00 | 1 garantía personal |"
+    },
+    {
+      "id": "COESCCI-ART32-2-T3",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-2",
+      "estado": "vigente",
+      "sha256_texto": "75af97348332",
+      "cita": "| $50.000,01 - en adelante | 1 garantía real |"
+    },
+    {
+      "id": "COESCCI-ART32-4-T1",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-4",
+      "estado": "vigente",
+      "sha256_texto": "5ed3a5144635",
+      "cita": "| $0,01 - $2.000,00 | Hasta 18 meses |"
+    },
+    {
+      "id": "COESCCI-ART32-4-T12",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-4",
+      "estado": "vigente",
+      "sha256_texto": "5ed3a5144635",
+      "cita": "| $55.000,01 - en adelante | Hasta 240 meses |"
+    },
+    {
+      "id": "COESCCI-ART32-4-PROTEG-360",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-4",
+      "estado": "vigente",
+      "sha256_texto": "5ed3a5144635",
+      "cita": "Si la persona coactivada cuenta con una discapacidad, enfermedad catastrófica, rara, huérfana, o tiene la calidad de sustituto, para aplicar el número y tipo de garantía, así como el tiempo del convenio, se utilizará el siguiente estrato más favorable dispuesto en las tablas de los artículos 32.2 y 32.4, respectivamente"
+    },
+    {
+      "id": "COESCCI-ART32-4-ULT-360",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-4",
+      "estado": "vigente",
+      "sha256_texto": "5ed3a5144635",
+      "cita": "se aplicará para el tiempo de convenio, hasta 360 meses y se mantendrá la misma garantía."
+    },
+    {
+      "id": "COESCCI-ART206-AUDIO-70",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-206",
+      "estado": "vigente",
+      "sha256_texto": "cce2e604b556",
+      "cita": "el plazo de protección será de setenta años"
+    },
+    {
+      "id": "COESCCI-ART291-PAT-20",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-291",
+      "estado": "vigente",
+      "sha256_texto": "decae77872d8",
+      "cita": "La patente tendrá un plazo de duración de veinte años"
+    },
+    {
+      "id": "COESCCI-ART325-MOD-10",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-325",
+      "estado": "vigente",
+      "sha256_texto": "f42042690080",
+      "cita": "El plazo de protección de los modelos de utilidad será de diez años"
+    },
+    {
+      "id": "COESCCI-ART365-MARCA-10",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-365",
+      "estado": "vigente",
+      "sha256_texto": "6d664cc89e9b",
+      "cita": "La adquisición de una marca tendrá una duración de diez años"
+    },
+    {
+      "id": "COESCCI-ART485-OBT-18-15",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-485",
+      "estado": "vigente",
+      "sha256_texto": "638712022874",
+      "cita": "plazo de duración de dieciocho años para el caso de las variedades de vides y de árboles forestales, frutales y ornamentales, incluidos sus porta injertos, y de quince años para las demás variedades"
+    },
+    {
+      "id": "COESCCI-ART581-MULTA",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-581",
+      "estado": "vigente",
+      "sha256_texto": "ea64f0a935af",
+      "cita": "multa de entre uno coma cinco salarios básicos unificados, hasta ciento cuarenta y dos salarios básicos unificados"
+    },
+    {
+      "id": "LODC-ART31-PRESC-12M",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-31",
+      "estado": "vigente",
+      "sha256_texto": "18f91d5901a0",
+      "cita": "Las acciones civiles que contempla esta Ley prescribirán en el plazo de doce meses"
+    },
+    {
+      "id": "LODC-ART44-ADH-15D",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-44",
+      "estado": "vigente",
+      "sha256_texto": "0b679cbddaf1",
+      "cita": "previa notificación por escrito con al menos quince días de anticipación"
+    },
+    {
+      "id": "LODC-ART70-MULTA-100-1000",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "d32e74b01617",
+      "cita": "multa de cien a mil dólares de los Estados Unidos de América"
+    },
+    {
+      "id": "LODC-ART72-PUB-1000-4000",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-72",
+      "estado": "vigente",
+      "sha256_texto": "79080ccf73f9",
+      "cita": "multa de mil a cuatro mil dólares de los Estados Unidos de América"
+    },
+    {
+      "id": "LODC-ART76-TAQ-10-20",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-76",
+      "estado": "vigente",
+      "sha256_texto": "70f897f47b40",
+      "cita": "multa equivalente al diez por ciento (10%) del valor recaudado en taquilla"
+    },
+    {
+      "id": "LODC-ART80-REINC-CAL",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "articulo_id": "art-80",
+      "estado": "vigente",
+      "sha256_texto": "fe3c68e5326d",
+      "cita": "dos veces o más dentro del mismo año calendario."
+    },
+    {
+      "id": "PH-ART7-75-60",
+      "norma": "ley-de-propiedad-horizontal",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "b60e4d58226d",
+      "cita": "se necesita la aprobación del 75% de los copropietarios. Para realizar modificaciones en la fachada, siempre que no implique cambios o afectación a la estructura, se requerirá de la aprobación del 60% de los copropietarios."
+    },
+    {
+      "id": "PH-ART11-REGL-2TERC",
+      "norma": "ley-de-propiedad-horizontal",
+      "articulo_id": "art-11",
+      "estado": "vigente",
+      "sha256_texto": "8b388ae21d76",
+      "cita": "aprobado por el voto de por lo menos las dos terceras partes de los copropietarios."
+    },
+    {
+      "id": "PH-ART13-EJEC-2EXP",
+      "norma": "ley-de-propiedad-horizontal",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "c8d8a76fa64f",
+      "cita": "cuando no se hubiere pagado dos o más expensas."
+    },
+    {
+      "id": "PH-ART14-DEST-3CUART",
+      "norma": "ley-de-propiedad-horizontal",
+      "articulo_id": "art-14",
+      "estado": "vigente",
+      "sha256_texto": "2a2cbb2ffca9",
+      "cita": "a lo menos, las tres cuartas partes de su valor"
+    },
+    {
+      "id": "CE-ART41-MULTAS",
+      "norma": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "articulo_id": "art-41",
+      "estado": "vigente",
+      "sha256_texto": "520ef55dee58",
+      "cita": "Multa de quinientos a tres mil dólares de los Estados Unidos de Norteamérica"
+    },
+    {
+      "id": "CONC-ART30-75-7A",
+      "norma": "ley-de-concurso-preventivo",
+      "articulo_id": "art-30",
+      "estado": "vigente",
+      "sha256_texto": "0d8d8d8744a7",
+      "cita": "se tomarán con la aceptación expresa del deudor y el voto favorable del acreedor o acreedores que representen por lo menos el setenta y cinco por ciento del valor de los créditos admitidos"
+    },
+    {
+      "id": "CONC-ART30-PLAZO-7A",
+      "norma": "ley-de-concurso-preventivo",
+      "articulo_id": "art-30",
+      "estado": "vigente",
+      "sha256_texto": "0d8d8d8744a7",
+      "cita": "El plazo máximo del acuerdo o concordato será de siete años"
+    }
+  ]
+}

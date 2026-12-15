@@ -1,0 +1,425 @@
+{
+  "fase": "Fase 5D — Auditoría Z3 5.5.0 de la ampliación de los 8 grandes códigos",
+  "solver": "Z3 5.5.0",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "huella_8_codigos": "f41331c0b4c4",
+  "resumen": {
+    "codigos_auditados": 8,
+    "anclas_nuevas_5d": 208,
+    "hallazgos_previos_verificados": 153,
+    "claves_historicas_previas_verificadas": 287,
+    "duplicados_contra_153_previos": 0,
+    "solapes_clave_contra_153_previos": 0,
+    "descartados_historicos_verificados": 223,
+    "regresiones_contra_223_descartes": 0,
+    "total_nuevos_5d": 3,
+    "total_acumulado_proyecto": 156,
+    "propiedades_limpias_5d": 10,
+    "candidatos_descartados_5d": 11
+  },
+  "deduplicacion": {
+    "hallazgos_previos_verificados": 153,
+    "claves_historicas_previas_verificadas": 287,
+    "duplicados_contra_153_previos": 0,
+    "solapes_clave_contra_153_previos": 0,
+    "descartados_historicos_totales": 223,
+    "regresiones_contra_223_descartes": 0,
+    "descartados_historicos_por_origen": {
+      "z3-a2-anomalias.json:candidatos_descartados": 15,
+      "z3-a3-anomalias.json:candidatos_descartados": 14,
+      "z3-a4-anomalias.json:candidatos_descartados": 18,
+      "z3-a5-anomalias.json:candidatos_descartados": 19,
+      "z3-a6-anomalias.json:candidatos_descartados": 20,
+      "z3-f4-remisiones.json:candidatos_descartados": 19,
+      "z3-f4-cruces-interarea.json:descartados": 37,
+      "z3-f4-codigos-profundo.json:descartados": 19,
+      "z3-f4-leyes-restantes.json:candidatos_descartados": 16,
+      "z3-f5-caceria.json": 25,
+      "z3-f5-hibrido.json": 10,
+      "z3-f5-grupo-a.json": 11
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "CA01",
+      "codigo": "comf",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-47",
+      "articulos": [
+        "libro-ii-ley-de-mercado-de-valores-codif--art-47",
+        "libro-ii-ley-de-mercado-de-valores-codif--art-7",
+        "disposicion-reformatoria-decima-septima"
+      ],
+      "familia": "remisionInternaDerogadaLibroII",
+      "titulo": "COMF Libro II art-47: remisión literal defectuosa a Libro II art. 7 derogado (los miembros del directorio de las bolsas de valores)",
+      "descripcion": "La unidad vigente `libro-ii-ley-de-mercado-de-valores-codif--art-47` del Libro II del COMF (Ley de Mercado de Valores), que regula impedimentos e inhabilidades de los miembros del directorio de las bolsas de valores, remite operativamente al «artículo 7 de esta Ley». La Disposición Reformatoria Décima Séptima numeral 7 del COMF suprimió expresamente los artículos 5, 6, 7 y 8 de la Ley de Mercado de Valores sin incorporar cláusula de sustitución expresa (verificado en el barrido de las 1116 unidades del COMF); `libro-ii-ley-de-mercado-de-valores-codif--art-7` figura en estado `derogado`, `Libro I art. 7` carece de numerales 1–9, y aunque `Libro I art. 14` lista 17 requisitos para la Junta, no contiene regla de sustitución ni correspondencia numérica con los numerales citados. La remisión defectuosa afecta al bloque de impedimentos importados (incluyendo la salvedad de numerales 8 y 9).",
+      "teorema_lean": "LeyesEc.Fase5.CodigosAmpliado.f5d_CA01_CA02_CA03_comf_libro2_art7_derogado",
+      "citas_literales": [
+        {
+          "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-47",
+          "cita": "ninguno de los impedimentos detallados en el artículo 7 de esta Ley, para ser miembro de la Junta de Política y Regulación Financiera, excepto los relativos a la propiedad, administración o vinculación con las entidades inscritas en el Catastro Público del Mercado de Valores contenidas en los numerales 8 y 9 de ese artículo."
+        },
+        {
+          "articulo_id": "disposicion-reformatoria-decima-septima",
+          "cita": "7. Suprímanse los artículos 5, 6, 7 y 8;"
+        }
+      ],
+      "z3": {
+        "base_resolubilidad": "UNSAT",
+        "mutacion_destino_vigente": "SAT",
+        "mutacion_sustitucion_dr17": "SAT",
+        "contramutacion_dr17_no_relacionada": "UNSAT",
+        "analisis_sustitucion_comf": {
+          "unidades_comf_escaneadas": 1116,
+          "clausulas_sustitucion_expresas": [],
+          "numerales_en_libro_i_art7": 0,
+          "numerales_en_libro_i_art14": 17,
+          "menciona_sustitucion_lmv_en_libro_i_art14": false
+        },
+        "destino_estado_real": "derogado"
+      },
+      "resumen_z3": "Base=`UNSAT` (destino `.derogado`, 0 cláusulas de sustitución en 1116 uds. COMF); mutaciones destino/DR17=`SAT`/`SAT`; contramutación=`UNSAT`."
+    },
+    {
+      "id": "CA02",
+      "codigo": "comf",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-101",
+      "articulos": [
+        "libro-ii-ley-de-mercado-de-valores-codif--art-101",
+        "libro-ii-ley-de-mercado-de-valores-codif--art-7",
+        "disposicion-reformatoria-decima-septima"
+      ],
+      "familia": "remisionInternaDerogadaLibroII",
+      "titulo": "COMF Libro II art-101: remisión literal defectuosa a Libro II art. 7 derogado (los socios o directores de administradoras de fondos y fideicomisos)",
+      "descripcion": "La unidad vigente `libro-ii-ley-de-mercado-de-valores-codif--art-101` del Libro II del COMF (Ley de Mercado de Valores), que regula impedimentos e inhabilidades de los socios o directores de administradoras de fondos y fideicomisos, remite operativamente al «artículo 7 de esta Ley». La Disposición Reformatoria Décima Séptima numeral 7 del COMF suprimió expresamente los artículos 5, 6, 7 y 8 de la Ley de Mercado de Valores sin incorporar cláusula de sustitución expresa (verificado en el barrido de las 1116 unidades del COMF); `libro-ii-ley-de-mercado-de-valores-codif--art-7` figura en estado `derogado`, `Libro I art. 7` carece de numerales 1–9, y aunque `Libro I art. 14` lista 17 requisitos para la Junta, no contiene regla de sustitución ni correspondencia numérica con los numerales citados. El artículo 101 agota íntegramente su contenido normativo en la remisión a los numerales 1 al 5 del derogado artículo 7.",
+      "teorema_lean": "LeyesEc.Fase5.CodigosAmpliado.f5d_CA01_CA02_CA03_comf_libro2_art7_derogado",
+      "citas_literales": [
+        {
+          "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-101",
+          "cita": "inhabilidades señaladas en los numerales 1) al 5), del artículo 7 de esta Ley."
+        },
+        {
+          "articulo_id": "disposicion-reformatoria-decima-septima",
+          "cita": "7. Suprímanse los artículos 5, 6, 7 y 8;"
+        }
+      ],
+      "z3": {
+        "base_resolubilidad": "UNSAT",
+        "mutacion_destino_vigente": "SAT",
+        "mutacion_sustitucion_dr17": "SAT",
+        "contramutacion_dr17_no_relacionada": "UNSAT",
+        "analisis_sustitucion_comf": {
+          "unidades_comf_escaneadas": 1116,
+          "clausulas_sustitucion_expresas": [],
+          "numerales_en_libro_i_art7": 0,
+          "numerales_en_libro_i_art14": 17,
+          "menciona_sustitucion_lmv_en_libro_i_art14": false
+        },
+        "destino_estado_real": "derogado"
+      },
+      "resumen_z3": "Base=`UNSAT` (destino `.derogado`, 0 cláusulas de sustitución en 1116 uds. COMF); mutaciones destino/DR17=`SAT`/`SAT`; contramutación=`UNSAT`."
+    },
+    {
+      "id": "CA03",
+      "codigo": "comf",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-190",
+      "articulos": [
+        "libro-ii-ley-de-mercado-de-valores-codif--art-190",
+        "libro-ii-ley-de-mercado-de-valores-codif--art-7",
+        "disposicion-reformatoria-decima-septima"
+      ],
+      "familia": "remisionInternaDerogadaLibroII",
+      "titulo": "COMF Libro II art-190: remisión literal defectuosa a Libro II art. 7 derogado (los miembros del Comité de Calificación, administradores, gerentes y encargados de calificadoras de riesgo)",
+      "descripcion": "La unidad vigente `libro-ii-ley-de-mercado-de-valores-codif--art-190` del Libro II del COMF (Ley de Mercado de Valores), que regula impedimentos e inhabilidades de los miembros del Comité de Calificación, administradores, gerentes y encargados de calificadoras de riesgo, remite operativamente al «artículo 7 de esta Ley». La Disposición Reformatoria Décima Séptima numeral 7 del COMF suprimió expresamente los artículos 5, 6, 7 y 8 de la Ley de Mercado de Valores sin incorporar cláusula de sustitución expresa (verificado en el barrido de las 1116 unidades del COMF); `libro-ii-ley-de-mercado-de-valores-codif--art-7` figura en estado `derogado`, `Libro I art. 7` carece de numerales 1–9, y aunque `Libro I art. 14` lista 17 requisitos para la Junta, no contiene regla de sustitución ni correspondencia numérica con los numerales citados. El alcance de la ruptura es parcial: el art. 190 conserva vigentes sus propias inhabilidades de los literales a) al h).",
+      "teorema_lean": "LeyesEc.Fase5.CodigosAmpliado.f5d_CA01_CA02_CA03_comf_libro2_art7_derogado",
+      "citas_literales": [
+        {
+          "articulo_id": "libro-ii-ley-de-mercado-de-valores-codif--art-190",
+          "cita": "estar libres de los impedimentos establecidos en el artículo 7 de esta Ley, en lo que les fuere aplicable."
+        },
+        {
+          "articulo_id": "disposicion-reformatoria-decima-septima",
+          "cita": "7. Suprímanse los artículos 5, 6, 7 y 8;"
+        }
+      ],
+      "z3": {
+        "base_resolubilidad": "UNSAT",
+        "mutacion_destino_vigente": "SAT",
+        "mutacion_sustitucion_dr17": "SAT",
+        "contramutacion_dr17_no_relacionada": "UNSAT",
+        "analisis_sustitucion_comf": {
+          "unidades_comf_escaneadas": 1116,
+          "clausulas_sustitucion_expresas": [],
+          "numerales_en_libro_i_art7": 0,
+          "numerales_en_libro_i_art14": 17,
+          "menciona_sustitucion_lmv_en_libro_i_art14": false
+        },
+        "destino_estado_real": "derogado"
+      },
+      "resumen_z3": "Base=`UNSAT` (destino `.derogado`, 0 cláusulas de sustitución en 1116 uds. COMF); mutaciones destino/DR17=`SAT`/`SAT`; contramutación=`UNSAT`."
+    }
+  ],
+  "propiedades_limpias": [
+    {
+      "id": "LP5D_01",
+      "codigo": "codigo-civil",
+      "articulos": [
+        "art-843"
+      ],
+      "parametros_extraidos": {
+        "base_usd": 48000,
+        "adicional_por_hijo_usd": 4000
+      },
+      "descripcion": "Patrimonio familiar `48000 + 4000 × hijos` estrictamente creciente para todo `hijos >= 0` (parseado en vivo).",
+      "veredicto_z3": "UNSAT (monotonía) + SAT (contramutación adic=0)"
+    },
+    {
+      "id": "LP5D_02",
+      "codigo": "codigo-civil",
+      "articulos": [
+        "art-316"
+      ],
+      "parametros_extraidos": {
+        "edad_min_estricta": 30,
+        "diferencia_min": 14
+      },
+      "descripcion": "Adopción (`edad > 30` y diferencia `>= 14` años) universalmente factible para todo menor `em ∈ [0, 17]` y excluye `<= 30`.",
+      "veredicto_z3": "UNSAT (universal ∀ em ∈ [0, 17]) + UNSAT (exclusión <= 30)"
+    },
+    {
+      "id": "LP5D_03",
+      "codigo": "codigo-organico-integral-penal",
+      "articulos": [
+        "art-703"
+      ],
+      "parametros_extraidos": {
+        "porcentajes": [
+          10,
+          35,
+          25,
+          30
+        ]
+      },
+      "descripcion": "Distribución simultánea del trabajo penitenciario neto `10 % + 35 % + 25 % + 30 % = 100 %` (parseado en vivo).",
+      "veredicto_z3": "UNSAT (suma exacta 100 %)"
+    },
+    {
+      "id": "LP5D_04",
+      "codigo": "codigo-organico-integral-penal",
+      "articulos": [
+        "art-388",
+        "art-389",
+        "art-390",
+        "art-391",
+        "art-392"
+      ],
+      "parametros_extraidos": {
+        "pct_sbu_clases_3_a_7": [
+          40,
+          30,
+          15,
+          10,
+          5
+        ]
+      },
+      "descripcion": "Escala de multas de contravenciones de tránsito 3.ª a 7.ª clase (`40 > 30 > 15 > 10 > 5 % SBU`, parseado en vivo).",
+      "veredicto_z3": "UNSAT (sin inversión)"
+    },
+    {
+      "id": "LP5D_05",
+      "codigo": "codigo-organico-general-de-procesos",
+      "articulos": [
+        "art-82"
+      ],
+      "parametros_extraidos": {
+        "dias_absoluta_necesidad": 2,
+        "dias_fuerza_mayor": 10
+      },
+      "descripcion": "Suspensión de audiencias bien ordenada (`0 < 2 días` absoluta necesidad `< 10 días` caso fortuito/fuerza mayor, parseado en vivo).",
+      "veredicto_z3": "UNSAT (sin inversión)"
+    },
+    {
+      "id": "LP5D_06",
+      "codigo": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulos": [
+        "art-580"
+      ],
+      "parametros_extraidos": {
+        "frente_pct": 40,
+        "avaluo_pct": 60,
+        "letras_coinciden_cifras": true
+      },
+      "descripcion": "Prorrateo global de repavimentación urbana (`40 %` frente + `60 %` avalúo = `100 %`, concordancia letras/cifras parseada en vivo).",
+      "veredicto_z3": "UNSAT (suma exacta 100 %)"
+    },
+    {
+      "id": "LP5D_07",
+      "codigo": "codigo-organico-monetario-y-financiero",
+      "articulos": [
+        "art-349"
+      ],
+      "parametros_extraidos": {
+        "basica_q": [
+          7,
+          1000
+        ],
+        "variable_q": [
+          8,
+          1000
+        ],
+        "relativo_q": [
+          120,
+          100
+        ]
+      },
+      "descripcion": "Fondo de Seguros Privados: básica `<= 0,7 %`, variable `<= min(0,8 %, 120 % × básica)` (escala decimal exacta parseada en vivo).",
+      "veredicto_z3": "SAT (factible) + UNSAT (techo exacto)"
+    },
+    {
+      "id": "LP5D_08",
+      "codigo": "ley-de-regimen-tributario-interno",
+      "articulos": [
+        "art-97-3"
+      ],
+      "parametros_extraidos": {
+        "tope_rimpe_usd": 300000,
+        "tope_np_usd": 20000,
+        "np_solo_persona_natural": true
+      },
+      "descripcion": "Partición simbólica exacta de RIMPE sobre `(es_pn, excluida, ingresos >= 0)`: Negocio Popular solo persona natural `<= 20.000`, Emprendedor resto `<= 300.000` (incluyendo sociedades `<= 20.000`), Fuera si excluida o `> 300.000`.",
+      "veredicto_z3": "UNSAT (partición exhaustiva y disjunta)"
+    },
+    {
+      "id": "LP5D_09",
+      "codigo": "codigo-del-trabajo",
+      "articulos": [
+        "art-452",
+        "art-459"
+      ],
+      "parametros_extraidos": {
+        "porcentaje_estricto": 50,
+        "min_trabajadores_452": 30,
+        "min_trabajadores_459": 30
+      },
+      "descripcion": "Quórum de comité de empresa (`>= 30` y `> 50 %`) siempre realizable para toda empresa con `N >= 30` trabajadores (parseado en vivo).",
+      "veredicto_z3": "UNSAT (sin empresa bloqueada)"
+    },
+    {
+      "id": "LP5D_10",
+      "codigo": "codigo-organico-administrativo",
+      "articulos": [
+        "art-324"
+      ],
+      "parametros_extraidos": {
+        "min_dias_habiles": 10,
+        "max_dias_habiles": 30
+      },
+      "descripcion": "Término de tercería excluyente con juramento (`[10, 30]` días hábiles) no vacío y bien ordenado (parseado en vivo).",
+      "veredicto_z3": "SAT (factible) + UNSAT (orden)"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D5D_01",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1727",
+      "estado_esperado": "vigente",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "ancla_literal": "Al que demanda una cosa de más de ochenta dólares",
+      "razon": "Ya auditado en Bloque 3C (A3); además el umbral de USD 80 opera sobre la obligación original del art. 1726 y la demanda limitada a USD 80 queda cubierta en el inciso primero."
+    },
+    {
+      "id": "D5D_02",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1044",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "causas de inhabilidad expresadas en el artículo precedente",
+      "razon": "Remite al art. 1043 CC, marcado con inconstitucionalidad parcial en el corpus (no derogación íntegra); se abstiene por prudencia interpretativa."
+    },
+    {
+      "id": "D5D_03",
+      "norma": "codigo-civil",
+      "articulo_id": "art-1232",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "causas de desheredamiento mencionadas en el artículo anterior",
+      "razon": "Remite al art. 1231 CC, marcado con inconstitucionalidad parcial (no derogación íntegra); se descarta conservadoramente."
+    },
+    {
+      "id": "D5D_04",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-48",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "además de las previstas en el artículo precedente",
+      "razon": "Remite al art. 47 COIP, afectado por declaratoria parcial (no supresión total del catálogo de agravantes); se descarta conservadoramente."
+    },
+    {
+      "id": "D5D_05",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-111",
+      "estado_esperado": "vigente",
+      "clase_descarte": "refutacion_estructural",
+      "ancla_literal": "Las infracciones de los numerales 4, 5,6, V, 8y9 serán consideradas como muy graves.",
+      "razon": "Errata tipográfica/OCR ('V' en lugar de '7') en el listado del inciso final, inequívocamente subsanada por el art. 112 num. 2 del mismo COMF que enumera textualmente los numerales 4, 5, 6, 7, 8 y 9."
+    },
+    {
+      "id": "D5D_06",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "articulo_id": "art-112",
+      "estado_esperado": "vigente",
+      "clase_descarte": "refutacion_estructural",
+      "ancla_literal": "una multa de hasta trescientos salarios básicos unificados",
+      "razon": "La frontera exacta de 300 SBU (graves <= 300 SBU vs. muy graves [300, 1.000] SBU) no genera conflicto porque corresponde a infracciones disjuntas (numerales 1–3 vs. 4–9)."
+    },
+    {
+      "id": "D5D_07",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-42",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "no excedieren de la fracción básica no gravada, según el artículo 36 de esta Ley",
+      "razon": "Remite al art. 36 LRTI cuya marca de inconstitucionalidad recae sobre una reforma parcial específica sin derogar la tabla progresiva vigente."
+    },
+    {
+      "id": "D5D_08",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-43",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "tarifas establecidas en el artículo 36 de esta Ley",
+      "razon": "Misma inconstitucionalidad parcial del art. 36 LRTI que no suprime la tabla general de retención en relación de dependencia."
+    },
+    {
+      "id": "D5D_09",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-358",
+      "estado_esperado": "vigente",
+      "clase_descarte": "refutacion_estructural",
+      "ancla_literal": "En ningún caso la remuneración mensual será superior al cincuenta por ciento (50%)",
+      "razon": "Los porcentajes del art. 358 (50 %, 40 %, 80 %, 50 % dietas y 10 % dietas) aplican a dignatarios y bases de cálculo distintas; existe asignación remunerativa plenamente consistente."
+    },
+    {
+      "id": "D5D_10",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-372",
+      "estado_esperado": "vigente",
+      "clase_descarte": "refutacion_estructural",
+      "ancla_literal": "pagar o cumplir con la obligación en el término de cinco días",
+      "razon": "El término simultáneo de 5 días para cumplir (art. 372) o formular oposición taxativa (art. 373) es procesalmente consistente y no genera contradicción."
+    },
+    {
+      "id": "D5D_11",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-258",
+      "estado_esperado": "vigente",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "ancla_literal": "En los delitos previstos en este Capítulo, si se determina responsabilidad penal para la persona jurídica se sancionará con las siguientes penas:",
+      "razon": "Retiro prudencial (ex-candidato CA01): aunque la escala de 3 tramos de COIP art. 258 (`[12, 36]`, `[36, 60]` y `> 60` meses) no cubre aritméticamente los tipos sub-1-año del Capítulo cuarto (p. ej. `art-246` inc. 3 `3–6` meses, `arts. 249–250.2` `2–6` y `6–12` meses; Z3 `UNSAT`), la certificación categórica como laguna penal incondicional depende de los presupuestos de imputación de `COIP art. 49` («En los supuestos previstos en este Código... beneficio propio o de sus asociados») y de la lectura de la frontera de 12 meses, por lo que se documenta conservadoramente con abstención `.indeterminadoL4`."
+    }
+  ]
+}

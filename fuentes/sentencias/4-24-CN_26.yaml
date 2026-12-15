@@ -1,0 +1,27 @@
+sentencia: 4-24-CN/26
+caso: 4-24-CN
+tipo: CN
+fecha: '2026-02-05'
+registro_oficial: Edición Constitucional No. 183, 2026-03-25
+fuente: pdf
+decision_literal: '1. Absolver la consulta de constitucionalidad de norma 4-24-CN, en el marco del caso concreto, en los siguientes términos: La aplicación de la regla normativa que establece el requisito de mayoría de edad para la rectificación del dato relativo a la identidad de género, reproducida en los artículos 94 de la LOGIDC y 32 del Reglamento, resulta inconstitucional en el siguiente supuesto fáctico: i) cuando la solicitud de rectificación de la mención del género en los documentos de identidad es presentada por una persona adolescente; ii) con el acompañamiento de sus representantes legales, y, iii) se encuentra respaldada por informes psicosociales que acreditan, a partir de una evaluación individualizada, que cuenta con un grado suficiente de madurez para adoptar decisiones libres, informadas y voluntarias en relación con su identidad de género. 2. Declarar que la presente sentencia tiene efectos para el caso concreto y para casos análogos, de conformidad con el numeral 2 del artículo 143 de la LOGJCC.'
+efectos:
+- slug: ley-organica-de-gestion-de-la-identidad-y-datos-civiles
+  unidad: art-94
+  alcance: inciso
+  accion: modulado
+  detalle: El requisito de mayoría de edad no puede aplicarse a una persona adolescente que pide la rectificación acompañada de sus representantes legales y con informes psicosociales que acrediten madurez suficiente; en esos casos el Registro Civil debe proceder al cambio. El texto no se expulsa.
+  texto_expulsado: ''
+  texto_modulacion: 'La aplicación de la regla normativa que establece el requisito de mayoría de edad para la rectificación del dato relativo a la identidad de género, reproducida en los artículos 94 de la LOGIDC y 32 del Reglamento, resulta inconstitucional en el siguiente supuesto fáctico: i) cuando la solicitud de rectificación de la mención del género en los documentos de identidad es presentada por una persona adolescente; ii) con el acompañamiento de sus representantes legales, y, iii) se encuentra respaldada por informes psicosociales que acreditan, a partir de una evaluación individualizada, que cuenta con un grado suficiente de madurez para adoptar decisiones libres, informadas y voluntarias en relación con su identidad de género. […] En consecuencia, ante solicitudes de rectificación de la mención del género presentadas por personas adolescentes ante el Registro Civil, procederá el cambio del dato bajo los siguientes requisitos concurrentes: el acompañamiento de sus representantes legales y el respaldo de informes psicosociales provenientes de profesionales acreditados o de órganos técnicos públicos competentes que sean considerados por dicha autoridad administrativa de conformidad con lo dispuesto en la sección 6 supra.'
+  efectos_desde: sin fecha en la resolutiva; rige desde la sentencia para el caso concreto y casos análogos (art. 143.2 LOGJCC)
+  unidad_texto: inciso del artículo 94 que empieza «Voluntariamente, al cumplir la mayoría de edad y por una sola vez…» (requisito de mayoría de edad para rectificar la mención de sexo o género); en el corpus es el párrafo que sigue a la lista de 17 numerales y al párrafo sobre la fotografía
+  norma_nombre: Ley Orgánica de Gestión de la Identidad y Datos Civiles
+  via: ''
+  tipo_decision: 'consulta de norma: inconstitucionalidad de la aplicación en un supuesto fáctico definido, con efectos inter partes y para casos análogos (art. 143.2 LOGJCC)'
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El inciso siguiente del mismo artículo dice que el ejercicio de este derecho «en ningún caso podrá estar condicionado a la presentación de un informe médico o psicológico»; la regla para adolescentes exige informes psicosociales, y la sentencia no aclara cómo se articula. El índice del corpus clasifica la ley como ley-ordinaria aunque es orgánica. El art. 32 del Reglamento también queda alcanzado, pero es reglamento: fuera de alcance.'
+efectos_en_el_tiempo: Sin diferimiento ni retroactividad. Efectos para el caso concreto y para casos análogos (art. 143.2 LOGJCC; párrs. 80-84); no es declaratoria abstracta erga omnes. Difusión por Registro Civil y Consejo de la Judicatura en 15 días.
+fecha_registro_oficial: '2026-03-25'
+notas: La consulta mencionaba también el numeral 6 («Sexo») del art. 94, pero la Corte solo se pronunció sobre la regla de mayoría de edad. Hay voto salvado (no considerado).
+correcciones_revision: 'Unidad precisada: no es el artículo 94 entero sino el inciso «Voluntariamente, al cumplir la mayoría de edad y por una sola vez…» (la consulta y el párr. 8 la limitan a ese inciso; la sentencia no le da ordinal). Alcance artículo → inciso. texto_modulacion copiado completo y literal de las resolutivas 1 y 2 (la extracción lo empezaba a mitad de frase). Tipo de decisión ajustado a control de la aplicación con efectos inter partes y para casos análogos.'

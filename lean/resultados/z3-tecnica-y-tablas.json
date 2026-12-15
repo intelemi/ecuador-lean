@@ -1,0 +1,1635 @@
+{
+  "huella_corpus": "2f1dd56f5159",
+  "z3_version": "5.5.0",
+  "resumen": {
+    "normas_auditadas": 420,
+    "tablas_escalas_defectos": 7,
+    "tablas_escalas_limpias": 11,
+    "repartos_porcentuales_verificados": 10,
+    "repartos_porcentuales_rotos": 0,
+    "letras_cifras_nuevas": 1,
+    "letras_cifras_paso2b_existentes": 2,
+    "autociclos_inspeccionados": 13,
+    "referencias_circulares": 3,
+    "citas_relativas_rotas": 5,
+    "citas_subunidad_rotas": 4,
+    "deps_explicitas_inconstitucional": 1,
+    "deps_explicitas_derogado": 33,
+    "total_hallazgos_nuevos": 54
+  },
+  "tablas_escalas_defectos": [
+    {
+      "id": "ET01",
+      "tipo": "fila_ausente_tabla",
+      "norma": "ley-de-regimen-tributario-interno",
+      "titulo_norma": "Ley de Régimen Tributario Interno",
+      "articulo_id": "art-10",
+      "unidad": "meses",
+      "escala": 1,
+      "testigo_int": 9,
+      "tramos": [
+        {
+          "etiqueta": "6 meses",
+          "lo": 6,
+          "hi": 6,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "7 meses",
+          "lo": 7,
+          "hi": 7,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "8 meses",
+          "lo": 8,
+          "hi": 8,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "10 meses",
+          "lo": 10,
+          "hi": 10,
+          "lo_est": false,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Fila ausente para 9 meses consecutivos en tabla de deducción adicional por contratación de mujeres",
+      "explicacion": "La tabla literal del art. 10 (num. 9.1) de la LRTI enumera filas expresas para 6, 7, 8 y 10 meses consecutivos, omitiendo una fila para 9 meses consecutivos (tampoco menciona expresamente 11 o 12 meses). Nota interpretativa: el certificado prueba la ausencia textual de la fila 9 bajo correspondencia puntual; en práctica tributaria puede discutirse una absorción al umbral mínimo inmediato inferior (8 meses / 130 %).",
+      "citas_literales": [
+        "| 6 meses consecutivos durante el respectivo ejercicio | 100% adicional |",
+        "| 7 meses consecutivos durante el respectivo ejercicio | 120% adicional |",
+        "| 8 meses consecutivos durante el respectivo ejercicio | 130% adicional |",
+        "| 10 meses consecutivos durante el respectivo ejercicio | 140% adicional |"
+      ],
+      "z3_resultado": "SAT(6 <= t <= 10 ∧ t ∉ [6, 7, 8, 10]) -> t = 9"
+    },
+    {
+      "id": "ET02",
+      "tipo": "hueco_frontera",
+      "norma": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "titulo_norma": "Ley Orgánica para enfrentar el Conflicto Armado Interno, la Crisis Social y Económica",
+      "articulo_id": "art-13",
+      "unidad": "USD_centavos",
+      "escala": 100,
+      "testigo_int": 500000000,
+      "tramos": [
+        {
+          "etiqueta": "Grupo 1 (5%)",
+          "lo": 0,
+          "hi": 500000000,
+          "lo_est": false,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Grupo 2 (10%)",
+          "lo": 500000000,
+          "hi": 1000000000,
+          "lo_est": true,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo 3 (15%)",
+          "lo": 1000000000,
+          "hi": 5000000000,
+          "lo_est": true,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo 4 (20%)",
+          "lo": 5000000000,
+          "hi": 10000000000,
+          "lo_est": true,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo 5 (25%)",
+          "lo": 10000000000,
+          "hi": null,
+          "lo_est": true,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Hueco exacto en USD 5.000.000,00 en la tabla de contribución temporal de bancos y cooperativas (ejercicio 2023)",
+      "explicacion": "En la contribución temporal sobre utilidades del ejercicio fiscal 2023 (arts. 10–14), el Grupo 1 aplica a utilidades «Inferiores a USD 5'000.000,00» (< 5M) y el Grupo 2 a «Superiores a USD 5'000.000,00 hasta 10'000.000,00» (> 5M); una utilidad gravada exactamente igual a USD 5.000.000,00 queda excluida de los 5 grupos.",
+      "citas_literales": [
+        "| Grupo 1 | Inferiores a USD 5'000.000,00 | 5% |",
+        "| Grupo 2 | Superiores a USD 5'000.000,00 hasta 10'000.000,00 | 10% |",
+        "| Grupo 3 | Superiores a USD 10'000.000,00 hasta USD 50'000.000,00 | 15% |",
+        "| Grupo 4 | Superiores a USD 50'000.000,00 hasta USD 100'000.000,00 | 20% |",
+        "| Grupo 5 | Superiores a USD 100'000.000,00 | 25% |"
+      ],
+      "z3_resultado": "UNIQUE_GAP(x = 500000000 centavos = USD 5,000,000.00)"
+    },
+    {
+      "id": "ET03",
+      "tipo": "inversion_monto",
+      "norma": "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+      "titulo_norma": "Ley de Incremento de las Pensiones Jubilares del Instituto Ecuatoriano de Seguridad Social - IESS",
+      "articulo_id": "art-1",
+      "unidad": "USD_centavos",
+      "escala": 100,
+      "testigos_inversion": [
+        {
+          "p1": 20000,
+          "inc1": 3000,
+          "tot1": 23000,
+          "p2": 20001,
+          "inc2": 2500,
+          "tot2": 22501
+        },
+        {
+          "p1": 30000,
+          "inc1": 2500,
+          "tot1": 32500,
+          "p2": 30001,
+          "inc2": 2000,
+          "tot2": 32001
+        }
+      ],
+      "tramos": [
+        {
+          "etiqueta": "Hasta US$ 200.00 (+US$ 30.00)",
+          "lo": 0,
+          "hi": 20000,
+          "lo_est": false,
+          "hi_est": false,
+          "inc": 3000
+        },
+        {
+          "etiqueta": "De 200.01 a US$ 300.00 (+US$ 25.00)",
+          "lo": 20001,
+          "hi": 30000,
+          "lo_est": false,
+          "hi_est": false,
+          "inc": 2500
+        },
+        {
+          "etiqueta": "De 300.01 en adelante (+US$ 20.00)",
+          "lo": 30001,
+          "hi": null,
+          "lo_est": false,
+          "hi_est": false,
+          "inc": 2000
+        }
+      ],
+      "titulo": "Doble inversión de pensión resultante en tabla de incrementos jubilares del IESS (pensiones en curso al 31-12-2003)",
+      "explicacion": "Para beneficiarios de jubilación por invalidez, vejez e incapacidad permanente total en curso de pago al 31 de diciembre de 2003 (art. 1 lit. a), los incrementos planos decrecientes (30, 25 y 20 USD) carecen de cláusula de nivelación en toda la ley: USD 200,00 pasa a USD 230,00 mientras USD 200,01 pasa a USD 225,01 (−USD 4,99); igualmente USD 300,00 pasa a USD 325,00 mientras USD 300,01 pasa a USD 320,01 (−USD 4,99).",
+      "citas_literales": [
+        "| Hasta US$ 200.00 | US$ 30.00 |",
+        "| De 200.01 a US$ 300.00 | US$ 25.00 |",
+        "| De 300.01 en adelante | US$ 20.00 |"
+      ],
+      "z3_resultado": "SAT(20000 < 20001 ∧ 23000 > 22501) ∧ SAT(30000 < 30001 ∧ 32500 > 32001)"
+    },
+    {
+      "id": "ET04",
+      "tipo": "solape_escala",
+      "norma": "codigo-organico-integral-penal",
+      "titulo_norma": "Código Orgánico Integral Penal",
+      "articulo_id": "art-317",
+      "unidad": "SBU",
+      "escala": 1,
+      "testigo_int": 201,
+      "tramos": [
+        {
+          "etiqueta": "Num. 1 (< 100 SBU: 5-7 años)",
+          "lo": 0,
+          "hi": 100,
+          "lo_est": false,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Num. 2a (>= 100 SBU: 10-13 años)",
+          "lo": 100,
+          "hi": null,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 3a (> 200 SBU: 19-22 años)",
+          "lo": 200,
+          "hi": null,
+          "lo_est": true,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Solape de condiciones monetarias expresas en lavado de activos (COIP art. 317)",
+      "explicacion": "En la proyección monetaria del art. 317 COIP, el numeral 2 lit. a) exige activos «igual o superior a cien SBU» (10–13 años) sin tope superior de 200 SBU, mientras el numeral 3 lit. a) exige activos que «superen los doscientos SBU» (19–22 años); todo monto > 200 SBU (testigo: 201 SBU) satisface literalmente ambas condiciones punitivas (sin implicar acumulación judicial automática de ambas penas).",
+      "citas_literales": [
+        "1. Con pena privativa de libertad de cinco a siete años cuando el monto de los activos objeto del delito sea inferior a cien salarios básicos unificados del trabajador en general.",
+        "Con pena privativa de libertad de diez a trece años, en los siguientes casos: a) Cuando el monto de los activos objeto del delito sea igual o superior a cien salarios básicos unificados del trabajador en general.",
+        "3. Con pena privativa de libertad de diecinueve a veintidós años, en los siguientes casos: a) Cuando el monto de los activos objeto del delito supere los doscientos salarios básicos unificados del trabajador en general."
+      ],
+      "z3_resultado": "SAT(v >= 100 ∧ v > 200) -> testigo v = 201 SBU"
+    },
+    {
+      "id": "ET05",
+      "tipo": "solape_anidado",
+      "norma": "codigo-organico-integral-penal",
+      "titulo_norma": "Código Orgánico Integral Penal",
+      "articulo_id": "art-325",
+      "unidad": "anios",
+      "escala": 1,
+      "testigos_int": [
+        3,
+        7
+      ],
+      "tramos": [
+        {
+          "etiqueta": "Num. 1 (< 5 años: 100-200 SBU)",
+          "lo": 0,
+          "hi": 5,
+          "lo_est": false,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Num. 2 (<= 10 años: 200-500 SBU)",
+          "lo": 0,
+          "hi": 10,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 3 (<= 13 años: clausura + 500-1000 SBU)",
+          "lo": 0,
+          "hi": 13,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 4 (> 13 años: extinción + 1000-5000 SBU)",
+          "lo": 13,
+          "hi": null,
+          "lo_est": true,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Solape anidado en la escala de sanciones a personas jurídicas (COIP art. 325)",
+      "explicacion": "Los numerales 2 («igual o menor a diez años») y 3 («igual o menor a trece años») omiten el límite inferior respecto al tramo precedente; tomando la pena prevista del tipo como escalar, un delito de 3 años satisface literalmente los numerales 1, 2 y 3 simultáneamente y uno de 7 años satisface los numerales 2 y 3.",
+      "citas_literales": [
+        "1. Multa de cien a doscientos salarios básicos unificados del trabajador en general, si el delito tiene prevista una pena de privación de libertad de menos de cinco años.",
+        "2. Multa de doscientos a quinientos salarios básicos unificados del trabajador en general, si el delito tiene prevista una pena de privación de libertad igual o menor a diez años.",
+        "3. Clausura definitiva de sus locales o establecimientos y multa de quinientos a mil salarios básicos unificados del trabajador en general, si el delito cometido tiene prevista una pena de privación de libertad igual o menor a trece años.",
+        "4. Extinción y multa de mil a cinco mil salarios básicos unificados del trabajador en general, si el delito cometido tiene prevista una pena privativa de libertad mayor de trece años."
+      ],
+      "z3_resultado": "SAT(p = 3 ∈ T1 ∩ T2 ∩ T3) ∧ SAT(p = 7 ∈ T2 ∩ T3)"
+    },
+    {
+      "id": "ET06",
+      "tipo": "ambiguedad_fronteras",
+      "norma": "codigo-organico-del-ambiente",
+      "titulo_norma": "Código Orgánico del Ambiente",
+      "articulo_id": "art-323",
+      "unidad": "FB",
+      "escala": 1,
+      "testigos_int": [
+        1,
+        5,
+        10
+      ],
+      "tramos": [
+        {
+          "etiqueta": "Grupo A ([0, 1] FB -> 1 SBU)",
+          "lo": 0,
+          "hi": 1,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo B ([1, 5] FB -> 1.5 SBU)",
+          "lo": 1,
+          "hi": 5,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo C ([5, 10] FB -> 2 SBU)",
+          "lo": 5,
+          "hi": 10,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Grupo D ([10, ∞) FB -> 2.5 SBU)",
+          "lo": 10,
+          "hi": null,
+          "lo_est": false,
+          "hi_est": false
+        }
+      ],
+      "tramos_abiertos": [
+        {
+          "etiqueta": "Grupo A ([0, 1) FB)",
+          "lo": 0,
+          "hi": 1,
+          "lo_est": false,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Grupo B ((1, 5) FB)",
+          "lo": 1,
+          "hi": 5,
+          "lo_est": true,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Grupo C ((5, 10) FB)",
+          "lo": 5,
+          "hi": 10,
+          "lo_est": true,
+          "hi_est": true
+        },
+        {
+          "etiqueta": "Grupo D ((10, ∞) FB)",
+          "lo": 10,
+          "hi": null,
+          "lo_est": true,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Ambigüedad de fronteras en 1, 5 y 10 FB en grupos de capacidad económica ambiental (COA art. 323)",
+      "explicacion": "El art. 323 del COA redacta los tramos como «entre cero a una», «entre una a cinco», «entre cinco a diez» y «en diez... en adelante» sin precisar inclusión/exclusión en las fronteras (salvo la regla especial del último inciso que asigna directamente al Grupo A a personas naturales no obligadas a declarar IR). Se prueba en Z3 y Lean 4 que bajo lectura inclusiva los puntos exactos 1, 5 y 10 FB generan triple solape (multas distintas en art. 324: 1 vs. 1,5; 1,5 vs. 2; 2 vs. 2,5 SBU) y bajo lectura estricta generan triple hueco.",
+      "citas_literales": [
+        "1. Grupo A: cuyos ingresos brutos se encuentren entre cero a una fracción básica gravada con tarifa cero para el impuesto a la renta de personas naturales.",
+        "2. Grupo B: cuyos ingresos brutos se encuentren entre una a cinco fracciones básicas gravadas con tarifa cero para el impuesto a la renta de personas naturales.",
+        "3. Grupo C: cuyos ingresos brutos se encuentre entre cinco a diez fracciones básicas gravadas con tarifa cero para el impuesto a la renta de personas naturales.",
+        "4. Grupo D: cuyos ingresos brutos se encuentren en diez fracciones básicas gravadas con tarifa cero para el impuesto a la renta de personas naturales, en adelante."
+      ],
+      "z3_resultado": "CERRADO: SAT(1,5,10 ∈ solape) ∧ ABIERTO: SAT(1,5,10 ∈ hueco)"
+    },
+    {
+      "id": "ET07",
+      "tipo": "vacio_superior_escala",
+      "norma": "codigo-organico-integral-penal",
+      "titulo_norma": "Código Orgánico Integral Penal",
+      "articulo_id": "art-70",
+      "articulos_relacionados": [
+        "art-92",
+        "art-369"
+      ],
+      "unidad": "dias_legales",
+      "escala": 1,
+      "testigo_int": 12240,
+      "tramos": [
+        {
+          "etiqueta": "Num. 1 (1..30 días)",
+          "lo": 1,
+          "hi": 30,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 2 (30..60 días)",
+          "lo": 30,
+          "hi": 60,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 3 (60..180 días)",
+          "lo": 60,
+          "hi": 180,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 4 (180..360 días)",
+          "lo": 180,
+          "hi": 360,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 5 (180..720 días)",
+          "lo": 180,
+          "hi": 720,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 6 (360..1080 días)",
+          "lo": 360,
+          "hi": 1080,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 7 (1080..1800 días)",
+          "lo": 1080,
+          "hi": 1800,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 8 (1800..2520 días)",
+          "lo": 1800,
+          "hi": 2520,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 9 (2520..3600 días)",
+          "lo": 2520,
+          "hi": 3600,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 10 (3600..4680 días)",
+          "lo": 3600,
+          "hi": 4680,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 11 (4680..5760 días)",
+          "lo": 4680,
+          "hi": 5760,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 12 (5760..6840 días)",
+          "lo": 5760,
+          "hi": 6840,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 13 (6840..7920 días)",
+          "lo": 6840,
+          "hi": 7920,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 14 (7920..9360 días)",
+          "lo": 7920,
+          "hi": 9360,
+          "lo_est": false,
+          "hi_est": false
+        },
+        {
+          "etiqueta": "Num. 15 (9360..10800 días)",
+          "lo": 9360,
+          "hi": 10800,
+          "lo_est": false,
+          "hi_est": false
+        }
+      ],
+      "titulo": "Vacío superior en la tabla general de multas del COIP (art. 70 tope 30 años vs. tipos vigentes de 30–35 años)",
+      "explicacion": "La tabla general de multas del art. 70 del COIP (modelada en días legales de 30 días/mes, desde 1 día en el num. 1 hasta 10.800 días = 30 años en el num. 15) no contempla ningún tramo para penas privativas de libertad superiores a 30 años. Sin embargo, tipos vigentes sin multa propia como trata de personas con resultado muerte (art. 92 num. 4: 30–35 años) y delincuencia organizada agravada (art. 369 inc. 4: 30–34 años) tienen intervalos sancionatorios que exceden el tope máximo de la escala general (testigo: 34 años = 12.240 días).",
+      "citas_literales": [
+        "1. En las infracciones sancionadas con pena privativa de libertad de uno a treinta días, se aplicará la multa de veinticinco por ciento de un salario básico unificado del trabajador en general.",
+        "15. En las infracciones sancionadas con pena privativa de libertad de veintiséis a treinta años se aplicará la multa de mil a mil quinientos salarios básicos unificados del trabajador en general.",
+        "4. Con pena privativa de libertad de treinta a treinta y cinco años, si como consecuencia de la trata de personas se produce la muerte de la víctima.",
+        "y de treinta a treinta y cuatro años para quien realice las conductas previstas en el segundo inciso"
+      ],
+      "z3_resultado": "SAT(p = 12240 días [34 años] ∈ art.92 ∩ art.369 ∧ p ∉ ⋃_{i=1..15} art.70[i])"
+    }
+  ],
+  "tablas_escalas_limpias": [
+    {
+      "id": "EL01",
+      "norma": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+      "articulo_id": "art-3",
+      "unidad": "USD (contribución temporal remuneraciones >= 1.000 USD)",
+      "tramos": 8,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| 1.000 | 2.000 | 3,33% | 1 | 1 |"
+    },
+    {
+      "id": "EL02",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-2",
+      "unidad": "USD_centavos (garantías facilidades de pago)",
+      "tramos": 3,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| $0,01 - $20.000,00 | 1 garantía personal |"
+    },
+    {
+      "id": "EL03",
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_id": "art-32-4",
+      "unidad": "USD_centavos (plazo convenio; excluye regla especial discapacidad/360m)",
+      "tramos": 12,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| $0,01 - $2.000,00 | Hasta 18 meses |"
+    },
+    {
+      "id": "EL04a",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-82",
+      "unidad": "USD (ICE vehículos generales: excluye camionetas/furgonetas/camiones/rescate)",
+      "tramos": 7,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| Vehículos motorizados, excepto camionetas, furgonetas, camiones y vehículos de rescate, cuyo precio de venta al público sea superior a USD 20.000 y de hasta USD 30.000 | 10% |"
+    },
+    {
+      "id": "EL04b",
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-82",
+      "unidad": "USD (ICE camionetas, furgonetas, camiones y vehículos de rescate)",
+      "tramos": 6,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| Camionetas, furgonetas, camiones, y vehículos de rescate cuyo precio de venta al público sea de hasta USD 30.000 | 5% |"
+    },
+    {
+      "id": "EL05",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "unidad": "anios_enteros (pensión mínima IESS por años completos aportados)",
+      "tramos": 6,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "| Hasta 10 | 50% |"
+    },
+    {
+      "id": "EL06",
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-26",
+      "unidad": "electores (respaldos revocatoria de mandato)",
+      "tramos": 6,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "b) El veinte por ciento (20%) de respaldos para las circunscripciones de 5.001 hasta 10.000 electores;"
+    },
+    {
+      "id": "EL07",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-385",
+      "unidad": "decigramos_alcohol (escala general particulares >=0,3 g/L; transporte público/carga tiene régimen especial >0,1 g/L)",
+      "tramos": 3,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "1. Si el nivel de alcohol por litro de sangre es de 0,3 a 0,8 gramos"
+    },
+    {
+      "id": "EL08",
+      "norma": "ley-de-escalafon-para-medicos",
+      "articulo_id": "art-14",
+      "unidad": "puntos_enteros (puntaje académico 1..30)",
+      "tramos": 5,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "a) Puntaje académico de 1 a 10 puntos: 15% del salario básico del médico;"
+    },
+    {
+      "id": "EL09",
+      "norma": "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+      "articulo_id": "art-48",
+      "unidad": "imposiciones (1..240 imposiciones)",
+      "tramos": 4,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "De 1 a 60 imposiciones 25%"
+    },
+    {
+      "id": "EL10",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-152",
+      "unidad": "dias_incapacidad_no_permanente (numerales 1–4; numeral 5 regula incapacidad permanente)",
+      "tramos": 4,
+      "huecos": 0,
+      "solapes": 0,
+      "cita_ancla": "1. Si como resultado de las lesiones se produce en la víctima un daño, enfermedad o incapacidad de cuatro a ocho días"
+    }
+  ],
+  "repartos_porcentuales": [
+    {
+      "id": "RP01",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-octava",
+      "descripcion": "Ponderación provincial (DT 8.ª, régimen transitorio de 2 años)",
+      "escala": 10,
+      "partes_escaladas": [
+        100,
+        140,
+        530,
+        50,
+        20,
+        60,
+        100
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "| Provincia | 10% | 14% | 53% | 5% | 2% | 6% | 10% |"
+    },
+    {
+      "id": "RP02",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-octava",
+      "descripcion": "Ponderación cantonal (DT 8.ª, régimen transitorio de 2 años)",
+      "escala": 10,
+      "partes_escaladas": [
+        100,
+        130,
+        500,
+        50,
+        60,
+        60,
+        100
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "| Cantón | 10% | 13% | 50% | 5% | 6% | 6% | 10% |"
+    },
+    {
+      "id": "RP03",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-octava",
+      "descripcion": "Ponderación parroquial (DT 8.ª, régimen transitorio de 2 años)",
+      "escala": 10,
+      "partes_escaladas": [
+        150,
+        150,
+        500,
+        50,
+        0,
+        50,
+        100
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "| Parroquia | 15% | 15% | 50% | 5% | 0% | 5% | 10% |"
+    },
+    {
+      "id": "RP04",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-579",
+      "descripcion": "Distribución contribución obras viales (a-b)",
+      "escala": 10,
+      "partes_escaladas": [
+        400,
+        600
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El cuarenta por ciento (40%) será prorrateado entre todas las propiedades sin excepción, en proporción a las medidas de su frente a la vía;"
+    },
+    {
+      "id": "RP05",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-580",
+      "descripcion": "Distribución contribución pavimentación (a-b)",
+      "escala": 10,
+      "partes_escaladas": [
+        400,
+        600
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El cuarenta por ciento (40%) será prorrateado entre todas las propiedades sin excepción, en proporción a las medidas de su frente a la vía; y,"
+    },
+    {
+      "id": "RP06",
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-60",
+      "descripcion": "Fondo Desarrollo Sostenible Amazónico (tramo inicial a-f; reasignación posterior 28+58+13+1=100 %)",
+      "escala": 10,
+      "partes_escaladas": [
+        260,
+        550,
+        100,
+        10,
+        30,
+        50
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El veinte y seis por ciento (26 %) para los Gobiernos Autónomos Descentralizados provinciales amazónicos."
+    },
+    {
+      "id": "RP07",
+      "norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "articulo_id": "art-14",
+      "descripcion": "Distribución recursos Lotería del Fútbol (a-b)",
+      "escala": 10,
+      "partes_escaladas": [
+        500,
+        500
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El cincuenta por ciento (50%) a favor del Consejo Nacional de Deportes; y,"
+    },
+    {
+      "id": "RP08",
+      "norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "articulo_id": "art-16",
+      "descripcion": "Distribución cuota Consejo Nacional de Deportes (a-d)",
+      "escala": 10,
+      "partes_escaladas": [
+        200,
+        550,
+        150,
+        100
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El veinte por ciento (20%) para financiar sus propias actividades;"
+    },
+    {
+      "id": "RP09",
+      "norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "articulo_id": "art-17",
+      "descripcion": "Distribución cuota FEF (a-i)",
+      "escala": 10,
+      "partes_escaladas": [
+        530,
+        140,
+        100,
+        150,
+        20,
+        30,
+        20,
+        5,
+        5
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "a) El cincuenta y tres por ciento (53%), en partes iguales, entre todos los clubes que intervengan en el Campeonato Nacional de Fútbol de la Serie A de la Prime"
+    },
+    {
+      "id": "RP10",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-192",
+      "descripcion": "Distribución GADs provinciales/municipales/parroquiales",
+      "escala": 10,
+      "partes_escaladas": [
+        270,
+        670,
+        60
+      ],
+      "objetivo_escalado": 1000,
+      "suma_exacta_100": true,
+      "cita_ancla": "En virtud de las competencias constitucionales, el monto total a transferir se distribuirá entre los gobiernos autónomos descentralizados en la siguiente proporción: veintisiete por ciento (27%) para los consejos provinciales; sesenta y siete por ciento (67%) para los municipios y distritos metropolitanos; y, seis por ciento (6%) para las juntas parroquiales."
+    }
+  ],
+  "letras_cifras_nuevas": [
+    {
+      "id": "LC01",
+      "norma": "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+      "titulo_norma": "Ley Orgánica para la Justicia Laboral y Reconocimiento del Trabajo en el Hogar",
+      "articulo_id": "art-68",
+      "indice_unidad": 67,
+      "unidad": "anios_edad",
+      "letras": "sesenta",
+      "val_letras": 60,
+      "cifras": "65",
+      "val_cifras": 65,
+      "cita_literal": "mínimo de doscientos cuarenta (240) aportaciones mensuales y cumplido al menos sesenta (65) años de edad.",
+      "nota": "Defecto literal del texto reformatorio vigente (art. 68). En la consolidación consultada de la Ley de Seguridad Social (art-219-innum-9) figura la formulación concordante «sesenta y cinco (65) años de edad»; no se acredita aquí acto formal de fe de erratas y no implica dos edades operativas simultáneas.",
+      "z3_resultado": "UNSAT(60 == 65)"
+    }
+  ],
+  "referencias_circulares": [
+    {
+      "id": "RC01",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "titulo_norma": "Código de la Niñez y Adolescencia",
+      "articulo_id": "art-182",
+      "indice_unidad": 219,
+      "longitud_ciclo": 1,
+      "nodos": [
+        "art-182"
+      ],
+      "cita_extraida": "artículo 182",
+      "cita_literal": "Además de lo dispuesto en el artículo 182, para que tenga lugar una adopción internacional deben reunirse los siguientes requisitos:",
+      "explicacion": "El encabezado introductorio del art. 182 exige «Además de lo dispuesto en el artículo 182» antes de listar sus siete requisitos sustantivos de adopción internacional (remisión circular introductoria art-182 → art-182)."
+    },
+    {
+      "id": "RC02",
+      "norma": "ley-organica-de-economia-circular-inclusiva",
+      "titulo_norma": "Ley Orgánica de Economía Circular Inclusiva",
+      "articulo_id": "art-53",
+      "indice_unidad": 52,
+      "longitud_ciclo": 1,
+      "nodos": [
+        "art-53"
+      ],
+      "cita_extraida": "artículo 53 de esta Ley",
+      "cita_literal": "Sistema de Calificación de Circularidad para acceder a los incentivos contemplados en el artículo 53 de esta Ley.",
+      "explicacion": "El art. 53 regula exclusivamente infracciones y sanciones; sin embargo, su numeral 1 remite en bucle a «los incentivos contemplados en el artículo 53 de esta Ley», inexistentes en ese artículo."
+    },
+    {
+      "id": "RC03",
+      "norma": "ley-para-prevenir-y-reducir-la-perdida-y-el-desperdicio-de-alimen",
+      "titulo_norma": "Ley para Prevenir y Reducir la Pérdida y el Desperdicio de Alimentos y Mitigar el Hambre de las Personas en Situación de Vulnerabilidad Alimentaria",
+      "articulo_id": "art-26",
+      "indice_unidad": 25,
+      "longitud_ciclo": 1,
+      "nodos": [
+        "art-26"
+      ],
+      "cita_extraida": "literal b) del artículo 26 de esta Ley",
+      "cita_literal": "Se considera como infracción muy grave la reincidencia de las infracciones graves establecidas en el literal b) del artículo 26 de esta Ley, la misma que será sancionada con una multa de dos remuneraciones básicas unificada del trabajador.",
+      "explicacion": "El art. 26 tipifica la infracción muy grave por reincidencia del «literal b) del artículo 26», citándose a sí mismo en bucle cerrado y sin poseer ningún literal b) (las infracciones graves a. y b. están en el art. 25)."
+    }
+  ],
+  "citas_relativas_rotas": [
+    {
+      "id": "CR01",
+      "norma": "codigo-civil",
+      "titulo_norma": "Código Civil",
+      "origen_id": "art-1051",
+      "origen_idx": 1054,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "expresion": "en el artículo anterior",
+      "destino_id": "art-1050",
+      "destino_idx": 1053,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_literal": "Si alguna de las causas de inhabilidad expresadas en el artículo anterior, no se manifestare en el aspecto o comporte de un testigo, y se ignorare generalmente en el lugar donde el testamento se otorga, fundándose la opinión contraria en hechos positivos y públicos, no se invalidará el testamento por la inhabilidad real del testigo."
+    },
+    {
+      "id": "CR02",
+      "norma": "codigo-del-trabajo",
+      "titulo_norma": "Código del Trabajo",
+      "origen_id": "art-180",
+      "origen_idx": 208,
+      "origen_estado": "vigente",
+      "delta": 1,
+      "expresion": "en el artículo siguiente",
+      "destino_id": "art-181",
+      "destino_idx": 209,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_literal": "En caso de terminación intempestiva del contrato, se estará a lo dispuesto en el artículo siguiente."
+    },
+    {
+      "id": "CR03",
+      "norma": "ley-de-seguridad-social",
+      "titulo_norma": "Ley de Seguridad Social",
+      "origen_id": "art-177",
+      "origen_idx": 183,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "expresion": "del artículo anterior",
+      "destino_id": "art-176",
+      "destino_idx": 182,
+      "destino_estado": "inconstitucional",
+      "destino_texto": "(Declarado inconstitucional)",
+      "cita_literal": "Por el tramo de la remuneración que excediere los quinientos dólares de los Estados Unidos de América (US$ 500), el afiliado, con relación de dependencia o sin ella, y el empleador, privado y público, aportarán de conformidad con el último inciso del artículo anterior."
+    },
+    {
+      "id": "CR04",
+      "norma": "ley-organica-de-defensa-del-consumidor",
+      "titulo_norma": "Ley Orgánica de Defensa del Consumidor",
+      "origen_id": "art-85",
+      "origen_idx": 93,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "expresion": "en el artículo anterior",
+      "destino_id": "art-84",
+      "destino_idx": 92,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_literal": "Si para el establecimiento de los hechos fuere necesaria, a criterio del juez, la intervención de peritos o se requiere informes técnicos, se suspenderá la audiencia solo para este objeto y se concederá el plazo de hasta quince días para la presentación de los mismos, al vencimiento del cual, previo señalamiento de día y hora, se reanudará la audiencia y se procederá en la forma en que se indica en el artículo anterior."
+    },
+    {
+      "id": "CR05",
+      "norma": "ley-organica-de-salud",
+      "titulo_norma": "Ley Orgánica de Salud",
+      "origen_id": "art-150",
+      "origen_idx": 154,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "expresion": "del artículo precedente",
+      "destino_id": "art-149",
+      "destino_idx": 153,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_literal": "Para cumplir con este propósito, la autoridad sanitaria nacional actuará de conformidad con los principios universales en materia de salud pública y lo establecido en el inciso segundo del artículo precedente."
+    }
+  ],
+  "citas_subunidad_rotas": [
+    {
+      "id": "CI01",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "titulo_norma": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-255",
+      "origen_idx": 303,
+      "destino_id": "art-14",
+      "destino_idx": 14,
+      "tipo_sub": "numeral",
+      "sub_etiqueta": "numeral 37",
+      "sub_ordinal": 37,
+      "subunidades_existentes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cita_literal": "o que no cuenten con la autorización de la Junta de Política y Regulación Financiera referida en el artículo 14 numeral 37;",
+      "explicacion": "El art. 255 num. 1 remite al «artículo 14 numeral 37», pero el conjunto real de numerales del art. 14 vigente es 1..17 (37 ∉ {1..17}).",
+      "z3_resultado": "UNSAT(37 ∈ [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17])"
+    },
+    {
+      "id": "CI02",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "titulo_norma": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-394",
+      "origen_idx": 444,
+      "destino_id": "art-14",
+      "destino_idx": 14,
+      "tipo_sub": "numeral",
+      "sub_etiqueta": "numeral 26",
+      "sub_ordinal": 26,
+      "subunidades_existentes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cita_literal": "2. Por moratoria declarada de conformidad con lo dispuesto en el artículo 14 numeral 26;",
+      "explicacion": "El art. 394 num. 2 remite al «artículo 14 numeral 26», pero el conjunto real de numerales del art. 14 vigente es 1..17 (26 ∉ {1..17}).",
+      "z3_resultado": "UNSAT(26 ∈ [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17])"
+    },
+    {
+      "id": "CI03",
+      "norma": "ley-organica-para-el-desarrollo-de-la-acuicultura-y-pesca",
+      "titulo_norma": "Ley Orgánica para el Desarrollo de la Acuicultura y Pesca",
+      "origen_id": "disposicion-transitoria-octava",
+      "origen_idx": 243,
+      "destino_id": "art-15",
+      "destino_idx": 14,
+      "tipo_sub": "numeral",
+      "sub_etiqueta": "numeral 27",
+      "sub_ordinal": 27,
+      "subunidades_existentes": [],
+      "cita_literal": "de acuerdo con lo establecido en el artículo 15, numeral 27 de la presente Ley",
+      "explicacion": "La DT 8.ª (horizonte transitorio de 24 meses) remite al «artículo 15, numeral 27», pero el art. 15 (Consejo Consultivo) carece de numerales (conjunto vacío; las atribuciones del ente rector constan en el art. 14).",
+      "z3_resultado": "UNSAT(27 ∈ [])"
+    },
+    {
+      "id": "CI04",
+      "norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "titulo_norma": "Ley para la Concesión de la Lotería del Fútbol",
+      "origen_id": "disposicion-transitoria-sexta",
+      "origen_idx": 24,
+      "destino_id": "art-18",
+      "destino_idx": 17,
+      "tipo_sub": "literal",
+      "sub_etiqueta": "literal g)",
+      "sub_ordinal": 7,
+      "subunidades_existentes": [],
+      "cita_literal": "El porcentaje establecido en el literal g) del artículo 18, mientras no se constituya la Asociación de Futbolistas del Ecuador (AFE)",
+      "explicacion": "La DT 6.ª (condicionada a la constitución de la AFE) remite al «literal g) del artículo 18», pero el art. 18 carece de literales (el porcentaje de la AFE consta desde origen en el literal g) del art. 17).",
+      "z3_resultado": "UNSAT(7 ∈ [])"
+    }
+  ],
+  "deps_explicitas_inconstitucional": [
+    {
+      "origen_norma": "ley-de-camaras-de-mineria-del-ecuador",
+      "origen_titulo": "Ley de Cámaras de Minería del Ecuador",
+      "origen_id": "art-5",
+      "origen_idx": 4,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-camaras-de-mineria-del-ecuador",
+      "destino_titulo": "Ley de Cámaras de Minería del Ecuador",
+      "destino_id": "art-2",
+      "destino_idx": 1,
+      "destino_estado": "inconstitucional",
+      "destino_texto": "(Declarado inconstitucional)",
+      "cita_extraida": "artículo segundo",
+      "cita_literal": "Para poder conformar una Cámara de Minería a nivel cantonal se requerirá por lo menos de diez personas naturales o jurídicas que estén dedicadas a cualesquiera de las actividades mineras señaladas en el artículo segundo de la Ley.",
+      "id": "DI01"
+    }
+  ],
+  "deps_explicitas_derogado": [
+    {
+      "origen_norma": "codigo-civil",
+      "origen_titulo": "Código Civil",
+      "origen_id": "art-1069",
+      "origen_idx": 1072,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-civil",
+      "destino_titulo": "Código Civil",
+      "destino_id": "art-1050",
+      "destino_idx": 1053,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "numeral 7o. del Art. 1050",
+      "cita_literal": "años, que vea, oiga y entienda al testador, y que no tenga la inhabilidad designada en el numeral 7o. del Art. 1050. Se requerirá, además, para los testamentos privilegiados escritos, que los testigos sepan leer y escribir.",
+      "id": "DD01"
+    },
+    {
+      "origen_norma": "codigo-de-la-ninez-y-adolescencia",
+      "origen_titulo": "Código de la Niñez y Adolescencia",
+      "origen_id": "art-285",
+      "origen_idx": 325,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-de-la-ninez-y-adolescencia",
+      "destino_titulo": "Código de la Niñez y Adolescencia",
+      "destino_id": "art-277",
+      "destino_idx": 317,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 277 de este Código",
+      "cita_literal": "Concluida la audiencia, pronunciará sentencia en la forma prescrita en el artículo 277 de este Código contra la cual procederá el recurso de apelación para ante la Corte Superior del distrito.",
+      "id": "DD02"
+    },
+    {
+      "origen_norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "origen_titulo": "Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación",
+      "origen_id": "art-508",
+      "origen_idx": 513,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "destino_titulo": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+      "destino_id": "art-27",
+      "destino_idx": 26,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "Art. 27 número 7 de la Ley Orgánica de Control del Poder de Mercado",
+      "cita_literal": "tos farmacéuticos y productos químicos agrícolas, de conformidad con lo establecido en el Art. 27 número 7 de la Ley Orgánica de Control del Poder de Mercado, cuando la información contenida en los datos cumpla con las siguientes condiciones:",
+      "id": "DD03"
+    },
+    {
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-78",
+      "origen_idx": 102,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-73",
+      "destino_idx": 97,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 73",
+      "cita_literal": "competencia, gozarán de la presunción de legalidad y se sujetarán a lo preceptuado en el artículo 73 respecto de su impugnación, reforma o extinción, salvo cuando la ley regule otro procedimiento en materias específicas.",
+      "id": "DD04"
+    },
+    {
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-114",
+      "origen_idx": 142,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-277",
+      "destino_idx": 326,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 277",
+      "cita_literal": "El Banco Central del Ecuador aplicará el procedimiento administrativo sancionador dispuesto en el artículo 277.",
+      "id": "DD05"
+    },
+    {
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-284",
+      "origen_idx": 333,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-192",
+      "destino_idx": 237,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 192",
+      "cita_literal": "na circunstancia, los trescientos sesenta días, de acuerdo con los plazos señalados en el artículo 192. Cumplido este plazo, y de persistir la deficiencia patrimonial, este hecho constituirá causal de liquidación forzosa de la entidad.",
+      "id": "DD06"
+    },
+    {
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-289",
+      "origen_idx": 338,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-192",
+      "destino_idx": 237,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 192",
+      "cita_literal": "11. Otorgar plazos, de conformidad con el artículo 192, para que la entidad resuelva el aumento de capital y reservas, el que deberá ser suscrito y pagado dentro de dichos plazos;",
+      "id": "DD07"
+    },
+    {
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-303",
+      "origen_idx": 352,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-192",
+      "destino_idx": 237,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 192",
+      "cita_literal": "3. Por no cubrir las deficiencias de patrimonio técnico de conformidad con lo establecido en el artículo 192;",
+      "id": "DD08"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-56",
+      "origen_idx": 65,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-247",
+      "destino_idx": 276,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 247",
+      "cita_literal": "No se tomará en cuenta la interrupción por la citación del auto de pago cuando la ejecución hubiere dejado de continuarse por más de dos años, salvo lo preceptuado en el artículo 247, o por afianzamiento de las obligaciones tributarias discutidas.",
+      "id": "DD09"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-176",
+      "origen_idx": 210,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-248",
+      "destino_idx": 277,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 248",
+      "cita_literal": "e éste, en una de las instituciones del sistema financiero designadas en el ordinal 1 del artículo 248 o del cantón más cercano, con notificación a los interesados.",
+      "id": "DD10"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-287",
+      "origen_idx": 316,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-230",
+      "destino_idx": 258,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículos 230, 231 y 232 de este Código",
+      "cita_literal": "A la demanda de tercería excluyente será aplicable, en lo que fuere pertinente, lo prescrito en los artículos 230, 231 y 232 de este Código.",
+      "id": "DD11"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-287",
+      "origen_idx": 316,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-231",
+      "destino_idx": 259,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículos 230, 231 y 232 de este Código",
+      "cita_literal": "A la demanda de tercería excluyente será aplicable, en lo que fuere pertinente, lo prescrito en los artículos 230, 231 y 232 de este Código.",
+      "id": "DD12"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-287",
+      "origen_idx": 316,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-232",
+      "destino_idx": 260,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículos 230, 231 y 232 de este Código",
+      "cita_literal": "A la demanda de tercería excluyente será aplicable, en lo que fuere pertinente, lo prescrito en los artículos 230, 231 y 232 de este Código.",
+      "id": "DD13"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-288",
+      "origen_idx": 317,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-270",
+      "destino_idx": 299,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículos 179, 270 y siguientes de este Código",
+      "cita_literal": "Con la contestación del coactivado o en rebeldía, de haber hechos que justificar, se concederá a las partes término probatorio por el plazo de diez días, vencido el cual y actuadas las diligencias solicitadas, la sala respectiva pronunciará sentencia con sujeción a los artículos 179, 270 y siguientes de este Código.",
+      "id": "DD14"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-306",
+      "origen_idx": 331,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-229",
+      "destino_idx": 257,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 229",
+      "cita_literal": "La resolución que se dicte será impugnable ante el Tribunal Distrital de lo Fiscal, con arreglo al artículo 229.",
+      "id": "DD15"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-307",
+      "origen_idx": 332,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-221",
+      "destino_idx": 251,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "inciso final del artículo 221",
+      "cita_literal": "Si el interesado pagó la obligación tributaria después de presentada su demanda de impugnación, se estará a lo dispuesto en el inciso final del artículo 221.",
+      "id": "DD16"
+    },
+    {
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-308",
+      "origen_idx": 333,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-278",
+      "destino_idx": 307,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 278",
+      "cita_literal": "sanciones a que hubiere lugar por el incumplimiento de la resolución o fallo, conforme al artículo 278, el contribuyente o responsable podrá compensar directamente los valores reconocidos como pago indebido o del pago en exceso en una declara",
+      "id": "DD17"
+    },
+    {
+      "origen_norma": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "origen_titulo": "Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos",
+      "origen_id": "art-32",
+      "origen_idx": 34,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "destino_titulo": "Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos",
+      "destino_id": "art-9",
+      "destino_idx": 8,
+      "destino_estado": "derogado",
+      "destino_texto": "Derogado.",
+      "cita_extraida": "artículo 9 de esta ley",
+      "cita_literal": "Las entidades de certificación de información garantizarán la protección de los datos personales obtenidos en función de sus actividades, de conformidad con lo establecido en el artículo 9 de esta ley.",
+      "id": "DD18"
+    },
+    {
+      "origen_norma": "ley-de-hidrocarburos",
+      "origen_titulo": "Ley de Hidrocarburos",
+      "origen_id": "art-3",
+      "origen_idx": 3,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-hidrocarburos",
+      "destino_titulo": "Ley de Hidrocarburos",
+      "destino_id": "art-7",
+      "destino_idx": 7,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículo 7 de esta Ley",
+      "cita_literal": "el informe de la Agencia de Regulación y Control Hidrocarburífero, de conformidad con el artículo 7 de esta Ley, autorizándolas a ejecutar cualquiera de esas actividades. Estas empresas también podrán ser autorizadas a realizar actividades de transpor",
+      "id": "DD19"
+    },
+    {
+      "origen_norma": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+      "origen_titulo": "Ley de Producción, Importación, Comercialización y Expendio de Medicamentos Genéricos de Uso Humano",
+      "origen_id": "art-22",
+      "origen_idx": 21,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+      "destino_titulo": "Ley de Producción, Importación, Comercialización y Expendio de Medicamentos Genéricos de Uso Humano",
+      "destino_id": "art-10",
+      "destino_idx": 9,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículo 10 de esta Ley",
+      "cita_literal": "un (1) mes sin remuneración, en caso de que no dicte la resolución a la que se refiere el artículo 10 de esta Ley, dentro del plazo previsto. En caso de reincidencia, la sanción será de dos (2) meses sin remuneración. Si la reiteración fuere por tercera",
+      "id": "DD20"
+    },
+    {
+      "origen_norma": "ley-organica-de-economia-popular-y-solidaria",
+      "origen_titulo": "Ley Orgánica de la Economía Popular y Solidaria y del Sector Financiero Popular y Solidario",
+      "origen_id": "art-170",
+      "origen_idx": 186,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-economia-popular-y-solidaria",
+      "destino_titulo": "Ley Orgánica de la Economía Popular y Solidaria y del Sector Financiero Popular y Solidario",
+      "destino_id": "art-85",
+      "destino_idx": 92,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado por la Disposición Reformatoria Novena, num. 11 del Código Orgánico Monetario y Financiero; R.O. 332-2S, 12-IX-2014).- Sin texto vigente.",
+      "cita_extraida": "artículo 85 de la presente Ley",
+      "cita_literal": "c) Incumplir las normas de solvencia y prudencia financiera señaladas en el artículo 85 de la presente Ley;",
+      "id": "DD21"
+    },
+    {
+      "origen_norma": "ley-organica-de-empresas-publicas",
+      "origen_titulo": "Ley Orgánica de Empresas Públicas",
+      "origen_id": "art-29",
+      "origen_idx": 28,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-del-trabajo",
+      "destino_titulo": "Código del Trabajo",
+      "destino_id": "art-568",
+      "destino_idx": 628,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículo 568 y siguientes de la Codificación del Código del Trabajo",
+      "cita_literal": "Para efectos de la competencia y del procedimiento en las relaciones contractuales generadas entre las empresas públicas y servidores públicos de carrera y obreros, se estará a lo dispuesto en esta Ley y en el artículo 568 y siguientes de la Codificación del Código del Trabajo.",
+      "id": "DD22"
+    },
+    {
+      "origen_norma": "ley-organica-de-la-funcion-legislativa",
+      "origen_titulo": "Ley Orgánica de la Función Legislativa",
+      "origen_id": "art-95-2",
+      "origen_idx": 106,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-47-3",
+      "destino_idx": 59,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "artículos 13.2 y 47.3 del Código Orgánico Monetario y Financiero",
+      "cita_literal": "días avocará conocimiento de la solicitud y verificará que cumpla con lo dispuesto en los artículos 13.2 y 47.3 del Código Orgánico Monetario y Financiero, caso contrario la archivará. Calificado el trámite, notificará al miembro o miembros de la Junta de Política y Regulación Financiera o de",
+      "id": "DD23"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-225",
+      "origen_idx": 229,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-252",
+      "destino_idx": 256,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 249, 250, 251, 252, 254 y 255 de esta Ley",
+      "cita_literal": "c) Al Director General de Salud, las infracciones sancionadas en los artículos 249, 250, 251, 252, 254 y 255 de esta Ley.",
+      "id": "DD24"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-241",
+      "origen_idx": 245,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-115",
+      "destino_idx": 119,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 32, 53, 61, 64, 74 inciso segundo, 101, 111 inciso segundo, 115, 120 inciso segundo, 122, 123, 167, 195, 198 y 202 literal a), de esta Ley",
+      "cita_literal": "Será sancionado con multa de un salario básico unificado del trabajador en general, el incumplimiento a lo dispuesto en los artículos 32, 53, 61, 64, 74 inciso segundo, 101, 111 inciso segundo, 115, 120 inciso segundo, 122, 123, 167, 195, 198 y 202 literal a), de esta Ley.",
+      "id": "DD25"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-242",
+      "origen_idx": 246,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-40",
+      "destino_idx": 39,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 40, 47, 58 inciso segundo, 97, 103 y 124 de esta Ley",
+      "cita_literal": "Será sancionado con multa de un salario básico unificado del trabajador en general y clausura temporal o definitiva del establecimiento correspondiente, el incumplimiento a lo dispuesto en los artículos 40, 47, 58 inciso segundo, 97, 103 y 124 de esta Ley.",
+      "id": "DD26"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-246",
+      "origen_idx": 250,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-41",
+      "destino_idx": 40,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 12 inciso segundo, 22, 29, 41, 48, 80, 110, 173 y 202 literal c), de esta Ley",
+      "cita_literal": "Será sancionado con multa de diez salarios básicos unificados del trabajador en general, el incumplimiento a lo dispuesto en los artículos 12 inciso segundo, 22, 29, 41, 48, 80, 110, 173 y 202 literal c), de esta Ley.",
+      "id": "DD27"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-247",
+      "origen_idx": 251,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-116",
+      "destino_idx": 120,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 104, 116, 121, 143, 159 inciso segundo, 186 y 192 incisos segundo y tercero, de esta Ley",
+      "cita_literal": "Será sancionado con multa de diez salarios básicos unificados del trabajador en general y clausura temporal o definitiva del establecimiento correspondiente, el incumplimiento a lo dispuesto en los artículos 104, 116, 121, 143, 159 inciso segundo, 186 y 192 incisos segundo y tercero, de esta Ley.",
+      "id": "DD28"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-248",
+      "origen_idx": 252,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-42",
+      "destino_idx": 41,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 42, 49, 137, 140, 141 inciso primero, 146, 164 y 170 de esta Ley",
+      "cita_literal": "Será sancionado con multa de diez salarios básicos unificados del trabajador en general, decomiso y clausura temporal o definitiva del establecimiento correspondiente, el incumplimiento a lo dispuesto en los artículos 42, 49, 137, 140, 141 inciso primero, 146, 164 y 170 de esta Ley.",
+      "id": "DD29"
+    },
+    {
+      "origen_norma": "ley-organica-de-salud",
+      "origen_titulo": "Ley Orgánica de Salud",
+      "origen_id": "art-250",
+      "origen_idx": 254,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-salud",
+      "destino_titulo": "Ley Orgánica de Salud",
+      "destino_id": "art-149",
+      "destino_idx": 153,
+      "destino_estado": "derogado",
+      "destino_texto": "Sin texto vigente.",
+      "cita_extraida": "artículos 149 y 183 inciso segundo, de esta Ley",
+      "cita_literal": "Será sancionado con multa de veinte salarios básicos unificados del trabajador en general y clausura temporal o definitiva, el incumplimiento a lo dispuesto en los artículos 149 y 183 inciso segundo, de esta Ley.",
+      "id": "DD30"
+    },
+    {
+      "origen_norma": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+      "origen_titulo": "Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal",
+      "origen_id": "disposicion-general-decima",
+      "origen_idx": 71,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-regimen-tributario-interno",
+      "destino_titulo": "Ley de Régimen Tributario Interno",
+      "destino_id": "art-9-3",
+      "destino_idx": 20,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado).",
+      "cita_extraida": "artículo 9.3 de la Ley de Régimen Tributario Interno",
+      "cita_literal": "Lo señalado en el artículo 9.3 de la Ley de Régimen Tributario Interno podrá ser aplicado por las sociedades que realicen nuevas inversiones productivas para la ejecución de proyectos APP en sectores de agua po",
+      "id": "DD31"
+    },
+    {
+      "origen_norma": "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+      "origen_titulo": "Ley Orgánica para la Reactivación de la Economía, Fortalecimiento de la Dolarización y Modernización de la Gestión Financiera",
+      "origen_id": "disposicion-general-sexta",
+      "origen_idx": 22,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-regimen-tributario-interno",
+      "destino_titulo": "Ley de Régimen Tributario Interno",
+      "destino_id": "art-9-3",
+      "destino_idx": 20,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado).",
+      "cita_extraida": "artículo 9.3. de la Ley de Régimen Tributario Interno",
+      "cita_literal": "tilidades generados en proyectos públicos en alianza público privada (APP) previsto en el artículo 9.3. de la Ley de Régimen Tributario Interno; deducibilidad de pagos originados por financiamiento externo previsto en el numeral 3 del artículo 13 del referido cuerpo legal; así como",
+      "id": "DD32"
+    },
+    {
+      "origen_norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+      "origen_titulo": "Ley para la Transformación Económica del Ecuador (Trole I)",
+      "origen_id": "disposicion-general-decima-septima",
+      "origen_idx": 119,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+      "destino_titulo": "Ley para la Transformación Económica del Ecuador (Trole I)",
+      "destino_id": "art-27",
+      "destino_idx": 26,
+      "destino_estado": "derogado",
+      "destino_texto": "(Derogado)",
+      "cita_extraida": "literal i) del artículo 27 de esta Ley",
+      "cita_literal": "emoción de los miembros del Directorio o del organismo que haga sus veces de que trata el literal i) del artículo 27 de esta Ley operará cuando la institución financiera tenga una deficiencia de patrimonio técnico superior al 50%; también si tales funcionarios hubiese",
+      "id": "DD33"
+    }
+  ],
+  "excluidos_revision": {
+    "relativas": [
+      {
+        "norma": "ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete",
+        "origen_id": "art-162-innum-2",
+        "destino_id": "art-162-innum-1",
+        "motivo": "Inconstitucionalidad diferida hasta fin de 2023 (Sentencia CCE 58-11-IN/22) con ventana de devolución de 4 ejercicios fiscales posteriores."
+      }
+    ],
+    "subunidades": [
+      {
+        "norma": "ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+        "origen_id": "disposicion-transitoria-tercera",
+        "destino_id": "art-8",
+        "motivo": "Transitoria de 60 días (2009) contrastada contra un art. 8 reformado posteriormente sin literales."
+      }
+    ],
+    "dependencias": [
+      {
+        "origen_norma": "ley-de-seguridad-social",
+        "origen_id": "art-61",
+        "destino_norma": "ley-de-seguridad-social",
+        "destino_id": "art-265",
+        "motivo": "Origen sujeto a derogación condicionada (DR 4.ª Ley del BIESS)."
+      },
+      {
+        "origen_norma": "ley-de-seguridad-social",
+        "origen_id": "art-61",
+        "destino_norma": "ley-de-seguridad-social",
+        "destino_id": "art-266",
+        "motivo": "Origen sujeto a derogación condicionada (DR 4.ª Ley del BIESS)."
+      },
+      {
+        "origen_norma": "ley-de-seguridad-social",
+        "origen_id": "art-61",
+        "destino_norma": "ley-de-seguridad-social",
+        "destino_id": "art-267",
+        "motivo": "Origen sujeto a derogación condicionada (DR 4.ª Ley del BIESS)."
+      },
+      {
+        "origen_norma": "ley-de-seguridad-social",
+        "origen_id": "art-170",
+        "destino_norma": "ley-de-seguridad-social",
+        "destino_id": "art-283",
+        "motivo": "Régimen transitorio de cesantía con art-283-innum-1 contiguo operativo."
+      },
+      {
+        "origen_norma": "ley-del-registro-unico-de-contribuyentes",
+        "origen_id": "art-21",
+        "destino_norma": "codigo-tributario",
+        "destino_id": "art-345",
+        "motivo": "Concordancia editorial «383 (345)» sin tabla oficial acreditada en el corpus."
+      },
+      {
+        "origen_norma": "ley-notarial",
+        "origen_id": "art-49-innum-2",
+        "destino_norma": "ley-notarial",
+        "destino_id": "art-9",
+        "motivo": "Refiere al art. 9 de la Ley Reformatoria, no de la Ley Notarial."
+      },
+      {
+        "origen_norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+        "origen_id": "art-102",
+        "destino_norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+        "destino_id": "art-101",
+        "motivo": "Origen pertenece al Cap. XIV objeto de derogatoria en DR 27.ª del COMF."
+      }
+    ]
+  }
+}

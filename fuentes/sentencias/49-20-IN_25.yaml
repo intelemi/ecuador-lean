@@ -1,0 +1,127 @@
+sentencia: 49-20-IN/25
+caso: 49-20-IN
+tipo: IN
+fecha: '2025-02-14'
+registro_oficial: Edición Constitucional No. 9, 2025-03-28
+fuente: pdf
+decision_literal: '1. Declarar la inconstitucionalidad y dejar sin efecto los arts. 16, 17 primer inciso, 18 y la frase “o si la terminación se da por decisión unilateral del empleador” del penúltimo inciso del artículo 19 de la Ley Orgánica de Apoyo Humanitario para combatir la crisis sanitaria derivada del COVID-19, […] 2. Condicionar la constitucionalidad de las siguientes disposiciones: 2.1. La disposición reformatoria tercera de la Ley Orgánica de Apoyo Humanitario para combatir la crisis sanitaria derivada del COVID-19, que deberá interpretarse de la siguiente manera: Es necesario el consentimiento de los servidores públicos para que se les aplique la modalidad del teletrabajo, salvo que se trate de una situación excepcionalísima. 2.2. La disposición reformatoria cuarta […], que deberá interpretarse de la siguiente manera: Las sentencias a las que se refiere la norma impugnada deben estar ejecutoriadas. 2.3. La disposición interpretativa única […], que deberá interpretarse de la siguiente manera: Esta disposición no impide al empleador realizar cualquier actividad económica de forma permanente, ya sea aquella que desarrollaba antes de la crisis o una nueva. […] 4. Desestimar las demás alegaciones de inconstitucionalidad examinadas en esta sentencia.'
+efectos:
+- slug: ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar
+  unidad: art-16
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsan los acuerdos de preservación de fuentes de trabajo.
+  texto_expulsado: Artículo 16.- De los acuerdos de preservación de fuentes de trabajo. - Los trabajadores y empleadores podrán, de común acuerdo, modificar las condiciones económicas de la relación laboral con la finalidad de preservar las fuentes de trabajo y garantizar estabilidad a los trabajadores. […] Si el juez presume la existencia de un delito vinculado a la celebración del acuerdo, lo dará a conocer a la Fiscalía General del Estado para las investigaciones y acciones correspondientes.
+  texto_modulacion: ''
+  efectos_desde: hacia el futuro (párr. 379)
+  unidad_texto: artículo 16
+  norma_nombre: Ley Orgánica de Apoyo Humanitario para Combatir la Crisis Sanitaria Derivada del COVID-19
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo (intangibilidad de derechos laborales), efectos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar
+  unidad: art-17
+  alcance: inciso
+  accion: inconstitucional
+  detalle: Se expulsa la sanción por incumplir el acuerdo de preservación. El segundo inciso (indemnización x1.5 por fuerza mayor invocada injustificadamente) queda vigente.
+  texto_expulsado: Cualquiera de las partes de la relación laboral que incumpla con el acuerdo será sancionada de conformidad con lo dispuesto en el Código del Trabajo y demás normativa vigente.
+  texto_modulacion: ''
+  efectos_desde: hacia el futuro (párr. 379)
+  unidad_texto: primer inciso del artículo 17
+  norma_nombre: Ley Orgánica de Apoyo Humanitario para Combatir la Crisis Sanitaria Derivada del COVID-19
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: En el corpus el art. 17 es un solo párrafo; el «primer inciso» es su primera oración.
+- slug: ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar
+  unidad: art-18
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsan las condiciones mínimas de validez de los acuerdos de preservación.
+  texto_expulsado: 'Artículo 18.- Condiciones mínimas para la validez de los acuerdos. - Las condiciones mínimas para la validez de los acuerdos serán las siguientes: […] Durante la duración del acuerdo, el uso doloso de recursos de la empresa a favor de sus accionistas o administradores será considerado causal de quiebra fraudulenta y dará lugar a la anulación del acuerdo y a la sanción establecida por el Código Orgánico Integral Penal.'
+  texto_modulacion: ''
+  efectos_desde: hacia el futuro (párr. 379)
+  unidad_texto: artículo 18
+  norma_nombre: Ley Orgánica de Apoyo Humanitario para Combatir la Crisis Sanitaria Derivada del COVID-19
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'Variantes menores: el corpus dice «en favor de … administradores, será» y la sentencia «a favor de … administradores será».'
+- slug: ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar
+  unidad: art-19
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Ante la terminación unilateral y anticipada del contrato especial emergente por el empleador rigen las reglas generales del Código del Trabajo, incluida la indemnización por despido intempestivo (párr. 254).
+  texto_expulsado: o si la terminación se da por decisión unilateral del empleador
+  texto_modulacion: ''
+  efectos_desde: hacia el futuro (párr. 379)
+  unidad_texto: frase «o si la terminación se da por decisión unilateral del empleador» del penúltimo inciso del artículo 19 (contrato especial emergente)
+  norma_nombre: Ley Orgánica de Apoyo Humanitario para Combatir la Crisis Sanitaria Derivada del COVID-19
+  via: ''
+  tipo_decision: inconstitucionalidad parcial por el fondo, efectos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El texto real sigue «…del empleador o trabajador antes del plazo indicado». La resolutiva y el párr. 379 expulsan solo «o si la terminación se da por decisión unilateral del empleador», mientras que el párr. 254 cita «o si la terminación se da por decisión unilateral del empleador antes del plazo indicado». La expulsión literal deja suelto «o trabajador antes del plazo indicado»; se usa la literal de la resolutiva. Por unidad normativa cae también el art. 17 del Reglamento (fuera de alcance).
+- slug: ley-organica-del-servicio-publico
+  unidad: art-25-innum-1
+  alcance: inciso
+  accion: modulado
+  detalle: 'La resolutiva condiciona toda la disposición reformatoria tercera, pero el cuerpo (párrs. 329-335) limita el problema al supuesto de nombramientos o contratos en curso: para aplicarles el teletrabajo hace falta el consentimiento del servidor, salvo situación excepcionalísima (p. ej., la pandemia, párr. 333).'
+  texto_expulsado: ''
+  texto_modulacion: Es necesario el consentimiento de los servidores públicos para que se les aplique la modalidad del teletrabajo, salvo que se trate de una situación excepcionalísima.
+  efectos_desde: desde la expedición de la ley (párr. 379)
+  unidad_texto: inciso tercero del artículo innumerado «Del teletrabajo» a continuación del artículo 25 (implementación del teletrabajo «en nombramientos o contratos que se encuentren en curso»)
+  norma_nombre: Ley Orgánica del Servicio Público
+  via: disposición reformatoria tercera de la Ley Orgánica de Apoyo Humanitario, que agregó el art. innumerado «Del teletrabajo» a continuación del art. 25 de la LOSEP
+  tipo_decision: constitucionalidad condicionada (interpretación conforme)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: Si se prefiere seguir la letra de la resolutiva, el alcance sería el artículo innumerado entero.
+- slug: ley-organica-del-servicio-publico
+  unidad: art-135
+  alcance: expresión
+  accion: modulado
+  detalle: La exclusión de la pensión vitalicia de ex mandatarios sentenciados exige sentencias ejecutoriadas (párrs. 350-352).
+  texto_expulsado: ''
+  texto_modulacion: Las sentencias a las que se refiere la norma impugnada deben estar ejecutoriadas.
+  efectos_desde: desde la expedición de la ley (párr. 379)
+  unidad_texto: oración «Exceptúase del beneficio…» del primer inciso del artículo 135, en la causal «o que, hayan sido sentenciados por delitos de…»
+  norma_nombre: Ley Orgánica del Servicio Público
+  via: disposición reformatoria cuarta de la Ley Orgánica de Apoyo Humanitario, que reformó el primer inciso del art. 135 de la LOSEP incorporando la excepción a la pensión vitalicia
+  tipo_decision: constitucionalidad condicionada (interpretación conforme)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: codigo-del-trabajo
+  unidad: art-169
+  alcance: numeral
+  accion: modulado
+  detalle: El «cese total y definitivo» de la actividad exigido por la interpretación de la fuerza mayor no impide que el empleador retome, superada la crisis, la misma actividad u otra nueva (párrs. 364-365).
+  texto_expulsado: ''
+  texto_modulacion: Esta disposición no impide al empleador realizar cualquier actividad económica de forma permanente, ya sea aquella que desarrollaba antes de la crisis o una nueva.
+  efectos_desde: desde la expedición de la ley (párr. 379)
+  unidad_texto: numeral 6 del artículo 169 (caso fortuito o fuerza mayor), en la interpretación auténtica fijada por la disposición interpretativa única de la LOAH
+  norma_nombre: Código del Trabajo
+  via: disposición interpretativa única de la Ley Orgánica de Apoyo Humanitario, que interpreta el numeral 6 del art. 169 del Código del Trabajo (el corpus la incorpora bajo el art. 169)
+  tipo_decision: constitucionalidad condicionada (interpretación conforme)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La disposición juzgada es formalmente de la LOAH (en su corpus, el párrafo «Única.- Interprétese…», sin ancla); se ubica en el CT porque ahí está incorporada.
+efectos_en_el_tiempo: Las inconstitucionalidades rigen hacia el futuro (art. 95 LOGJCC; párr. 379). Las constitucionalidades condicionadas «por su naturaleza se entiende[n] desde la expedición de la ley» (párr. 379). La resolutiva no fija plazos.
+fecha_registro_oficial: '2025-03-28'
+desestimadas_ley:
+- 'LOAH en su totalidad por la forma (unidad de materia, claridad de reformas y derogatorias, trámite de urgencia económica: arts. 136 y 140 CRE)'
+- inciso segundo del art. 17 LOAH (forma, art. 138 CRE)
+- disposición interpretativa única LOAH por la forma (iniciativa y veto)
+- art. 19 LOAH salvo la frase expulsada (incluido el cargo de contratación por horas, art. 327 CRE)
+- art. 20 LOAH (reducción emergente de la jornada)
+- art. 21 LOAH (vacaciones)
+- art. 24 LOAH (priorización local)
+- disposiciones reformatorias primera (CT, teletrabajo) y tercera (LOSEP) en cuanto a desconexión y gastos del teletrabajo
+- disposición reformatoria segunda LOAH (núm. 4 del art. 363 del Código del Trabajo)
+notas: 'Fuera de alcance por rango: art. 3 del acuerdo MDT-2020-132; arts. 11, 12, 13, 14 y 17 del Reglamento General (D.E. 1165), declarados inconstitucionales; arts. 3 y 4 del acuerdo MDT-2020-133 y art. 18 del Reglamento, condicionados (2.4). Por eso la extracción guardaba las tres disposiciones condicionadas en la LOAH, cuyo corpus las tiene como texto sin ancla. La resolutiva 3 (recordatorio a la Asamblea) no tiene efecto normativo.'
+correcciones_revision: '(1) Regla 6: las tres disposiciones condicionadas se trasladan a la ley viva donde están incorporadas. Disposición reformatoria tercera → LOSEP, art. innumerado a continuación del 25 (art-25-innum-1), inciso tercero, que es el que el cuerpo condiciona (párrs. 329-335; no el «inciso segundo»). Disposición reformatoria cuarta → LOSEP art-135, oración «Exceptúase…». Disposición interpretativa única → Código del Trabajo art-169, numeral 6, donde el corpus ya incorpora la interpretación. (2) Texto del primer inciso del art. 17: «sancionada», no «sancionado»: así lo transcribe la sentencia en la mayoría de pasajes y así consta en el corpus. (3) Se completan corpus y desestimadas.'

@@ -1,0 +1,136 @@
+[
+  {
+    "sentencia": "116-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre el artículo 1 del Decreto Supremo 616 de 1974 (rango decreto-ejecutivo por su denominación); la Corte desestima la acción y no declara ni condiciona nada.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "El texto no establece si el Decreto Supremo 616 tiene rango de ley (podría ser decreto-ley de un gobierno de facto); se clasifica como decreto-ejecutivo por su denominación. Si es decreto-ley, habría que añadir una entrada desestimada-sin-efecto sobre art-1."
+  },
+  {
+    "sentencia": "118-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-653",
+        "unidad_texto": "numeral 1 del artículo 653",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción; el numeral 1 del artículo 653 (procedencia de la apelación sobre la resolución que declara la prescripción) queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ],
+    "duda": ""
+  },
+  {
+    "sentencia": "118-22-IC/23",
+    "fuente": "solo-sumario",
+    "resultado": "sin-efecto",
+    "motivo": "El paquete no trae resolutiva ni ficha; el sumario describe una interpretación constitucional de efectos para casos análogos futuros, sin norma con rango de ley identificada.",
+    "decision_literal": "Declárese que la sentencia tiene efectos para casos análogos futuros y no para el caso en concreto",
+    "efectos_en_el_tiempo": "Efectos para casos análogos futuros y no para el caso concreto (según el sumario).",
+    "efectos": [],
+    "duda": "El paquete no trae texto completo, resolutiva ni norma demandada; el sumario cita el caso como 118-22-JC mientras el encabezado dice IC. No se puede confirmar si la interpretación recae sobre una disposición legal."
+  },
+  {
+    "sentencia": "12-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 12-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Educación Superior",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-educacion-superior",
+        "slug_motivo": "",
+        "unidad_id": "art-161",
+        "unidad_texto": "artículo 161",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 161 (carácter no lucrativo de las instituciones de educación superior); la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ],
+    "duda": ""
+  },
+  {
+    "sentencia": "12-23-CN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Consulta de constitucionalidad rechazada por falta de fundamentación suficiente; no declara nada sobre una norma.",
+    "decision_literal": "1. Rechazar la consulta de norma planteada por la Unidad Judicial Civil de la parroquia Iñaquito del Distrito Metropolitano de Quito en la causa 12-23-CN, por no cumplir con la fundamentación suficiente.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "El paquete no identifica la norma consultada; no se determinó."
+  },
+  {
+    "sentencia": "12-25-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre la Resolución 006-25 del Pleno del Consejo de la Judicatura (rango resolución), que no es norma con rango de ley.",
+    "decision_literal": "2. Declarar la inconstitucionalidad de los artículos 1, 3, 4, 5, 6 y 7 de la Resolución 006-25 dictada por el Pleno del Consejo de la Judicatura, mediante la cual se crean las judicaturas especializadas constitucionales. En razón de esta declaratoria, los actos posteriores relacionados con la implementación de las mencionadas judicaturas constitucionales y su configuración que se hayan dictado, carecen de valor por desarrollar el modelo concentrado.",
+    "efectos_en_el_tiempo": "Los actos posteriores relacionados con la implementación de las judicaturas constitucionales carecen de valor.",
+    "efectos": [],
+    "duda": "La ficha demanda también el artículo 2, que la resolutiva no declara inconstitucional; se registra solo lo que dice la resolutiva."
+  },
+  {
+    "sentencia": "120-26-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre el Acuerdo Ministerial MINEDEC-MINEDEC-2026-00045-A (rango acuerdo), que no es norma con rango de ley.",
+    "decision_literal": "2. Declarar la inconstitucionalidad por la forma de los artículos 1, 2 y 5 del Acuerdo Ministerial MINEDEC-MINEDEC-2026-00045-A emitido el 27 de mayo de 2026 por el Ministerio de Educación, Deporte y Cultura, por vulnerar el principio de reserva de ley. En consecuencia, los actos emitidos en aplicación directa de las disposiciones declaradas inconstitucionales no podrán continuar produciendo efectos.",
+    "efectos_en_el_tiempo": "Los actos emitidos en aplicación directa de las disposiciones declaradas inconstitucionales no podrán continuar produciendo efectos.",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "1210-18-EP/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección que deja sin efecto una sentencia judicial por falta de motivación; no afecta ninguna norma con rango de ley.",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 1210-18-EP. 2. Declarar la vulneración del derecho al debido proceso en la garantía de la motivación en la sentencia dictada el 14 de marzo de 2018 por la Sala Especializada de lo Laboral de la Corte Provincial de Justicia del Guayas. 3. Dejar sin efecto la sentencia de 14 de marzo de 2018 y disponer que, previo sorteo, otra conformación de la Sala Especializada de lo Laboral de la Corte Provincial de Justicia del Guayas conozca los recursos de apelación interpuestos en la presente causa y dicte la sentencia que corresponda.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "El sumario lista otras causas (3-23-OP, 29-23-IN, 59-23-IN, 94-23-IN, 71-23-IN, 86-23-IN, 96-23-IN) que no aparecen en la resolutiva de esta sentencia; no se extrajeron."
+  },
+  {
+    "sentencia": "122-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre el Acuerdo Ministerial MAAE-2021-023 (rango acuerdo), que no es norma con rango de ley; la Corte desestima la acción.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 122-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "1226-24-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección que deja sin efecto una sentencia judicial y declara la vulneración de la seguridad jurídica; no afecta ninguna norma con rango de ley.",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 1226-24-EP. 2. Declarar la vulneración del derecho a la seguridad jurídica (art. 82 CRE) de la ANT en la sentencia de 01 de febrero de 2024 dictada por la Sala Especializada de lo Civil y Mercantil de la Corte Provincial de Justicia de Pichincha. 3.1. Dejar sin efecto la sentencia de 01 de febrero de 2024 dictada por la Sala Especializada de lo Civil y Mercantil de la Corte Provincial de Justicia de Pichincha dentro del proceso 17985-2023-00147. Así también, se dejan sin efecto todos los actos ejecutados en el marco de su cumplimiento. 3.2. Declarar la improcedencia desnaturalizante de la acción de protección del proceso 17985-2023-00147. 3.3. Disponer el archivo inmediato del proceso de acción de protección 17985- 2023-00147.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  }
+]

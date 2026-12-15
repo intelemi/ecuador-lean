@@ -1,0 +1,27 @@
+sentencia: 6-22-IN/25
+caso: 6-22-IN
+tipo: IN
+fecha: '2025-05-15'
+registro_oficial: Edición Constitucional No. 47, 2025-07-07
+fuente: pdf
+decision_literal: 2. Declarar la constitucionalidad condicionada del numeral 5 del artículo 363 del Código Orgánico General de Procesos, de tal forma que se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto. Este condicionamiento de constitucionalidad surtirá efectos desde la expedición de la Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal, cuya disposición derogatoria segunda eliminó el régimen de homologación para los laudos arbitrales expedidos en el extranjero.
+efectos:
+- slug: codigo-organico-general-de-procesos
+  unidad: art-363
+  alcance: numeral
+  accion: modulado
+  detalle: El numeral 5 sigue vigente, pero los laudos arbitrales expedidos en el extranjero se tratan como títulos de ejecución sin homologación. La exigencia de homologación era una barrera irrazonable a la tutela judicial efectiva (párr. 39, que sigue la sentencia 3232-19-EP/24).
+  texto_expulsado: ''
+  texto_modulacion: se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto
+  efectos_desde: retroactivo, desde la expedición de la LFP (R.O. Suplemento 309, 21-VIII-2018)
+  unidad_texto: numeral 5 del artículo 363
+  norma_nombre: Código Orgánico General de Procesos
+  via: ''
+  tipo_decision: constitucionalidad condicionada (interpretación conforme) con efecto retroactivo
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El condicionamiento se pronuncia solo sobre los laudos arbitrales expedidos en el extranjero; la sentencia no dice nada de las sentencias ni de las actas de mediación extranjeras que menciona el mismo numeral.
+efectos_en_el_tiempo: 'Retroactivo: desde la expedición de la LFP (publicada en el R.O. Suplemento 309 de 21 de agosto de 2018, nota 4), cuya disposición derogatoria segunda sacó los laudos arbitrales del régimen de homologación (párr. 40 y resolutiva 2).'
+fecha_registro_oficial: '2025-07-07'
+notas: También se demandaron los numerales 1, 2 y 4 del art. 104 COGEP. La Corte no los analizó (cuestión previa, párr. 19) porque, tras la disposición derogatoria segunda de la LFP, ya no se refieren a la homologación de laudos arbitrales extranjeros. No hay pronunciamiento de fondo y quedan intactos.
+correcciones_revision: 'La fecha sí consta: la LFP se publicó en el R.O. Suplemento 309 de 21 de agosto de 2018 (nota 4), así que el condicionamiento tiene efecto retroactivo desde esa fecha. Se anota además que el art. 104 (numerales 1, 2 y 4) no se analizó (párr. 19).'

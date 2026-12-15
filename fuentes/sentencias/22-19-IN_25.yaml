@@ -1,0 +1,72 @@
+sentencia: 22-19-IN/25
+caso: 22-19-IN
+tipo: IN
+fecha: '2025-01-24'
+registro_oficial: Edición Constitucional No. 23, 2025-04-15
+fuente: pdf
+decision_literal: 1. Aceptar la acción pública de inconstitucionalidad 22-19-IN y acumulado por razones de forma. 2. Declarar la inconstitucionalidad por la forma de la disposición derogatoria novena [que deroga única y exclusivamente al Capítulo VIII, Reformas a la Ley del Anciano, de la Ley de Incentivos]; y, de la disposición derogatoria décima [que deroga única y exclusivamente al artículo 5 de la Ley de Finanzas Públicas] de la Ley Orgánica de las Personas Adultas Mayores. Los efectos de esta declaratoria son a futuro y no implicarían el menoscabo de la seguridad jurídica ni la afectación a un beneficio ya reconocido en favor de un grupo de atención prioritaria, pues la exoneración se mantiene vigente en el ordenamiento jurídico, según lo expresado en el acápite 8 de esta decisión.
+efectos:
+- slug: ley-organica-de-las-personas-adultas-mayores
+  unidad: disposicion-derogatoria-novena
+  alcance: disposición
+  accion: inconstitucional
+  detalle: Se expulsa la derogatoria novena con efectos a futuro. La reviviscencia del art. 47 de la Ley de Incentivos no tiene efecto práctico porque esa norma reformaba la Ley del Anciano, ya derogada.
+  texto_expulsado: Novena. - Deróguese la Ley sin número, publicada en el Registro Oficial No. 405 de 29 de diciembre de 2014.
+  texto_modulacion: ''
+  efectos_desde: a futuro, desde la sentencia (no se fija fecha distinta)
+  unidad_texto: 'disposición derogatoria novena (interpretada por el art. 58 de la Ley de Simplificación y Progresividad Tributaria: deroga única y exclusivamente el Capítulo VIII, Reformas a la Ley del Anciano, de la Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal)'
+  norma_nombre: Ley Orgánica de las Personas Adultas Mayores
+  via: ''
+  tipo_decision: inconstitucionalidad por la forma (falta de iniciativa presidencial en materia tributaria, art. 135 CRE)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: En texto.md la disposición existe bajo «## Disposiciones» pero sin ancla propia (no hay <a id="disposicion-derogatoria-novena">); la nota de interpretación aparece truncada en el corpus.
+- slug: ley-organica-de-las-personas-adultas-mayores
+  unidad: disposicion-derogatoria-decima
+  alcance: disposición
+  accion: inconstitucional
+  detalle: Se expulsa la derogatoria décima con efectos a futuro. La reviviscencia del art. 5 de la Ley de Finanzas Públicas no tiene efecto práctico porque esa norma reformaba la Ley del Anciano, ya derogada.
+  texto_expulsado: Décima. - Deróguese la Ley sin número, publicado [sic] en el Registro Oficial No. 744 de 29 de abril de 2016.
+  texto_modulacion: ''
+  efectos_desde: a futuro, desde la sentencia (no se fija fecha distinta)
+  unidad_texto: 'disposición derogatoria décima (interpretada por el art. 59 de la Ley de Simplificación y Progresividad Tributaria: deroga única y exclusivamente el art. 5 de la Ley Orgánica para el Equilibrio de las Finanzas Públicas)'
+  norma_nombre: Ley Orgánica de las Personas Adultas Mayores
+  via: ''
+  tipo_decision: inconstitucionalidad por la forma (falta de iniciativa presidencial en materia tributaria, art. 135 CRE)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'Igual que la novena: en el corpus no tiene ancla propia y la nota está truncada.'
+- slug: ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud
+  unidad: art-47
+  alcance: artículo
+  accion: modulado
+  detalle: Al caer la derogatoria novena, el art. 47 volvería a entrar en vigencia prima facie, pero no surte efectos porque reformaba el art. 14 de la Ley del Anciano de 1991, derogada por la derogatoria primera de la LOPAM (no impugnada). La exoneración sigue en el art. 14 de la LOPAM (párr. 55). La sentencia transcribe el texto del art. 47 en el párr. 28.
+  texto_expulsado: ''
+  texto_modulacion: 'Una vez que se ha verificado la inconstitucionalidad por la forma de las normas impugnadas, esta Corte encuentra importante aclarar los efectos de esta decisión. Esta declaratoria de inconstitucionalidad implica que tanto el artículo 47 de la Ley de Incentivos como el artículo 5 de la Ley de Finanzas, derogados por las normas impugnadas, prima facie, volverían a entrar en vigencia. No obstante, se verifica que las normas antedichas realizaron modificaciones a la Ley del Anciano de 1991. Tales reformas no surten efectos en el plano jurídico puesto que la Ley del Anciano de 1991 fue derogada por la disposición derogatoria primera de la Ley Orgánica de las Personas Adultas Mayores al disponer lo siguiente: “[d]eróguese la Ley del Anciano No. 127, publicada en el Registro Oficial No. 806 de 6 de noviembre de 1991”; la misma que no ha sido impugnada.'
+  efectos_desde: a futuro, desde la sentencia (decisorio 2 y párr. 51; publicada en la Edición Constitucional 23 del R.O., 15-IV-2025)
+  unidad_texto: artículo 47 (Capítulo VIII, Reformas a la Ley del Anciano)
+  norma_nombre: Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal
+  via: Disposición derogatoria novena de la LOPAM (interpretada por el art. 58 de la Ley Orgánica de Simplificación y Progresividad Tributaria, R.O. 111-S, 31-XII-2019), declarada inconstitucional; derogaba el Capítulo VIII (art. 47)
+  tipo_decision: reviviscencia prima facie sin efectos jurídicos (acápite 8, párrs. 53-54), consecuencia de la inconstitucionalidad por la forma de la derogatoria novena de la LOPAM
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: 'La Corte declara que el artículo «prima facie, volvería a entrar en vigencia», pero que no surte efectos en el plano jurídico: la nota del corpus «(Derogado por el Art. 58 de la Ley s/n…)» deja de ser exacta y el artículo no tiene efecto práctico. El corpus no tiene el texto del art. 47 (solo la nota de derogación). El que revive prima facie lo transcribe la sentencia en el párr. 28: «Artículo 47. – Sustitúyase el inciso primero del artículo 14 por el siguiente: “Toda persona mayor de sesenta y cinco años de edad y con ingresos mensuales estimados en un máximo de cinco remuneraciones básicas unificadas o que tuviere un patrimonio que no exceda de quinientas remuneraciones básicas unificadas, estará exonerada del pago de impuestos fiscales y municipales. En cuanto a los impuestos administrados por el Servicio de Rentas Internas se estará a lo dispuesto en la ley”». La sentencia no se pronuncia sobre el art. 58 de la Ley de Simplificación (norma interpretativa de la derogatoria expulsada), que sigue en el corpus. La acción «modulado» es la más cercana del esquema; no se retira texto.'
+- slug: ley-organica-para-el-equilibrio-de-las-finanzas-publicas
+  unidad: art-5
+  alcance: artículo
+  accion: modulado
+  detalle: Al caer la derogatoria décima, el art. 5 volvería a entrar en vigencia prima facie, pero no surte efectos porque reformaba el art. 14 de la Ley del Anciano, derogada por la derogatoria primera de la LOPAM (no impugnada). La exoneración sigue en el art. 14 de la LOPAM (párr. 55). La sentencia transcribe parte del art. 5 en el párr. 28 y lo resume en el párr. 47.
+  texto_expulsado: ''
+  texto_modulacion: 'Una vez que se ha verificado la inconstitucionalidad por la forma de las normas impugnadas, esta Corte encuentra importante aclarar los efectos de esta decisión. Esta declaratoria de inconstitucionalidad implica que tanto el artículo 47 de la Ley de Incentivos como el artículo 5 de la Ley de Finanzas, derogados por las normas impugnadas, prima facie, volverían a entrar en vigencia. No obstante, se verifica que las normas antedichas realizaron modificaciones a la Ley del Anciano de 1991. Tales reformas no surten efectos en el plano jurídico puesto que la Ley del Anciano de 1991 fue derogada por la disposición derogatoria primera de la Ley Orgánica de las Personas Adultas Mayores al disponer lo siguiente: “[d]eróguese la Ley del Anciano No. 127, publicada en el Registro Oficial No. 806 de 6 de noviembre de 1991”; la misma que no ha sido impugnada.'
+  efectos_desde: a futuro, desde la sentencia (decisorio 2 y párr. 51; publicada en la Edición Constitucional 23 del R.O., 15-IV-2025)
+  unidad_texto: artículo 5 (reformas al art. 14 de la Codificación de la Ley del Anciano)
+  norma_nombre: Ley Orgánica para el Equilibrio de las Finanzas Públicas
+  via: Disposición derogatoria décima de la LOPAM (interpretada por el art. 59 de la Ley Orgánica de Simplificación y Progresividad Tributaria, R.O. 111-S, 31-XII-2019), declarada inconstitucional; derogaba el art. 5
+  tipo_decision: reviviscencia prima facie sin efectos jurídicos (acápite 8, párrs. 53-54), consecuencia de la inconstitucionalidad por la forma de la derogatoria décima de la LOPAM
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: 'En el corpus el art. 5 está vacío («**Art. 5.- 5.-**»), sin nota de derogación ni texto. El texto que revive prima facie lo describe la sentencia: párr. 28 («Artículo 5. – En la Codificación de la Ley del Anciano, que fuera publicada en el Registro Oficial No. 376 del 13 de octubre de 2006, efectúense las siguientes reformas: 1. Suprímase al final del primer inciso del artículo 14 la siguiente frase: “En cuanto a los impuestos administrados por el Servicios [sic] de Rentas Internas se estará a lo dispuesto en la ley”. 2. Agréguese al final del artículo 14 el siguiente inciso: […]») y párr. 47 (el inciso agregado: «Sobre impuestos nacionales administrados por el Servicio de Rentas Internas solo serán aplicables los beneficios expresamente señalados en las leyes tributarias que establecen dichos tributos»). La extracción del PDF corta el numeral 2 en el párr. 28. La Corte dice que no surte efectos en el plano jurídico. No se pronuncia sobre el art. 59 de la Ley de Simplificación, que sigue en el corpus. La acción «modulado» es la más cercana del esquema; no se retira texto.'
+efectos_en_el_tiempo: 'A futuro (decisorio 2 y párr. 51). Acápite 8 (párrs. 53-55): prima facie reviven el art. 47 de la Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal y el art. 5 de la Ley Orgánica para el Equilibrio de las Finanzas Públicas, pero no surten efectos porque reformaban la Ley del Anciano de 1991, derogada por la disposición derogatoria primera de la LOPAM (no impugnada). La exoneración sigue regulada en el art. 14 de la LOPAM.'
+fecha_registro_oficial: '2025-04-15'
+notas: 'La ficha CCE está vacía; norma y unidades identificadas en los párrs. 1, 9 y 27 del texto completo. Sentencia publicada en EC 23 (2025-04-15). Revisión C09: la Ley del Anciano (1991, codificación R.O. 376 de 2006) no está en el corpus (no figura en normas/_indice.tsv). Los arts. 58 y 59 de la Ley Orgánica de Simplificación y Progresividad Tributaria, que interpretan las derogatorias expulsadas, están en el corpus; la sentencia los usa para fijar el alcance (párrs. 27-28) pero no los declara inconstitucionales, así que no se emite efecto sobre ellos. Búsqueda de otras unidades afectadas: grep de «Adultas Mayores», «Anciano» y «R.O. 484» en normas/*/texto.md; las únicas unidades que provienen de las derogatorias novena y décima son el art. 47 de la Ley de Incentivos y el art. 5 de la Ley de Finanzas.'
+correcciones_revision: 'Revisión C09 (efectos sobre otras normas del corpus): se añaden 2 efectos «modulado» por la reviviscencia prima facie sin efectos jurídicos que declara el acápite 8 (párrs. 53-55): art. 47 de la Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal y art. 5 de la Ley Orgánica para el Equilibrio de las Finanzas Públicas. Se mantienen los dos efectos sobre la LOPAM. Antes (rev-A02): Alcance «artículo» → «disposición» en ambos efectos. texto_expulsado sustituido por el texto literal de cada disposición derogatoria (párr. 9 de la sentencia; antes se copiaba la paráfrasis de la resolutiva). Se precisa el efecto práctico nulo de la reviviscencia (acápite 8) y la verificación en el corpus.'

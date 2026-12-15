@@ -1,0 +1,91 @@
+sentencia: 13-17-IN/24
+caso: 13-17-IN
+tipo: IN
+fecha: '2024-12-19'
+registro_oficial: Edición Constitucional No. 508, 2025-02-13
+fuente: pdf
+decision_literal: '1. Aceptar parcialmente las acciones públicas de inconstitucionalidad 13-17-IN y 64-17-IN en lo relativo al artículo 144 de la LOMH y declarar la inconstitucionalidad de su segundo inciso. En consecuencia, se expulsa dicho inciso del ordenamiento jurídico y se dispone que, en el plazo de dos años, la Asamblea Nacional reforme el artículo 144 de la LOMH […] 2. Aceptar parcialmente la acción pública de inconstitucionalidad 64-17-IN con relación al artículo 108 de la LOMH y declarar su inconstitucionalidad; sin embargo, el artículo será compatible con el principio de no devolución con el siguiente texto que se añade a su inciso final: También será revocada la protección internacional de una persona refugiada cuando exista sentencia condenatoria ejecutoriada por el cometimiento de un delito grave previsto en la Ley penal ecuatoriana y que constituya una amenaza para la comunidad del país […] 3. Aceptar parcialmente la acción pública de inconstitucionalidad 64-17-IN y 17-17-IN en lo relativo a los artículos 64 numeral 4 y 143 de la LOMH y declarar su constitucionalidad condicionada […] 4. Aceptar parcialmente las acciones públicas de inconstitucionalidad presentadas dentro de los casos 56-17-IN, 64-16-IN y 5-19-IN respecto al artículo 52 de la LOMH, que se entenderá compatible con la CRE siempre y cuando […] 5. Desestimar la acción pública de inconstitucionalidad presentada dentro del caso 31-21-IN.'
+efectos:
+- slug: ley-organica-de-movilidad-humana
+  unidad: art-144
+  alcance: inciso
+  accion: inconstitucional
+  detalle: Se expulsa el inciso que atribuye a la misma autoridad de control migratorio iniciar, sustanciar y resolver la deportación (falta de separación entre función instructora y sancionadora, párrs. 300-301).
+  texto_expulsado: La autoridad de control migratorio será la competente para iniciar, sustanciar y resolver el procedimiento administrativo para la deportación, de conformidad con la Ley.
+  texto_modulacion: ''
+  efectos_desde: según la resolutiva, inmediato y sin diferimiento (ver duda)
+  unidad_texto: artículo 144, inciso segundo
+  norma_nombre: Ley Orgánica de Movilidad Humana
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con expulsión del inciso y orden de reforma legislativa en dos años
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). El corpus aún tiene el inciso segundo expulsado y, a continuación, un inciso nuevo que ordena que cada fase la ejecuten distintos funcionarios: es la respuesta legislativa. Hay que verificar si la reforma de 2025 volvió a promulgar el inciso segundo o si el corpus simplemente no lo retiró. Además, el párr. 303 habla de diferir los efectos al expulsar «los referidos incisos», en plural. La resolutiva solo difiere la del Reglamento.'
+- slug: ley-organica-de-movilidad-humana
+  unidad: art-108
+  alcance: inciso
+  accion: modulado
+  detalle: La revocatoria de la protección internacional por condena queda limitada a delitos graves que constituyan una amenaza para la comunidad del país (párrs. 434-439). Se añaden «grave» y «y que constituya una amenaza para la comunidad del país».
+  texto_expulsado: ''
+  texto_modulacion: También será revocada la protección internacional de una persona refugiada cuando exista sentencia condenatoria ejecutoriada por el cometimiento de un delito grave previsto en la Ley penal ecuatoriana y que constituya una amenaza para la comunidad del país
+  efectos_desde: no fijado en la resolutiva (hacia el futuro); la Asamblea debe delimitar los delitos en dos años
+  unidad_texto: artículo 108, inciso final (tercer inciso de la versión juzgada)
+  norma_nombre: Ley Orgánica de Movilidad Humana
+  via: ''
+  tipo_decision: 'inconstitucionalidad aditiva: se añade texto al inciso final'
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). El texto juzgado tenía la revocatoria por condena en el inciso final. El corpus reestructura el art. 108 en una lista y la recoge como numeral 2 del segundo inciso («…por el cometimiento de un delito previsto en la ley penal ecuatoriana»), sin la adición de la Corte. Hay que decidir si la condición se traslada al numeral 2 o si la reforma de 2025 la desplazó.
+- slug: ley-organica-de-movilidad-humana
+  unidad: art-64
+  alcance: numeral
+  accion: modulado
+  detalle: El requisito de acreditar medios de vida lícitos para la residencia debe aplicarse caso por caso, subordinado a la convivencia familiar y al interés superior de NNA.
+  texto_expulsado: ''
+  texto_modulacion: siempre y cuando se encuentre supeditado a los principios de convivencia familiar e interés superior de NNA, estándares internacionales de derechos humanos, en particular sobre movilidad humana, y analizar las situaciones caso por caso, primando principios como el de interés superior de los NNA para no obstruir vínculos familiares y para no vulnerar los derechos de las personas en condición de movilidad humana
+  efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+  unidad_texto: artículo 64, numeral 4 (medios de vida lícitos)
+  norma_nombre: Ley Orgánica de Movilidad Humana
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'En el texto original era el numeral 5 (problema 5.7: «artículo 64, numeral 5 –ahora numeral 4»); el corpus lo tiene como numeral 4.'
+- slug: ley-organica-de-movilidad-humana
+  unidad: art-143
+  alcance: artículo
+  accion: modulado
+  detalle: Las causales 1, 2, 3, 4, 5, 6 y 8 no se aplican a refugiados, solicitantes de refugio ni personas con necesidad de protección internacional; las 7 y 9 sí (párrs. 421 y 423).
+  texto_expulsado: ''
+  texto_modulacion: siempre y cuando se tome en cuenta que existe una excepción de aplicación de los numerales 1, 2, 3, 4, 5, 6 y 8 respecto a los refugiados, solicitantes de refugio o personas que tienen necesidad de protección internacional, en los términos de la resolución del problema jurídico 5.13
+  efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+  unidad_texto: artículo 143 (causales de deportación)
+  norma_nombre: Ley Orgánica de Movilidad Humana
+  via: ''
+  tipo_decision: constitucionalidad condicionada (excepción de aplicación para refugiados y personas con necesidad de protección internacional)
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: 'El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). La Corte juzgó la versión con reformas a junio de 2024 (cuadro 14: 9 numerales; el numeral 8 dice «mayor a cinco años»). El corpus tiene 11 numerales y el numeral 8 sin «mayor a cinco años». La numeración citada (1-6 y 8) puede no corresponder 1:1 con la vigente.'
+- slug: ley-organica-de-movilidad-humana
+  unidad: art-52
+  alcance: artículo
+  accion: modulado
+  detalle: La exigencia de seguro médico no puede impedir la atención médica a extranjeros en situación irregular o sin visa.
+  texto_expulsado: ''
+  texto_modulacion: se entenderá compatible con la CRE siempre y cuando se tome en cuenta que la falta de regularidad de una persona extranjera o su falta de visa no impedirán que se le preste atención médica por parte de las instituciones de salud
+  efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+  unidad_texto: artículo 52 (derecho a la salud)
+  norma_nombre: Ley Orgánica de Movilidad Humana
+  via: ''
+  tipo_decision: constitucionalidad condicionada (interpretación conforme)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La resolutiva condiciona todo el artículo 52, pero el párr. 374 vincula la condición al mandato de contar con seguro médico (inciso tercero).
+efectos_en_el_tiempo: 'Art. 144 inciso segundo: la resolutiva lo expulsa sin diferir. Ordena a la Asamblea reformar el art. 144 en dos años, con informes anuales. Las condiciones de los arts. 52, 64 num. 4 y 143 y la adición al art. 108 rigen hacia el futuro, sin fecha en la resolutiva; la Asamblea debe delimitar en dos años los delitos graves del art. 108. R.O.: EC 508, 13-02-2025.'
+fecha_registro_oficial: '2025-02-13'
+desestimadas_ley:
+- 'LOMH arts. 56, 80, 81, 63, 138, 141, 3 (nums. 1-2), 42, 137 (nums. 1, 2, 4/5, 5, 12), 103, 142, 170 num. 2 y 53 num. 7, 61, 64 (seguro médico): cargos desestimados o sin pronunciamiento (problemas 5.1-5.12 y 5.15)'
+- 'LOMH art. 143 nums. 7 y 9 y art. 144 (cargo de privación de libertad, problema 5.16): desestimados'
+- 'Ley Orgánica Reformatoria a la LOMH (5-02-2021), arts. 87, 90, 91 y 92 (que sustituyeron los arts. 137, 143, 144 y 145 LOMH): caso 31-21-IN desestimado (resolutivo 5), sin perjuicio de lo declarado sobre los arts. 143 y 144'
+notas: 'Resolutivo 1, segunda parte: la inconstitucionalidad diferida (dos años) de los numerales 1 y 5 del art. 219 del Reglamento a la LOMH, declarada por unidad normativa, queda fuera de alcance por ser rango reglamentario. Mientras tanto, cada fase de la deportación la deben llevar funcionarios distintos. La lista de desestimadas es un resumen del índice de problemas; no se verificó artículo por artículo.'
+correcciones_revision: 'Art. 108: «inconstitucional / artículo» → «modulado» (sentencia aditiva), unidad inciso final, con el texto añadido completo. El corpus ya no tiene ese inciso (reforma de 2025), así que coincide «parcial». Art. 143: alcance «numeral» → «artículo» (la condición recae sobre todo el artículo, con excepción de los numerales 1-6 y 8). Art. 144: se precisa el texto expulsado literal y se señala que el corpus aún lo contiene. Art. 219 del Reglamento y la desestimación del caso 31-21-IN salen de «efectos».'

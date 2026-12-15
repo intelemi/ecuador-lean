@@ -1,0 +1,608 @@
+{
+  "fase": "5C",
+  "solver": "z3 5.5.0",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "resumen": {
+    "grupo_a_total": 81,
+    "grupo_a_previas_4d": 43,
+    "grupo_a_nuevas_5c": 38,
+    "grupo_a_por_area_5c": {
+      "A1": 12,
+      "A3": 1,
+      "A4": 11,
+      "A5": 4,
+      "A6": 10
+    },
+    "leyes_profundas_previas": 146,
+    "leyes_profundas_acumuladas": 184,
+    "hallazgos_previos_verificados": 152,
+    "claves_historicas_previas_verificadas": 285,
+    "duplicados_contra_152_previos": 0,
+    "solapes_clave_contra_152_previos": 0,
+    "descartados_historicos_verificados": 212,
+    "regresiones_contra_212_descartes": 0,
+    "total_nuevos_5c": 1,
+    "total_acumulado_proyecto": 153,
+    "propiedades_limpias_5c": 10,
+    "candidatos_descartados_5c": 11
+  },
+  "deduplicacion": {
+    "hallazgos_previos_verificados": 152,
+    "claves_historicas_previas_verificadas": 285,
+    "duplicados_contra_152_previos": 0,
+    "solapes_clave_contra_152_previos": 0,
+    "descartados_historicos_verificados": 212,
+    "regresiones_contra_212_descartes": 0,
+    "descartados_historicos_por_origen": {
+      "z3-a2-anomalias.json:candidatos_descartados": 15,
+      "z3-a3-anomalias.json:candidatos_descartados": 14,
+      "z3-a4-anomalias.json:candidatos_descartados": 18,
+      "z3-a5-anomalias.json:candidatos_descartados": 19,
+      "z3-a6-anomalias.json:candidatos_descartados": 20,
+      "z3-f4-remisiones.json:candidatos_descartados": 19,
+      "z3-f4-cruces-interarea.json:descartados": 37,
+      "z3-f4-codigos-profundo.json:descartados": 19,
+      "z3-f4-leyes-restantes.json:candidatos_descartados": 16,
+      "z3-f5-caceria.json": 25,
+      "z3-f5-hibrido.json": 10
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "GA01",
+      "area": "A1",
+      "familia": "remision_interna_inexistente",
+      "norma": "ley-de-reforma-tributaria",
+      "titulo_norma": "Ley de Reforma Tributaria",
+      "articulo_id": "art-62",
+      "articulos": [
+        "art-61",
+        "art-62"
+      ],
+      "articulo_citado_inexistente": "art-64",
+      "referente_material_propuesto": "art-61",
+      "cita_literal": "En el Presupuesto General del Estado se harán constar las correspondientes asignaciones que compensen hasta por el 110% de los valores percibidos en el año 2001 por los beneficiarios de los impuestos que se derogan mediante el artículo 64 de esta ley, con excepción de los previstos en los numerales: 2, 4, 6, 7, 8, 9 y 10.",
+      "explicacion": "Defecto objetivo demostrado: el art. 62 (vigente) remite a los impuestos derogados «mediante el artículo 64 de esta ley, con excepción de los previstos en los numerales: 2, 4, 6, 7, 8, 9 y 10», pero la Ley de Reforma Tributaria concluye en el art. 62 y carece por completo de art. 64. Corrección material propuesta (separada de la inexistencia formal): el único artículo derogatorio vigente en la norma que contiene los 12 numerales compatibles con esas exclusiones es el art. 61.",
+      "z3": {
+        "modelo": "pertenencia_articulo_en_ley_y_candidato_derogatorio_unico",
+        "tope_compensacion_pct_extraido": 110,
+        "articulo_citado_extraido": 64,
+        "numerales_excluidos_extraidos": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "articulos_numerados_existentes_max": 62,
+        "candidatos_derogatorios_compatibles": [
+          61
+        ],
+        "numerales_art61_extraidos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "base_existencia_art64": "UNSAT",
+        "candidato_material_art61": "SAT",
+        "unicidad_candidato_derogatorio": "UNSAT",
+        "mutacion_textual_art61_saneada": "SAT",
+        "contramutacion_textual_art63_sigue_roto": "UNSAT"
+      },
+      "teorema_lean": "LeyesEc.Fase5.GrupoACierre.f5c_GA01_certificado"
+    }
+  ],
+  "propiedades_limpias": [
+    {
+      "id": "LP5C_01",
+      "area": "A1",
+      "norma": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+      "articulo_id": "art-14",
+      "clase_garantia": "particion_entera_exacta_y_monotonicidad",
+      "dominio": "dias ∈ ℤ ∩ [1, 180]",
+      "anclas_completas": [
+        "art-14"
+      ],
+      "alcance_y_exclusiones": "Verifica los 3 tramos generales a), b), c) de reducción IESS (99 %, 75 %, 50 %); excluye lit. d) por régimen especial Banca Cerrada 1999.",
+      "parametros_extraidos_en_vivo": {
+        "tramos": [
+          [
+            1,
+            90,
+            99
+          ],
+          [
+            91,
+            150,
+            75
+          ],
+          [
+            151,
+            180,
+            50
+          ]
+        ]
+      },
+      "z3": {
+        "base_sin_hueco_ni_solape": "UNSAT",
+        "mutacion_hueco_dia91": "SAT",
+        "contramutacion_solape_dia91": "SAT"
+      }
+    },
+    {
+      "id": "LP5C_02",
+      "area": "A1",
+      "norma": "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+      "articulo_id": "disposicion-transitoria-quinta",
+      "clase_garantia": "particion_entera_exacta_y_monotonicidad",
+      "dominio": "dias_habiles ∈ ℤ ∩ [1, 90]",
+      "anclas_completas": [
+        "disposicion-transitoria-quinta"
+      ],
+      "alcance_y_exclusiones": "Cubre los numerales 1 (1..60 días hábiles: 100 %) y 2 (61..90 días hábiles: 50 %) de remisión de intereses CGE para pago íntegro.",
+      "parametros_extraidos_en_vivo": {
+        "tramo1": [
+          1,
+          60,
+          100
+        ],
+        "tramo2": [
+          61,
+          90,
+          50
+        ]
+      },
+      "z3": {
+        "base_sin_hueco_ni_solape": "UNSAT",
+        "mutacion_hueco_dia61": "SAT",
+        "contramutacion_solape_dia61": "SAT"
+      }
+    },
+    {
+      "id": "LP5C_03",
+      "area": "A1",
+      "norma": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+      "articulo_id": "art-3",
+      "clase_garantia": "particion_real_continua_y_monotonicidad_meses_z3",
+      "dominio": "remuneracion ∈ ℝ ∩ [1000, ∞), meses ∈ ℤ≥1",
+      "anclas_completas": [
+        "art-3"
+      ],
+      "alcance_y_exclusiones": "Verifica en Z3 la partición continua de 8 tramos y la progresividad estricta de los meses de contribución (1 a 8); excluye exoneraciones territoriales.",
+      "parametros_extraidos_en_vivo": {
+        "filas": 8,
+        "cortes": [
+          1000,
+          2000,
+          3000,
+          4000,
+          5000,
+          7500,
+          12000,
+          20000
+        ],
+        "meses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "z3": {
+        "base_particion_y_meses": "UNSAT",
+        "mutacion_hueco_corte5": "SAT",
+        "contramutacion_meses_no_crecientes": "SAT"
+      }
+    },
+    {
+      "id": "LP5C_04",
+      "area": "A3",
+      "norma": "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+      "articulo_id": "disposicion-reformatoria-sexta",
+      "clase_garantia": "ventanas_temporales_independientes_consistentes",
+      "dominio": "t_vigencia ∈ ℝ≥0, t_expedicion ∈ ℝ≥0 (orígenes temporales independientes)",
+      "anclas_completas": [
+        "disposicion-reformatoria-sexta"
+      ],
+      "alcance_y_exclusiones": "Modela separadamente el tope de conservación desde última vigencia (≤ 4 años) y el tope de reporte desde expedición (≤ 2 años), sin presumir origen temporal común.",
+      "parametros_extraidos_en_vivo": {
+        "antiguedad_max_desde_vigencia": 4,
+        "reporte_max_desde_expedicion": 2
+      },
+      "z3": {
+        "base_ventanas_viables": "SAT",
+        "mutacion_reporte_mayor_que_conservacion": "UNSAT",
+        "contramutacion_tope_cero": "UNSAT"
+      }
+    },
+    {
+      "id": "LP5C_05",
+      "area": "A4",
+      "norma": "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+      "articulo_id": "art-5",
+      "clase_garantia": "particion_entera_exacta_y_particion_competencial",
+      "dominio": "personas ∈ ℤ≥1 (bajo hipótesis explícita de equiparación entre asistencia art. 5 y aforo art. 12)",
+      "anclas_completas": [
+        "art-5",
+        "art-12"
+      ],
+      "alcance_y_exclusiones": "Extrae en vivo los 4 cortes del art. 5 y los dos cortes competenciales del art. 12 ('cinco mil' = 5000); advierte que art. 5 mide asistentes y art. 12 aforo autorizado.",
+      "parametros_extraidos_en_vivo": {
+        "micro": [
+          1,
+          500
+        ],
+        "meso": [
+          501,
+          1500
+        ],
+        "macro": [
+          1501,
+          5000
+        ],
+        "mega_desde": 5001,
+        "corte_gad_art12": 5000,
+        "corte_rector_art12": 5000
+      },
+      "z3": {
+        "base_particion_y_competencia": "UNSAT",
+        "mutacion_hueco_5001": "SAT",
+        "contramutacion_corte_gad_4999": "SAT"
+      }
+    },
+    {
+      "id": "LP5C_06",
+      "area": "A4",
+      "norma": "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+      "articulo_id": "art-9",
+      "clase_garantia": "viabilidad_temporal_dos_periodos_y_renovacion_unica",
+      "dominio": "d_ini ∈ [1, max_ini], d_ren ∈ [1, max_ren], n_ren ∈ {0, 1}",
+      "anclas_completas": [
+        "art-9",
+        "art-16"
+      ],
+      "alcance_y_exclusiones": "Modela dos duraciones variables (inicial y renovación única) y la ventana de solicitud con antelación mínima extraída en vivo.",
+      "parametros_extraidos_en_vivo": {
+        "plazo_inicial_max": 180,
+        "renovacion_max": 30,
+        "antelacion_min": 10,
+        "techo_derivado": 210
+      },
+      "z3": {
+        "base_ventana_viable": "SAT",
+        "invariante_techo_unsat": "UNSAT",
+        "mutacion_antelacion_imposible": "UNSAT",
+        "contramutacion_renovacion_cero": "UNSAT"
+      }
+    },
+    {
+      "id": "LP5C_07",
+      "area": "A4",
+      "norma": "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+      "articulo_id": "art-11",
+      "clase_garantia": "consistencia_fases_temporales_separadas_en_vivo",
+      "dominio": "horas ∈ ℤ>0 separadas por origen temporal (pre-detención, post-detención art. 11, entrega art. 17, aterrizaje art. 20)",
+      "anclas_completas": [
+        "art-11",
+        "art-17",
+        "art-20"
+      ],
+      "alcance_y_exclusiones": "Extrae en vivo cada plazo desde su cláusula contextual sin constantes manuales; separa fase pre-detención (72h+48h), fase post-detención (24h+72h+72h+10d=408h ≤ 1440h), entrega post-decisión definitiva (30d) y régimen autónomo de aterrizaje imprevisto (96h).",
+      "parametros_extraidos_en_vivo": {
+        "pre_detencion_horas": [
+          72,
+          48
+        ],
+        "post_detencion_horas": [
+          24,
+          72,
+          72,
+          240
+        ],
+        "tope_detencion_dias": 60,
+        "entrega_definitiva_dias": 30,
+        "aterrizaje_imprevisto_horas": 96
+      },
+      "z3": {
+        "base_regimenes_consistentes": "SAT",
+        "mutacion_envio_2000h": "UNSAT",
+        "contramutacion_apelacion_61d": "UNSAT"
+      }
+    },
+    {
+      "id": "LP5C_08",
+      "area": "A5",
+      "norma": "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co",
+      "articulo_id": "art-22",
+      "clase_garantia": "monotonicidad_jerarquica_y_prorrata_exacta_en_vivo",
+      "dominio": "categorías 2..7 y prorratas mensuales exactas en ℚ",
+      "anclas_completas": [
+        "art-22",
+        "art-24",
+        "art-25"
+      ],
+      "alcance_y_exclusiones": "Extrae en vivo los 6 techos ex-fábrica y las fracciones 1/24 (2 años) y 1/12 (1 año), verificando en Z3 monotonicidad estricta y cierre unitario exacto.",
+      "parametros_extraidos_en_vivo": {
+        "techos_usd": [
+          5800,
+          5200,
+          4600,
+          4000,
+          3400,
+          2800
+        ],
+        "art24": [
+          2,
+          "1/24"
+        ],
+        "art25": [
+          1,
+          "1/12"
+        ]
+      },
+      "z3": {
+        "base_sin_violacion": "UNSAT",
+        "mutacion_inversion_cat3_cat4": "SAT",
+        "contramutacion_prorrata_1_25": "SAT"
+      }
+    },
+    {
+      "id": "LP5C_09",
+      "area": "A6",
+      "norma": "ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia",
+      "articulo_id": "art-10",
+      "clase_garantia": "conservacion_plazos_reparto_100_y_banda_regalia_en_vivo",
+      "dominio": "anios ∈ ℤ≥0, porcentajes ∈ ℤ, regalia ∈ ℝ",
+      "anclas_completas": [
+        "art-7",
+        "art-10"
+      ],
+      "alcance_y_exclusiones": "Extrae en vivo los años de exploración del art. 7 (4 + 11 = 15), el reparto GAD del art. 10 (45 % + 35 % + 20 % = 100 %) y la banda de regalía [3 %, 8 %].",
+      "parametros_extraidos_en_vivo": {
+        "exploracion": [
+          4,
+          11,
+          15
+        ],
+        "gad_pct": [
+          45,
+          35,
+          20
+        ],
+        "regalia_pct": [
+          3,
+          8
+        ]
+      },
+      "z3": {
+        "base_consistente": "SAT",
+        "mutacion_exploracion_16a": "UNSAT",
+        "contramutacion_banda_invertida": "UNSAT"
+      }
+    },
+    {
+      "id": "LP5C_10",
+      "area": "A6",
+      "norma": "ley-para-formulacion-fabricacion-importacion-comercializacion",
+      "articulo_id": "art-33",
+      "clase_garantia": "correspondencia_literal_bandas_sancionatorias_en_vivo",
+      "dominio": "multas_sbu ∈ ℤ≥1 por literal a)–g)",
+      "anclas_completas": [
+        "art-33"
+      ],
+      "alcance_y_exclusiones": "Extrae cada literal a)–g) del art. 33 emparejando individualmente su referencia normativa (arts. 15, 17, 18, 23 y conductas propias) con su banda SBU.",
+      "parametros_extraidos_en_vivo": {
+        "literales": [
+          {
+            "literal": "a",
+            "referencia": "art-15",
+            "piso_sbu": 15,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "b",
+            "referencia": "art-17",
+            "piso_sbu": 10,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "c",
+            "referencia": "art-18",
+            "piso_sbu": 10,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "d",
+            "referencia": "conducta_tipificada_propia",
+            "piso_sbu": 10,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "e",
+            "referencia": "conducta_tipificada_propia",
+            "piso_sbu": 15,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "f",
+            "referencia": "art-23",
+            "piso_sbu": 15,
+            "techo_sbu": 20
+          },
+          {
+            "literal": "g",
+            "referencia": "conducta_tipificada_propia",
+            "piso_sbu": 15,
+            "techo_sbu": 20
+          }
+        ]
+      },
+      "z3": {
+        "base_7_bandas_satisfacibles": "SAT",
+        "mutacion_banda_invertida": "UNSAT",
+        "contramutacion_piso_cero": "UNSAT"
+      }
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D5C_01",
+      "clase_descarte": "refutacion_estructural",
+      "norma": "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+      "articulo_id": "art-15",
+      "anclas_verificadas": [
+        "art-15",
+        "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p:art-3"
+      ],
+      "motivo": "Aunque la extracción en vivo del art. 15 num. 3 (umbral 2000000, 50 % vs. 35 %) exhibe en Z3 (SAT) una brecha e inversión de monotonicidad histórica, el art. 3 de la Ley Orgánica para la Reestructuración de las Deudas de la Banca Pública (2017, lex posterior vigente) excluye expresamente para los deudores no vinculados la aplicación de los numerales 1, 2 y 3 del art. 15."
+    },
+    {
+      "id": "D5C_02",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+      "articulo_id": "disposicion-transitoria-decima-novena",
+      "anclas_verificadas": [
+        "disposicion-transitoria-decima-novena"
+      ],
+      "motivo": "La DT 19.ª refiere la diferencia entre 12 % y 12 % igual a 5,78 %, pero es una disposición transitoria agotada del año 2000 en consolidado_depurado sin facsímil PDF oficial en el manifiesto local para descartar error tipográfico histórico."
+    },
+    {
+      "id": "D5C_03",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "norma": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+      "articulo_id": "art-22",
+      "anclas_verificadas": [
+        "art-22",
+        "art-10"
+      ],
+      "motivo": "La remisión sancionatoria del art. 22 al art. 10 derogado ya está certificada históricamente como DD20."
+    },
+    {
+      "id": "D5C_04",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+      "articulo_id": "disposicion-general-decima-septima",
+      "anclas_verificadas": [
+        "disposicion-general-decima-septima",
+        "art-27"
+      ],
+      "motivo": "La remisión de la DG 17.ª al literal i) del art. 27 derogado ya está certificada históricamente como DD33."
+    },
+    {
+      "id": "D5C_05",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "articulo_id": "disposicion-transitoria-sexta",
+      "anclas_verificadas": [
+        "disposicion-transitoria-quinta",
+        "disposicion-transitoria-sexta"
+      ],
+      "motivo": "Las remisiones erróneas de DT 5.ª y DT 6.ª al art. 18 (por art. 17) ya están certificadas como RM12 y CI04."
+    },
+    {
+      "id": "D5C_06",
+      "clase_descarte": "deduplicacion_clave_existente",
+      "norma": "ley-de-regulacion-del-costo-maximo-efectivo-del-credito",
+      "articulo_id": "disposicion-general-segunda",
+      "anclas_verificadas": [
+        "disposicion-general-segunda"
+      ],
+      "motivo": "La remisión al art. 583 del derogado Código Penal ya está certificada históricamente en Fase 5A como LD06."
+    },
+    {
+      "id": "D5C_07",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "norma": "ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion",
+      "articulo_id": "art-87",
+      "anclas_verificadas": [
+        "art-87",
+        "art-89"
+      ],
+      "motivo": "El art. 87 lit. c) tipifica incumplir anticipo o diferimiento mientras el art. 89 lit. d) fija 5 SMVG solo para diferimiento; se descarta prudencialmente porque el incumplimiento de presentación al acuartelamiento admite lectura residual bajo el art. 89 lit. b), impidiendo afirmar laguna absoluta indiscutible."
+    },
+    {
+      "id": "D5C_08",
+      "clase_descarte": "refutacion_estructural",
+      "norma": "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co",
+      "articulo_id": "art-81",
+      "anclas_verificadas": [
+        "art-24",
+        "art-27",
+        "art-63",
+        "art-81"
+      ],
+      "motivo": "Los plazos de 3 años (artefactos domésticos, art. 27), 4 años (vehículos oficiales, art. 63) y la regla especial de 2 años (automóviles personales, art. 24) coexisten por objeto diferenciado con el art. 81."
+    },
+    {
+      "id": "D5C_09",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "norma": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+      "articulo_id": "art-16",
+      "anclas_verificadas": [
+        "art-16",
+        "art-19",
+        "art-23",
+        "art-26"
+      ],
+      "motivo": "Verificado en vivo que ninguno de los arts. 19–27 sanciona expresamente el art. 16 (cuota 20 % genéricos); no obstante, al carecer de tipificación expresa como falta huérfana de pena (a diferencia de PL01), se descarta prudencialmente."
+    },
+    {
+      "id": "D5C_10",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "norma": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+      "articulo_id": "disposicion-transitoria-2000-10--primera",
+      "anclas_verificadas": [
+        "disposicion-transitoria-2000-10--primera",
+        "disposicion-transitoria-2000-10--cuarta",
+        "art-10",
+        "art-15"
+      ],
+      "motivo": "Las DT 2000-10 1.ª y 4.ª remiten a los arts. 10 y 15 (derogados por el COMF en 2014), pero regulaban plazos transitorios de 30–60 días del año 2000; se descartan conservadoramente por agotamiento temporal."
+    },
+    {
+      "id": "D5C_11",
+      "clase_descarte": "descarte_prudencial_por_incertidumbre_interpretativa",
+      "norma": "ley-organica-de-hogares-de-proteccion-social",
+      "articulo_id": "art-24",
+      "anclas_verificadas": [
+        "art-3",
+        "art-24",
+        "art-25",
+        "art-27"
+      ],
+      "modelo_descriptivo_z3": {
+        "rango_art24": [
+          10,
+          18
+        ],
+        "rango_art25": [
+          10,
+          14
+        ],
+        "rango_art27": [
+          14,
+          16
+        ],
+        "hueco_descriptivo_cerrado": "SAT",
+        "hueco_descriptivo_semiabierto_homogeneo": "SAT"
+      },
+      "motivo": "Retiro conservador tras auditoría independiente (P0-01): aunque existe una discontinuidad descriptiva verificada en Z3 y Lean entre el rango del art. 24 (10–18 años) y los dos capítulos expresos del Sistema C (arts. 25 y 27: 10–14 y 14–16 años), el art. 24 incluye «los establecimientos de carácter reeducativo existentes o que se crearen» y el art. 3 deja abierta su creación; además, arts. 25 y 27 enuncian finalidades sin prohibición cerrada. En Lean el tramo 17–18 se modela con `.indeterminadoL4`."
+    }
+  ]
+}

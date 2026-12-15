@@ -1,0 +1,57 @@
+sentencia: 4-23-IN/26
+caso: 4-23-IN
+tipo: IN
+fecha: '2026-08-27'
+registro_oficial: Edición Constitucional No. 341, 2026-11-23
+fuente: pdf
+decision_literal: '1. Aceptar la acción pública de inconstitucionalidad 4-23-IN. 2. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 110 de la Ley Orgánica de las Personas con Discapacidad, de tal forma que esta norma dirá: [...] 3. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 111 de la Ley Orgánica de las Personas con Discapacidad, de tal forma que esta norma dirá: [...] 4. Declarar la inconstitucionalidad aditiva con efectos diferidos del artículo 94 numeral 17 de la Ley Orgánica de Gestión de la Identidad y Datos Civiles, de tal forma que esta norma dirá: [...] 5. Diferir los efectos de esta sentencia un plazo de 6 meses contados a partir de la fecha de publicación de la sentencia en el Registro Oficial. Por tanto, los textos normativos referidos en los decisorios 2, 3 y 4 supra entrarán en vigencia al cabo de dicho plazo.'
+efectos:
+- slug: ley-organica-de-las-personas-con-discapacidad
+  unidad: art-110
+  alcance: inciso
+  accion: modulado
+  detalle: Se añade que la condición, tipo o nivel de discapacidad no consta en la cédula si el titular o su representante pide expresamente ocultarla. El inciso segundo no cambia.
+  texto_expulsado: ''
+  texto_modulacion: Art. 110.- Procedimiento de acreditación.- Una vez realizada la calificación de la discapacidad y el registro por parte de la unidad competente, el ente rector del Sistema Nacional de Salud remitirá la información a la Dirección General de Registro Civil, Identificación y Cedulación, para que se incluya en la cédula de identidad la condición de discapacidad, su tipo o nivel, salvo que el titular, de forma directa o a través de su representante legal, manifieste de forma expresa su voluntad de ocultar del documento dicha información. Las personas con discapacidad residentes en el exterior que han sido acreditadas, podrán solicitar su retorno al país, donde recibirán el apoyo económico y social de conformidad con el reglamento de esta Ley.
+  efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+  unidad_texto: artículo 110, inciso primero
+  norma_nombre: Ley Orgánica de las Personas con Discapacidad
+  via: ''
+  tipo_decision: inconstitucionalidad aditiva con efectos diferidos
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: ley-organica-de-las-personas-con-discapacidad
+  unidad: art-111
+  alcance: inciso
+  accion: modulado
+  detalle: 'Se añade una excepción: si la información fue ocultada a pedido del titular, este acredita su condición mediante el mecanismo alternativo del Registro Civil.'
+  texto_expulsado: ''
+  texto_modulacion: Art. 111.- Documento habilitante.- La cédula de identidad que acredite la condición de discapacidad, de acuerdo con la calificación y el registro correspondiente, es suficiente para acogerse a los derechos y medidas de acción afirmativa de esta Ley. Así mismo es el único documento requerido para todo trámite en los sectores público y privado, salvo que la información sobre discapacidad haya sido ocultada por solicitud del titular o de su representante legal, en cuyo caso podrá acreditar su condición mediante el mecanismo alternativo implementado por la Dirección General del Registro Civil, Identificación y Cedulación. El certificado de votación no será exigido para ningún trámite público o privado.
+  efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+  unidad_texto: artículo 111, segunda oración («Así mismo es el único documento requerido para todo trámite en los sectores público y privado»)
+  norma_nombre: Ley Orgánica de las Personas con Discapacidad
+  via: ''
+  tipo_decision: inconstitucionalidad aditiva con efectos diferidos (por conexidad)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: ley-organica-de-gestion-de-la-identidad-y-datos-civiles
+  unidad: art-94
+  alcance: numeral
+  accion: modulado
+  detalle: El dato «Condición de discapacidad y porcentaje» se omite de la cédula si el titular o su representante pidió expresamente ocultarlo. El resto del art. 94 no cambia (nota 37).
+  texto_expulsado: ''
+  texto_modulacion: 17. Condición de discapacidad y porcentaje, salvo que el titular, de forma directa o a través de su representante legal, haya manifestado de forma expresa su voluntad de ocultar del documento dicha información.
+  efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+  unidad_texto: numeral 17 del artículo 94
+  norma_nombre: Ley Orgánica de Gestión de la Identidad y Datos Civiles
+  via: ''
+  tipo_decision: inconstitucionalidad aditiva con efectos diferidos (por conexidad)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: Rango de ley en cualquier caso; normas/_indice.tsv clasifica la ley como ley-ordinaria aunque su título dice Orgánica (R.O. 684-2S, 04-02-2016).
+efectos_en_el_tiempo: Diferidos 6 meses desde la publicación en el R.O. (EC 341, 2026-11-23 según el paquete; vigencia aprox. 2027-05-23). El decisorio 6 ordena al Registro Civil regular en 6 meses el mecanismo de ocultamiento y el alternativo (p. ej., QR).
+fecha_registro_oficial: '2026-11-23'
+notas: Se demandó el art. 11 de la Ley Orgánica de Discapacidades (ficha). La LOD fue derogada por la disposición derogatoria primera de la LOPD; el corpus conserva ambas carpetas y el efecto va a ley-organica-de-las-personas-con-discapacidad, no a ley-organica-de-discapacidades (art. 11 derogado). Arts. 111 LOPD y 94.17 LOGIDC se controlan por conexidad (párrs. 34-37). La CCE las llama «inconstitucionalidad aditiva»; si el consolidador prefiere seguir el rótulo de la CCE, el cambio es solo de accion.
+correcciones_revision: 'accion «inconstitucional» → «modulado» en los tres efectos: sentencia aditiva que no expulsa texto, solo añade la excepción de ocultamiento, con efectos diferidos sobre disposiciones que siguen vigentes (mismo criterio que el ejemplo de las instrucciones). Alcance afinado (inciso primero del art. 110; segunda oración del art. 111). Resuelta la duda 11 → 110: la LOPD (R.O. 73-4S, 03-07-2025) derogó la LOD y su art. 110 reproduce el art. 11 impugnado; hay unidad normativa (párrs. 28-33).'

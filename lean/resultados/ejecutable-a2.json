@@ -1,0 +1,1803 @@
+{
+  "bloque": "3B",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "area_a2": {
+    "total_normas": 49,
+    "shards": 5,
+    "motores_profundos": [
+      "codigo-del-trabajo",
+      "ley-organica-del-servicio-publico",
+      "ley-organica-del-derecho-al-cuidado-humano",
+      "ley-de-seguridad-social",
+      "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "ley-de-seguridad-social-de-la-policia-nacional",
+      "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+      "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+      "ley-de-pasantias-en-el-sector-empresarial",
+      "ley-de-defensa-del-artesano",
+      "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+      "ley-de-escalafon-para-medicos",
+      "ley-organica-para-impulsar-la-economia-violeta",
+      "ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres",
+      "ley-del-futbolista-profesional"
+    ],
+    "unidades": {
+      "totalCorpus": 2772,
+      "totalVigentes": 2529,
+      "ejecutables": 880,
+      "l4": 1395,
+      "estructurales": 254,
+      "totalReglas": 1507,
+      "reglasDirectas": 353,
+      "reglasContextuales": 1154
+    },
+    "anclas_verificadas": 151,
+    "anomalias_nuevas": [
+      "EA02",
+      "EA03",
+      "EA04"
+    ],
+    "hallazgos_confirmados": 3,
+    "candidatos_descartados": 15,
+    "normas": [
+      {
+        "slug": "codigo-del-trabajo",
+        "total_corpus": 718,
+        "total_vigentes": 632,
+        "ejecutables": 258,
+        "l4": 352,
+        "estructurales": 22,
+        "reglas": 471,
+        "reglas_directas": 89,
+        "reglas_contextuales": 382
+      },
+      {
+        "slug": "ley-de-amparo-laboral-de-la-mujer",
+        "total_corpus": 6,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-cuentas-de-menores-beneficiarios-del-iess",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-defensa-de-los-profesionales-en-nutricion-y-dietetica",
+        "total_corpus": 14,
+        "total_vigentes": 14,
+        "ejecutables": 2,
+        "l4": 8,
+        "estructurales": 4,
+        "reglas": 2,
+        "reglas_directas": 2,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-defensa-del-artesano",
+        "total_corpus": 28,
+        "total_vigentes": 27,
+        "ejecutables": 9,
+        "l4": 16,
+        "estructurales": 2,
+        "reglas": 12,
+        "reglas_directas": 1,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-de-defensa-profesional-de-graduados-en-pedagogia",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 2,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 1,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-defensa-profesional-de-medicos-veterinarios",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 1,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-defensa-profesional-de-odontologos-y-mecanicos-dentales",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 3,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 3,
+        "reglas_directas": 2,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-defensa-y-desarrollo-del-trabajador-autonomo-y-del-comerci",
+        "total_corpus": 19,
+        "total_vigentes": 18,
+        "ejecutables": 8,
+        "l4": 9,
+        "estructurales": 1,
+        "reglas": 9,
+        "reglas_directas": 7,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-la-ingenieria-civil",
+        "total_corpus": 15,
+        "total_vigentes": 15,
+        "ejecutables": 5,
+        "l4": 9,
+        "estructurales": 1,
+        "reglas": 8,
+        "reglas_directas": 2,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-las-enfermeras-y-enfermeros-del-e",
+        "total_corpus": 20,
+        "total_vigentes": 20,
+        "ejecutables": 5,
+        "l4": 9,
+        "estructurales": 6,
+        "reglas": 5,
+        "reglas_directas": 3,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-los-artistas-plasticos-del-ecuado",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 2,
+        "l4": 9,
+        "estructurales": 0,
+        "reglas": 2,
+        "reglas_directas": 1,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-los-choferes-profesionales",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 2,
+        "l4": 5,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 2,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-los-doctores-y-profesionales-en-q",
+        "total_corpus": 19,
+        "total_vigentes": 19,
+        "ejecutables": 7,
+        "l4": 9,
+        "estructurales": 3,
+        "reglas": 9,
+        "reglas_directas": 6,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-los-medicos-anestesiologos",
+        "total_corpus": 13,
+        "total_vigentes": 13,
+        "ejecutables": 2,
+        "l4": 11,
+        "estructurales": 0,
+        "reglas": 2,
+        "reglas_directas": 1,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-ejercicio-profesional-de-los-tecnologos-medicos",
+        "total_corpus": 13,
+        "total_vigentes": 12,
+        "ejecutables": 0,
+        "l4": 9,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-escalafon-para-medicos",
+        "total_corpus": 20,
+        "total_vigentes": 18,
+        "ejecutables": 5,
+        "l4": 10,
+        "estructurales": 3,
+        "reglas": 12,
+        "reglas_directas": 0,
+        "reglas_contextuales": 12
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-administradores-profesionales-d",
+        "total_corpus": 15,
+        "total_vigentes": 15,
+        "ejecutables": 4,
+        "l4": 10,
+        "estructurales": 1,
+        "reglas": 7,
+        "reglas_directas": 1,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-arquitectos-del-ecuador",
+        "total_corpus": 25,
+        "total_vigentes": 25,
+        "ejecutables": 8,
+        "l4": 13,
+        "estructurales": 4,
+        "reglas": 11,
+        "reglas_directas": 2,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc",
+        "total_corpus": 17,
+        "total_vigentes": 17,
+        "ejecutables": 5,
+        "l4": 10,
+        "estructurales": 2,
+        "reglas": 9,
+        "reglas_directas": 2,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-ingenieros-civiles-del-ecuador",
+        "total_corpus": 24,
+        "total_vigentes": 24,
+        "ejecutables": 9,
+        "l4": 10,
+        "estructurales": 5,
+        "reglas": 10,
+        "reglas_directas": 6,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-ingenieros-en-geologia-minas-y",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 4,
+        "l4": 11,
+        "estructurales": 3,
+        "reglas": 6,
+        "reglas_directas": 1,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-de-los-ingenieros-quimicos-del-ecuador",
+        "total_corpus": 16,
+        "total_vigentes": 16,
+        "ejecutables": 4,
+        "l4": 11,
+        "estructurales": 1,
+        "reglas": 6,
+        "reglas_directas": 1,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-escalafon-y-sueldos-del-periodista-profesional",
+        "total_corpus": 16,
+        "total_vigentes": 16,
+        "ejecutables": 6,
+        "l4": 9,
+        "estructurales": 1,
+        "reglas": 7,
+        "reglas_directas": 2,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-extension-del-seguro-social-campesino",
+        "total_corpus": 19,
+        "total_vigentes": 18,
+        "ejecutables": 7,
+        "l4": 10,
+        "estructurales": 1,
+        "reglas": 25,
+        "reglas_directas": 2,
+        "reglas_contextuales": 23
+      },
+      {
+        "slug": "ley-de-financiamiento-de-las-centrales-sindicales",
+        "total_corpus": 3,
+        "total_vigentes": 3,
+        "ejecutables": 0,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 5,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 10,
+        "reglas_directas": 2,
+        "reglas_contextuales": 8
+      },
+      {
+        "slug": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "total_corpus": 7,
+        "total_vigentes": 0,
+        "ejecutables": 0,
+        "l4": 0,
+        "estructurales": 0,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-los-administradores-profesionales-del-ecuador",
+        "total_corpus": 13,
+        "total_vigentes": 13,
+        "ejecutables": 2,
+        "l4": 8,
+        "estructurales": 3,
+        "reglas": 2,
+        "reglas_directas": 2,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-pasantias-en-el-sector-empresarial",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 4,
+        "l4": 6,
+        "estructurales": 1,
+        "reglas": 6,
+        "reglas_directas": 1,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-de-seguridad-social",
+        "total_corpus": 412,
+        "total_vigentes": 366,
+        "ejecutables": 151,
+        "l4": 190,
+        "estructurales": 25,
+        "reglas": 293,
+        "reglas_directas": 63,
+        "reglas_contextuales": 230
+      },
+      {
+        "slug": "ley-de-seguridad-social-de-la-policia-nacional",
+        "total_corpus": 167,
+        "total_vigentes": 135,
+        "ejecutables": 43,
+        "l4": 72,
+        "estructurales": 20,
+        "reglas": 80,
+        "reglas_directas": 14,
+        "reglas_contextuales": 66
+      },
+      {
+        "slug": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "total_corpus": 145,
+        "total_vigentes": 109,
+        "ejecutables": 37,
+        "l4": 60,
+        "estructurales": 12,
+        "reglas": 77,
+        "reglas_directas": 10,
+        "reglas_contextuales": 67
+      },
+      {
+        "slug": "ley-del-futbolista-profesional",
+        "total_corpus": 46,
+        "total_vigentes": 46,
+        "ejecutables": 25,
+        "l4": 19,
+        "estructurales": 2,
+        "reglas": 28,
+        "reglas_directas": 17,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+        "total_corpus": 62,
+        "total_vigentes": 62,
+        "ejecutables": 14,
+        "l4": 44,
+        "estructurales": 4,
+        "reglas": 20,
+        "reglas_directas": 6,
+        "reglas_contextuales": 14
+      },
+      {
+        "slug": "ley-no-105-remuneracion-de-los-maestros-a-efectos-del-pago-de-de",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 1,
+        "estructurales": 3,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+        "total_corpus": 72,
+        "total_vigentes": 66,
+        "ejecutables": 35,
+        "l4": 17,
+        "estructurales": 14,
+        "reglas": 63,
+        "reglas_directas": 10,
+        "reglas_contextuales": 53
+      },
+      {
+        "slug": "ley-organica-de-carrera-sanitaria",
+        "total_corpus": 63,
+        "total_vigentes": 63,
+        "ejecutables": 19,
+        "l4": 40,
+        "estructurales": 4,
+        "reglas": 22,
+        "reglas_directas": 8,
+        "reglas_contextuales": 14
+      },
+      {
+        "slug": "ley-organica-del-derecho-al-cuidado-humano",
+        "total_corpus": 68,
+        "total_vigentes": 68,
+        "ejecutables": 20,
+        "l4": 35,
+        "estructurales": 13,
+        "reglas": 26,
+        "reglas_directas": 7,
+        "reglas_contextuales": 19
+      },
+      {
+        "slug": "ley-organica-del-servicio-exterior",
+        "total_corpus": 213,
+        "total_vigentes": 204,
+        "ejecutables": 33,
+        "l4": 158,
+        "estructurales": 13,
+        "reglas": 47,
+        "reglas_directas": 10,
+        "reglas_contextuales": 37
+      },
+      {
+        "slug": "ley-organica-del-servicio-publico",
+        "total_corpus": 215,
+        "total_vigentes": 208,
+        "ejecutables": 85,
+        "l4": 112,
+        "estructurales": 11,
+        "reglas": 151,
+        "reglas_directas": 36,
+        "reglas_contextuales": 115
+      },
+      {
+        "slug": "ley-organica-para-impulsar-la-economia-violeta",
+        "total_corpus": 31,
+        "total_vigentes": 29,
+        "ejecutables": 12,
+        "l4": 15,
+        "estructurales": 2,
+        "reglas": 15,
+        "reglas_directas": 9,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres",
+        "total_corpus": 21,
+        "total_vigentes": 21,
+        "ejecutables": 6,
+        "l4": 11,
+        "estructurales": 4,
+        "reglas": 6,
+        "reglas_directas": 5,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+        "total_corpus": 76,
+        "total_vigentes": 73,
+        "ejecutables": 14,
+        "l4": 24,
+        "estructurales": 35,
+        "reglas": 14,
+        "reglas_directas": 12,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-organica-reformatoria-discriminacion-por-edad-sistema-laboral",
+        "total_corpus": 19,
+        "total_vigentes": 19,
+        "ejecutables": 6,
+        "l4": 10,
+        "estructurales": 3,
+        "reglas": 8,
+        "reglas_directas": 3,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-para-el-pago-mensual-del-fondo-de-reserva-y-regimen-solidario",
+        "total_corpus": 10,
+        "total_vigentes": 10,
+        "ejecutables": 4,
+        "l4": 2,
+        "estructurales": 4,
+        "reglas": 10,
+        "reglas_directas": 1,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-que-crea-una-compensacion-para-los-educadores-nocturnos-que-s",
+        "total_corpus": 3,
+        "total_vigentes": 3,
+        "ejecutables": 1,
+        "l4": 1,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-que-fija-bonificacion-para-los-educadores-comunitarios",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 1,
+        "l4": 1,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-sustitutiva-a-la-ley-de-ejercicio-profesional-de-los-economis",
+        "total_corpus": 16,
+        "total_vigentes": 14,
+        "ejecutables": 3,
+        "l4": 7,
+        "estructurales": 4,
+        "reglas": 3,
+        "reglas_directas": 1,
+        "reglas_contextuales": 2
+      }
+    ]
+  },
+  "lean": {
+    "modulos_generados_a2": 11,
+    "modulos_totales_ejecutable": 26,
+    "teoremas_nuevos_a2": 51,
+    "teoremas_totales_repo": 3906,
+    "sembradas_negativas_a2": 13,
+    "sembradas_totales_ejecutable": 26
+  },
+  "anclas": [
+    {
+      "id": "CT-ART44-B-MULTA-10",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-44",
+      "estado": "vigente",
+      "sha256_texto": "9e5ce143bdf6",
+      "cita": "b) Retener más del diez por ciento (10%) de la remuneración por concepto de multas;"
+    },
+    {
+      "id": "CT-ART47-JORNADA-8-40",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-47",
+      "estado": "vigente",
+      "sha256_texto": "59724331b465",
+      "cita": "La jornada máxima de trabajo será de ocho horas diarias, de manera que no exceda de cuarenta horas semanales"
+    },
+    {
+      "id": "CT-ART47-SUBSUELO-6-1",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-47",
+      "estado": "vigente",
+      "sha256_texto": "59724331b465",
+      "cita": "El tiempo máximo de trabajo efectivo en el subsuelo será de seis horas diarias y solamente por concepto de horas suplementarias, extraordinarias o de recuperación, podrá prolongarse por una hora más"
+    },
+    {
+      "id": "CT-ART47-1-RED-30H",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-47-1",
+      "estado": "vigente",
+      "sha256_texto": "93d9348e6b98",
+      "cita": "hasta un límite no menor a treinta horas semanales"
+    },
+    {
+      "id": "CT-ART47-1-6M-REN",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-47-1",
+      "estado": "vigente",
+      "sha256_texto": "93d9348e6b98",
+      "cita": "por un período no mayor a seis meses renovables por seis meses más por una sola ocasión"
+    },
+    {
+      "id": "CT-ART47-2-PROL-10H",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-47-2",
+      "estado": "vigente",
+      "sha256_texto": "54e8acd1fe0e",
+      "cita": "siempre que no supere el máximo de 40 horas semanales ni de diez al día"
+    },
+    {
+      "id": "CT-ART49-NOCT-25",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-49",
+      "estado": "vigente",
+      "sha256_texto": "41f83ce9f558",
+      "cita": "entre las 19H00 y las 06H00 del día siguiente, podrá tener la misma duración y dará derecho a igual remuneración que la diurna, aumentada en un veinticinco por ciento"
+    },
+    {
+      "id": "CT-ART50-5J-40H",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-50",
+      "estado": "vigente",
+      "sha256_texto": "0d543ab2bf6a",
+      "cita": "Las jornadas de trabajo obligatorio no pueden exceder de cinco en la semana, o sea de cuarenta horas hebdomadarias."
+    },
+    {
+      "id": "CT-ART55-SUP-4-12",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "57b30a970656",
+      "cita": "Las horas suplementarias no podrán exceder de cuatro en un día, ni de doce en la semana"
+    },
+    {
+      "id": "CT-ART55-REC-50-100",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "57b30a970656",
+      "cita": "con más un cincuenta por ciento de recargo. Si dichas horas estuvieren comprendidas entre las 24H00 y las 06H00, el trabajador tendrá derecho a un ciento por ciento de recargo"
+    },
+    {
+      "id": "CT-ART55-SABDOM-100",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "57b30a970656",
+      "cita": "El trabajo que se ejecutare el sábado o el domingo deberá ser pagado con el ciento por ciento de recargo"
+    },
+    {
+      "id": "CT-ART69-VAC-15",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-69",
+      "estado": "vigente",
+      "sha256_texto": "75a2585c6635",
+      "cita": "período ininterrumpido de quince días de descanso"
+    },
+    {
+      "id": "CT-ART69-VAC-ADIC-15",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-69",
+      "estado": "vigente",
+      "sha256_texto": "75a2585c6635",
+      "cita": "Los días de vacaciones adicionales por antigüedad no excederán de quince, salvo que las partes, mediante contrato individual o colectivo, convinieren en ampliar tal beneficio."
+    },
+    {
+      "id": "CT-ART69-MENORES-20-18",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-69",
+      "estado": "vigente",
+      "sha256_texto": "75a2585c6635",
+      "cita": "menores de dieciséis años tendrán derecho a veinte días de vacaciones y los mayores de dieciséis y menores de dieciocho, lo tendrán a dieciocho días"
+    },
+    {
+      "id": "CT-ART97-UTIL-15-10-5",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-97",
+      "estado": "vigente",
+      "sha256_texto": "0a31d8d3496b",
+      "cita": "el quince por ciento (15%) de las utilidades líquidas"
+    },
+    {
+      "id": "CT-ART97-UTIL-10",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-97",
+      "estado": "vigente",
+      "sha256_texto": "0a31d8d3496b",
+      "cita": "El diez por ciento (10%) se dividirá para los trabajadores de la empresa"
+    },
+    {
+      "id": "CT-ART97-UTIL-5",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-97",
+      "estado": "vigente",
+      "sha256_texto": "0a31d8d3496b",
+      "cita": "El cinco por ciento (5%) restante será entregado directamente a los trabajadores de la empresa, en proporción a sus cargas familiares"
+    },
+    {
+      "id": "CT-ART111-DEC13",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-111",
+      "estado": "vigente",
+      "sha256_texto": "4e917def6099",
+      "cita": "la parte proporcional a la doceava parte de las remuneraciones que perciban durante el año calendario"
+    },
+    {
+      "id": "CT-ART113-DEC14",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-113",
+      "estado": "vigente",
+      "sha256_texto": "75b63058f2f3",
+      "cita": "bonificación mensual equivalente a la doceava parte de la remuneración básica mínima unificada"
+    },
+    {
+      "id": "CT-ART136-ADOL-6-30",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-136",
+      "estado": "vigente",
+      "sha256_texto": "73a6807a0f15",
+      "cita": "no podrá exceder de seis horas diarias y de treinta horas semanales"
+    },
+    {
+      "id": "CT-ART152-MAT-12S-10D",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-152",
+      "estado": "vigente",
+      "sha256_texto": "e36100830bcc",
+      "cita": "licencia con remuneración de doce (12) semanas por el nacimiento de su hija o hijo; en caso de nacimientos múltiples el plazo se extiende por diez días adicionales"
+    },
+    {
+      "id": "CT-ART152-PAT-15-5",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-152",
+      "estado": "vigente",
+      "sha256_texto": "e36100830bcc",
+      "cita": "El padre tiene derecho a licencia con remuneración por quince (15) días por el nacimiento de su hija o hijo cuando el nacimiento sea por parto normal; en los casos de nacimientos múltiples o por cesárea se prolongará por cinco días más"
+    },
+    {
+      "id": "CT-ART152-PAT-8-25",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-152",
+      "estado": "vigente",
+      "sha256_texto": "e36100830bcc",
+      "cita": "se prolongará la licencia por paternidad con remuneración, por ocho días más y cuando la hija o hijo haya nacido con una enfermedad, degenerativa, terminal o irreversible, o con un grado de discapacidad severa, el padre podrá tener una licencia con remuneración por veinte y cinco días"
+    },
+    {
+      "id": "CT-ART152-1-SINREM-15M",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-152-1",
+      "estado": "vigente",
+      "sha256_texto": "4b20c6c9c72c",
+      "cita": "hasta por quince (15) meses adicionales después del goce de la licencia remunerada por maternidad"
+    },
+    {
+      "id": "CT-ART155-LACT-15M-6H",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-155",
+      "estado": "vigente",
+      "sha256_texto": "6cd67b6ac057",
+      "cita": "Durante los quince (15) meses a partir de que haya concluido su licencia por maternidad, la jornada de la madre lactante durará seis (6) horas"
+    },
+    {
+      "id": "CT-ART184-DESAHUCIO-15D",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-184",
+      "estado": "vigente",
+      "sha256_texto": "996009ab9446",
+      "cita": "Dicha notificación se realizará con al menos quince días del cese definitivo de las labores"
+    },
+    {
+      "id": "CT-ART185-DESAHUCIO-25",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-185",
+      "estado": "vigente",
+      "sha256_texto": "e04864a6eb36",
+      "cita": "bonificará al trabajador con el veinticinco por ciento del equivalente a la última remuneración mensual por cada uno de los años de servicio"
+    },
+    {
+      "id": "CT-ART188-DESPIDO-3-25",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-188",
+      "estado": "vigente",
+      "sha256_texto": "2d887594aed7",
+      "cita": "Hasta tres años de servicio, con el valor correspondiente a tres meses de remuneración"
+    },
+    {
+      "id": "CT-ART188-TOPE-25",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-188",
+      "estado": "vigente",
+      "sha256_texto": "2d887594aed7",
+      "cita": "sin que en ningún caso ese valor exceda de veinte y cinco meses de remuneración"
+    },
+    {
+      "id": "CT-ART188-MEJORA-ACUERDO",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-188",
+      "estado": "vigente",
+      "sha256_texto": "2d887594aed7",
+      "cita": "Las indemnizaciones por despido, previstas en este artículo, podrán ser mejoradas por mutuo acuerdo entre las partes"
+    },
+    {
+      "id": "CT-ART188-FRACCION",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-188",
+      "estado": "vigente",
+      "sha256_texto": "2d887594aed7",
+      "cita": "La fracción de un año se considerará como año completo"
+    },
+    {
+      "id": "CT-ART188-JUB-PROP",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-188",
+      "estado": "vigente",
+      "sha256_texto": "2d887594aed7",
+      "cita": "hubiere cumplido veinte años, y menos de veinticinco años de trabajo, continuada o interrumpidamente, adicionalmente tendrá derecho a la parte proporcional de la jubilación patronal"
+    },
+    {
+      "id": "CT-ART190-ABANDONO-15D",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-190",
+      "estado": "vigente",
+      "sha256_texto": "448fcd20ad53",
+      "cita": "pagará al empleador una suma equivalente a quince días de la remuneración"
+    },
+    {
+      "id": "CT-ART195-3-INEF-10-12M",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-195-3",
+      "estado": "vigente",
+      "sha256_texto": "bd9cb601937b",
+      "cita": "pago de las remuneraciones pendientes con el diez por ciento (10%) de recargo"
+    },
+    {
+      "id": "CT-ART195-3-NO-REINT",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-195-3",
+      "estado": "vigente",
+      "sha256_texto": "bd9cb601937b",
+      "cita": "recibirá la indemnización equivalente al valor de un año de la remuneración que venía percibiendo, además de la general que corresponda por despido intempestivo"
+    },
+    {
+      "id": "CT-ART216-JUB-25-30-20",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-216",
+      "estado": "vigente",
+      "sha256_texto": "8d2bb90df4b8",
+      "cita": "Los trabajadores que por veinticinco años o más hubieren prestado servicios"
+    },
+    {
+      "id": "CT-ART216-PISOS",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-216",
+      "estado": "vigente",
+      "sha256_texto": "8d2bb90df4b8",
+      "cita": "ni inferior a treinta dólares de los Estados Unidos de América (US $ 30) mensuales, si solamente tiene derecho a la jubilación del empleador, y de veinte dólares de los Estados Unidos de América (US $ 20) mensuales, si es beneficiario de doble jubilación"
+    },
+    {
+      "id": "CT-ART216-EXC-GAD",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-216",
+      "estado": "vigente",
+      "sha256_texto": "8d2bb90df4b8",
+      "cita": "Exceptúase de esta disposición, a los municipios y consejos provinciales del país que conforman el régimen seccional autónomo"
+    },
+    {
+      "id": "CT-ART628-MULTAS-200-50",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-628",
+      "estado": "vigente",
+      "sha256_texto": "7fa9a2b2fd4c",
+      "cita": "el Director Regional del Trabajo podrá imponer multas de hasta doscientos dólares de los Estados Unidos de América"
+    },
+    {
+      "id": "CT-ART628-JUEZ-50",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-628",
+      "estado": "vigente",
+      "sha256_texto": "7fa9a2b2fd4c",
+      "cita": "Los jueces y los inspectores del trabajo podrán imponer multas hasta de cincuenta dólares de los Estados Unidos de América"
+    },
+    {
+      "id": "CT-ART635-PRESC-3A",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-635",
+      "estado": "vigente",
+      "sha256_texto": "3c6348a0a45a",
+      "cita": "Las acciones provenientes de los actos y contratos de trabajo prescriben en tres años, contados desde la terminación de la relación laboral"
+    },
+    {
+      "id": "CT-ART636-PRESC-1M",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-636",
+      "estado": "vigente",
+      "sha256_texto": "88cc07f91c2e",
+      "cita": "Prescriben en un mes estas acciones:"
+    },
+    {
+      "id": "CT-ART637-PRESC-5A",
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-637",
+      "estado": "vigente",
+      "sha256_texto": "ba3001f89a99",
+      "cita": "transcurridos cinco años desde que la obligación se hizo exigible, no se aceptará motivo alguno de suspensión y toda acción se declarará prescrita"
+    },
+    {
+      "id": "LOSEP-ART15-REING-2A",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-15",
+      "estado": "vigente",
+      "sha256_texto": "d6aeee6f21a1",
+      "cita": "no podrá reingresar al sector público en un período de dos años, contados desde la fecha de su destitución"
+    },
+    {
+      "id": "LOSEP-ART25-JORN-8-40",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "5479561eedec",
+      "cita": "ocho horas diarias efectivas y continuas, de lunes a viernes y durante los cinco días de cada semana, con cuarenta horas semanales"
+    },
+    {
+      "id": "LOSEP-ART27-MAT-12S-10D",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-27",
+      "estado": "vigente",
+      "sha256_texto": "41dadc9ed71c",
+      "cita": "licencia con remuneración de doce (12) semanas por el nacimiento de su hija o hijo; en caso de nacimiento múltiple el plazo se extenderá por diez días adicionales"
+    },
+    {
+      "id": "LOSEP-ART27-PAT-15-5",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-27",
+      "estado": "vigente",
+      "sha256_texto": "41dadc9ed71c",
+      "cita": "plazo de quince (15) días contados desde el nacimiento de su hija o hijo cuando el parto es normal; en los casos de nacimiento múltiple o por cesárea se ampliará por cinco días más"
+    },
+    {
+      "id": "LOSEP-ART27-PAT-8-25",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-27",
+      "estado": "vigente",
+      "sha256_texto": "41dadc9ed71c",
+      "cita": "se prolongará la licencia por paternidad con remuneración por ocho días más; y, cuando hayan nacido con una enfermedad degenerativa, terminal o irreversible o con un grado de discapacidad severa, el padre podrá tener licencia con remuneración por veinte y cinco días"
+    },
+    {
+      "id": "LOSEP-ART27-ADOP-30D",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-27",
+      "estado": "vigente",
+      "sha256_texto": "41dadc9ed71c",
+      "cita": "licencia adopción por treinta (30) días a partir del egresamiento"
+    },
+    {
+      "id": "LOSEP-ART28-F-12M-15M",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-28",
+      "estado": "vigente",
+      "sha256_texto": "006d92778d0a",
+      "cita": "hasta por doce (12) meses adicionales, para atender al cuidado de los hijos, dentro de los primeros quince (15) meses de vida del niño o niña"
+    },
+    {
+      "id": "LOSEP-ART29-VAC-30-60",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-29",
+      "estado": "vigente",
+      "sha256_texto": "a199cfe42138",
+      "cita": "treinta días de vacaciones anuales pagadas después de once meses de servicio continuo"
+    },
+    {
+      "id": "LOSEP-ART29-ACUM-60",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-29",
+      "estado": "vigente",
+      "sha256_texto": "a199cfe42138",
+      "cita": "Las vacaciones podrán ser acumuladas hasta por sesenta días"
+    },
+    {
+      "id": "LOSEP-ART33-LACT-15M",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "7d6367c3e361",
+      "cita": "cuidado del recién nacido por dos horas diarias, durante durante quince (15) meses contados a partir de que haya concluido su licencia de maternidad"
+    },
+    {
+      "id": "LOSEP-ART43-MULTA-10",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-43",
+      "estado": "vigente",
+      "sha256_texto": "6b6b94f4b7da",
+      "cita": "La sanción pecuniaria administrativa o multa no excederá el monto del diez por ciento de la remuneración"
+    },
+    {
+      "id": "LOSEP-ART43-ESC-2V",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-43",
+      "estado": "vigente",
+      "sha256_texto": "6b6b94f4b7da",
+      "cita": "La amonestación escrita se impondrá cuando la servidora o servidor haya recibido, durante un mismo mes calendario, dos o más amonestaciones verbales"
+    },
+    {
+      "id": "LOSEP-ART43I1-EA02-COMITE",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-43-innum-1",
+      "estado": "vigente",
+      "sha256_texto": "56777539543a",
+      "cita": "El cien por ciento de la sanción pecuniaria administrativa o multa que se imponga a una o un servidor público de una institución será transferido al correspondiente comité de servidoras y servidores públicos, monto del cual el cincuenta por ciento será destinado para fines de capacitación de los mismos. El otro cincuenta por ciento cubrirá los gastos de la organización."
+    },
+    {
+      "id": "LOSEP-DG11-EA02-INST",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "disposicion-general-decima-primera",
+      "estado": "vigente",
+      "sha256_texto": "9f7977eb1a1f",
+      "cita": "Los fondos provenientes de las multas y sanciones pecuniarias, impuestas a las servidoras o servidores públicos por infracciones disciplinarias, se depositarán en la cuenta única de la institución, organismo o entidad a la que pertenece la o el servidor; fondos que serán destinados exclusivamente a la formación y capacitación de las y los servidores de la Institución."
+    },
+    {
+      "id": "CC-ART37-DEROG-TACITA",
+      "norma": "codigo-civil",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "a93f238b597a",
+      "cita": "Es tácita cuando la nueva ley contiene disposiciones que no pueden conciliarse con las de la ley anterior."
+    },
+    {
+      "id": "CC-ART38-DEROG-TACITA",
+      "norma": "codigo-civil",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "f9e21880174b",
+      "cita": "La derogación tácita deja vigente en las leyes anteriores, aunque versen sobre la misma materia, todo aquello que no pugna con las disposiciones de la nueva ley."
+    },
+    {
+      "id": "LOSEP-ART64-DISC-4PCT",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-64",
+      "estado": "vigente",
+      "sha256_texto": "c0e559678544",
+      "cita": "cuenten con más de veinte y cinco servidoras o servidores en total, están en la obligación de contratar o nombrar personas con discapacidad o con enfermedades catastróficas, promoviendo acciones afirmativas para ello, de manera progresiva y hasta un 4%"
+    },
+    {
+      "id": "LOSEP-ART64-MULTA-5-20",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-64",
+      "estado": "vigente",
+      "sha256_texto": "c0e559678544",
+      "cita": "multa equivalente a cinco salarios básicos unificados del trabajador privado en general. En caso de mantenerse el incumplimiento, se le sancionará con la multa equivalente a veinte salarios básicos unificados"
+    },
+    {
+      "id": "LOSEP-ART81-TOPE-65-70",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-81",
+      "estado": "vigente",
+      "sha256_texto": "cecbce6927cb",
+      "cita": "cumplidos los sesenta y cinco (65) años de edad, habrán llegado al tope máximo de su carrera"
+    },
+    {
+      "id": "LOSEP-ART81-RET-70",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-81",
+      "estado": "vigente",
+      "sha256_texto": "cecbce6927cb",
+      "cita": "a los setenta (70) años de edad, que cumplan los requisitos establecidos en las leyes de la seguridad social para la jubilación, obligatoriamente tendrán que retirarse"
+    },
+    {
+      "id": "LOSEP-ART81-EXCEP-IES",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-81",
+      "estado": "vigente",
+      "sha256_texto": "cecbce6927cb",
+      "cita": "Será excepcional la jubilación obligatoria por razones de edad, en las Instituciones del Sistema de Educación Superior"
+    },
+    {
+      "id": "LOSEP-ART90-TERM-90D",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-90",
+      "estado": "vigente",
+      "sha256_texto": "8cba4fb89f8a",
+      "cita": "en el término de noventa días contados desde la notificación del acto administrativo"
+    },
+    {
+      "id": "LOSEP-ART91-CAD-90D",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-91",
+      "estado": "vigente",
+      "sha256_texto": "1ffda93f5f02",
+      "cita": "caducarán en el término de noventa días, contados desde la fecha en que pudieron hacerse efectivos"
+    },
+    {
+      "id": "LOSEP-ART92-PRESC-90D",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-92",
+      "estado": "vigente",
+      "sha256_texto": "767734e6475b",
+      "cita": "prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplinarias"
+    },
+    {
+      "id": "LOSEP-ART129-JUB-5-150",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-129",
+      "estado": "vigente",
+      "sha256_texto": "4aa955ebcd9b",
+      "cita": "cinco salarios básicos unificados del trabajador privado por cada año de servicio contados a partir del quinto año y hasta un monto máximo de ciento cincuenta salarios básicos unificados"
+    },
+    {
+      "id": "LOSEP-ART129-SBU-2015",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-129",
+      "estado": "vigente",
+      "sha256_texto": "4aa955ebcd9b",
+      "cita": "de conformidad con el salario básico unificado vigente al 1 de enero del 2015"
+    },
+    {
+      "id": "LOCH-ART2-AMBITO-PUB",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "art-2",
+      "estado": "vigente",
+      "sha256_texto": "c68ba9e00efd",
+      "cita": "La presente Ley tiene aplicación nacional para todos los empleadores, del sector público y privado, las personas trabajadoras y servidores públicos."
+    },
+    {
+      "id": "LOCH-ART14-4-15M",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "art-14",
+      "estado": "vigente",
+      "sha256_texto": "f5b778763967",
+      "cita": "4. A tener un período de hasta quince (15) meses para ejercer la licencia de maternidad no remunerada;"
+    },
+    {
+      "id": "LOCH-ART21-EA03-15M",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "c581b3c26793",
+      "cita": "En cualquier caso, la licencia o permiso no remunerado de maternidad podrá solicitarse, por una sola vez por cada alumbramiento, hasta por quince (15) meses desde la fecha de terminación de la licencia remunerada de maternidad"
+    },
+    {
+      "id": "LOCH-DR-LOSEP4-EA03",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "disposicion-reformatoria-servicio-publico-cuarta",
+      "estado": "vigente",
+      "sha256_texto": "f1a12251a743",
+      "cita": "En el literal f) del artículo 28 de la Ley Orgánica de Servicio Público sustitúyase las palabras: “nueve (9) meses” por las siguientes: “doce (12) meses”."
+    },
+    {
+      "id": "LOCH-DG9-FAVORABILIDAD",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "disposicion-general-novena",
+      "estado": "vigente",
+      "sha256_texto": "563b10ff49cc",
+      "cita": "Las normas de igual jerarquía, en caso de ser especiales o específicas en una materia serán aplicables solamente si tuvieren un sentido más favorable que ir de la presente Ley."
+    },
+    {
+      "id": "LOCH-DG10-DUDA",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "disposicion-general-decima",
+      "estado": "vigente",
+      "sha256_texto": "85454a8c6c6e",
+      "cita": "En caso de duda en la aplicación la presente norma se estará a la interpretación que mejor favorezca a los derechos del trabajador."
+    },
+    {
+      "id": "LOCH-DEROG-UNICA",
+      "norma": "ley-organica-del-derecho-al-cuidado-humano",
+      "articulo_id": "disposicion-derogatoria-unica",
+      "estado": "vigente",
+      "sha256_texto": "ecfa5b0e7463",
+      "cita": "Quedan derogadas todas las disposiciones generales y especiales, incluidas los reglamentos, resoluciones, acuerdos o cualquier tipo de norma de igual o inferior rango o jerarquía que se opongan a lo dispuesto en la presente Ley."
+    },
+    {
+      "id": "IESS-ART73-AVISO-15-3",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-73",
+      "estado": "vigente",
+      "sha256_texto": "f7b5fc5b7251",
+      "cita": "remitir al IESS el aviso de entrada dentro de los primeros quince (15) días"
+    },
+    {
+      "id": "IESS-ART106-3D-50PCT",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-106",
+      "estado": "vigente",
+      "sha256_texto": "58a0d5569b38",
+      "cita": "pago del cincuenta por ciento (50%) del sueldo o salario del trabajador durante los tres (3) primeros días de enfermedad no profesional"
+    },
+    {
+      "id": "IESS-ART107-ESPERA-6-12",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-107",
+      "estado": "vigente",
+      "sha256_texto": "e845cb8150ba",
+      "cita": "Seis (6) imposiciones mensuales ininterrumpidas, para contingencia de enfermedad"
+    },
+    {
+      "id": "IESS-ART107-MAT-12",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-107",
+      "estado": "vigente",
+      "sha256_texto": "e845cb8150ba",
+      "cita": "Doce (12) imposiciones mensuales ininterrumpidas, anteriores al parto, para contingencia de maternidad"
+    },
+    {
+      "id": "IESS-ART107-CONSERV-2M",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-107",
+      "estado": "vigente",
+      "sha256_texto": "e845cb8150ba",
+      "cita": "conservarán su derecho a las prestaciones de enfermedad o maternidad hasta dos (2) meses posteriores al cese de sus aportaciones"
+    },
+    {
+      "id": "IESS-ART134-SSC-75-100",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-134",
+      "estado": "vigente",
+      "sha256_texto": "00d00bc3480f",
+      "cita": "cuantía equivalente al setenta y cinco por ciento (75%) del salario mínimo de aportación"
+    },
+    {
+      "id": "IESS-ART134-SSC-65-70-10-5",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-134",
+      "estado": "vigente",
+      "sha256_texto": "00d00bc3480f",
+      "cita": "sesenta y cinco (65) y setenta (70) años de edad y hubiere completado diez (10) años de aportes. Por cada año de diferimiento de la jubilación después de los setenta (70) años de edad, se admitirá una rebaja de un (1) año de aportes, pero en ningún caso menos de cinco (5) años de aportes"
+    },
+    {
+      "id": "IESS-ART134-SSC-PISO-100",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-134",
+      "estado": "vigente",
+      "sha256_texto": "00d00bc3480f",
+      "cita": "La pensión por invalidez o vejez, respectivamente, no será inferior a cien dólares (USD 100), valor que se incrementará de manera automática en el mismo porcentaje del Salario Básico Unificado cada año."
+    },
+    {
+      "id": "IESS-ART185-VEJEZ-60-360-480",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-185",
+      "estado": "vigente",
+      "sha256_texto": "881119e3525d",
+      "cita": "sesenta (60) años de edad y un mínimo de trescientos sesenta (360) imposiciones mensuales o un mínimo de cuatrocientos ochenta (480) imposiciones mensuales sin límite de edad"
+    },
+    {
+      "id": "IESS-ART186-INV-60-120",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-186",
+      "estado": "vigente",
+      "sha256_texto": "529c246d8f5e",
+      "cita": "no menos de sesenta (60) imposiciones mensuales, de las cuales seis (6) como mínimo deberán ser inmediatamente previas"
+    },
+    {
+      "id": "IESS-ART186-OTRA-PENSION",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-186",
+      "estado": "vigente",
+      "sha256_texto": "529c246d8f5e",
+      "cita": "y no fuere beneficiario de otra pensión jubilar, salvo la de invalidez que proviniere del régimen de jubilación por ahorro individual obligatorio a causa de la misma contingencia"
+    },
+    {
+      "id": "IESS-ART193-MONTEPIO-60",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-193",
+      "estado": "vigente",
+      "sha256_texto": "5ab2a527abae",
+      "cita": "tuviere acreditadas sesenta (60) imposiciones mensuales por lo menos"
+    },
+    {
+      "id": "IESS-ART197-FUN-6-12",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-197",
+      "estado": "vigente",
+      "sha256_texto": "454683994bbd",
+      "cita": "seis (6) imposiciones mensuales, por lo menos, dentro de los últimos doce (12) meses anteriores a su fallecimiento"
+    },
+    {
+      "id": "IESS-ART219I9-HOGAR-240-65",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-219-innum-9",
+      "estado": "vigente",
+      "sha256_texto": "dae6de9dd110",
+      "cita": "un mínimo de doscientos cuarenta (240) aportaciones mensuales y cumplido al menos sesenta y cinco (65) años de edad"
+    },
+    {
+      "id": "IESS-ART219I13-HOGAR-60-40",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-219-innum-13",
+      "estado": "vigente",
+      "sha256_texto": "ddd2d4ea7401",
+      "cita": "equivalente al sesenta por ciento (60%) de los valores establecidos en el artículo anterior"
+    },
+    {
+      "id": "IESS-ART229-TRANS-75",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-229",
+      "estado": "vigente",
+      "sha256_texto": "4f4f637b64ee",
+      "cita": "setenta y cinco por ciento (75%) del promedio de los cinco (5) años de mejor sueldo o salario de aportación"
+    },
+    {
+      "id": "IESS-ART234-T1",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| Hasta 10 | 50% |"
+    },
+    {
+      "id": "IESS-ART234-T2",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| 11-20 | 60% |"
+    },
+    {
+      "id": "IESS-ART234-T3",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| 21-30 | 70% |"
+    },
+    {
+      "id": "IESS-ART234-T4",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| 31-35 | 80% |"
+    },
+    {
+      "id": "IESS-ART234-T5",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| 36-39 | 90% |"
+    },
+    {
+      "id": "IESS-ART234-T6",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "5a31ca36fe13",
+      "cita": "| 40 y más | 100% |"
+    },
+    {
+      "id": "IESS-ART237-ESTADO-60-40",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-237",
+      "estado": "vigente",
+      "sha256_texto": "c4f5e89b416e",
+      "cita": "el IESS cubrirá el sesenta por ciento (60%) de la pensión respectiva, y el Estado continuará financiando obligatoriamente el cuarenta por ciento (40%) restante"
+    },
+    {
+      "id": "IESS-ART275I2-DES-24-6-60-45",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-275-innum-2",
+      "estado": "vigente",
+      "sha256_texto": "16de6d6bebaa",
+      "cita": "Acreditar 24 aportaciones acumuladas y no simultáneas en relación de dependencia, de las cuales al menos 6 deberán ser continuas"
+    },
+    {
+      "id": "IESS-ART275I4-DES-2-1",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-275-innum-4",
+      "estado": "vigente",
+      "sha256_texto": "2a955adda9a3",
+      "cita": "2% del aporte personal de la remuneración del trabajador, obrero o servidor y con el aporte del empleador del 1%"
+    },
+    {
+      "id": "IESS-ART275I7-DES-5M",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-275-innum-7",
+      "estado": "vigente",
+      "sha256_texto": "af118ee90d03",
+      "cita": "duración máxima de cinco (5) meses por cada evento"
+    },
+    {
+      "id": "IESS-ART275I8-DES-91D",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-275-innum-8",
+      "estado": "vigente",
+      "sha256_texto": "b2602514201c",
+      "cita": "se efectuarán de forma mensual a partir del día 91 de suscitado el evento"
+    },
+    {
+      "id": "IESS-ART279-LIBRE-DISP",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-279",
+      "estado": "vigente",
+      "sha256_texto": "ed03e614f692",
+      "cita": "Tendrá derecho a la libre disponibilidad del saldo acumulado en su cuenta individual del Fondo de Reserva el afiliado que acreditare derecho para las prestaciones de invalidez o vejez."
+    },
+    {
+      "id": "IESS-ART280-FR-36",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-280",
+      "estado": "vigente",
+      "sha256_texto": "9ec8b9d261c9",
+      "cita": "acredite treinta y seis o más aportaciones acumuladas mensuales"
+    },
+    {
+      "id": "IESS-ART283I1-CES-24-60",
+      "norma": "ley-de-seguridad-social",
+      "articulo_id": "art-283-innum-1",
+      "estado": "vigente",
+      "sha256_texto": "0261076e3ab4",
+      "cita": "acreditar veinticuatro (24) aportaciones mensuales no simultáneas al Instituto Ecuatoriano de Seguridad Social y encontrarse cesante por un período de al menos sesenta días"
+    },
+    {
+      "id": "ISSFA-ART21-RET-25-20",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "35372d930afd",
+      "cita": "habiendo acreditado un mínimo de veinticinco años de servicio activo y efectivo en la Institución"
+    },
+    {
+      "id": "ISSFA-ART22-70-3-100",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-22",
+      "estado": "vigente",
+      "sha256_texto": "2165ec1bd13e",
+      "cita": "setenta por ciento (70%) del sueldo imponible con veinte años de servicio activo y efectivo y tres por ciento (3%) adicional por cada año, hasta llegar al cien por ciento (100%)"
+    },
+    {
+      "id": "ISSFA-ART27-INV-40-2",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-27",
+      "estado": "vigente",
+      "sha256_texto": "001bee4247a6",
+      "cita": "cuarenta por ciento (40%) del sueldo imponible vigente a la fecha de la baja. Por cada año adicional, a partir del sexto, se reconocerá el dos por ciento (2%)"
+    },
+    {
+      "id": "ISSFA-ART30-MUERTE",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-30",
+      "estado": "vigente",
+      "sha256_texto": "f6b689f3d428",
+      "cita": "El Seguro de Muerte consiste en el pago de una pensión vitalicia a los derechohabientes del asegurado que fallece en servicio activo fuera de actos de servicio"
+    },
+    {
+      "id": "ISSFA-ART37-EA04-LT5",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "a9165a8e8401",
+      "cita": "sin completar cinco años de servicio en la Institución, no causará derecho a pensión de montepío."
+    },
+    {
+      "id": "ISSFA-ART38-EA04-GT5",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "d8837072d83d",
+      "cita": "acredite más de cinco y menos de veinte años de servicio, causará derecho a pensión de montepío"
+    },
+    {
+      "id": "ISSFA-DT12-20A",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "disposicion-transitoria-duodecima",
+      "estado": "vigente",
+      "sha256_texto": "7f3f0dc092a8",
+      "cita": "acreditando un mínimo de veinte años de servicio activo y efectivo en la institución"
+    },
+    {
+      "id": "ISSFA-DT14-COHORTE",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "disposicion-transitoria-decima-cuarta",
+      "estado": "vigente",
+      "sha256_texto": "e7f7fa020dd8",
+      "cita": "vigentes con antelación a la expedición de la presente Ley reformatoria."
+    },
+    {
+      "id": "ISSFA-ART93-AP-IND",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-93",
+      "estado": "vigente",
+      "sha256_texto": "5367e38ad43e",
+      "cita": "Diez punto cinco por ciento (10.5%) para cubrir el Seguro de Retiro, Invalidez y Muerte"
+    },
+    {
+      "id": "ISSFA-ART95-AP-PAT",
+      "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+      "articulo_id": "art-95",
+      "estado": "vigente",
+      "sha256_texto": "c0dbd48cb1c4",
+      "cita": "Diez punto cinco por ciento (10.5%) para el Seguro de Retiro, Invalidez y Muerte"
+    },
+    {
+      "id": "ISSPOL-ART24-RET-25-20",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-24",
+      "estado": "vigente",
+      "sha256_texto": "e1d4badb7831",
+      "cita": "habiendo acreditado un mínimo de veinticinco años de servicio activo y efectivo en la Institución"
+    },
+    {
+      "id": "ISSPOL-ART25-70-3-100",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "b6ca92d1ea53",
+      "cita": "setenta por ciento (70%) del sueldo imponible vigente a la fecha de la baja. Por cada año adicional de servicio activo y efectivo tiene derecho al tres por ciento (3%) adicional hasta llegar al ciento por ciento (100%)"
+    },
+    {
+      "id": "ISSPOL-ART29-INV-40-2",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-29",
+      "estado": "vigente",
+      "sha256_texto": "aaa62d1429d9",
+      "cita": "cuarenta por ciento (40%) del sueldo imponible vigente a la fecha de la baja. Por cada año completo adicional, a partir del sexto, se reconocerá el dos por ciento (2%)"
+    },
+    {
+      "id": "ISSPOL-ART32-MUERTE",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-32",
+      "estado": "vigente",
+      "sha256_texto": "365163638b62",
+      "cita": "El seguro de muerte es la prestación vitalicia en dinero, a la que se hacen acreedores los derechohabientes del asegurado en servicio activo que fallece fuera de actos de servicio"
+    },
+    {
+      "id": "ISSPOL-ART38-EA04-LT5",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "cc77dcb26771",
+      "cita": "sin completar cinco (5) años de servicio activo y efectivo en la Institución."
+    },
+    {
+      "id": "ISSPOL-ART39-EA04-GT5",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-39",
+      "estado": "vigente",
+      "sha256_texto": "608ed3972ac1",
+      "cita": "acredite más de cinco (5) y menos de veinte (20) años de servicio, causará derecho a pensión de montepío"
+    },
+    {
+      "id": "ISSPOL-DT14-20A",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "disposicion-transitoria-decima-cuarta",
+      "estado": "vigente",
+      "sha256_texto": "d5c42bccfffc",
+      "cita": "acreditando un mínimo de veinte años de servicio activo y efectivo en la institución"
+    },
+    {
+      "id": "ISSPOL-DT16-COHORTE",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "disposicion-transitoria-decima-sexta",
+      "estado": "vigente",
+      "sha256_texto": "34bac38927ff",
+      "cita": "vigentes con antelación a la expedición de la presente Ley reformatoria."
+    },
+    {
+      "id": "ISSPOL-ART43-CES-2A",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-43",
+      "estado": "vigente",
+      "sha256_texto": "2acac3b149ae",
+      "cita": "acredita al menos dos años de servicio activo y efectivo en la institución"
+    },
+    {
+      "id": "ISSPOL-ART87-AP-IND",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-87",
+      "estado": "vigente",
+      "sha256_texto": "ab8df5f55aea",
+      "cita": "Para cubrir el Seguro de Retiro, Invalidez y Muerte: 12.5%"
+    },
+    {
+      "id": "ISSPOL-ART89-AP-PAT",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-89",
+      "estado": "vigente",
+      "sha256_texto": "dc0ba7e56f07",
+      "cita": "Para cubrir el Seguro de Retiro, Invalidez y Muerte: 10.5%"
+    },
+    {
+      "id": "ISSPOL-ART91-EST-60",
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-91",
+      "estado": "vigente",
+      "sha256_texto": "127f42ffd960",
+      "cita": "aportación del Estado en el equivalente al sesenta por ciento (60%) del costo anual total de las pensiones"
+    },
+    {
+      "id": "CESPN-ART46-240-20A",
+      "norma": "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+      "articulo_id": "art-46",
+      "estado": "vigente",
+      "sha256_texto": "8a2b594d5dc4",
+      "cita": "acreditado por lo menos 240 imposiciones mensuales al Servicio de Cesantía de la Policía Nacional, en 20 años"
+    },
+    {
+      "id": "CESPN-ART48-T1",
+      "norma": "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+      "articulo_id": "art-48",
+      "estado": "vigente",
+      "sha256_texto": "e5f59601f43f",
+      "cita": "De 1 a 60 imposiciones 25%"
+    },
+    {
+      "id": "CESPN-ART48-T4",
+      "norma": "ley-del-servicio-de-cesantia-de-la-policia-nacional",
+      "articulo_id": "art-48",
+      "estado": "vigente",
+      "sha256_texto": "e5f59601f43f",
+      "cita": "De 181 a 240 imposiciones 100%"
+    },
+    {
+      "id": "AH-ART20-RED-50-55",
+      "norma": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+      "articulo_id": "art-20",
+      "estado": "vigente",
+      "sha256_texto": "66c5270e4214",
+      "cita": "podrá reducir la jornada laboral, hasta un máximo del 50%. El sueldo o salario del trabajador corresponderá, en proporción, a las horas efectivamente trabajadas, y no será menor al 55%"
+    },
+    {
+      "id": "AH-DT20-COACTIVA-90D",
+      "norma": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+      "articulo_id": "disposicion-transitoria-vigesima",
+      "estado": "vigente",
+      "sha256_texto": "d35d3b56cf1a",
+      "cita": "se suspenderán hasta por noventa (90) días adicionales de finalizada la emergencia sanitaria."
+    },
+    {
+      "id": "AH-DT23-COACTIVA-180D",
+      "norma": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+      "articulo_id": "disposicion-transitoria-vigesima-tercera",
+      "estado": "vigente",
+      "sha256_texto": "575b9af1d74a",
+      "cita": "durante todo el tiempo que dure la emergencia sanitaria y por ciento ochenta días adicionales, quedan suspendidos todos los procesos de coactiva"
+    },
+    {
+      "id": "PAS-ART6-6H-5D",
+      "norma": "ley-de-pasantias-en-el-sector-empresarial",
+      "articulo_id": "art-6",
+      "estado": "vigente",
+      "sha256_texto": "771aefa7b8c7",
+      "cita": "horario máximo de labores de seis horas diarias durante cinco días a la semana"
+    },
+    {
+      "id": "PAS-ART6-CLASES-EXAM",
+      "norma": "ley-de-pasantias-en-el-sector-empresarial",
+      "articulo_id": "art-6",
+      "estado": "vigente",
+      "sha256_texto": "771aefa7b8c7",
+      "cita": "ni podrán desempeñarlo durante las horas de clases o exámenes."
+    },
+    {
+      "id": "PAS-ART7-6M-TERCIO",
+      "norma": "ley-de-pasantias-en-el-sector-empresarial",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "8d1962bc7ae2",
+      "cita": "no podrá prolongarse sin generar relación de dependencia por más de seis meses. Durante el tiempo de la pasantía deberá acordarse la cancelación de un estipendio mensual no menor a un tercio del salario básico unificado"
+    },
+    {
+      "id": "PAS-ART7-AFIL-IESS",
+      "norma": "ley-de-pasantias-en-el-sector-empresarial",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "8d1962bc7ae2",
+      "cita": "En todos los casos se afiliará a la Seguridad Social al pasante y la empresa aportará en su totalidad lo correspondiente a la afiliación sobre el equivalente al salario básico unificado vigente."
+    },
+    {
+      "id": "PAS-ART7-1-FEM-05",
+      "norma": "ley-de-pasantias-en-el-sector-empresarial",
+      "articulo_id": "art-7-1",
+      "estado": "vigente",
+      "sha256_texto": "281696db4b36",
+      "cita": "la inclusión de personas de género femenino tendrá un 0.5 adicional a la sumatoria personal"
+    },
+    {
+      "id": "ARTES-ART2-25PCT",
+      "norma": "ley-de-defensa-del-artesano",
+      "articulo_id": "art-2",
+      "estado": "vigente",
+      "sha256_texto": "059e92ccdb79",
+      "cita": "una cantidad no superior al veinticinco por ciento (25%) del capital fijado para la pequeña industria"
+    },
+    {
+      "id": "ARTES-ART10-60PCT",
+      "norma": "ley-de-defensa-del-artesano",
+      "articulo_id": "art-10",
+      "estado": "vigente",
+      "sha256_texto": "e7132d98d852",
+      "cita": "no podrán exceder de un equivalente al sesenta por ciento (60%) del salario mínimo vital"
+    },
+    {
+      "id": "ARTES-ART21-8-13",
+      "norma": "ley-de-defensa-del-artesano",
+      "articulo_id": "art-21",
+      "estado": "vigente",
+      "sha256_texto": "a2d5bfa226aa",
+      "cita": "El aporte personal del ocho por ciento de la renta líquida de cada artesano"
+    },
+    {
+      "id": "INCPEN-ART1-T1",
+      "norma": "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+      "articulo_id": "art-1",
+      "estado": "vigente",
+      "sha256_texto": "d2e1acbbef24",
+      "cita": "| Hasta US$ 200.00 | US$ 30.00 |"
+    },
+    {
+      "id": "INCPEN-ART1-T2",
+      "norma": "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+      "articulo_id": "art-1",
+      "estado": "vigente",
+      "sha256_texto": "d2e1acbbef24",
+      "cita": "| De 200.01 a US$ 300.00 | US$ 25.00 |"
+    },
+    {
+      "id": "INCPEN-ART1-T3",
+      "norma": "ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato",
+      "articulo_id": "art-1",
+      "estado": "vigente",
+      "sha256_texto": "d2e1acbbef24",
+      "cita": "| De 300.01 en adelante | US$ 20.00 |"
+    },
+    {
+      "id": "ESCMED-ART12-GEO",
+      "norma": "ley-de-escalafon-para-medicos",
+      "articulo_id": "art-12",
+      "estado": "vigente",
+      "sha256_texto": "eaddbabed81e",
+      "cita": "Parroquias rurales de las provincias de Guayas y Pichincha: 10% del sueldo de la correspondiente categoría"
+    },
+    {
+      "id": "ESCMED-ART14-ACAD",
+      "norma": "ley-de-escalafon-para-medicos",
+      "articulo_id": "art-14",
+      "estado": "vigente",
+      "sha256_texto": "087afc3a0046",
+      "cita": "Puntaje académico de 1 a 10 puntos: 15% del salario básico del médico"
+    },
+    {
+      "id": "ECOVIO-ART28-DIR3",
+      "norma": "ley-organica-para-impulsar-la-economia-violeta",
+      "articulo_id": "art-28",
+      "estado": "vigente",
+      "sha256_texto": "93d9db0e308c",
+      "cita": "cuando estos tengan 3 o más integrantes, deberán observar que por cada 3 integrantes uno de ellos sea de género femenino"
+    },
+    {
+      "id": "IGSAL-ART12-15D",
+      "norma": "ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres",
+      "articulo_id": "art-12",
+      "estado": "vigente",
+      "sha256_texto": "30db49039005",
+      "cita": "debidamente justificada en el término máximo de quince (15) días"
+    },
+    {
+      "id": "FUTB-ART7-15D",
+      "norma": "ley-del-futbolista-profesional",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "af5d7967162e",
+      "cita": "dentro del plazo máximo de quince días, contado a partir de la fecha de su suscripción"
+    },
+    {
+      "id": "FUTB-ART33-2A",
+      "norma": "ley-del-futbolista-profesional",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "89c467153774",
+      "cita": "dejado de actuar oficialmente por más de dos años consecutivos e ininterrumpidos"
+    }
+  ]
+}

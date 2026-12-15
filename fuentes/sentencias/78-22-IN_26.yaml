@@ -1,0 +1,41 @@
+sentencia: 78-22-IN/26
+caso: 78-22-IN
+tipo: IN
+fecha: '2026-07-30'
+registro_oficial: Edición Constitucional No. 296, 2026-08-27
+fuente: pdf
+decision_literal: 1. Declarar la constitucionalidad condicionada de las expresiones “título de abogada o abogado” y “abogadas y abogados graduados en el extranjero”, contenidas en los artículos 324.1 y 332 del Código Orgánico de la Función Judicial. Por lo tanto, estas expresiones serán constitucionales siempre que se interpreten en el sentido de que comprenden a las personas cuyo título extranjero haya sido inscrito por la autoridad competente como correspondiente al tercer nivel de formación y al campo del Derecho (luego del reconocimiento, homologación u revalidación respectiva), independientemente de la denominación utilizada por la institución de educación superior extranjera que lo expidió.
+efectos:
+- slug: codigo-organico-de-la-funcion-judicial
+  unidad: art-324
+  alcance: expresión
+  accion: modulado
+  detalle: La expresión sigue vigente, pero solo es constitucional si se entiende que comprende a quienes tienen título extranjero inscrito como de tercer nivel en el campo del Derecho, sea cual sea su denominación (p. ej. «licenciado en Derecho»).
+  texto_expulsado: ''
+  texto_modulacion: estas expresiones serán constitucionales siempre que se interpreten en el sentido de que comprenden a las personas cuyo título extranjero haya sido inscrito por la autoridad competente como correspondiente al tercer nivel de formación y al campo del Derecho (luego del reconocimiento, homologación u revalidación respectiva), independientemente de la denominación utilizada por la institución de educación superior extranjera que lo expidió.
+  efectos_desde: desde la sentencia (sin diferimiento)
+  unidad_texto: expresión “título de abogada o abogado” del numeral 1 del artículo 324 (la sentencia escribe «324.1» = numeral 1)
+  norma_nombre: Código Orgánico de la Función Judicial
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: codigo-organico-de-la-funcion-judicial
+  unidad: art-332
+  alcance: expresión
+  accion: modulado
+  detalle: 'Misma condición interpretativa que para el art. 324 numeral 1: comprende a los titulados en el extranjero con título inscrito como tercer nivel en Derecho, con independencia de su denominación.'
+  texto_expulsado: ''
+  texto_modulacion: estas expresiones serán constitucionales siempre que se interpreten en el sentido de que comprenden a las personas cuyo título extranjero haya sido inscrito por la autoridad competente como correspondiente al tercer nivel de formación y al campo del Derecho (luego del reconocimiento, homologación u revalidación respectiva), independientemente de la denominación utilizada por la institución de educación superior extranjera que lo expidió.
+  efectos_desde: desde la sentencia (sin diferimiento)
+  unidad_texto: expresión “abogadas y abogados graduados en el extranjero” del artículo 332 (epígrafe)
+  norma_nombre: Código Orgánico de la Función Judicial
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La expresión solo aparece en el epígrafe del artículo 332; el cuerpo habla de «quienes hayan obtenido su título en el extranjero». La sentencia transcribe «prácticas profesionales» en el segundo inciso y el corpus dice «prácticas preprofesionales»; no afecta a la expresión juzgada.
+efectos_en_el_tiempo: 'Sin diferimiento ni retroactividad: la interpretación condicionada rige desde la sentencia (efectos generales hacia el futuro). Ordena al Consejo de la Judicatura difundirla en quince días desde la notificación (correo institucional y web por dos meses) y remitir constancia en ochenta días.'
+fecha_registro_oficial: '2026-08-27'
+notas: 'La demanda también impugnó el art. 2 del Reglamento de Prácticas Pre Profesionales de las y los Egresados de las Facultades de Jurisprudencia, Derecho y Ciencias Jurídicas: la Corte no formuló problema jurídico por falta de cargo (párr. 21) y la resolutiva no decide sobre él; además es reglamento (fuera de alcance), por eso no va en desestimadas_ley.'

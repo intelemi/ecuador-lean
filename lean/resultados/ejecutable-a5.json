@@ -1,0 +1,2409 @@
+{
+  "bloque": "3E",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "area_a5": {
+    "total_normas": 137,
+    "shards": 8,
+    "motores_profundos": [
+      "constitucion-de-la-republica-del-ecuador",
+      "ley-organica-de-la-funcion-legislativa",
+      "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "ley-organica-de-participacion-ciudadana",
+      "codigo-de-la-ninez-y-adolescencia",
+      "ley-organica-de-movilidad-humana",
+      "ley-organica-de-las-personas-con-discapacidad",
+      "ley-organica-de-las-personas-adultas-mayores",
+      "ley-organica-de-proteccion-de-datos-personales",
+      "ley-organica-que-regula-la-interrupcion-voluntaria-del-embarazo-p",
+      "ley-organica-de-juventudes",
+      "ley-organica-de-la-primera-infancia"
+    ],
+    "normas_en_inventario_y_anclas_sin_motor_propio": [
+      "ley-organica-de-la-defensoria-del-pueblo",
+      "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+      "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social"
+    ],
+    "unidades": {
+      "totalCorpus": 5521,
+      "totalVigentes": 5364,
+      "ejecutables": 1861,
+      "l4": 2855,
+      "estructurales": 648,
+      "totalReglas": 2922,
+      "reglasDirectas": 772,
+      "reglasContextuales": 2150
+    },
+    "anclas_verificadas": 105,
+    "anomalias_nuevas": [
+      "EA12",
+      "EA13",
+      "EA14"
+    ],
+    "hallazgos_confirmados": 3,
+    "candidatos_descartados": 19,
+    "normas": [
+      {
+        "slug": "codigo-de-la-ninez-y-adolescencia",
+        "total_corpus": 507,
+        "total_vigentes": 447,
+        "ejecutables": 188,
+        "l4": 245,
+        "estructurales": 14,
+        "reglas": 259,
+        "reglas_directas": 84,
+        "reglas_contextuales": 175
+      },
+      {
+        "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+        "total_corpus": 637,
+        "total_vigentes": 608,
+        "ejecutables": 218,
+        "l4": 345,
+        "estructurales": 45,
+        "reglas": 382,
+        "reglas_directas": 85,
+        "reglas_contextuales": 297
+      },
+      {
+        "slug": "constitucion-de-la-republica-del-ecuador",
+        "total_corpus": 507,
+        "total_vigentes": 507,
+        "ejecutables": 158,
+        "l4": 328,
+        "estructurales": 21,
+        "reglas": 257,
+        "reglas_directas": 64,
+        "reglas_contextuales": 193
+      },
+      {
+        "slug": "creacion-del-canton-archidona",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-atahualpa",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-catamayo",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 3,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-echeandia-lccechandia",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-el-triunfo",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "creacion-del-canton-huaquillas",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-la-troncal",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "creacion-del-canton-mira",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-montalvo",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-pedro-carbo",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-tosagua",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "creacion-del-canton-yantzaza",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 2,
+        "l4": 2,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-de-la-provincia-de-orellana",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-de-la-provincia-de-santa-elena",
+        "total_corpus": 12,
+        "total_vigentes": 12,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 7,
+        "reglas": 2,
+        "reglas_directas": 1,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-de-la-provincia-de-santo-domingo-de-los-tsachilas",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 1,
+        "l4": 5,
+        "estructurales": 5,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-de-la-provincia-de-sucumbios",
+        "total_corpus": 13,
+        "total_vigentes": 13,
+        "ejecutables": 1,
+        "l4": 7,
+        "estructurales": 5,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-alfredo-baquerizo-moreno",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-arajuno",
+        "total_corpus": 9,
+        "total_vigentes": 9,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 4,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-atacames",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-balao",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-balsas",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 2,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-bolivar-lcc-bolivar",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-buena-fe",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-camilo-ponce-enriquez",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-carlos-julio-arosemena-tola",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-centinela-del-condor",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-cevallos-lcc-canton-cevallos",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-chaguarpamba",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-chambo",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-chilla",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 4,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-chordeleg",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-colimes",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-cuyabeno",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-deleg",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-duran",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-el-chaco",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-el-pan-en-la-provincia-del-azuay",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-el-pangui",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 1,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-el-tambo",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-flavio-alfaro",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-general-antonio-elizalde",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-gonzalo-pizarro",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 1,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-guachapala",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-huamboya",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-isidro-ayora",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-jama",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-la-concordia",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-la-joya-de-los-sachas",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-la-mana-lcc-la-mana",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-las-naves",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-logrono",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-lomas-de-sargentillo",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-loreto",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-marcabeli",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-mocache",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-mocha",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-nabon",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-nangaritza",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-nobol",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-olmedo",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-olmedo-loja",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-ona",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pablo-sexto",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-palanda",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-palestina",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pallatanga",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 2,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pedernales",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pedro-vicente-maldonado",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pichincha",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 2,
+        "l4": 2,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pindal",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-playas",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 0,
+        "l4": 5,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-pucara-lcc-pucara",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-puerto-lopez",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-puerto-quito",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-quinsaloma",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-rioverde",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-san-fernando",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 2,
+        "l4": 3,
+        "estructurales": 0,
+        "reglas": 2,
+        "reglas_directas": 0,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-san-juan-bosco",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-san-miguel-de-los-bancos",
+        "total_corpus": 10,
+        "total_vigentes": 10,
+        "ejecutables": 1,
+        "l4": 8,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-san-pedro-de-huaca",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-san-vicente",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-santa-clara",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-santa-lucia-lcc-santa-lucia",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-sevilla-de-oro",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-shushufindi-central",
+        "total_corpus": 5,
+        "total_vigentes": 5,
+        "ejecutables": 1,
+        "l4": 3,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-sigchos",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-simon-bolivar-lcc-simon-bolivar",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-suscal",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-taisha",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-tisaleo",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-tiwintza",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 1,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-creacion-del-canton-valencia",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 3,
+        "estructurales": 3,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-creacion-del-comite-de-desarrollo-integral-de-la-provincia",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 0,
+        "l4": 6,
+        "estructurales": 1,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-division-territorial-de-la-republica",
+        "total_corpus": 13,
+        "total_vigentes": 13,
+        "ejecutables": 0,
+        "l4": 13,
+        "estructurales": 0,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-organizacion-y-regimen-de-las-comunas",
+        "total_corpus": 27,
+        "total_vigentes": 27,
+        "ejecutables": 2,
+        "l4": 24,
+        "estructurales": 1,
+        "reglas": 3,
+        "reglas_directas": 1,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-de-reconocimiento-a-los-heroes-y-heroinas-nacionales",
+        "total_corpus": 15,
+        "total_vigentes": 15,
+        "ejecutables": 3,
+        "l4": 5,
+        "estructurales": 7,
+        "reglas": 7,
+        "reglas_directas": 1,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-de-regimen-para-el-distrito-metropolitano-de-quito",
+        "total_corpus": 35,
+        "total_vigentes": 35,
+        "ejecutables": 3,
+        "l4": 25,
+        "estructurales": 7,
+        "reglas": 3,
+        "reglas_directas": 1,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-especial-de-gratitud-y-reconocimiento-nacional-a-los-combatie",
+        "total_corpus": 18,
+        "total_vigentes": 18,
+        "ejecutables": 5,
+        "l4": 12,
+        "estructurales": 1,
+        "reglas": 7,
+        "reglas_directas": 1,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero",
+        "total_corpus": 43,
+        "total_vigentes": 43,
+        "ejecutables": 12,
+        "l4": 22,
+        "estructurales": 9,
+        "reglas": 13,
+        "reglas_directas": 0,
+        "reglas_contextuales": 13
+      },
+      {
+        "slug": "ley-organica-de-desarrollo-fronterizo",
+        "total_corpus": 56,
+        "total_vigentes": 56,
+        "ejecutables": 11,
+        "l4": 42,
+        "estructurales": 3,
+        "reglas": 11,
+        "reglas_directas": 6,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+        "total_corpus": 225,
+        "total_vigentes": 224,
+        "ejecutables": 102,
+        "l4": 96,
+        "estructurales": 26,
+        "reglas": 144,
+        "reglas_directas": 37,
+        "reglas_contextuales": 107
+      },
+      {
+        "slug": "ley-organica-de-hogares-de-proteccion-social",
+        "total_corpus": 63,
+        "total_vigentes": 63,
+        "ejecutables": 17,
+        "l4": 46,
+        "estructurales": 0,
+        "reglas": 25,
+        "reglas_directas": 3,
+        "reglas_contextuales": 22
+      },
+      {
+        "slug": "ley-organica-de-juventudes",
+        "total_corpus": 48,
+        "total_vigentes": 48,
+        "ejecutables": 10,
+        "l4": 29,
+        "estructurales": 9,
+        "reglas": 10,
+        "reglas_directas": 7,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-organica-de-la-defensoria-del-pueblo",
+        "total_corpus": 64,
+        "total_vigentes": 64,
+        "ejecutables": 18,
+        "l4": 29,
+        "estructurales": 17,
+        "reglas": 19,
+        "reglas_directas": 12,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-organica-de-la-funcion-de-transparencia-y-control-social",
+        "total_corpus": 29,
+        "total_vigentes": 29,
+        "ejecutables": 9,
+        "l4": 15,
+        "estructurales": 5,
+        "reglas": 11,
+        "reglas_directas": 2,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-organica-de-la-funcion-legislativa",
+        "total_corpus": 251,
+        "total_vigentes": 250,
+        "ejecutables": 131,
+        "l4": 94,
+        "estructurales": 25,
+        "reglas": 288,
+        "reglas_directas": 25,
+        "reglas_contextuales": 263
+      },
+      {
+        "slug": "ley-organica-de-la-primera-infancia",
+        "total_corpus": 35,
+        "total_vigentes": 35,
+        "ejecutables": 16,
+        "l4": 18,
+        "estructurales": 1,
+        "reglas": 24,
+        "reglas_directas": 7,
+        "reglas_contextuales": 17
+      },
+      {
+        "slug": "ley-organica-de-las-personas-adultas-mayores",
+        "total_corpus": 111,
+        "total_vigentes": 109,
+        "ejecutables": 23,
+        "l4": 71,
+        "estructurales": 15,
+        "reglas": 29,
+        "reglas_directas": 15,
+        "reglas_contextuales": 14
+      },
+      {
+        "slug": "ley-organica-de-las-personas-con-discapacidad",
+        "total_corpus": 158,
+        "total_vigentes": 156,
+        "ejecutables": 50,
+        "l4": 103,
+        "estructurales": 3,
+        "reglas": 98,
+        "reglas_directas": 13,
+        "reglas_contextuales": 85
+      },
+      {
+        "slug": "ley-organica-de-los-consejos-nacionales-para-la-igualdad",
+        "total_corpus": 39,
+        "total_vigentes": 39,
+        "ejecutables": 6,
+        "l4": 10,
+        "estructurales": 23,
+        "reglas": 6,
+        "reglas_directas": 4,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-organica-de-movilidad-humana",
+        "total_corpus": 230,
+        "total_vigentes": 215,
+        "ejecutables": 91,
+        "l4": 114,
+        "estructurales": 10,
+        "reglas": 150,
+        "reglas_directas": 36,
+        "reglas_contextuales": 114
+      },
+      {
+        "slug": "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+        "total_corpus": 160,
+        "total_vigentes": 155,
+        "ejecutables": 52,
+        "l4": 86,
+        "estructurales": 17,
+        "reglas": 67,
+        "reglas_directas": 22,
+        "reglas_contextuales": 45
+      },
+      {
+        "slug": "ley-organica-de-participacion-ciudadana",
+        "total_corpus": 114,
+        "total_vigentes": 114,
+        "ejecutables": 46,
+        "l4": 65,
+        "estructurales": 3,
+        "reglas": 71,
+        "reglas_directas": 30,
+        "reglas_contextuales": 41
+      },
+      {
+        "slug": "ley-organica-de-promocion-prevencion-y-atencion-psicosocial-para-ninas-ninos-y-adolescentes",
+        "total_corpus": 17,
+        "total_vigentes": 17,
+        "ejecutables": 4,
+        "l4": 12,
+        "estructurales": 1,
+        "reglas": 5,
+        "reglas_directas": 2,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-organica-de-proteccion-de-datos-personales",
+        "total_corpus": 99,
+        "total_vigentes": 99,
+        "ejecutables": 43,
+        "l4": 44,
+        "estructurales": 12,
+        "reglas": 51,
+        "reglas_directas": 26,
+        "reglas_contextuales": 25
+      },
+      {
+        "slug": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+        "total_corpus": 144,
+        "total_vigentes": 144,
+        "ejecutables": 71,
+        "l4": 62,
+        "estructurales": 11,
+        "reglas": 99,
+        "reglas_directas": 35,
+        "reglas_contextuales": 64
+      },
+      {
+        "slug": "ley-organica-de-transparencia-social",
+        "total_corpus": 48,
+        "total_vigentes": 48,
+        "ejecutables": 19,
+        "l4": 17,
+        "estructurales": 12,
+        "reglas": 20,
+        "reglas_directas": 13,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "total_corpus": 65,
+        "total_vigentes": 64,
+        "ejecutables": 27,
+        "l4": 27,
+        "estructurales": 10,
+        "reglas": 31,
+        "reglas_directas": 15,
+        "reglas_contextuales": 16
+      },
+      {
+        "slug": "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social",
+        "total_corpus": 85,
+        "total_vigentes": 74,
+        "ejecutables": 28,
+        "l4": 33,
+        "estructurales": 13,
+        "reglas": 37,
+        "reglas_directas": 11,
+        "reglas_contextuales": 26
+      },
+      {
+        "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "total_corpus": 456,
+        "total_vigentes": 426,
+        "ejecutables": 210,
+        "l4": 204,
+        "estructurales": 12,
+        "reglas": 378,
+        "reglas_directas": 80,
+        "reglas_contextuales": 298
+      },
+      {
+        "slug": "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+        "total_corpus": 99,
+        "total_vigentes": 99,
+        "ejecutables": 27,
+        "l4": 54,
+        "estructurales": 18,
+        "reglas": 27,
+        "reglas_directas": 22,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-para-la-accion-voluntaria",
+        "total_corpus": 37,
+        "total_vigentes": 37,
+        "ejecutables": 17,
+        "l4": 19,
+        "estructurales": 1,
+        "reglas": 20,
+        "reglas_directas": 14,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-para-la-aplicacion-de-la-consulta-popular-efectuada",
+        "total_corpus": 24,
+        "total_vigentes": 24,
+        "ejecutables": 6,
+        "l4": 6,
+        "estructurales": 12,
+        "reglas": 11,
+        "reglas_directas": 2,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+        "total_corpus": 120,
+        "total_vigentes": 120,
+        "ejecutables": 64,
+        "l4": 42,
+        "estructurales": 14,
+        "reglas": 153,
+        "reglas_directas": 30,
+        "reglas_contextuales": 123
+      },
+      {
+        "slug": "ley-organica-que-regula-la-interrupcion-voluntaria-del-embarazo-p",
+        "total_corpus": 77,
+        "total_vigentes": 77,
+        "ejecutables": 39,
+        "l4": 27,
+        "estructurales": 11,
+        "reglas": 41,
+        "reglas_directas": 20,
+        "reglas_contextuales": 21
+      },
+      {
+        "slug": "ley-para-la-creacion-del-canton-borbon-en-la-provincia-de-esmeraldas",
+        "total_corpus": 21,
+        "total_vigentes": 21,
+        "ejecutables": 8,
+        "l4": 6,
+        "estructurales": 7,
+        "reglas": 8,
+        "reglas_directas": 7,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-para-la-creacion-del-canton-sevilla-don-bosco-en-la-provincia",
+        "total_corpus": 17,
+        "total_vigentes": 17,
+        "ejecutables": 5,
+        "l4": 4,
+        "estructurales": 8,
+        "reglas": 5,
+        "reglas_directas": 2,
+        "reglas_contextuales": 3
+      },
+      {
+        "slug": "ley-para-la-fijacion-de-limites-territoriales-internos",
+        "total_corpus": 44,
+        "total_vigentes": 44,
+        "ejecutables": 14,
+        "l4": 17,
+        "estructurales": 13,
+        "reglas": 15,
+        "reglas_directas": 8,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-para-la-reparacion-de-las-victimas-y-la-judicializacion-de-graves-violaciones-de-derechos-humanos-y-delitos-de-lesa-humanidad",
+        "total_corpus": 13,
+        "total_vigentes": 13,
+        "ejecutables": 3,
+        "l4": 9,
+        "estructurales": 1,
+        "reglas": 3,
+        "reglas_directas": 1,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-que-fija-el-limite-territorial-entre-las-provincias-del-guaya",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 4,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-que-fija-el-limite-territorial-entre-las-provincias-esmeralda",
+        "total_corpus": 7,
+        "total_vigentes": 7,
+        "ejecutables": 1,
+        "l4": 2,
+        "estructurales": 4,
+        "reglas": 1,
+        "reglas_directas": 0,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-sobre-el-uso-y-proteccion-del-emblema-de-la-cruz-roja-y-de-la",
+        "total_corpus": 14,
+        "total_vigentes": 14,
+        "ejecutables": 4,
+        "l4": 9,
+        "estructurales": 1,
+        "reglas": 4,
+        "reglas_directas": 4,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co",
+        "total_corpus": 103,
+        "total_vigentes": 103,
+        "ejecutables": 36,
+        "l4": 62,
+        "estructurales": 5,
+        "reglas": 63,
+        "reglas_directas": 18,
+        "reglas_contextuales": 45
+      },
+      {
+        "slug": "ley-sustitutiva-del-centro-de-reconversion-economica-del-azuay-c",
+        "total_corpus": 22,
+        "total_vigentes": 22,
+        "ejecutables": 8,
+        "l4": 11,
+        "estructurales": 3,
+        "reglas": 10,
+        "reglas_directas": 2,
+        "reglas_contextuales": 8
+      }
+    ]
+  },
+  "lean": {
+    "modulos_generados_a5": 14,
+    "modulos_totales_ejecutable": 64,
+    "teoremas_nuevos_a5": 40,
+    "teoremas_totales_repo": 4030,
+    "sembradas_negativas_a5": 42,
+    "sembradas_totales_ejecutable": 116
+  },
+  "anclas": [
+    {
+      "id": "CONST-ART76-FAV",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-76",
+      "estado": "vigente",
+      "sha256_texto": "86b0c1126a6d",
+      "cita": "5. En caso de conflicto entre dos leyes de la misma materia que contemplen sanciones diferentes para un mismo hecho, se aplicará la menos rigurosa, aún cuando su promulgación sea posterior a la infracción."
+    },
+    {
+      "id": "CONST-ART103-INIC-025",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-103",
+      "estado": "vigente",
+      "sha256_texto": "8bc0497851f1",
+      "cita": "Deberá contar con el respaldo de un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la jurisdicción correspondiente."
+    },
+    {
+      "id": "CONST-ART103-PLAZO-180",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-103",
+      "estado": "vigente",
+      "sha256_texto": "8bc0497851f1",
+      "cita": "que tendrá un plazo de ciento ochenta días para tratar la propuesta; si no lo hace, la propuesta entrará en vigencia."
+    },
+    {
+      "id": "CONST-ART103-REF-1PCT",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-103",
+      "estado": "vigente",
+      "sha256_texto": "8bc0497851f1",
+      "cita": "Para la presentación de propuestas de reforma constitucional se requerirá el respaldo de un número no inferior al uno por ciento de las personas inscritas en el registro electoral."
+    },
+    {
+      "id": "CONST-ART104-CONS-5-10",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-104",
+      "estado": "vigente",
+      "sha256_texto": "7c64c8426c52",
+      "cita": "Cuando la consulta sea de carácter nacional, el petitorio contará con el respaldo de un número no inferior al cinco por ciento de personas inscritas en el registro electoral; cuando sea de carácter local el respaldo será de un número no inferior al diez por ciento del correspondiente registro electoral."
+    },
+    {
+      "id": "CONST-ART104-GAD-34",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-104",
+      "estado": "vigente",
+      "sha256_texto": "7c64c8426c52",
+      "cita": "Los gobiernos autónomos descentralizados, con la decisión de las tres cuartas partes de sus integrantes, podrán solicitar la convocatoria a consulta popular sobre temas de interés para su jurisdicción."
+    },
+    {
+      "id": "CONST-ART105-REV-15",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-105",
+      "estado": "vigente",
+      "sha256_texto": "efc9a8d187c1",
+      "cita": "La solicitud de revocatoria deberá respaldarse por un número no inferior al diez por ciento de personas inscritas en el registro electoral correspondiente. Para el caso de la Presidenta o Presidente de la República se requerirá el respaldo de un número no inferior al quince por ciento de inscritos en el registro electoral."
+    },
+    {
+      "id": "CONST-ART105-VENTANA",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-105",
+      "estado": "vigente",
+      "sha256_texto": "efc9a8d187c1",
+      "cita": "La solicitud de revocatoria del mandato podrá presentarse una vez cumplido el primero y antes del último año del periodo para el que fue electa la autoridad cuestionada. Durante el periodo de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato."
+    },
+    {
+      "id": "CONST-ART119-ASAM-18",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-119",
+      "estado": "vigente",
+      "sha256_texto": "72c90727e93d",
+      "cita": "Para ser asambleísta se requerirá tener nacionalidad ecuatoriana, haber cumplido dieciocho años de edad al momento de la inscripción de la candidatura y estar en goce de los derechos políticos."
+    },
+    {
+      "id": "CONST-ART129-JP-PRES",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-129",
+      "estado": "vigente",
+      "sha256_texto": "cd396a380f97",
+      "cita": "La Asamblea Nacional podrá proceder al enjuiciamiento político de la Presidenta o Presidente, o de la Vicepresidenta o Vicepresidente de la República, a solicitud de al menos una tercera parte de sus miembros"
+    },
+    {
+      "id": "CONST-ART129-CENS-23",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-129",
+      "estado": "vigente",
+      "sha256_texto": "cd396a380f97",
+      "cita": "Para proceder a la censura y destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la Asamblea Nacional."
+    },
+    {
+      "id": "CONST-ART131-JP-14",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-131",
+      "estado": "vigente",
+      "sha256_texto": "8f7a564267c9",
+      "cita": "La Asamblea Nacional podrá proceder al enjuiciamiento político, a solicitud de al menos una cuarta parte de sus miembros"
+    },
+    {
+      "id": "CONST-ART131-CENS-MAY",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-131",
+      "estado": "vigente",
+      "sha256_texto": "8f7a564267c9",
+      "cita": "Para proceder a su censura y destitución se requerirá el voto favorable de la mayoría absoluta de los miembros de la Asamblea Nacional, con excepción de las ministras o ministros de Estado y los miembros de la Función Electoral y del Consejo de la Judicatura, en cuyo caso se requerirá las dos terceras partes."
+    },
+    {
+      "id": "CONST-ART137-SANC-30D",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "bb51ae9f392d",
+      "cita": "Sancionado el proyecto de ley o de no haber objeciones dentro del plazo de treinta días posteriores a su recepción por parte de la Presidenta o Presidente de la República, se promulgará la ley, y se publicará en el Registro Oficial."
+    },
+    {
+      "id": "CONST-ART138-TOTAL-1A",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-138",
+      "estado": "vigente",
+      "sha256_texto": "b27048c249f4",
+      "cita": "Si la Presidenta o Presidente de la República objeta totalmente el proyecto de ley, la Asamblea podrá volver a considerarlo solamente después de un año contado a partir de la fecha de la objeción. Transcurrido este plazo, la Asamblea podrá ratificarlo en un solo debate, con el voto favorable de las dos terceras partes de sus miembros"
+    },
+    {
+      "id": "CONST-ART138-EA12-ABS",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-138",
+      "estado": "vigente",
+      "sha256_texto": "b27048c249f4",
+      "cita": "La Asamblea examinará la objeción parcial dentro del plazo de treinta días, contados a partir de la fecha de su entrega y podrá, en un solo debate, allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión. También podrá ratificar el proyecto inicialmente aprobado, con el voto de su mayoría absoluta."
+    },
+    {
+      "id": "CONST-ART139-INCONST-30D",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-139",
+      "estado": "vigente",
+      "sha256_texto": "fb179d522172",
+      "cita": "Si el dictamen confirmara la inconstitucionalidad total del proyecto, éste será archivado, y si esta fuera parcial, la Asamblea Nacional realizará las enmiendas necesarias para que el proyecto pase a la sanción de la Presidenta o Presidente de la República. Si la Corte Constitucional dictamina que no hay inconstitucionalidad, la Asamblea Nacional lo promulgará y ordenará su publicación."
+    },
+    {
+      "id": "CONST-ART140-URG-30D",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-140",
+      "estado": "vigente",
+      "sha256_texto": "96ecb58a7424",
+      "cita": "La Asamblea deberá aprobarlos, modificarlos o negarlos dentro de un plazo máximo de treinta días a partir de su recepción."
+    },
+    {
+      "id": "CONST-ART142-PRES-35",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-142",
+      "estado": "vigente",
+      "sha256_texto": "4b94aba1e0ff",
+      "cita": "La Presidenta o Presidente de la República debe ser ecuatoriano por nacimiento, haber cumplido treinta y cinco años de edad a la fecha de inscripción de su candidatura"
+    },
+    {
+      "id": "CONST-ART166-EXC-48H",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-166",
+      "estado": "vigente",
+      "sha256_texto": "4c3761768e30",
+      "cita": "notificará la declaración del estado de excepción a la Asamblea Nacional, a la Corte Constitucional y a los organismos internacionales que corresponda dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente."
+    },
+    {
+      "id": "CONST-ART166-EXC-60-30",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-166",
+      "estado": "vigente",
+      "sha256_texto": "4c3761768e30",
+      "cita": "El decreto de estado de excepción tendrá vigencia hasta un plazo máximo de sesenta días. Si las causas que lo motivaron persisten podrá renovarse hasta por treinta días más, lo cual deberá notificarse."
+    },
+    {
+      "id": "CONST-ART244-REG",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-244",
+      "estado": "vigente",
+      "sha256_texto": "f32351f941ea",
+      "cita": "Dos o más provincias con continuidad territorial, superficie regional mayor a veinte mil kilómetros cuadrados y un número de habitantes que en conjunto sea superior al cinco por ciento de la población nacional"
+    },
+    {
+      "id": "CONST-ART247-DM-7PCT",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-247",
+      "estado": "vigente",
+      "sha256_texto": "ff108d00d668",
+      "cita": "El cantón o conjunto de cantones contiguos en los que existan conurbaciones, con un número de habitantes mayor al siete por ciento de la población nacional podrán constituir un distrito metropolitano."
+    },
+    {
+      "id": "CONST-ART271-GAD-15-5",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-271",
+      "estado": "vigente",
+      "sha256_texto": "2aada6cde7dc",
+      "cita": "Los gobiernos autónomos descentralizados participarán de al menos el quince por ciento de ingresos permanentes y de un monto no inferior al cinco por ciento de los no permanentes correspondientes al Estado central"
+    },
+    {
+      "id": "CONST-ART425-JERARQ",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-425",
+      "estado": "vigente",
+      "sha256_texto": "7ff733ea56d0",
+      "cita": "El orden jerárquico de aplicación de las normas será el siguiente: La Constitución; los tratados y convenios internacionales; las leyes orgánicas; las leyes ordinarias; las normas regionales y las ordenanzas distritales; los decretos y reglamentos; las ordenanzas; los acuerdos y las resoluciones; y los demás actos y decisiones de los poderes públicos."
+    },
+    {
+      "id": "CONST-ART441-ENM-8PCT",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-441",
+      "estado": "vigente",
+      "sha256_texto": "7896d43e28d6",
+      "cita": "1. Mediante referéndum solicitado por la Presidenta o Presidente de la República, o por la ciudadanía con el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral."
+    },
+    {
+      "id": "CONST-ART442-REF-90D",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-442",
+      "estado": "vigente",
+      "sha256_texto": "3ba51199afb9",
+      "cita": "El segundo debate se realizará al menos noventa días después del primero."
+    },
+    {
+      "id": "CONST-ART444-CONSTIT-12",
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "art-444",
+      "estado": "vigente",
+      "sha256_texto": "802e3bbf2b51",
+      "cita": "Esta consulta podrá ser solicitada por la Presidenta o Presidente de la República, por las dos terceras partes de la Asamblea Nacional, o por el doce por ciento de las personas inscritas en el registro electoral."
+    },
+    {
+      "id": "LOFL-ART7-QUORUM",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-7",
+      "estado": "vigente",
+      "sha256_texto": "a8e89d2806fd",
+      "cita": "Para la instalación y funcionamiento del Pleno se requerirá la presencia de la mayoría absoluta de las y los miembros de la Asamblea Nacional."
+    },
+    {
+      "id": "LOFL-ART8-MAYORIAS",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-8",
+      "estado": "vigente",
+      "sha256_texto": "511797b0e17f",
+      "cita": "2. Será mayoría absoluta, el voto favorable de la mitad más uno de las y los asambleístas que integran la Asamblea Nacional; y, 3. Será mayoría calificada, el voto favorable de las dos terceras partes de las y los asambleístas que integran la Asamblea Nacional. Si en el cálculo del número de votos requerido para cada mayoría, el resultado no es un número entero, se entenderá que el número requerido es el número entero inmediato superior."
+    },
+    {
+      "id": "LOFL-ART45-EXC-48H",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-45",
+      "estado": "vigente",
+      "sha256_texto": "dde10986c0eb",
+      "cita": "notificará la declaración del estado de excepción a la Asamblea Nacional, dentro de las cuarenta y ocho horas siguientes a la firma del decreto correspondiente."
+    },
+    {
+      "id": "LOFL-ART46-EXC-REV",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-46",
+      "estado": "vigente",
+      "sha256_texto": "b9b15431f5da",
+      "cita": "La mayoría absoluta de los integrantes de la Asamblea Nacional"
+    },
+    {
+      "id": "LOFL-ART59-URG-5-10D",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-59",
+      "estado": "vigente",
+      "sha256_texto": "8bd5f349928b",
+      "cita": "En ningún caso, la comisión especializada podrá emitir su informe en un plazo menor a cinco días."
+    },
+    {
+      "id": "LOFL-ART62-URG-30D",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-62",
+      "estado": "vigente",
+      "sha256_texto": "a7a6ec0ecaff",
+      "cita": "Cuando en el plazo de treinta días, la Asamblea Nacional no apruebe, modifique o niegue el proyecto calificado de urgente en materia económica, la Presidenta o el Presidente de la República lo promulgará como decreto ley"
+    },
+    {
+      "id": "LOFL-ART64-EA12-CALIF",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-64",
+      "estado": "vigente",
+      "sha256_texto": "6f00f96d9616",
+      "cita": "También podrá ratificar el proyecto inicialmente aprobado, en todo o en parte, con el voto favorable de la mayoría calificada de sus miembros."
+    },
+    {
+      "id": "LOFL-ART64-SUSP-INCONST",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-64",
+      "estado": "vigente",
+      "sha256_texto": "6f00f96d9616",
+      "cita": "en cuyo caso se suspenderá el plazo de treinta días previsto para el trámite de la objeción parcial, el que empezará a correr desde la fecha en que la Corte Constitucional notifica a la Asamblea Nacional su dictamen."
+    },
+    {
+      "id": "LOFL-ART73-REF-45D",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-73",
+      "estado": "vigente",
+      "sha256_texto": "3e82f35d4ca7",
+      "cita": "Una vez aprobado el proyecto de reforma constitucional se convocará a referéndum dentro de los cuarenta y cinco días siguientes."
+    },
+    {
+      "id": "LOFL-ART85-INH-2A",
+      "norma": "ley-organica-de-la-funcion-legislativa",
+      "articulo_id": "art-85",
+      "estado": "vigente",
+      "sha256_texto": "57abc036b159",
+      "cita": "En el caso de que la o el funcionario público ya no se encuentre en el ejercicio de su cargo, la censura consistirá en la prohibición de ejercer algún cargo en el sector público durante dos años posteriores a la Resolución de censura adoptada por la Asamblea Nacional."
+    },
+    {
+      "id": "LOGJCC-ART13-24H-3D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "d4e03903e5a5",
+      "cita": "La jueza o juez calificará la demanda dentro de las veinticuatro horas siguientes a su presentación."
+    },
+    {
+      "id": "LOGJCC-ART13-AUD-3D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-13",
+      "estado": "vigente",
+      "sha256_texto": "d4e03903e5a5",
+      "cita": "que no podrá fijarse en un término mayor de tres días desde la fecha en que se calificó la demanda."
+    },
+    {
+      "id": "LOGJCC-ART24-APEL-3DH",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-24",
+      "estado": "vigente",
+      "sha256_texto": "0edf8a7a543c",
+      "cita": "Las partes podrán apelar en la misma audiencia o hasta tres días hábiles después de haber sido notificadas por escrito."
+    },
+    {
+      "id": "LOGJCC-ART25-REM-3D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "f96d07cf550b",
+      "cita": "Todas las sentencias ejecutoriadas de garantías jurisdiccionales serán remitidas en el término de tres días contados a partir de su ejecutoría a la Corte Constitucional"
+    },
+    {
+      "id": "LOGJCC-ART60-AEP-20D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-60",
+      "estado": "vigente",
+      "sha256_texto": "197c4ac488d2",
+      "cita": "El término máximo para la interposición de la acción será de veinte días contados desde la notificación de la decisión judicial a la que se imputa la violación del derecho constitucional, para quienes fueron parte; y, para quienes debieron serlo, el término correrá desde que tuvieron conocimiento de la providencia."
+    },
+    {
+      "id": "LOGJCC-ART124-EXC-48H",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-124",
+      "estado": "vigente",
+      "sha256_texto": "10238673dace",
+      "cita": "1. La Presidenta o Presidente remitirá el decreto a la Corte Constitucional dentro de las cuarenta y ocho horas siguientes a su firma."
+    },
+    {
+      "id": "LOGJCC-ART134-EST-45D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-134",
+      "estado": "vigente",
+      "sha256_texto": "21a44403939f",
+      "cita": "La Corte Constitucional deberá pronunciarse en el plazo de cuarenta y cinco días siguientes a la recepción del proyecto."
+    },
+    {
+      "id": "LOGJCC-ART142-CONS-45D",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-142",
+      "estado": "vigente",
+      "sha256_texto": "365405fee4a4",
+      "cita": "la que en un plazo no mayor a cuarenta y cinco días resolverá sobre la constitucionalidad de la norma."
+    },
+    {
+      "id": "LOGJCC-ART148-JP-3D-48H",
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "articulo_id": "art-148",
+      "estado": "vigente",
+      "sha256_texto": "44064957eb3d",
+      "cita": "El dictamen será emitido dentro de las cuarenta y ocho horas de presentado el proyecto por la jueza o juez ponente, y se resolverá con las dos terceras partes de los integrantes del Pleno."
+    },
+    {
+      "id": "LOTAIP-ART34-10-5D",
+      "norma": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_id": "art-34",
+      "estado": "vigente",
+      "sha256_texto": "74b3e55d4704",
+      "cita": "Toda solicitud de acceso a la información pública deberá ser respondida en el plazo de diez (10) días, que puede prorrogarse por cinco (5) días más, por causas debidamente justificadas e informadas a la persona solicitante."
+    },
+    {
+      "id": "LOTAIP-ART38-SOLO-URL",
+      "norma": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "caface9141f2",
+      "cita": "Será considerada insuficiente toda respuesta que únicamente contenga la referencia de la dirección URL"
+    },
+    {
+      "id": "LOTAIP-ART40-CORR-10D",
+      "norma": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_id": "art-40",
+      "estado": "vigente",
+      "sha256_texto": "3c49187cb56e",
+      "cita": "podrá exigir la corrección en la difusión ante la misma institución, la cual tendrá un plazo de diez (10) días para atender dicha solicitud"
+    },
+    {
+      "id": "COOTAD-ART15-REG-20PCT",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-15",
+      "estado": "vigente",
+      "sha256_texto": "c2be86f50afd",
+      "cita": "y que el territorio de la región a conformarse no supere el veinte por ciento del total del territorio nacional."
+    },
+    {
+      "id": "COOTAD-ART22-CANTON",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-22",
+      "estado": "vigente",
+      "sha256_texto": "4523239ba999",
+      "cita": "Una población residente en el territorio del futuro cantón de al menos cincuenta mil (50.000) habitantes, de los cuales, al menos doce mil (12.000) deberán estar domiciliados en la futura cabecera cantonal;"
+    },
+    {
+      "id": "COOTAD-ART22-EXC-10K",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-22",
+      "estado": "vigente",
+      "sha256_texto": "4523239ba999",
+      "cita": "Se exceptúa del requisito de población previsto en la letra a) a los territorios ubicados en la franja fronteriza y en las provincias amazónicas, cuya población domiciliada no podrá ser inferior a diez mil (10.000) habitantes."
+    },
+    {
+      "id": "COOTAD-ART22-EXC-HIST",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-22",
+      "estado": "vigente",
+      "sha256_texto": "4523239ba999",
+      "cita": "b) Al menos doscientos (200) años de parroquialización y existencia documentada como unidad territorial con anterioridad al 13 de mayo de 1830"
+    },
+    {
+      "id": "COOTAD-ART26-PARR",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-26",
+      "estado": "vigente",
+      "sha256_texto": "8af447b368f6",
+      "cita": "Población residente no menor a diez mil (10.000) habitantes, de los cuales por lo menos dos mil (2.000) deberán estar domiciliados en la cabecera de la nueva parroquia;"
+    },
+    {
+      "id": "COOTAD-ART26-EXC-2K",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-26",
+      "estado": "vigente",
+      "sha256_texto": "8af447b368f6",
+      "cita": "el requisito de población para la creación de parroquias rurales será de dos mil (2.000) habitantes en el territorio de la futura parroquia rural."
+    },
+    {
+      "id": "COOTAD-ART26-EXC-5K",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-26",
+      "estado": "vigente",
+      "sha256_texto": "8af447b368f6",
+      "cita": "se podrán crear parroquias rurales con un mínimo de cinco mil (5.000) habitantes."
+    },
+    {
+      "id": "COOTAD-ART192-21-10",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-192",
+      "estado": "vigente",
+      "sha256_texto": "02e183e713be",
+      "cita": "participarán del veintiuno por ciento (21%) de ingresos permanentes y del diez por ciento (10%) de los no permanentes del presupuesto general del Estado."
+    },
+    {
+      "id": "COOTAD-ART192-27-67-6",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-192",
+      "estado": "vigente",
+      "sha256_texto": "02e183e713be",
+      "cita": "veintisiete por ciento (27%) para los consejos provinciales; sesenta y siete por ciento (67%) para los municipios y distritos metropolitanos; y, seis por ciento (6%) para las juntas parroquiales."
+    },
+    {
+      "id": "COOTAD-ART198-30-70-NOPERM",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-198",
+      "estado": "vigente",
+      "sha256_texto": "8d6bb9a9883d",
+      "cita": "Las transferencias provenientes del diez por ciento (10%) de los ingresos no permanentes del Presupuesto General del Estado, deberán financiar egresos no permanentes."
+    },
+    {
+      "id": "COOTAD-ART198-PARR-570",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-198",
+      "estado": "vigente",
+      "sha256_texto": "8d6bb9a9883d",
+      "cita": "sea inferior a quinientos setenta salarios básicos unificados del trabajador (570 SBU), podrán destinar a gasto permanente un máximo de ciento setenta salarios básicos unificados del trabajador (170 SBU)"
+    },
+    {
+      "id": "COOTAD-ART198-1-70PCT",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-198-1",
+      "estado": "vigente",
+      "sha256_texto": "0a333ee21a30",
+      "cita": "los Gobiernos Autónomos Descentralizados provinciales y municipales deberán destinar al menos el setenta por ciento (70%) del presupuesto institucional anual codificado de egresos no financieros a gasto no permanente"
+    },
+    {
+      "id": "COOTAD-DT1-2-GRADUAL",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-primera-2",
+      "estado": "vigente",
+      "sha256_texto": "2239a4fcabc2",
+      "cita": "a) Para el año 2026, el seguimiento al cumplimiento de la regla de asignación se lo hará a partir del 1 de diciembre de 2026, verificando que se cumpla con, al menos el 65%, desde el 1 de junio del mismo año;"
+    },
+    {
+      "id": "COOTAD-DT8-PROV",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-octava",
+      "estado": "vigente",
+      "sha256_texto": "988a290c5d52",
+      "cita": "| Provincia | 10% | 14% | 53% | 5% | 2% | 6% | 10% |"
+    },
+    {
+      "id": "COOTAD-ART320-QUORUM",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-320",
+      "estado": "vigente",
+      "sha256_texto": "2d37a83fb2da",
+      "cita": "con la presencia de la mayoría absoluta, conformada por la mitad más uno de los miembros del órgano legislativo, salvo lo dispuesto en este Código."
+    },
+    {
+      "id": "COOTAD-ART336-REM-23",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-336",
+      "estado": "vigente",
+      "sha256_texto": "6af9fd18f8b6",
+      "cita": "La remoción se resolverá con el voto conforme de las dos terceras partes de sus integrantes, para el cálculo, de manera obligatoria se considerará como parte integrante a los ejecutivos de cada Gobierno Autónomo Descentralizado de conformidad con la ley, salvo el caso de que el ejecutivo sea el denunciado. La autoridad legislativa que sea objeto de la acusación no podrá votar."
+    },
+    {
+      "id": "COOTAD-ART504-URB",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-504",
+      "estado": "vigente",
+      "sha256_texto": "56e1392fb1a2",
+      "cita": "entre un mínimo de cero punto veinticinco por mil (0,25 %o) y un máximo del cinco por mil (5 %o)"
+    },
+    {
+      "id": "COOTAD-ART517-RUR",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-517",
+      "estado": "vigente",
+      "sha256_texto": "25c063fb7757",
+      "cita": "no será inferior a cero punto veinticinco por mil (0,25 x 1000) ni superior al tres por mil (3 x 1000)"
+    },
+    {
+      "id": "COOTAD-ART548-PAT",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-548",
+      "estado": "vigente",
+      "sha256_texto": "ca5ee6ba475e",
+      "cita": "La tarifa mínima será de diez dólares y la máxima de veinticinco mil dólares de los Estados Unidos de América."
+    },
+    {
+      "id": "AMAZ-ART60-POST5",
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-60",
+      "estado": "vigente",
+      "sha256_texto": "3e0693b3c0f5",
+      "cita": "para los beneficiarios del literal a) (2%); y, literal b) (3%) del presente artículo."
+    },
+    {
+      "id": "AMAZ-ART65-COMP",
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-65",
+      "estado": "vigente",
+      "sha256_texto": "7f402710ae16",
+      "cita": "COMPONENTE: DERECHOS Y GÉNERO: 20%"
+    },
+    {
+      "id": "LOEOP-ART95-35-18",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-95",
+      "estado": "vigente",
+      "sha256_texto": "f807d5abef86",
+      "cita": "haber cumplido treinta y cinco años de edad a la fecha de inscripción de su candidatura"
+    },
+    {
+      "id": "LOEOP-ART199-REV-LOPC",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-199",
+      "estado": "vigente",
+      "sha256_texto": "aa8270a6a6a1",
+      "cita": "La solicitud y el proceso de revocatoria deberán cumplir con lo previsto en la ley que regula la participación ciudadana."
+    },
+    {
+      "id": "LOEOP-ART200-VER-15-60",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-200",
+      "estado": "vigente",
+      "sha256_texto": "f5fe98d56842",
+      "cita": "De ser estos calificados y cumplidos los demás requisitos, convocará a la realización del proceso revocatorio, que se realizará máximo en los sesenta días siguientes."
+    },
+    {
+      "id": "LOEOP-ART207-ARTISTAS-MOD",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-207",
+      "estado": "modulado",
+      "sha256_texto": "f07c8d016431",
+      "cita": "Las candidatas o candidatos, desde el inicio de la campaña electoral no podrán participar en eventos de inauguración o entrega de obras u otros financiados con fondos públicos, así como, no podrán realizar eventos con artistas internacionales."
+    },
+    {
+      "id": "LOEOP-ART209-EA13-ALC",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-209",
+      "estado": "vigente",
+      "sha256_texto": "3d7688d64bef",
+      "cita": "En los cantones que tengan menos de treinta y cinco mil empadronados, el límite de gasto no será inferior a veinte mil dólares de los Estados Unidos de América, y en los que tengan menos de quince mil empadronados, el límite de gasto no será inferior a cinco mil dólares de los Estados Unidos de América."
+    },
+    {
+      "id": "LOEOP-ART209-AMZ-30",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-209",
+      "estado": "vigente",
+      "sha256_texto": "3d7688d64bef",
+      "cita": "el monto máximo de gasto electoral por dignidad se incrementará en un treinta por ciento."
+    },
+    {
+      "id": "LOEOP-ART277-LEVE",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-277",
+      "estado": "vigente",
+      "sha256_texto": "68887e01b452",
+      "cita": "Las infracciones electorales leves serán sancionadas con multas de entre uno hasta cinco salarios básicos unificados."
+    },
+    {
+      "id": "LOEOP-ART278-EA14-GRAVE",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-278",
+      "estado": "vigente",
+      "sha256_texto": "9f24ff75eb01",
+      "cita": "9. Las candidatas y candidatos que, incumpliendo norma expresa establecida en esta ley, participan en actos de inauguración o entrega de obras, así como, realicen eventos con artistas internacionales."
+    },
+    {
+      "id": "LOEOP-ART279-EA14-MGRAVE",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-279",
+      "estado": "vigente",
+      "sha256_texto": "55f80d7532a5",
+      "cita": "16.Las candidatas, candidatos, precandidatos y precandidatas que, incumpliendo norma expresa establecida en esta ley, realicen eventos o actos con artistas internacionales durante el período electoral o participen en estos con fines proselitistas."
+    },
+    {
+      "id": "LOEOP-ART330-ARTISTAS",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-330",
+      "estado": "vigente",
+      "sha256_texto": "daa629d19f82",
+      "cita": "tampoco podrán realizar, promover, financiar ni auspiciar eventos o actos con artistas internacionales durante el período electoral en ninguna jurisdicción."
+    },
+    {
+      "id": "LOEOP-ART355-FPP",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-355",
+      "estado": "vigente",
+      "sha256_texto": "00ca5c886627",
+      "cita": "El porcentaje restante deberá destinarse a publicaciones, investigaciones, o el funcionamiento institucional. Las organizaciones políticas no destinarán más del treinta por ciento de los recursos recibidos para funcionamiento institucional."
+    },
+    {
+      "id": "LOEOP-DG10-JOVENES",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "disposicion-general-decima",
+      "estado": "vigente",
+      "sha256_texto": "29b96869431a",
+      "cita": "se entenderá que son jóvenes las personas entre dieciocho y veintinueve años de edad."
+    },
+    {
+      "id": "LOPC-ART26-F",
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-26",
+      "estado": "vigente",
+      "sha256_texto": "312ff85744c3",
+      "cita": "f) El diez por ciento (10%) para las circunscripciones de más de 300.000 electores."
+    },
+    {
+      "id": "LOPC-ART28-PRES-SUF",
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-28",
+      "estado": "vigente",
+      "sha256_texto": "1ba4455c90da",
+      "cita": "salvo en el caso de revocatoria del mandato de la Presidenta o Presidente de la República, que requerirá la mayoría absoluta de los sufragantes."
+    },
+    {
+      "id": "NINEZ-ART4-EDAD",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-4",
+      "estado": "vigente",
+      "sha256_texto": "362ffda9cc29",
+      "cita": "Niño o niña es la persona que no ha cumplido doce años de edad. Adolescente es la persona de ambos sexos entre doce y dieciocho años de edad."
+    },
+    {
+      "id": "NINEZ-ART82-TRAB-15",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-82",
+      "estado": "vigente",
+      "sha256_texto": "e10a6136622a",
+      "cita": "Se fija en quince años la edad mínima para todo tipo de trabajo"
+    },
+    {
+      "id": "NINEZ-ART84-JORN-6H",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-84",
+      "estado": "vigente",
+      "sha256_texto": "081e4ca87e9b",
+      "cita": "Por ningún motivo la jornada de trabajo de los adolescentes podrá exceder de seis horas diarias durante un período máximo de cinco días a la semana; y se organizará de manera que no limite el efectivo ejercicio de su derecho a la educación."
+    },
+    {
+      "id": "NINEZ-ART86-ANCESTRAL",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-86",
+      "estado": "vigente",
+      "sha256_texto": "1662e646ebac",
+      "cita": "La limitación de edad señalada en el artículo 82 no se aplicará a los trabajos considerados como prácticas ancestrales formativas"
+    },
+    {
+      "id": "NINEZ-ART87-PROHIB",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-87",
+      "estado": "vigente",
+      "sha256_texto": "6a3449035188",
+      "cita": "1. En minas, basurales, camales, canteras e industrias extractivas de cualquier clase;"
+    },
+    {
+      "id": "NINEZ-ART382-SEMI-60",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-382",
+      "estado": "vigente",
+      "sha256_texto": "a6e17b7c3556",
+      "cita": "Si se cumpliere el sesenta por ciento de la medida socioeducativa impuesta"
+    },
+    {
+      "id": "NINEZ-ART383-ABI-80",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-383",
+      "estado": "vigente",
+      "sha256_texto": "2185bfb3fc82",
+      "cita": "Para acceder a este régimen se requiere el cumplimiento del ochenta por ciento de la medida socioeducativa."
+    },
+    {
+      "id": "NINEZ-ART385-INT-4-8",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-385",
+      "estado": "vigente",
+      "sha256_texto": "a312cc8d0f0f",
+      "cita": "3. Para los casos de delitos sancionados con pena privativa de libertad superior a diez años, se aplicará la medida de amonestación e internamiento institucional de cuatro a ocho años."
+    },
+    {
+      "id": "LOMH-ART25-A01-GT2",
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "fd0fc376d8d0",
+      "cita": "1. Haber permanecido más de dos años en el exterior y retornar de manera voluntaria o forzada."
+    },
+    {
+      "id": "LOMH-ART38-A01-GE2",
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-38",
+      "estado": "vigente",
+      "sha256_texto": "1c533d063257",
+      "cita": "a quienes hayan permanecido en el exterior por al menos dos (2) años en forma ininterrumpida, y lo acrediten mediante el certificado de movimiento migratorio o declaración juramentada"
+    },
+    {
+      "id": "LOMH-ART141-DEP-3-10A",
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-141",
+      "estado": "vigente",
+      "sha256_texto": "93cd149fd8bf",
+      "cita": "no podrá reingresar al país por un plazo de tres años contados a partir de su salida de Ecuador, salvo en las causales 2, 7, 8 y 9 de deportación, para las cuales el plazo de no retorno será de diez años."
+    },
+    {
+      "id": "LOD-ART103-JUB-300-240",
+      "norma": "ley-organica-de-las-personas-con-discapacidad",
+      "articulo_id": "art-103",
+      "estado": "vigente",
+      "sha256_texto": "5c329e6364a6",
+      "cita": "Las personas con discapacidad afiliadas al Instituto Ecuatoriano de Seguridad Social que acrediten trescientas aportaciones, sin límite de edad, tendrán derecho a una pensión que será igual al sesenta y ocho punto setenta y cinco por ciento"
+    },
+    {
+      "id": "LOD-ART126-128-SANC",
+      "norma": "ley-organica-de-las-personas-con-discapacidad",
+      "articulo_id": "art-128",
+      "estado": "vigente",
+      "sha256_texto": "68d38641969e",
+      "cita": "sanción pecuniaria de once a quince salarios básicos unificados del trabajador en general o suspensión de actividades hasta por treinta días"
+    },
+    {
+      "id": "LOPAM-ART5-65",
+      "norma": "ley-organica-de-las-personas-adultas-mayores",
+      "articulo_id": "art-5",
+      "estado": "vigente",
+      "sha256_texto": "e77da86cb612",
+      "cita": "se considera persona adulta mayor aquella que ha cumplido los 65 años de edad."
+    },
+    {
+      "id": "LOPAM-ART14-EXCEDENTE",
+      "norma": "ley-organica-de-las-personas-adultas-mayores",
+      "articulo_id": "art-14",
+      "estado": "vigente",
+      "sha256_texto": "3647ccf83a41",
+      "cita": "Si la renta o patrimonio excede de las cantidades determinadas en el inciso primero, los impuestos se pagarán únicamente por la diferencia o excedente."
+    },
+    {
+      "id": "LOPDP-ART71-LEVE",
+      "norma": "ley-organica-de-proteccion-de-datos-personales",
+      "articulo_id": "art-71",
+      "estado": "vigente",
+      "sha256_texto": "56c5814a2b19",
+      "cita": "multa de entre el 0.1% y el 0.7% calculada sobre su volumen de negocio"
+    },
+    {
+      "id": "LOPDP-ART72-GRAVE",
+      "norma": "ley-organica-de-proteccion-de-datos-personales",
+      "articulo_id": "art-72",
+      "estado": "vigente",
+      "sha256_texto": "588bcbdc3f5d",
+      "cita": "multa de entre el 0.7% y el 1% calculada sobre su volumen de negocios"
+    },
+    {
+      "id": "LOIVE-ART18-12SEM",
+      "norma": "ley-organica-que-regula-la-interrupcion-voluntaria-del-embarazo-p",
+      "articulo_id": "art-18",
+      "estado": "vigente",
+      "sha256_texto": "8cad7cb05907",
+      "cita": "el plazo para realizarlo será hasta las doce (12) semanas de gestación."
+    },
+    {
+      "id": "LOJUV-ART1-18-29",
+      "norma": "ley-organica-de-juventudes",
+      "articulo_id": "art-1",
+      "estado": "vigente",
+      "sha256_texto": "9140c2001b3c",
+      "cita": "se considera joven a todas las personas comprendidas entre los 18 y 29 años de edad."
+    },
+    {
+      "id": "LOPI-ART2-6A",
+      "norma": "ley-organica-de-la-primera-infancia",
+      "articulo_id": "art-2",
+      "estado": "vigente",
+      "sha256_texto": "acf36049df24",
+      "cita": "desde la concepción hasta antes de cumplir los seis 6 años de edad"
+    }
+  ]
+}

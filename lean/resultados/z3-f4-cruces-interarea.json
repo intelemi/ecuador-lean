@@ -1,0 +1,1012 @@
+{
+  "fase": "Fase 4B — Cruces inter-área masivos Z3 + definiciones y solapamientos sancionatorios (420/420)",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "huella_articulos_implicados": "4f4c39931678",
+  "z3_version": "5.5.0",
+  "resumen": {
+    "normas_escaneadas": 420,
+    "unidades_totales": 31380,
+    "unidades_activas_escaneadas": 30105,
+    "candidatos_evaluados_total": 39,
+    "hallazgos_previos_verificados": 120,
+    "pares_interley_previos_verificados": 67,
+    "duplicados_contra_120_previos": 0,
+    "total_nuevos_ix": 2,
+    "total_inter_area_estricto": 2,
+    "total_acumulado_proyecto": 122,
+    "por_frente": {
+      "F1_coip_sectoriales": 1,
+      "F2_cogep_coa_especiales": 1,
+      "F3_losep_ct_regimenes": 0,
+      "F4_definiciones_sanciones": 0
+    },
+    "candidatos_descartados_documentados": 37,
+    "descartados_por_motivo": {
+      "acumulacion_expresa_admin_penal": 3,
+      "ambiguedad_linguistica_sin_unsat": 2,
+      "ambito_subjetivo_o_material_disjunto": 1,
+      "ausencia_de_mandato_no_es_exoneracion": 1,
+      "conciliacion_expresa_en_texto": 10,
+      "definicion_delimitada_sin_choque_operativo": 1,
+      "derogatoria_expresa_coa_y_supuestos_no_equiparables": 3,
+      "identidad_de_infractor_y_consecuencia_no_acreditada": 1,
+      "inaplicabilidad_penal_por_art17_y_presupuestos_no_identicos": 3,
+      "instituciones_juridicas_distintas": 1,
+      "lex_specialis_o_exclusion_expresa": 3,
+      "oximoron_terminologico_sin_ambiguedad_operativa": 1,
+      "particion_exacta_sin_solapamiento": 1,
+      "rangos_traslapados_o_residual_pre_coip": 1,
+      "reforma_historica_a_codigo_derogado": 1,
+      "regimenes_sancionatorios_y_concurrencia_incompletos": 1,
+      "relojes_de_computo_e_interrupcion_distintos": 1,
+      "remision_expresa_y_residuo_derogatorio": 1,
+      "ya_modulado_constitucionalmente": 1
+    }
+  },
+  "barrido_420": {
+    "normas_escaneadas": 420,
+    "unidades_totales": 31380,
+    "unidades_activas_escaneadas": 30105,
+    "unidades_senales_por_frente": {
+      "F1_coip_sectoriales": 388,
+      "F2_cogep_coa_especiales": 173,
+      "F3_losep_ct_regimenes": 59,
+      "F4_definiciones_sanciones": 322
+    },
+    "normas_unicas_con_senales_por_frente": {
+      "F1_coip_sectoriales": 35,
+      "F2_cogep_coa_especiales": 52,
+      "F3_losep_ct_regimenes": 21,
+      "F4_definiciones_sanciones": 88
+    },
+    "total_unidades_senales_unicas": 891
+  },
+  "verificacion_no_duplicacion": {
+    "ids_previos_cargados": 120,
+    "colisiones_par_interley": 0,
+    "coexistencias_unilaterales_justificadas": [
+      {
+        "ix_id": "IX02",
+        "par_interley": "codigo-organico-administrativo:art-219 x ley-organica-de-las-personas-con-discapacidad:art-138",
+        "previos_unilaterales": [
+          "EA09"
+        ],
+        "justificacion_no_duplicado": "EA09 certificó una inconsistencia terminológica interna dentro del COA (art. 158 inc. 2 frente a arts. 133, 141, 297 y DT 11.ª del propio COA); IX02 certifica el conflicto inter-área entre COA arts. 42, 158 y 219 (A4) y LOPD 2025 arts. 131, 137 y 138 (A5) por la habilitación posterior del recurso administrativo de reposición y su término resolutivo en horas."
+      }
+    ],
+    "ids_previos_120": [
+      "CC01",
+      "CD01",
+      "CD02",
+      "CI01",
+      "CI02",
+      "CI03",
+      "CI04",
+      "CQ01",
+      "CQ02",
+      "CQ03",
+      "CQ04",
+      "CR01",
+      "CR02",
+      "CR03",
+      "CR04",
+      "CR05",
+      "D01",
+      "D02",
+      "DD01",
+      "DD02",
+      "DD03",
+      "DD04",
+      "DD05",
+      "DD06",
+      "DD07",
+      "DD08",
+      "DD09",
+      "DD10",
+      "DD11",
+      "DD12",
+      "DD13",
+      "DD14",
+      "DD15",
+      "DD16",
+      "DD17",
+      "DD18",
+      "DD19",
+      "DD20",
+      "DD21",
+      "DD22",
+      "DD23",
+      "DD24",
+      "DD25",
+      "DD26",
+      "DD27",
+      "DD28",
+      "DD29",
+      "DD30",
+      "DD31",
+      "DD32",
+      "DD33",
+      "DI01",
+      "EA01",
+      "EA02",
+      "EA03",
+      "EA04",
+      "EA05",
+      "EA06",
+      "EA07",
+      "EA08",
+      "EA09",
+      "EA10",
+      "EA11",
+      "EA12",
+      "EA13",
+      "EA14",
+      "EA15",
+      "EA16",
+      "EA17",
+      "ET01",
+      "ET02",
+      "ET03",
+      "ET04",
+      "ET05",
+      "ET06",
+      "ET07",
+      "LC01",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "RC01",
+      "RC02",
+      "RC03",
+      "RM01",
+      "RM02",
+      "RM03",
+      "RM04",
+      "RM05",
+      "RM06",
+      "RM07",
+      "RM08",
+      "RM09",
+      "RM10",
+      "RM11",
+      "RM12",
+      "RM13",
+      "RM14",
+      "RM15",
+      "RM16",
+      "RM17",
+      "RM18",
+      "RM19",
+      "RM20",
+      "RM21",
+      "RM22",
+      "RM23",
+      "T06"
+    ],
+    "pares_interley_previos_120": [
+      [
+        "codigo-civil",
+        "art-2398",
+        "ley-de-companias",
+        "art-450"
+      ],
+      [
+        "codigo-civil",
+        "art-314",
+        "codigo-de-la-ninez-y-adolescencia",
+        "art-157"
+      ],
+      [
+        "codigo-civil",
+        "art-316",
+        "codigo-de-la-ninez-y-adolescencia",
+        "art-159"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "codigo-organico-general-de-procesos",
+        "art-245"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "codigo-organico-general-de-procesos",
+        "art-246"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "codigo-organico-general-de-procesos",
+        "art-248"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "codigo-organico-general-de-procesos",
+        "art-73"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "codigo-organico-general-de-procesos",
+        "art-78"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "ley-del-sistema-ecuatoriano-de-la-calidad",
+        "art-53-3"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "ley-del-sistema-ecuatoriano-de-la-calidad",
+        "art-56"
+      ],
+      [
+        "codigo-civil",
+        "art-33",
+        "ley-del-sistema-ecuatoriano-de-la-calidad",
+        "art-56-3"
+      ],
+      [
+        "codigo-civil",
+        "art-37",
+        "ley-organica-del-servicio-publico",
+        "art-43-innum-1"
+      ],
+      [
+        "codigo-civil",
+        "art-37",
+        "ley-organica-del-servicio-publico",
+        "disposicion-general-decima-primera"
+      ],
+      [
+        "codigo-civil",
+        "art-38",
+        "ley-organica-del-servicio-publico",
+        "art-43-innum-1"
+      ],
+      [
+        "codigo-civil",
+        "art-38",
+        "ley-organica-del-servicio-publico",
+        "disposicion-general-decima-primera"
+      ],
+      [
+        "codigo-de-comercio",
+        "art-3",
+        "ley-de-camaras-de-comercio",
+        "art-8"
+      ],
+      [
+        "codigo-de-comercio",
+        "art-726",
+        "codigo-organico-monetario-y-financiero",
+        "libro-iii-ley-general-de-seguros-codific--art-42"
+      ],
+      [
+        "codigo-del-trabajo",
+        "art-568",
+        "ley-organica-de-empresas-publicas",
+        "art-29"
+      ],
+      [
+        "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+        "art-508",
+        "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+        "art-27"
+      ],
+      [
+        "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+        "disposicion-transitoria-tercera",
+        "constitucion-de-la-republica-del-ecuador",
+        "disposicion-transitoria-primera"
+      ],
+      [
+        "codigo-organico-monetario-y-financiero",
+        "art-13-2",
+        "ley-organica-de-la-funcion-legislativa",
+        "art-95-2"
+      ],
+      [
+        "codigo-organico-monetario-y-financiero",
+        "art-47-3",
+        "ley-organica-de-la-funcion-legislativa",
+        "art-95-2"
+      ],
+      [
+        "codigo-tributario",
+        "art-103",
+        "ley-de-regimen-tributario-interno",
+        "art-111"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-138",
+        "ley-organica-de-la-funcion-legislativa",
+        "art-64"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-138",
+        "ley-organica-de-la-funcion-legislativa",
+        "art-8"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-230",
+        "ley-organica-del-servicio-publico",
+        "art-12"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-66",
+        "ley-de-ejercicio-profesional-de-los-choferes-profesionales",
+        "art-2"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-76",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "art-207"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-76",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "art-278"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-76",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "art-279"
+      ],
+      [
+        "constitucion-de-la-republica-del-ecuador",
+        "art-76",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "art-330"
+      ],
+      [
+        "ley-de-regimen-tributario-interno",
+        "art-106",
+        "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+        "disposicion-general-primera"
+      ],
+      [
+        "ley-de-regimen-tributario-interno",
+        "art-9-3",
+        "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+        "disposicion-general-decima"
+      ],
+      [
+        "ley-de-regimen-tributario-interno",
+        "art-9-3",
+        "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+        "disposicion-general-sexta"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-24",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-21"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-24",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-30"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-24",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-37"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-24",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-38"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-24",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "disposicion-transitoria-decima-cuarta"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-32",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-21"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-32",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-30"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-32",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-37"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-32",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-38"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-32",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "disposicion-transitoria-decima-cuarta"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-21"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-30"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-37"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-38"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "disposicion-transitoria-decima-cuarta"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-39",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-21"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-39",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-30"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-39",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-37"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-39",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-38"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "art-39",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "disposicion-transitoria-decima-cuarta"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "disposicion-transitoria-decima-sexta",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-21"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "disposicion-transitoria-decima-sexta",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-30"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "disposicion-transitoria-decima-sexta",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-37"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "disposicion-transitoria-decima-sexta",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "art-38"
+      ],
+      [
+        "ley-de-seguridad-social-de-la-policia-nacional",
+        "disposicion-transitoria-decima-sexta",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "disposicion-transitoria-decima-cuarta"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "art-14",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "art-2",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "art-21",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "disposicion-derogatoria-unica",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "disposicion-general-decima",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "disposicion-general-novena",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "disposicion-reformatoria-servicio-publico-cuarta",
+        "ley-organica-del-servicio-publico",
+        "art-28"
+      ],
+      [
+        "ley-organica-del-servicio-exterior",
+        "art-128",
+        "ley-organica-del-servicio-publico",
+        "art-30"
+      ]
+    ]
+  },
+  "hallazgos": [
+    {
+      "id": "IX01",
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "frente_key": "F1_coip_sectoriales",
+      "tipo_choque": "INCOMPATIBILIDAD_DEONTICA_EXCEPCION_FAMILIAR",
+      "titulo": "Excepción familiar contra la expulsión penal de extranjeros: antigüedad mínima de 2 años (COIP art. 61 num. 2) vs. simple anterioridad al delito (LOMH art. 147 inc. 2)",
+      "inter_area": true,
+      "areas": "A4 x A5",
+      "norma_a": "codigo-organico-integral-penal",
+      "titulo_a": "Código Orgánico Integral Penal",
+      "area_a": "A4",
+      "jerarquia_a": 3,
+      "articulo_a": "art-61",
+      "idx_a": 65,
+      "estado_a": "vigente",
+      "cita_literal_a": "Acredite vínculos familiares con personas ecuatorianas o extranjeras residentes en el país dentro del primer grado de consanguinidad, o haya contraído matrimonio o registrada unión de hecho con una persona ecuatoriana o extranjera residente en Ecuador con al menos dos (2) años de anterioridad al cometimiento del delito.",
+      "articulos_a_aux": [],
+      "norma_b": "ley-organica-de-movilidad-humana",
+      "titulo_b": "Ley Orgánica de Movilidad Humana",
+      "area_b": "A5",
+      "jerarquia_b": 3,
+      "articulo_b": "art-147",
+      "idx_b": 178,
+      "estado_b": "vigente",
+      "cita_literal_b": "No se dispondrá la expulsión en los casos en que la persona extranjera, con anterioridad a la fecha del cometimiento de la infracción, haya contraído matrimonio, se le haya reconocido una unión de hecho con una persona ecuatoriana o tenga hijas o hijos ecuatorianos.",
+      "articulos_b_aux": [],
+      "supuesto_comun": "Persona extranjera condenada en sentencia penal por un delito sancionado con pena privativa de libertad no comprendido en el catálogo de delitos excluidos del inciso final de COIP art. 61, fuera de grave conmoción interna, sin necesidades de protección internacional ni hijos ecuatorianos, que contrajo matrimonio o unión de hecho reconocida con una persona ecuatoriana con anterioridad al delito pero con menos de 2 años (24 meses) de antigüedad.",
+      "resumen_choque": "Ambas disposiciones son leyes orgánicas vigentes (jerarquía art. 425 = 3) que regulan la misma institución jurídica (expulsión judicial penal, LOMH art. 147 inc. 1 remite expresamente a la ley penal). Para un matrimonio celebrado 1 meses antes del delito (0 < m < 24), LOMH art. 147 inc. 2 prohíbe disponer la expulsión («No se dispondrá la expulsión») por bastar la simple anterioridad, mientras COIP art. 61 num. 2 excluye la excepción y manda ordenar obligatoriamente la expulsión («corresponderá al juez competente ordenar la expulsión»).",
+      "via_interpretativa": "En sede judicial puede conciliarse invocando el principio de favorabilidad penal (Const. art. 76 num. 5) a favor de la excepción más amplia de la LOMH, o la especialidad/reforma penal posterior del COIP; ninguna derogatoria expresa elimina la regla contrapuesta y la antinomia textual entre dos leyes orgánicas vigentes sobre la misma expulsión judicial subsiste.",
+      "parametros_parseados": {
+        "coip_min_meses_matrimonio": 24,
+        "lomh_min_meses_matrimonio": 0,
+        "testigo_meses_previos": 1
+      },
+      "z3": {
+        "tipo_modelo": "incompatibilidad_deontica_con_testigo_sat",
+        "unidad": "meses_previos_matrimonio",
+        "regla_coip": "excepcion_matrimonio <=> meses >= 24",
+        "regla_lomh": "excepcion_matrimonio <=> meses > 0",
+        "resultado_base": "SAT",
+        "testigo_contradictorio": {
+          "meses_previos_matrimonio": 1,
+          "coip_ordena_expulsion": true,
+          "lomh_prohibe_expulsion": true,
+          "tiene_hijos_ecuatorianos": false
+        },
+        "testigo_meses": 1,
+        "mutacion_hijos_ecuatorianos": "UNSAT",
+        "mutacion_coip_minimo_0": "UNSAT",
+        "contramutacion_coip_12_meses": "SAT",
+        "testigo_contramutacion_meses": 1
+      }
+    },
+    {
+      "id": "IX02",
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "frente_key": "F2_cogep_coa_especiales",
+      "tipo_choque": "CONFLICTO_TEXTUAL_EXCLUSIVIDAD_Y_UNIDADES_COA",
+      "titulo": "Tensión textual de exclusividad impugnatoria y tipado de términos: COA arts. 42, 158 y 219 (2017) vs. recurso de reposición y término en horas de LOPD art. 138 (2025)",
+      "inter_area": true,
+      "areas": "A4 x A5",
+      "norma_a": "codigo-organico-administrativo",
+      "titulo_a": "Código Orgánico Administrativo",
+      "area_a": "A4",
+      "jerarquia_a": 3,
+      "articulo_a": "art-219",
+      "idx_a": 218,
+      "estado_a": "vigente",
+      "cita_literal_a": "Clases de recursos. Se prevén los siguientes recursos: apelación y extraordinario de revisión.",
+      "articulos_a_aux": [
+        {
+          "articulo_id": "art-42",
+          "idx": 41,
+          "ancla": "Para la impugnación de actos administrativos, en vía administrativa y, para el procedimiento coactivo, se aplicarán únicamente las normas previstas en este Código."
+        },
+        {
+          "articulo_id": "art-158",
+          "idx": 157,
+          "ancla": "Los términos solo pueden fijarse en días y los plazos en meses o en años."
+        }
+      ],
+      "norma_b": "ley-organica-de-las-personas-con-discapacidad",
+      "titulo_b": "Ley Orgánica de las Personas con Discapacidad",
+      "area_b": "A5",
+      "jerarquia_b": 3,
+      "articulo_b": "art-138",
+      "idx_b": 137,
+      "estado_b": "vigente",
+      "cita_literal_b": "El recurso de reposición debe proponerse en el término de tres días, ante el mismo organismo que la pronunció, quien la resolverá en el término de cuarenta y ocho horas.",
+      "articulos_b_aux": [
+        {
+          "articulo_id": "art-131",
+          "idx": 130,
+          "ancla": "Las instituciones rectoras de la Función Ejecutiva, en el marco de sus competencias y atribuciones, conocerán, tramitarán y resolverán, según corresponda, los reclamos administrativos con respecto a la existencia o amenaza de vulneración de derechos de las personas con discapacidad."
+        },
+        {
+          "articulo_id": "art-137",
+          "idx": 136,
+          "ancla": "La autoridad administrativa pronunciará su resolución definitiva en la misma audiencia o dentro de los dos días hábiles siguientes y en este caso se notificará a los intervinientes en las veinticuatro horas siguientes."
+        },
+        {
+          "articulo_id": "disposicion-derogatoria-segunda",
+          "idx": 156,
+          "ancla": "Deróguense otras disposiciones generales y especiales que se opongan a esta Ley Orgánica de las Personas con Discapacidad."
+        }
+      ],
+      "supuesto_comun": "Impugnación en vía administrativa de la resolución definitiva dictada por la autoridad administrativa dentro del procedimiento de acción administrativa de protección de derechos de personas con discapacidad (LOPD arts. 131, 137 y 138, distinto del procedimiento sancionador general).",
+      "resumen_choque": "Pese a que COA art. 42 inc. final (2017, jer=3) ordena aplicar «únicamente las normas previstas en este Código» para la impugnación de actos administrativos en vía administrativa, COA art. 219 restringe los recursos al catálogo cerrado ['apelacion', 'extraordinario_revision'] y COA art. 158 limita los términos únicamente a ['dias'], la LOPD promulgada en julio de 2025 (jer=3) habilita expresamente el recurso administrativo de «reposicion» ante el mismo órgano (3 días) y fija su resolución en un «término» de 48 horas, sin reformar COA arts. 42, 158 ni 219.",
+      "via_interpretativa": "Por ser ley orgánica posterior (2025 vs. 2017) y especial para la protección administrativa de derechos de personas con discapacidad —respaldada además por su Disposición Derogatoria Segunda—, la vía interpretativa más sólida admite la eficacia sectorial de la reposición en ese procedimiento especial; sin embargo, la cláusula absoluta de exclusividad («únicamente») de COA art. 42 inc. final y la prohibición de términos en horas de COA art. 158 permanecen literalmente intactas, configurando un conflicto textual directo entre dos leyes orgánicas vigentes.",
+      "parametros_parseados": {
+        "coa_recursos_parseados": [
+          "apelacion",
+          "extraordinario_revision"
+        ],
+        "coa_exclusividad_parseada": true,
+        "coa_unidades_termino_parseadas": [
+          "dias"
+        ],
+        "lopd_recurso_parseado": "reposicion",
+        "lopd_interposicion_dias": 3,
+        "lopd_resolucion_valor": 48,
+        "lopd_resolucion_unidad": "horas"
+      },
+      "z3": {
+        "tipo_modelo": "exclusion_catalogo_cerrado_y_unidad_termino_unsat",
+        "recursos_coa_parseados": [
+          "apelacion",
+          "extraordinario_revision"
+        ],
+        "exclusividad_coa_parseada": true,
+        "recurso_lopd_parseado": "reposicion",
+        "unidades_termino_coa_parseadas": [
+          "dias"
+        ],
+        "unidad_resolucion_lopd_parseada": "horas",
+        "resultado_base": "UNSAT",
+        "resultado_base_unidad_termino": "UNSAT",
+        "mutacion_sin_exclusividad": "SAT",
+        "mutacion_incluir_reposicion": "SAT",
+        "mutacion_permitir_horas": "SAT",
+        "contramutacion_recurso_reconsideracion": "UNSAT",
+        "contramutacion_unidad_minutos": "UNSAT"
+      }
+    }
+  ],
+  "descartados": [
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "inaplicabilidad_penal_por_art17_y_presupuestos_no_identicos",
+      "normas": "COIP arts. 17 y 218 vs. Ley de Derechos y Amparo al Paciente art. 13",
+      "supuesto": "Desatención de emergencia médica con fallecimiento (13–16 años vs. 4–6 años)",
+      "motivo_detalle": "COIP art. 17 y DD 26.ª privan de validez jurídica a penas externas (salvo excepciones); además COIP 218 exige capacidad efectiva de atender y causalidad directa no acreditadas como idénticas en LDAP art. 13. Residuo de depuración legislativa, no contradicción penal operativa."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "inaplicabilidad_penal_por_art17_y_presupuestos_no_identicos",
+      "normas": "COIP arts. 17 y 217-1 vs. Ley de Medicamentos Genéricos art. 20",
+      "supuesto": "Importación de medicamentos que incumplen normas de calidad/eficacia (5–7 años vs. 6 meses–1 año)",
+      "motivo_detalle": "COIP art. 17 y DD 26.ª privan de validez a la pena externa; además el incumplimiento genérico de normas de calidad/eficacia de art. 20 no equivale biunívocamente a cada modalidad típica de COIP art. 217-1."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "inaplicabilidad_penal_por_art17_y_presupuestos_no_identicos",
+      "normas": "COIP arts. 17 y 298 num. 15 vs. Ley de Pasantías en el Sector Empresarial art. 9",
+      "supuesto": "Deducciones ficticias por pasantías (5–7 años vs. 6 meses–2 años en reincidencia)",
+      "motivo_detalle": "COIP art. 17 y DD 26.ª desplazan la pena externa; además Ley de Pasantías art. 9 exige reincidencia previa y COIP art. 298.15 exige finalidad tributaria y autoría individual."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "instituciones_juridicas_distintas",
+      "normas": "COIP art. 61 vs. Ley Orgánica de Movilidad Humana art. 141-b",
+      "supuesto": "Expulsión judicial penal (10 años) vs. deportación administrativa migratoria en conmoción interna (40 años)",
+      "motivo_detalle": "Regulan instituciones jurídicas diferenciadas con autoridades y presupuestos distintos (expulsión judicial post-condena por juez de garantías penitenciarias vs. deportación migratoria administrativa desde prisión preventiva); LOMH art. 147 separa expresamente la expulsión penal."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "remision_expresa_y_residuo_derogatorio",
+      "normas": "COGEP arts. 322 num. 3 y 333 num. 3 vs. Código Tributario arts. 287–288",
+      "supuesto": "Contestación de tercería excluyente en coactiva tributaria (15 vs. 10 días y fase probatoria)",
+      "motivo_detalle": "El propio Código Tributario art. 222-a remite expresamente al COGEP y COGEP DD 14.ª deroga disposiciones incompatibles; CT arts. 287–288 constituyen residuos procesales ligados a las remisiones rotas DD11–DD14."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "derogatoria_expresa_coa_y_supuestos_no_equiparables",
+      "normas": "COA arts. 42, 219, 224, 230, 232 y DD 1.ª vs. LORCPM arts. 67–68",
+      "supuesto": "Plazos de apelación (10 vs. 20 días), resolución (1 mes vs. 60 días) y revisión (1 vs. 3 años)",
+      "motivo_detalle": "COA DD 1.ª y DD 9.ª derogaron recursos administrativos preexistentes; además LORCPM art. 64-1 remite al COA, DG 1.ª fija supletoriedad y la revisión del COA computa desde notificación (solo causal 1) mientras LORCPM computa desde firmeza."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "relojes_de_computo_e_interrupcion_distintos",
+      "normas": "COA arts. 245–247 y DD 1.ª vs. LORCPM art. 70",
+      "supuesto": "Prescripción sancionadora (1/3/5 años vs. 4 años potestad y 8 años sanciones)",
+      "motivo_detalle": "Los inicios de cómputo difieren (comisión en COA art. 245 vs. conocimiento en LORCPM art. 70; estado firme en COA art. 247) y LORCPM contempla interrupciones propias; una sola variable temporal no demuestra contradicción operativa."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "derogatoria_expresa_coa_y_supuestos_no_equiparables",
+      "normas": "COA arts. 42, 224, 230 y DD 1.ª vs. LOREG Galápagos art. 110",
+      "supuesto": "Término de apelación administrativa sancionadora en Galápagos (10 vs. 15 días)",
+      "motivo_detalle": "Precepto anterior al COA afectado por COA DD 1.ª y art. 42 inc. final; conservación editorial en texto consolidado no acredita vigencia operativa concurrente."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "derogatoria_expresa_coa_y_supuestos_no_equiparables",
+      "normas": "COA arts. 42, 224 y DD 1.ª vs. Ley Orgánica de Prevención Integral de Drogas art. 42",
+      "supuesto": "Término de apelación administrativa sancionadora (10 vs. 3 días término)",
+      "motivo_detalle": "Precepto de 2015 anterior al COA (2017) alcanzado por COA DD 1.ª y art. 42 inc. final sin acreditación de restablecimiento legislativo específico posterior."
+    },
+    {
+      "frente": "Frente 3 — LOSEP / CT / IESS vs. Regímenes Especiales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "LOCH (2023) arts. 22–24 vs. COFJ art. 97 nums. 4, 7 y 9",
+      "supuesto": "Licencias remuneradas de paternidad (15 vs. 10 días), adopción (30 vs. 15 días) y lactancia (15 vs. 12 meses)",
+      "motivo_detalle": "Las Disposiciones Generales 1.ª, 9.ª y 10.ª y la DD Única de la propia LOCH resuelven expresamente la concurrencia: aplican a todas las funciones del Estado y desplazan todo régimen especial menos favorable (además adopción difiere en fecha de inicio: egresamiento vs. entrega legal)."
+    },
+    {
+      "frente": "Frente 3 — LOSEP / CT / IESS vs. Regímenes Especiales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "LOCH (2023) arts. 22 y 24 vs. Ley Orgánica de Personal y Disciplina FF.AA. art. 164 nums. 3 y 6",
+      "supuesto": "Permisos remunerados militares de paternidad (15 vs. 10 días) y adopción (30 vs. 15 días)",
+      "motivo_detalle": "Misma cláusula legal expresa de conciliación en LOCH DG 1.ª, 9.ª, 10.ª y DD Única que prevalece sobre regímenes especiales menos favorables."
+    },
+    {
+      "frente": "Frente 3 — LOSEP / CT / IESS vs. Regímenes Especiales",
+      "motivo_clase": "ausencia_de_mandato_no_es_exoneracion",
+      "normas": "LOSEP art. 64 (> 25 servidores) vs. LOPD 2025 arts. 52–53 (>= 25 trabajadores y tope 25 % sustitutos)",
+      "supuesto": "Entidad pública con exactamente 25 servidores permanentes",
+      "motivo_detalle": "Que LOSEP art. 64 obligue desde N > 25 no implica una exoneración ni prohibición en N = 25; LOPD 2025 amplía válidamente el piso protector a N >= 25 (y añade tope de sustitutos sin contradecir mandato previo)."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "identidad_de_infractor_y_consecuencia_no_acreditada",
+      "normas": "Código del Trabajo art. 42 num. 33 y LOSEP art. 64 vs. LOPD 2025 art. 128 num. 3",
+      "supuesto": "Sanciones por incumplimiento de la cuota del 4 % de inclusión laboral (10 / 1 / 5 vs. 11–15 SBU)",
+      "motivo_detalle": "Difieren periodicidad (multa mensual CT vs. sanción individual LOPD), sujeto sancionado (empleador vs. autoridad nominadora con imputabilidad personal), bases de cálculo y alternativa de suspensión de 30 días, además de concurrir COA art. 259 y LOPD art. 129."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "regimenes_sancionatorios_y_concurrencia_incompletos",
+      "normas": "LOPD 2025 art. 127 num. 1 vs. Ley Orgánica de Aviación Civil 2026 art. 162 num. 24",
+      "supuesto": "Incumplimiento de tarifa aérea preferencial del 50 % (6–10 SBU / 15 días vs. 11–20 SBU / 3 meses)",
+      "motivo_detalle": "Difieren las sanciones alternativas (suspensión de actividades vs. suspensión de título habilitante aeronáutico), los artículos sustantivos (LOPD 87 vs. LOAC 127), la especialidad sectorial aeronáutica y operan las reglas de concurrencia de COA art. 259 y LOPD art. 129."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "particion_exacta_sin_solapamiento",
+      "normas": "COIP arts. 299–302 vs. COPCI art. 190 lits. n–o",
+      "supuesto": "Umbrales cuantitativos en SBU de contrabando (10 SBU) y defraudación/receptación aduanera (150 SBU)",
+      "motivo_detalle": "Partición matemática exacta sin brecha ni traslape: COPCI 190.n cubre <= 150 SBU y COIP 299/300/302 cubren > 150 SBU; COPCI 190.o cubre < 10 SBU y COIP 301 cubre >= 10 SBU."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "Constitución art. 396 inc. 4 y COA Ambiental art. 305 vs. COIP art. 16 num. 4",
+      "supuesto": "Imprescriptibilidad de acciones y penas por daños ambientales",
+      "motivo_detalle": "COIP art. 16 num. 4 incorpora expresamente «las acciones legales por daños ambientales» como imprescriptibles tanto en la acción como en la pena."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "Constitución art. 77 num. 9 y LOGJCC art. 43 num. 8 vs. COIP art. 541",
+      "supuesto": "Caducidad de prisión preventiva (prisión 6 meses / reclusión 1 año vs. <= 5 años / > 5 años)",
+      "motivo_detalle": "COIP art. 541 num. 4 establece la regla de equivalencia expresa: delitos con pena > 5 años equivalen a reclusión y los restantes a prisión."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "acumulacion_expresa_admin_penal",
+      "normas": "COIP art. 260 vs. Ley de Minería art. 57",
+      "supuesto": "Actividad minera ilegal (pena privativa COIP vs. multa administrativa 200–500 RBU y decomiso ARCOM)",
+      "motivo_detalle": "Ley de Minería art. 57 dispone expresamente que la sanción administrativa opera «sin perjuicio de las aplicables en los ámbitos ambiental, tributario o penal»."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "acumulacion_expresa_admin_penal",
+      "normas": "COIP art. 218 vs. Ley Orgánica de Salud arts. 186 y 247",
+      "supuesto": "Desatención de emergencia médica (delito penal COIP vs. multa administrativa 10 SBU + clausura LOS)",
+      "motivo_detalle": "Sanciones de distinta naturaleza jurídica (penal personal vs. administrativa sanitaria sobre el establecimiento), acumulables sin incompatibilidad lógica."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "acumulacion_expresa_admin_penal",
+      "normas": "COIP art. 317 vs. Ley de Lavado de Activos (2024) arts. 84 y 87",
+      "supuesto": "Ingreso/egreso no declarado de divisas >= USD 10.000 (multa aduanera 30 % / 50 % vs. delito de lavado)",
+      "motivo_detalle": "Ley de Lavado art. 87 prevé expresamente la multa administrativa aduanera «sin perjuicio de que se continúe con las acciones penales en caso de existir delito»."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "reforma_historica_a_codigo_derogado",
+      "normas": "Ley de Control Tributario y Financiero art. 82 y Ley de Donación y Trasplante DR 2.ª–3.ª vs. COIP",
+      "supuesto": "Cláusulas reformatorias que insertaban tipos penales en el Código Penal de 1971",
+      "motivo_detalle": "No constituyen tipos penales autónomos vigentes, sino disposiciones reformatorias históricas incorporadas al Código Penal de 1971 derogado íntegramente por COIP DD 1.ª."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "LOTTTSV DT 81.ª y DT 3.ª-2 vs. COIP arts. 388–392",
+      "supuesto": "Eliminación de reducción de puntos en contravenciones de tránsito de tercera a séptima clase",
+      "motivo_detalle": "El texto vigente de COIP arts. 388–392 ya suprimió la reducción de puntos y conserva únicamente la multa pecuniaria, en concordancia con LOTTTSV."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "ambito_subjetivo_o_material_disjunto",
+      "normas": "COIP art. 391 num. 13 vs. LOPD (2025) art. 127 num. 1",
+      "supuesto": "Incumplimiento de tarifa preferencial en transporte terrestre (0,10 SBU al conductor vs. 6–10 SBU administrativo)",
+      "motivo_detalle": "COIP art. 391.13 tipifica contravención penal personal del conductor de transporte masivo; LOPD art. 127.1 sanciona administrativamente al prestador/operador."
+    },
+    {
+      "frente": "Frente 1 — COIP vs. Sectoriales",
+      "motivo_clase": "rangos_traslapados_o_residual_pre_coip",
+      "normas": "COIP art. 330 vs. Ley de Ejercicio Profesional de la Ingeniería Civil art. 4",
+      "supuesto": "Ejercicio sin título de ingeniería civil (6–24 meses COIP vs. 6–12 meses + 1 SMV LEPIC)",
+      "motivo_detalle": "Los intervalos [6, 12] y [6, 24] meses se traslapan en todo [6, 12] y LEPIC remite al Código Penal/CPP derogados; además opera COIP art. 17."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "LODC art. 86 vs. COFJ arts. 208 y 225",
+      "supuesto": "Apelación de sentencias de jueces de contravenciones en materia de consumidor ante jueces de garantías penales",
+      "motivo_detalle": "COFJ art. 225 num. 7 asigna expresamente a los jueces de garantías penales la competencia para conocer las apelaciones de contravenciones de la LODC."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "lex_specialis_o_exclusion_expresa",
+      "normas": "COA art. 134 vs. Ley Orgánica de la Contraloría General del Estado arts. 56–72 y 85",
+      "supuesto": "Caducidad (7 años), recurso de revisión (60 días) y denegación tácita en control de recursos públicos",
+      "motivo_detalle": "COA art. 134 excluye expresamente de su ámbito «los procedimientos derivados del control de recursos públicos»."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "lex_specialis_o_exclusion_expresa",
+      "normas": "COA arts. 158, 207 vs. Código Tributario arts. 12, 132 y 134",
+      "supuesto": "Cómputo de plazos en días hábiles, plazo de resolución de reclamos (120 días) y silencio tributario",
+      "motivo_detalle": "Régimen especial tributario expresamente preservado para reclamos tributarios (CT art. 12 y COA art. 134); sin choque operativo con la regla administrativa general."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "ya_modulado_constitucionalmente",
+      "normas": "Ley de Inquilinato art. 42 inc. 2 vs. COGEP arts. 256 y 333 num. 6",
+      "supuesto": "Consignación previa de pensiones adeudadas como condición para apelar sentencia de inquilinato",
+      "motivo_detalle": "Unidad ya registrada como estado `modulado` en el corpus consolidado; se descarta para evitar falsos positivos sobre normas ya moduladas."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "Ley de Propiedad Horizontal art. 13 vs. COGEP art. 347",
+      "supuesto": "Carácter de título ejecutivo de la liquidación de expensas aprobada en asamblea",
+      "motivo_detalle": "COGEP art. 347 num. 8 habilita expresamente como títulos ejecutivos los demás a los que otras leyes otorguen tal carácter."
+    },
+    {
+      "frente": "Frente 2 — COGEP y COA vs. Procedimientos Especiales",
+      "motivo_clase": "oximoron_terminologico_sin_ambiguedad_operativa",
+      "normas": "COA arts. 158–159 vs. LORCPM art. 21",
+      "supuesto": "Expresión «término de sesenta (60) días calendario» para autorizar concentraciones económicas",
+      "motivo_detalle": "Aunque COA art. 159 define término en días hábiles, la calificación expresa «días calendario» en LORCPM art. 21 desambigua el cómputo en el caso concreto."
+    },
+    {
+      "frente": "Frente 3 — LOSEP / CT / IESS vs. Regímenes Especiales",
+      "motivo_clase": "lex_specialis_o_exclusion_expresa",
+      "normas": "LOSEP art. 92 (90 días término) vs. COFJ art. 106, COESCOP art. 56 y Ley FF.AA. art. 262",
+      "supuesto": "Plazos distintos de prescripción disciplinaria entre régimen general LOSEP y carreras especiales",
+      "motivo_detalle": "LOSEP art. 3 y Const. arts. 160 y 181 remiten las carreras judicial, policial y militar a sus propias leyes orgánicas en materia disciplinaria."
+    },
+    {
+      "frente": "Frente 3 — LOSEP / CT / IESS vs. Regímenes Especiales",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "LOSEP art. 81 (jubilación obligatoria 70 años) vs. LOES art. 150-1",
+      "supuesto": "Permanencia de docentes universitarios adultos mayores tras cumplir 70 años",
+      "motivo_detalle": "El propio inciso final de LOSEP art. 81 exceptúa expresamente a las Instituciones del Sistema de Educación Superior de la jubilación obligatoria por edad."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "definicion_delimitada_sin_choque_operativo",
+      "normas": "Ley Orgánica de las Juventudes arts. 1 y 4 (18–29 años) vs. Ley de Emprendimiento art. 9 lit. b (18–35 años)",
+      "supuesto": "Rango etario de personas jóvenes (18–29 vs. 18–35 años)",
+      "motivo_detalle": "LOJ delimita expresamente «Para efectos de la presente Ley» (18–29) y Emprendimiento art. 9.b fija un segmento ampliado de beneficiarios de líneas de crédito (18–35) sin consecuencias incompatibles sobre un mismo acto."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "ambiguedad_linguistica_sin_unsat",
+      "normas": "Código Civil art. 21 vs. Código de la Niñez y Adolescencia art. 4",
+      "supuesto": "Clasificación de niño/niña, impúber y adolescente (7/12/18 años)",
+      "motivo_detalle": "CC art. 21 denomina igualmente «niña o niño» al impúber hasta los 12 años y la preposición «hasta» admite lectura armónica con CNA art. 4."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "Código del Trabajo art. 285 vs. Ley de Defensa del Artesano art. 2",
+      "supuesto": "Definición operativa de artesano y límites de taller artesanal (15 operarios y 5 aprendices)",
+      "motivo_detalle": "Ambas normas coinciden exactamente en el máximo de 15 operarios y 5 aprendices, y CT art. 285 remite el tope de capital a la ley."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "ambiguedad_linguistica_sin_unsat",
+      "normas": "Constitución art. 36 y LOPAM art. 5 (>= 65 años) vs. LOTTTSV arts. 48, 94, 201 y COIP art. 391.13",
+      "supuesto": "Fraseo «personas adultas mayores de 65 años de edad»",
+      "motivo_detalle": "Construcción sintáctica idiomática española («adultas mayores» + aposición explicativa «de 65 años»); no prueba exclusión de los 65 años exactos."
+    },
+    {
+      "frente": "Frente 4 — Definiciones y Solapamientos Sancionatorios Inter-Ley",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "normas": "Código del Trabajo arts. 134 y 156 vs. Código de la Niñez y Adolescencia art. 95",
+      "supuesto": "Sanciones pecuniarias por violación de prohibiciones de trabajo infantil y adolescente",
+      "motivo_detalle": "CT arts. 134 y 156 remiten expresamente a la multa prevista en CNA art. 95 (USD 200–1.000), manteniendo coherencia inter-ley."
+    }
+  ]
+}

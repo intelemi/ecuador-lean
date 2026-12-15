@@ -1,0 +1,594 @@
+{
+  "bloque": "3E",
+  "area": "A5_constitucional_territorial_derechos",
+  "huella_corpus": "2f1dd56f5159",
+  "z3_version": "5.5.0",
+  "total_normas_area": 137,
+  "total_unidades_area": 5521,
+  "no_duplicacion_previa": {
+    "artefactos_historicos_verificados": 7,
+    "ids_historicos_verificados": 91,
+    "ids_con_pares_no_vacios": 91,
+    "conjunto_exacto_91_verificado": true,
+    "no_duplicacion_previa_verificada": true
+  },
+  "hallazgos_confirmados": 3,
+  "mutaciones_z3_verificadas": 3,
+  "mutaciones_z3": [
+    {
+      "id": "MUT_EA12",
+      "hallazgo": "EA12",
+      "propiedad_original": "desacuerdo(const=absoluta_techo_lofl8, lofl=calificada_2_3)",
+      "resultado_original": "SAT",
+      "mutacion": "cambiar parametro modo_lofl a absoluta_techo_lofl8",
+      "resultado_mutacion": "UNSAT",
+      "contramutacion_restaurada": "SAT",
+      "verificada": true
+    },
+    {
+      "id": "MUT_EA13",
+      "hallazgo": "EA13",
+      "propiedad_original": "inversion_monotonicidad(tarifa=400_decimas_ctv, umbral=35000)",
+      "resultado_original": "SAT",
+      "mutacion": "ajustar umbral_piso_20k a punto de cruce real 50000",
+      "resultado_mutacion": "UNSAT",
+      "contramutacion_restaurada": "SAT",
+      "verificada": true
+    },
+    {
+      "id": "MUT_EA14",
+      "hallazgo": "EA14",
+      "propiedad_original": "solapamiento_hecho_unico(art278_incluye_artistas=True)",
+      "resultado_original": "SAT",
+      "mutacion": "suprimir artistas internacionales de art. 278 num. 9 cuantificando sobre todas las conductas de hecho unico",
+      "resultado_mutacion": "UNSAT",
+      "contramutacion_restaurada": "SAT",
+      "control_evento_mixto_dos_hechos": "SAT",
+      "verificada": true
+    }
+  ],
+  "escalas_limpias_verificadas": 6,
+  "candidatos_descartados_total": 19,
+  "candidatos_descartados_por_metodo": {
+    "z3_sat": 9,
+    "duda_interpretativa": 3,
+    "analisis_textual": 5,
+    "lex_specialis": 1,
+    "no_duplicacion_previa": 1
+  },
+  "anomalias": [
+    {
+      "id": "EA12",
+      "tipo": "divergencia_normativa_mayoria_legislativa",
+      "calificacion": "divergencia_normativa_literal_acreditada",
+      "titulo": "Mayoría para ratificar un proyecto ante objeción parcial presidencial: mayoría absoluta (Constitución art. 138 inc. 3) vs. mayoría calificada 2/3 (LOFL art. 64 inc. 3)",
+      "normas": [
+        "constitucion-de-la-republica-del-ecuador",
+        "ley-organica-de-la-funcion-legislativa"
+      ],
+      "articulos": [
+        "constitucion-de-la-republica-del-ecuador:art-138",
+        "ley-organica-de-la-funcion-legislativa:art-64",
+        "ley-organica-de-la-funcion-legislativa:art-8"
+      ],
+      "resumen": "El art. 138 inc. 3 de la Constitución vigente exige «mayoría absoluta» para ratificar un proyecto frente a objeción parcial presidencial, mientras el art. 64 inc. 3 de la LOFL vigente sigue exigiendo «mayoría calificada» (2/3, art. 8 num. 3). Para toda Asamblea con N >= 10 (probado sin cota superior en Z3 y Lean 4), existe una franja no vacía de votos donde los umbrales discrepan (p. ej. 70–91 en N=137; 77–100 en N=151). Se documenta expresamente que la divergencia es textual entre textos vigentes del corpus, mientras la regla de supremacía del art. 425 CRE otorga prevalencia jurídica a la Constitución.",
+      "supuestos_juridicos": [
+        "Mismo órgano (Pleno de la Asamblea Nacional), mismo plazo (30 días) y mismo acto (ratificación en un solo debate ante objeción parcial).",
+        "Verificado para ambas lecturas de redondeo de mayoría absoluta (⌊N/2⌋+1 y ⌈N/2+1⌉) y probado universalmente sin cota superior para todo N >= 10.",
+        "Se distingue entre divergencia textual acreditada en el corpus e indeterminación aplicativa: el art. 425 CRE fija prevalencia constitucional, por lo que el motor señala la divergencia textual sin negar la jerarquía constitucional."
+      ],
+      "testigo": {
+        "integrantes_N": 137,
+        "votos_favorables": 80,
+        "umbral_const_mayoria_absoluta_estricta": 69,
+        "umbral_const_mayoria_absoluta_techo_lofl8": 70,
+        "umbral_lofl_mayoria_calificada_2_3": 92,
+        "ratifica_const_art138": true,
+        "ratifica_lofl_art64": false,
+        "testigo_alternativo_N151": {
+          "integrantes_N": 151,
+          "votos_favorables": 85,
+          "may_abs_techo": 77,
+          "may_cal": 101
+        }
+      },
+      "z3": {
+        "testigo_137_sat": "SAT",
+        "testigo_151_sat": "SAT",
+        "universal_todo_N_ge_10_sin_cota_unsat_contraejemplo": "UNSAT",
+        "mutacion_lofl_armonizada_unsat": "UNSAT",
+        "contramutacion_restaurada_sat": "SAT"
+      },
+      "citas": [
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "articulo_id": "art-138",
+          "estado": "vigente",
+          "sha256_texto": "b27048c249f4",
+          "cita": "La Asamblea examinará la objeción parcial dentro del plazo de treinta días, contados a partir de la fecha de su entrega y podrá, en un solo debate, allanarse a ella y enmendar el proyecto con el voto favorable de la mayoría de asistentes a la sesión. También podrá ratificar el proyecto inicialmente aprobado, con el voto de su mayoría absoluta."
+        },
+        {
+          "norma": "ley-organica-de-la-funcion-legislativa",
+          "articulo_id": "art-64",
+          "estado": "vigente",
+          "sha256_texto": "6f00f96d9616",
+          "cita": "La Asamblea Nacional examinará la objeción parcial dentro del plazo máximo de treinta días contados a partir de la fecha de su entrega, y podrá, en un solo debate, allanarse a ella, en todo o en parte, y como consecuencia del allanamiento enmendar el proyecto con el voto favorable de la mayoría de las y los asistentes a la sesión. También podrá ratificar el proyecto inicialmente aprobado, en todo o en parte, con el voto favorable de la mayoría calificada de sus miembros."
+        },
+        {
+          "norma": "ley-organica-de-la-funcion-legislativa",
+          "articulo_id": "art-8",
+          "estado": "vigente",
+          "sha256_texto": "511797b0e17f",
+          "cita": "2. Será mayoría absoluta, el voto favorable de la mitad más uno de las y los asambleístas que integran la Asamblea Nacional; y, 3. Será mayoría calificada, el voto favorable de las dos terceras partes de las y los asambleístas que integran la Asamblea Nacional. Si en el cálculo del número de votos requerido para cada mayoría, el resultado no es un número entero, se entenderá que el número requerido es el número entero inmediato superior."
+        }
+      ]
+    },
+    {
+      "id": "EA13",
+      "tipo": "inversion_monotonicidad_y_clausula_subsumida",
+      "calificacion": "anomalia_matematica_condicionada_a_interpretacion_monetaria",
+      "titulo": "Cláusula subsumida (< 15.000 ⊂ < 35.000) e inversión de monotonicidad (USD 20.000 en 34.999 vs. USD 14.000 en 35.000 bajo USD 0,40/elector) en el tope de gasto electoral para alcaldías (LOEOP art. 209 num. 5)",
+      "normas": [
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador"
+      ],
+      "articulos": [
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador:art-209"
+      ],
+      "resumen": "El art. 209 num. 5 LOEOP combina una fórmula lineal («cero coma cuarenta centavos de dólar» por empadronado) con dos pisos: USD 20.000 para cantones con «menos de 35.000 empadronados» y USD 5.000 para cantones con «menos de 15.000 empadronados». (1) Con independencia del coeficiente por elector, bajo conjunción literal E < 15.000 implica E < 35.000, tornando rama muerta al piso de USD 5.000. (2) Incluso bajo lectura disjunta de los tramos, se produce una caída abrupta de monotonicidad al cruzar 35.000 empadronados bajo AMBAS interpretaciones monetarias: bajo la lectura administrativa estándar de USD 0,40/elector, el tope cae de USD 20.000 a USD 14.000 (-30 %, ventana invertida [35.000, 49.999], cruce en 50.000); bajo la lectura dimensional estricta de 0,40 centavos = USD 0,004/elector, cae de USD 20.000 a USD 140 (-99,3 %, cruce en 5.000.000). Se explicita que la monotonía es una propiedad estructural de diseño y no una regla prohibida expresamente por el propio artículo.",
+      "supuestos_juridicos": [
+        "La cláusula subsumida (< 15.000 ⊂ < 35.000 bajo conjunción literal) es puramente lógica e independiente de la lectura monetaria.",
+        "Para el cálculo cuantitativo se documentan ambas lecturas de «cero coma cuarenta centavos de dólar»: lectura administrativa estándar USD 0,40/elector (cruce en 50.000) y lectura dimensional literal USD 0,004/elector (cruce en 5.000.000); la inversión de monotonicidad existe en ambas.",
+        "La monotonía constituye una propiedad de diseño normativo de la escala de topes, no un mandato textual expreso del art. 209."
+      ],
+      "testigo": {
+        "lectura_administrativa_usd_0_40": {
+          "canton_menor_E1": 34999,
+          "limite_E1_centavos": 2000000,
+          "canton_mayor_E2": 35000,
+          "limite_E2_centavos": 1400000,
+          "caida_centavos": 600000,
+          "ventana_inversion": [
+            35000,
+            49999
+          ],
+          "punto_cruce": 50000
+        },
+        "lectura_dimensional_literal_usd_0_004": {
+          "canton_menor_E1": 34999,
+          "limite_E1_centavos": 2000000,
+          "canton_mayor_E2": 35000,
+          "limite_E2_centavos": 14000,
+          "caida_centavos": 1986000,
+          "punto_cruce": 5000000
+        }
+      },
+      "z3": {
+        "clausula_5000_subsumida_literal_unsat": "UNSAT",
+        "inversion_lectura_administrativa_040_sat": "SAT",
+        "inversion_lectura_dimensional_0004_sat": "SAT",
+        "ventana_35000_49999_unsat_contraejemplo": "UNSAT",
+        "desde_50000_recupera_20000_unsat_contraejemplo": "UNSAT",
+        "invarianza_recargo_30pct_unsat_contraejemplo": "UNSAT",
+        "mutacion_cruce_50000_monotona_unsat": "UNSAT",
+        "contramutacion_restaurada_sat": "SAT"
+      },
+      "citas": [
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-209",
+          "estado": "vigente",
+          "sha256_texto": "3d7688d64bef",
+          "cita": "5. Elección de alcaldesas o alcaldes metropolitanos y municipales: la cantidad que resulte de multiplicar el valor de cero coma cuarenta centavos de dólar por el número de ciudadanos que consten inscritos en el registro metropolitano o cantonal. En los cantones que tengan menos de treinta y cinco mil empadronados, el límite de gasto no será inferior a veinte mil dólares de los Estados Unidos de América, y en los que tengan menos de quince mil empadronados, el límite de gasto no será inferior a cinco mil dólares de los Estados Unidos de América."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-209",
+          "estado": "vigente",
+          "sha256_texto": "3d7688d64bef",
+          "cita": "9. En razón de las peculiares características geográficas de las provincias de la Región Amazónica y Galápagos, el monto máximo de gasto electoral por dignidad se incrementará en un treinta por ciento."
+        }
+      ]
+    },
+    {
+      "id": "EA14",
+      "tipo": "solapamiento_tipificacion_sancionatoria_rangos_disjuntos",
+      "calificacion": "solapamiento_tipificador_sujeto_a_concurrencia_y_favorabilidad",
+      "titulo": "Solapamiento tipificador con escalas pecuniarias disjuntas ([6, 10] vs. [11, 50] SBU) para candidatas/os que realicen eventos con artistas internacionales en campaña electoral (LOEOP art. 278 num. 9 vs. art. 279 num. 16, con arts. 207 y 330 num. 4)",
+      "normas": [
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "constitucion-de-la-republica-del-ecuador"
+      ],
+      "articulos": [
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador:art-278",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador:art-279",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador:art-207",
+        "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador:art-330"
+      ],
+      "resumen": "Cuando una candidata o candidato realiza un evento con artistas internacionales durante la campaña electoral (infringiendo la prohibición expresa del art. 330 num. 4 `vigente` y art. 207 inc. 4 `modulado`), el mismo hecho encuadra simultáneamente en el art. 278 num. 9 (infracción grave: 6–10 SBU, suspensión hasta 6 meses) y en el art. 279 num. 16 (infracción muy grave: 11–50 SBU, suspensión hasta 1 año), cuyos intervalos de multa son estrictamente disjuntos ([6, 10] ∩ [11, 50] = ∅). Se separa expresamente la tipicidad y concurrencia del mecanismo de resolución sancionatoria: el art. 76 num. 5 CRE prevé favorabilidad (ley menos rigurosa), por lo que el defecto acreditado es un solapamiento tipificador de técnica legislativa sujeto a selección normativa en sede contencioso-electoral, absteniendo el motor en `.indeterminadoL4`.",
+      "supuestos_juridicos": [
+        "Se exige acreditación de norma expresa infringida (art. 330 num. 4 `vigente` durante período electoral o art. 207 inc. 4 `modulado` desde inicio de campaña) y se separa el hecho único del concurso real de dos hechos independientes (obra + artistas).",
+        "No se sostiene imposibilidad sancionatoria absoluta: el art. 76 num. 5 CRE ofrece regla de favorabilidad entre sanciones diferentes para un mismo hecho; lo acreditado formalmente es el solapamiento tipificador vigente con rangos pecuniarios disjuntos."
+      ],
+      "testigo": {
+        "sujeto": "candidato_inscrito",
+        "conducta": "realizar_evento_con_artistas_internacionales_hecho_unico",
+        "norma_expresa_infringida": "LOEOP art. 330 num. 4 (vigente) y art. 207 inc. 4 (modulado)",
+        "fase": "campana_dentro_de_periodo_electoral",
+        "rango_art278_grave_sbu": [
+          6,
+          10
+        ],
+        "rango_art279_muy_grave_sbu": [
+          11,
+          50
+        ],
+        "interseccion_rangos_sbu": [],
+        "modelo_solapamiento": {
+          "es_candidato": true,
+          "realiza_artistas": true,
+          "inaugura_obra": false,
+          "en_campana": true,
+          "en_periodo": true
+        }
+      },
+      "z3": {
+        "solapamiento_tipicidad_hecho_unico_sat": "SAT",
+        "interseccion_rangos_pecuniarios_unsat": "UNSAT",
+        "seleccion_por_favorabilidad_art76_5_sat": "SAT",
+        "mutacion_sin_artistas_en_278_hecho_unico_unsat": "UNSAT",
+        "control_evento_mixto_dos_hechos_sat": "SAT",
+        "contramutacion_restaurada_sat": "SAT"
+      },
+      "citas": [
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-278",
+          "estado": "vigente",
+          "sha256_texto": "9f24ff75eb01",
+          "cita": "Las infracciones electorales graves serán sancionadas con multas entre seis hasta diez salarios básicos unificados, destitución y/o suspensión de derechos de participación hasta seis meses."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-278",
+          "estado": "vigente",
+          "sha256_texto": "9f24ff75eb01",
+          "cita": "9. Las candidatas y candidatos que, incumpliendo norma expresa establecida en esta ley, participan en actos de inauguración o entrega de obras, así como, realicen eventos con artistas internacionales."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-279",
+          "estado": "vigente",
+          "sha256_texto": "55f80d7532a5",
+          "cita": "Las infracciones electorales muy graves serán sancionadas con multa desde once salarios básicos unificados hasta cincuenta salarios básicos unificados, destitución y/o suspensión de derechos de participación hasta 1 año."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-279",
+          "estado": "vigente",
+          "sha256_texto": "55f80d7532a5",
+          "cita": "16.Las candidatas, candidatos, precandidatos y precandidatas que, incumpliendo norma expresa establecida en esta ley, realicen eventos o actos con artistas internacionales durante el período electoral o participen en estos con fines proselitistas."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-207",
+          "estado": "modulado",
+          "sha256_texto": "f07c8d016431",
+          "cita": "Las candidatas o candidatos, desde el inicio de la campaña electoral no podrán participar en eventos de inauguración o entrega de obras u otros financiados con fondos públicos, así como, no podrán realizar eventos con artistas internacionales."
+        },
+        {
+          "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+          "articulo_id": "art-330",
+          "estado": "vigente",
+          "sha256_texto": "daa629d19f82",
+          "cita": "tampoco podrán realizar, promover, financiar ni auspiciar eventos o actos con artistas internacionales durante el período electoral en ninguna jurisdicción."
+        },
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "articulo_id": "art-76",
+          "estado": "vigente",
+          "sha256_texto": "86b0c1126a6d",
+          "cita": "5. En caso de conflicto entre dos leyes de la misma materia que contemplen sanciones diferentes para un mismo hecho, se aplicará la menos rigurosa, aún cuando su promulgación sea posterior a la infracción. En caso de duda sobre una norma que contenga sanciones, se la aplicará en el sentido más favorable a la persona infractora."
+        }
+      ]
+    }
+  ],
+  "escalas_limpias": [
+    {
+      "id": "ESC_A5_01",
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "art-192 y disposicion-transitoria-octava",
+      "origen_datos": "parseado_directamente_del_corpus",
+      "dominio": "Niveles GAD (27/67/6 %) y tabla histórica transitoria 2010 DT 8.ª (Provincia, Cantón, Parroquia)",
+      "propiedades_demostradas": [
+        "cierre_exacto_100pct_niveles",
+        "cierre_exacto_100pct_3_filas_dt8",
+        "no_negatividad_simbolica"
+      ],
+      "z3_unsat_defecto": "UNSAT",
+      "filas_parseadas": [
+        {
+          "nivel": "Provincia",
+          "pesos_pct": [
+            10,
+            14,
+            53,
+            5,
+            2,
+            6,
+            10
+          ],
+          "suma": 100
+        },
+        {
+          "nivel": "Cantón",
+          "pesos_pct": [
+            10,
+            13,
+            50,
+            5,
+            6,
+            6,
+            10
+          ],
+          "suma": 100
+        },
+        {
+          "nivel": "Parroquia",
+          "pesos_pct": [
+            15,
+            15,
+            50,
+            5,
+            0,
+            5,
+            10
+          ],
+          "suma": 100
+        }
+      ]
+    },
+    {
+      "id": "ESC_A5_02",
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-60 y art-65",
+      "origen_datos": "anclas_literales_verificadas",
+      "dominio": "Fondo Desarrollo Sostenible (años 1–5 y año 6+) y Fondo Común (60 % influencia / 40 % regional)",
+      "propiedades_demostradas": [
+        "cierre_exacto_100pct_ambas_etapas_art60",
+        "cierre_exacto_100pct_art65_componentes"
+      ],
+      "z3_unsat_defecto": "UNSAT"
+    },
+    {
+      "id": "ESC_A5_03",
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-26",
+      "origen_datos": "parseado_directamente_del_corpus",
+      "dominio": "Padrón electoral entero E >= 1 (6 tramos capturados directamente del texto literal)",
+      "propiedades_demostradas": [
+        "cobertura_total_entera",
+        "exclusividad_mutua",
+        "monotonicidad_no_creciente",
+        "piso_constitucional_10pct"
+      ],
+      "z3_unsat_defecto": "UNSAT",
+      "z3_unsat_monotonia": "UNSAT",
+      "tramos_parseados": [
+        {
+          "min": 1,
+          "max": 5000,
+          "porcentaje_por_mil": 250
+        },
+        {
+          "min": 5001,
+          "max": 10000,
+          "porcentaje_por_mil": 200
+        },
+        {
+          "min": 10001,
+          "max": 50000,
+          "porcentaje_por_mil": 175
+        },
+        {
+          "min": 50001,
+          "max": 150000,
+          "porcentaje_por_mil": 150
+        },
+        {
+          "min": 150001,
+          "max": 300000,
+          "porcentaje_por_mil": 125
+        },
+        {
+          "min": 300001,
+          "max": null,
+          "porcentaje_por_mil": 100
+        }
+      ]
+    },
+    {
+      "id": "ESC_A5_04",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-277, art-278 y art-279",
+      "origen_datos": "anclas_literales_verificadas",
+      "dominio": "Intervalos numéricos de multa en SBU ∈ [1, 50] (sin certificar tipificación material, objeto de EA14)",
+      "propiedades_demostradas": [
+        "cobertura_entera_1_a_50",
+        "disjuncion_estricta_de_intervalos",
+        "orden_estricto_intervalos"
+      ],
+      "z3_unsat_defecto": "UNSAT"
+    },
+    {
+      "id": "ESC_A5_05",
+      "norma": "ley-organica-de-las-personas-con-discapacidad",
+      "articulo_id": "art-126, art-127 y art-128",
+      "origen_datos": "anclas_literales_verificadas",
+      "dominio": "Multas enteras en SBU ∈ [1, 15] y topes alternativos de suspensión (8, 15, 30 días)",
+      "propiedades_demostradas": [
+        "cobertura_entera_1_a_15",
+        "disjuncion_estricta",
+        "monotonicidad_estricta_suspensiones_8_15_30"
+      ],
+      "z3_unsat_defecto": "UNSAT",
+      "z3_unsat_suspension": "UNSAT"
+    },
+    {
+      "id": "ESC_A5_06",
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-355",
+      "origen_datos": "anclas_literales_verificadas",
+      "dominio": "Distribución Fondo Partidario (50/35/15 %) y destinos internos (formación ≥ 50 %, publicaciones, investigación, funcionamiento ≤ 30 %, requisitos movimiento)",
+      "propiedades_demostradas": [
+        "cierre_exacto_100pct_reparto",
+        "region_factible_destinos_completos"
+      ],
+      "z3_unsat_defecto": "UNSAT",
+      "z3_sat_factible": "SAT"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "candidato": "Constitución art. 105 inc. 3 (≥ 15 % Presidencia) vs. LOPC art. 26 lit. f) (10 % > 300.000 electores) con LOEOP art. 200",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "z3_12pct_rechazado": "UNSAT",
+        "z3_15pct_aceptado": "SAT",
+        "testigo": {
+          "E": 13000000,
+          "f_min": 1950000
+        }
+      },
+      "motivo": "Retirado de contradicciones confirmadas tras auditoría Astra (P0-02): LOEOP art. 200 exige «cumplidos los demás requisitos» y admite lectura armónica acumulativa F_min = ceil(E * max(p_LOPC, p_Const)), por lo que para Presidencia prevalece el 15 % (1.950.000 firmas en E=13M) y 12 % queda rechazado (UNSAT). Queda documentado como discrepancia textual sin contradicción inevitable."
+    },
+    {
+      "candidato": "Constitución art. 129 inc. 3 (72 horas) vs. LOFL art. 94 (5 días) en juicio político presidencial",
+      "metodo_descarte": "duda_interpretativa",
+      "motivo": "Const. art. 129 fija 72 horas «concluido el procedimiento establecido en la ley» para resolver, mientras LOFL art. 94 fija 5 días desde concluido el debate para convocar a la sesión de votación sin debate; existe duda interpretativa razonable sobre el dies a quo y la distinción entre convocatoria y resolución."
+    },
+    {
+      "candidato": "Constitución art. 148 inc. 3 (plazo de 7 días) vs. LOEOP art. 87 (término de 7 días) en convocatoria tras disolución de la Asamblea",
+      "metodo_descarte": "duda_interpretativa",
+      "motivo": "En convocatoria extraordinaria electoral la práctica armoniza el cómputo continuo sin contradicción operativa concluyente en el corpus."
+    },
+    {
+      "candidato": "Constitución art. 105 inc. 3 (no inferior al 10 %) vs. LOPC art. 26 lits. a)–e) (12,5 % a 25 %) para autoridades locales/provinciales",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escala": "ESC_A5_03",
+        "z3_unsat_fallo_piso10": "UNSAT"
+      },
+      "motivo": "La Constitución fija un piso («no inferior al diez por ciento»); los seis tramos parseados de LOPC art. 26 (25 %..10 %) satisfacen matemáticamente ≥ 10 % (verificado en ESC_A5_03)."
+    },
+    {
+      "candidato": "COOTAD art. 198 inc. 2 (GAD parroquiales < 570 SBU: tope 170 SBU permanente vs. < 200 SBU: ≥ 10 % no permanente)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "z3_resultado": "SAT",
+        "testigo": {
+          "T_sbu": 180,
+          "P_sbu": 2,
+          "NP_sbu": 178
+        }
+      },
+      "motivo": "Ambas reglas son conjuntamente satisfacibles en Z3 (testigo ejecutado: T=180 SBU con gasto permanente ≤ 162 SBU y no permanente ≥ 18 SBU)."
+    },
+    {
+      "candidato": "COOTAD art. 192 (21 % / 10 %) vs. Constitución art. 271 (≥ 15 % / ≥ 5 %) y regla prioritaria (COOTAD arts. 198.1–198.6)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "z3_unsat_perforacion_piso": "UNSAT"
+      },
+      "motivo": "Probado en Z3 que ni el régimen ordinario (21 %/10 %) ni el de incumplimiento (15 %/5 % del art. 198.6) perforan los pisos de Constitución art. 271."
+    },
+    {
+      "candidato": "COOTAD Disposición Transitoria Octava (tabla histórica 2010 de 7 criterios constitucionales)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escala": "ESC_A5_01",
+        "z3_unsat_defecto": "UNSAT"
+      },
+      "motivo": "Las tres filas parseadas del corpus suman exactamente 100 % y son no negativas (verificado en ESC_A5_01)."
+    },
+    {
+      "candidato": "COOTAD art. 192 inc. 2 (reparto 27 % provinciales, 67 % municipales, 6 % parroquiales)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escala": "ESC_A5_01",
+        "z3_unsat_defecto": "UNSAT"
+      },
+      "motivo": "Cierre exacto al 100 % verificado simbólicamente en ESC_A5_01."
+    },
+    {
+      "candidato": "LOEOP art. 355 (Fondo Partidario Permanente: 50 % + 35 % + 15 % y destinos internos)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escala": "ESC_A5_06",
+        "z3_unsat_defecto": "UNSAT",
+        "z3_sat_factible": "SAT"
+      },
+      "motivo": "El reparto cierra al 100 % y el destino interno completo (formación, publicaciones, investigación, funcionamiento y movimientos) admite región factible en Z3 (ESC_A5_06)."
+    },
+    {
+      "candidato": "LOEOP art. 327 num. 3 (5 % en 1 elección para cancelación) vs. art. 355 num. 1 y Const. art. 110 (5 % en 2 elecciones consecutivas para Fondo Partidario)",
+      "metodo_descarte": "analisis_textual",
+      "motivo": "Regímenes con consecuencias jurídicas distintas: conservación de registro electoral vs. acceso a financiamiento estatal permanente y equiparación de movimientos a partidos."
+    },
+    {
+      "candidato": "Ley Orgánica Amazónica arts. 60 y 65 (repartos del Fondo de Desarrollo Sostenible y Fondo Común)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escala": "ESC_A5_02",
+        "z3_unsat_defecto": "UNSAT"
+      },
+      "motivo": "Todas las sumas cierran exactamente al 100 % en ambas etapas del art. 60 y ambos bloques del art. 65 (verificado en ESC_A5_02)."
+    },
+    {
+      "candidato": "LOPDP arts. 71–72 (multas leves 1–10 SBU / 0,1–0,7 % vs. graves 10–20 SBU / 0,7–1 %)",
+      "metodo_descarte": "analisis_textual",
+      "motivo": "Escalas ordenadas y continuas; el extremo compartido responde a graduación proporcional por criterios del propio artículo sin inversión ni vacío."
+    },
+    {
+      "candidato": "LOOTUGS arts. 109 y 114 (escalas de multas GAD 1–20 / 20–50 / 50–100 SBU vs. particulares 0,1–50 / 50–100 SBU)",
+      "metodo_descarte": "analisis_textual",
+      "motivo": "Sujetos y competencias sancionatorias distintos (Superintendencia sobre GAD en art. 109 vs. GAD sobre personas naturales/jurídicas en art. 114), con escalas monótonas."
+    },
+    {
+      "candidato": "Código de la Niñez art. 385 (> 1 mes a 5 años; > 5 a 10 años; > 10 años) vs. COIP art. 19",
+      "metodo_descarte": "analisis_textual",
+      "motivo": "Según COIP art. 19, las infracciones con pena ≤ 30 días son contravenciones (cubiertas por Niñez art. 384), de modo que los delitos inician sobre 30 días sin hueco real."
+    },
+    {
+      "candidato": "LOTAIP art. 34 (10 + 5 días para responder acceso a información) vs. COA art. 207 (30 días silencio administrativo positivo)",
+      "metodo_descarte": "lex_specialis",
+      "motivo": "COA art. 207 excluye expresamente de su ámbito «las solicitudes de acceso a la información pública», reservando su régimen especial a la LOTAIP y a la garantía de LOGJCC art. 47."
+    },
+    {
+      "candidato": "LOEOP arts. 277–279 y Ley de Discapacidades arts. 126–128 (escalas enteras de multas)",
+      "metodo_descarte": "z3_sat",
+      "certificado_z3": {
+        "referencia_escalas": [
+          "ESC_A5_04",
+          "ESC_A5_05"
+        ],
+        "z3_unsat_defecto": "UNSAT"
+      },
+      "motivo": "Ambas escalas forman particiones enteras ordenadas sin huecos (1–5 / 6–10 / 11–50 SBU y 1–5 / 6–10 / 11–15 SBU con suspensiones 8 < 15 < 30 d); el solapamiento real en LOEOP es de tipificación (EA14)."
+    },
+    {
+      "candidato": "LOPC arts. 25-innum-1 y 27 (7 vs. 15 días), LOEOP arts. 103 y 269, Const. DT 1.ª vs. COOTAD DT 3.ª, Ley Amazónica art. 41.3, Movilidad Humana arts. 25 vs. 38 y Niñez vs. CC adopción",
+      "metodo_descarte": "no_duplicacion_previa",
+      "motivo": "Ya certificados o registrados en bloques previos (`R12`, `R15`, `R05`, `R16`, `A01`, `R01`, `R02`); excluidos para preservar 0 duplicación."
+    },
+    {
+      "candidato": "Partición etaria Primera Infancia (< 6), Niñez (< 12 / 12–18), Juventudes (18–29) y Adulto Mayor (≥ 65)",
+      "metodo_descarte": "analisis_textual",
+      "motivo": "Categorías progresivas coherentes; la referencia «entre doce y dieciocho años» en Niñez art. 4 se armoniza con la mayoría de edad civil/electoral a los 18 cumplidos."
+    },
+    {
+      "candidato": "LOFL art. 85 (juicio político: mayoría calificada a secretarios nacionales y ministros coordinadores) vs. Constitución art. 131",
+      "metodo_descarte": "duda_interpretativa",
+      "motivo": "La enumeración ampliada de LOFL art. 85 explicita cargos con rango ministerial («ministras o ministros de Estado»); existe lectura armónica conforme a la estructura de la Función Ejecutiva."
+    }
+  ]
+}

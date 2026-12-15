@@ -1,0 +1,160 @@
+[
+  {
+    "sentencia": "49-21-CN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "Declarar inconstitucional la frase contenida en el último inciso primero del artículo 536 del COIP que establece: “tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia”.",
+    "efectos_en_el_tiempo": "La resolutiva no fija fecha de efectos. Su punto 2 declara que la sentencia tiene los mismos efectos de las sentencias de control abstracto de constitucionalidad conforme al numeral 1 del artículo 143 de la LOGJCC.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-536",
+        "unidad_texto": "frase contenida en el último inciso primero del artículo 536",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "consulta de constitucionalidad: inconstitucionalidad de una frase",
+        "detalle": "Se expulsa la frase que impedía sustituir la prisión preventiva por otra medida cautelar en caso de reincidencia.",
+        "texto_expulsado": "tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia",
+        "texto_modulacion": "",
+        "efectos_desde": "no fijado en la resolutiva (mismos efectos que el control abstracto, art. 143.1 LOGJCC)",
+        "duda": "La resolutiva dice «último inciso primero» del artículo 536 y la ficha no identifica la norma; la identifica la resolutiva. Verificar en el COIP en qué inciso está la frase. El sumario de la Edición Constitucional da la publicación como EC 15 (2025-04-02); no lo tomé como fecha de efectos."
+      }
+    ]
+  },
+  {
+    "sentencia": "49-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución del Defensor Público General DP-DPG-DAJ-2020-034, de 09 de marzo de 2020 (rango resolución)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 49-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "5-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo interinstitucional MDT-IEPS-2020-00001, de 18 de agosto de 2020 (rango acuerdo)",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 5-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "5-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la acción; el numeral 10 del artículo 9 de la Ley de Régimen Tributario Interno queda intacto",
+    "decision_literal": "1. Desestimar la presente acción pública de inconstitucionalidad.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Régimen Tributario Interno",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-regimen-tributario-interno",
+        "slug_motivo": "",
+        "unidad_id": "art-9",
+        "unidad_texto": "numeral 10 del artículo 9",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "La norma queda intacta, sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": "Sin texto completo de la resolutiva más allá de la ficha; la ficha identifica el artículo 9 numeral 10 y la resolutiva desestima sin condiciones."
+      }
+    ]
+  },
+  {
+    "sentencia": "50-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza que regula la instalación de postes y líneas de media y baja tensión en el cantón Guayaquil y sus tres ordenanzas reformatorias (ordenanzas municipales)",
+    "decision_literal": "1. Desestimar la demanda de acción pública de inconstitucionalidad por razones de fondo 50-19-IN, presentada por la compañía accionante en contra de las ordenanzas impugnadas, debido a que, de acuerdo con el análisis expresado en esta sentencia, no contravienen los artículos 261.10, 264.5, 301 y 313 de la CRE.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "51-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "se desestima la acción; el artículo 184 del COOTAD queda intacto",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad presentada en la causa 51-22-IN.",
+    "efectos_en_el_tiempo": "no aplica",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD)",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+        "slug_motivo": "",
+        "unidad_id": "art-184",
+        "unidad_texto": "artículo 184",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad por el fondo",
+        "detalle": "El artículo 184 queda intacto. La acción también recaía sobre la Ordenanza para la Creación del Fondo Especial para el Mejoramiento y Mantenimiento Vial de la Provincia de Pichincha con Aporte Ciudadano, de rango ordenanza: no se lista aquí.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica",
+        "duda": "La ficha dejaba vacío el nombre de la norma; el texto completo identifica el artículo 184 del COOTAD y la ordenanza provincial impugnada. La ficha marca «LEY, ORDENANZA»; el rango del artículo 184 es código."
+      }
+    ]
+  },
+  {
+    "sentencia": "51-23-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Decreto Ejecutivo 754 (reforma al Reglamento al Código Orgánico del Ambiente), declarado inconstitucional por la forma con efectos diferidos hasta que la Asamblea emita la ley de consulta ambiental; fuera de alcance por rango decreto ejecutivo",
+    "decision_literal": "1. Declarar la inconstitucionalidad por la forma del decreto ejecutivo 754, que contiene una reforma al reglamento al Código Orgánico del Ambiente, por transgredir el principio de reserva de ley.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "51-25-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Declarar la inconstitucionalidad por la forma de la totalidad de disposiciones de la Ley Orgánica de Solidaridad Nacional, con efecto retroactivo, a partir de su publicación en el registro oficial.",
+    "efectos_en_el_tiempo": "con efecto retroactivo, a partir de su publicación en el registro oficial",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Solidaridad Nacional",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-solidaridad-nacional",
+        "slug_motivo": "",
+        "unidad_id": null,
+        "unidad_texto": "totalidad de las disposiciones de la ley",
+        "alcance": null,
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma (total)",
+        "detalle": "Se declara inconstitucional por la forma la totalidad de las disposiciones de la ley, con efecto retroactivo desde su publicación en el registro oficial. El punto 2 declara también la inconstitucionalidad conexa del Reglamento a la Ley Orgánica de Solidaridad (rango reglamento, no listado aquí). El punto 3 llama la atención a la Asamblea Nacional y a la Presidencia por la vulneración de los artículos 136 y 140 de la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "con efecto retroactivo, a partir de su publicación en el registro oficial",
+        "duda": "No hay unidad canónica para la totalidad de la ley: unidad_id y alcance quedan nulos y texto_expulsado vacío (se expulsa la ley entera). «Con efecto retroactivo» y «a partir de su publicación» van juntos en la literal; no resolví cuál prevalece. Reglamento conexo sin entrada propia."
+      }
+    ]
+  },
+  {
+    "sentencia": "510-20-EP/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección aceptada: deja sin efecto un auto judicial y no declara inconstitucional ni condiciona ninguna norma con rango de ley",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 510-20-EP.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "517-23-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección aceptada: deja sin efecto autos judiciales y retrotrae el proceso; no declara inconstitucional ni condiciona ninguna norma con rango de ley",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 517-23-EP.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

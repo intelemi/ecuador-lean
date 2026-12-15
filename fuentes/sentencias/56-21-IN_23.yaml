@@ -1,0 +1,135 @@
+sentencia: 56-21-IN/23
+caso: 56-21-IN
+tipo: IN
+fecha: '2023-11-09'
+registro_oficial: Edición Constitucional No. 311, 2024-02-08
+fuente: pdf
+decision_literal: 2. Declarar la inconstitucionalidad, por el fondo, de Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial 153 de 21 de marzo de 1989. 3. Declarar la inconstitucionalidad, por el fondo, de la Ley Interpretativa del Artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial Suplemento 956 de 6 de marzo de 2017. 4. Disponer que la declaratoria de inconstitucionalidad surta los efectos detallados en la sección 7 supra.
+efectos:
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-1
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa el derecho de jubilación especial. Solo lo conservan los grupos del párr. 100 hasta que se dicte la ley orgánica.
+  texto_expulsado: Art. 1.- Establécese [sic] en beneficio de los trabajadores de la industria del cemento, el derecho de jubilación especial a cargo del Instituto Ecuatoriano de Seguridad Social, una vez que hayan acreditado, por lo menos, trescientas imposiciones, cualquiera sea su edad.
+  texto_modulacion: ''
+  efectos_desde: inmediato hacia el futuro desde la sentencia (9-XI-2023), con ultractividad del párr. 100
+  unidad_texto: artículo 1
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo (arts. 34, 368 y 369 CRE), efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-2
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa el requisito de imposiciones exclusivamente en la industria del cemento (ultractividad del párr. 100).
+  texto_expulsado: Art. 2.- Las imposiciones a las que refiere el artículo 1 deberán provenir, exclusivamente, de las actividades ejercidas en la industria del cemento.
+  texto_modulacion: ''
+  efectos_desde: inmediato hacia el futuro, con ultractividad del párr. 100
+  unidad_texto: artículo 2
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El corpus dice «deberá» y la sentencia «deberán».
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-3
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa la pensión del 100 % del último sueldo (ultractividad del párr. 100).
+  texto_expulsado: Art. 3.- Quienes se acojan al derecho de jubilación especial establecido en esta Ley, gozarán de una pensión mensual equivalente al ciento por ciento del último sueldo o salario que hubiere [sic] percibido.
+  texto_modulacion: ''
+  efectos_desde: inmediato hacia el futuro, con ultractividad del párr. 100
+  unidad_texto: artículo 3
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El corpus dice «gozará» y la sentencia «gozarán».
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-4
+  alcance: artículo
+  accion: modulado
+  detalle: Declarado inconstitucional, pero sigue vigente para no cortar el financiamiento de la prestación hasta que se apruebe la ley orgánica ordenada. Si no se cumple, se mantiene vigente (párr. 97.iii).
+  texto_expulsado: Art. 4.- Increméntase [sic] en dos centavos el precio ex-fábrica de cada kilo de cemento, cuyos valores, incluyendo la proporción correspondiente a la aplicación del impuesto existente a las Transacciones Mercantiles y Prestación de Servicios, se destinarán en su totalidad a financiar el beneficio de jubilación especial que se establece en esta Ley.
+  texto_modulacion: ''
+  efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 96.iii, 97, 102-103)
+  unidad_texto: 'artículo 4 (fuente de financiamiento: dos centavos por kilo de cemento)'
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El corpus dice «Increméntese» (la sentencia, «Increméntase [sic]») y añade una nota editorial. No se pudo verificar si ya se aprobó la ley orgánica que activaría la expulsión.
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-5
+  alcance: artículo
+  accion: modulado
+  detalle: Declarado inconstitucional, pero sigue vigente como fuente de financiamiento hasta la ley orgánica (párrs. 97.iii, 102-103).
+  texto_expulsado: Art. 5.- Las empresas que conforman la industria del cemento serán los agentes de retención del incremento establecido en el artículo 4 de esta Ley, debiendo remitir mensualmente al Instituto Ecuatoriano de Seguridad Social, la totalidad de los valores recaudados.
+  texto_modulacion: ''
+  efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 96.iii, 97, 102-103)
+  unidad_texto: artículo 5 (agentes de retención)
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: No se pudo verificar si ya se aprobó la ley orgánica.
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: art-6
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa la regla de que la falta de reglamentación no impide el ejercicio del derecho.
+  texto_expulsado: Art. 6.- La falta de reglamentación no impedirá el ejercicio del derecho establecido en esta Ley.
+  texto_modulacion: ''
+  efectos_desde: inmediato hacia el futuro (párr. 98)
+  unidad_texto: artículo 6
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de
+  unidad: disposicion-final-unica
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa el artículo final de la ley.
+  texto_expulsado: ARTICULO FINAL.- La presente Ley, por su carácter de especial, prevalecerá sobre las disposiciones legales que se le opongan y entrará en vigencia a partir de su publicación en el Registro Oficial.
+  texto_modulacion: ''
+  efectos_desde: inmediato hacia el futuro (párr. 98)
+  unidad_texto: «ARTICULO FINAL» (prevalencia de la ley especial y vigencia)
+  norma_nombre: Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'En el corpus no tiene ancla propia: el texto cuelga del ancla art-6. El id canónico disposicion-final-unica es una convención; confirmar.'
+- slug: null
+  unidad: null
+  alcance: ley
+  accion: modulado
+  detalle: Declarada inconstitucional en su totalidad, pero sigue vigente como parte de la fuente de financiamiento hasta la ley orgánica. Si no se cumple, se mantiene vigente (párr. 97.iii).
+  texto_expulsado: Artículo Único.- Interprétese el artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial No. 153 de 21 de marzo de 1989, en el sentido de que para establecer el valor en dólares de los Estados Unidos de América del incremento en dos centavos de sucre del precio ex fábrica de cada kilo de cemento, a partir del 13 de marzo de 2000 se requiere obtener la proporción del valor adicional al precio, que representaban los dos centavos de sucre, respecto del precio promedio del kilo de cemento al año 1989; para luego mantener dicha proporción y aplicarla al precio promedio del kilo de cemento de cada año a partir del año 2000. […]
+  texto_modulacion: ''
+  efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 95-96, 97.iii, 102-103)
+  unidad_texto: la ley en su totalidad (artículo único, disposición transitoria y disposición final)
+  norma_nombre: Ley Interpretativa del Artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento (R.O. Suplemento 956, 6-III-2017)
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+  en_corpus: false
+  texto_corpus_coincide: no-aplica
+  duda: No se pudo verificar si ya se aprobó la ley orgánica.
+  slug_motivo: no está en el corpus (_indice.tsv no registra la Ley Interpretativa del Artículo 4)
+efectos_en_el_tiempo: 'Sección 7. Arts. 1, 2, 3, 6 y final: efectos inmediatos hacia el futuro (párrs. 95-96, 98), pero siguen accediendo a la prestación los jubilados actuales, los trabajadores que ya cumplían los requisitos a la fecha de notificación y los herederos con valores pendientes (párr. 100). Arts. 4 y 5 y Ley Interpretativa: efectos diferidos hasta la aprobación de una ley orgánica, que el presidente debe proponer en 10 meses desde la notificación y la Asamblea tramitar con prioridad. Si no se cumple, esas normas se mantienen vigentes (párr. 97.i-iii, 102-103).'
+fecha_registro_oficial: '2024-02-08'
+otras_ediciones:
+- Edición Constitucional No. 238, 2026-05-15
+notas: Se aceptó la acción entera; no hay desestimaciones. El paquete cita dos Ediciones Constitucionales (EC 311 de 2024-02-08 y EC 238 de 2026-05-15, esta última con sumario «que declaró la inconstitucionalidad total de dicha ley», probablemente un auto de seguimiento); no se revisó si ese auto cambia los efectos diferidos. Las órdenes al IESS (estudios en 3 meses), al presidente y a la Asamblea (resolutivas 5-6) no tienen efecto normativo directo.
+correcciones_revision: '(1) Arts. 4 y 5 y Ley Interpretativa: inconstitucional → modulado. La declaratoria está diferida hasta la aprobación de una ley orgánica y esas normas siguen vigentes (párrs. 95-97.iii, 102-103), lo que el doc clasifica como modulado. (2) Ley Interpretativa: unidad art-unico → null y alcance «ley», porque se declara la ley entera (artículo único, disposición transitoria y disposición final). (3) Se añaden los textos expulsados literales de la sección 3 (párrs. 13-14) y la ultractividad del párr. 100 para los arts. 1, 2, 3, 6 y final.'

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Registro Oficial del Ecuador (fuente oficial vinculante)
+    url: https://www.registroficial.gob.ec/
+    about: Consulte la publicación oficial auténtica antes de reportar reformas o discrepancias.
+  - name: Discusiones de la comunidad
+    url: https://github.com/intelemi/leyes-ecuador/discussions
+    about: Consultas generales, propuestas de metodología, uso del corpus o dudas sobre Lean 4 / Z3.

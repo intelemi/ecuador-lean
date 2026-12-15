@@ -1,0 +1,42 @@
+sentencia: 99-22-IN/26
+caso: 99-22-IN
+tipo: IN
+fecha: '2026-02-19'
+registro_oficial: Edición Constitucional No. 212, 2026-04-09
+fuente: pdf
+decision_literal: '1. Declarar la inconstitucionalidad aditiva del segundo inciso del artículo 46.1 del Código del Trabajo, de tal forma que esta norma en adelante establecerá: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, […]. 2. Declarar la inconstitucionalidad aditiva del segundo inciso del artículo innumerado a continuación del artículo 24 de la Ley Orgánica de Servicio Público, de tal forma que esta norma en adelante establecerá: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, […] o entre trabajadores, y/o servidora o servidor público, […].'
+efectos:
+- slug: codigo-del-trabajo
+  unidad: art-46-1
+  alcance: expresión
+  accion: inconstitucional
+  detalle: 'La Corte declara inconstitucional la frase «de forma reiterada» y la integra como «por una sola vez o de forma reiterada» (párr. 64): el cambio neto es insertar «por una sola vez o» tras «ejercido»; el resto del inciso queda intacto.'
+  texto_expulsado: de forma reiterada
+  texto_modulacion: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.
+  efectos_desde: desde la sentencia, hacia el futuro
+  unidad_texto: frase «(ejercido) de forma reiterada» del segundo inciso del artículo 46.1
+  norma_nombre: Código del Trabajo
+  via: El art. 46.1 lo introdujo el art. 2 del Capítulo 1 de la Ley Orgánica Reformatoria para la Erradicación de la Violencia y el Acoso en Todas las Modalidades de Trabajo (R.O. 559-S, 16-V-2024), que sustituyó el innumerado a continuación del art. 46 impugnado en la demanda (párr. 27-32)
+  tipo_decision: inconstitucionalidad aditiva
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El corpus aún muestra el texto juzgado (sin «por una sola vez o»). El Resumen y el párr. 41 identifican la frase como «ejercido de forma reiterada»; el párr. 64, como «de forma reiterada». Aditiva: se conserva accion «inconstitucional» (lo que declara la resolutiva), aunque el inciso sigue vigente con texto añadido.'
+- slug: ley-organica-del-servicio-publico
+  unidad: art-24-innum-1
+  alcance: expresión
+  accion: inconstitucional
+  detalle: 'Igual que en el Código del Trabajo: «de forma reiterada» pasa a «por una sola vez o de forma reiterada». La frase «y/o servidora o servidor público» ya estaba en la norma; la sentencia no la añade.'
+  texto_expulsado: de forma reiterada
+  texto_modulacion: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, y/o servidora o servidor público, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.
+  efectos_desde: desde la sentencia, hacia el futuro
+  unidad_texto: frase «(ejercido) de forma reiterada» del segundo inciso del artículo innumerado a continuación del artículo 24
+  norma_nombre: Ley Orgánica del Servicio Público
+  via: El innumerado lo reformó el art. 10 de la Ley Orgánica Reformatoria para la Erradicación de la Violencia y el Acoso en Todas las Modalidades del Trabajo (nota 7); se juzga por unidad normativa (párr. 35-37)
+  tipo_decision: inconstitucionalidad aditiva
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El corpus aún muestra el texto juzgado. Aditiva: mismo criterio de accion que en el CT.'
+efectos_en_el_tiempo: Hacia el futuro («en adelante establecerá»); sin diferimiento ni retroactividad.
+fecha_registro_oficial: '2026-04-09'
+notas: La demanda se dirigió contra el innumerado a continuación del art. 46 del CT (reforma de 2017), sustituido en 2024 por el art. 46.1. La Corte controló la norma vigente que lo reproduce (párr. 32) y, por unidad normativa, el innumerado de la LOSEP.
+correcciones_revision: 'Por el párr. 64, el alcance se precisa a la expresión «de forma reiterada» del segundo inciso (la extracción decía inciso), con texto_expulsado; el cambio neto es insertar «por una sola vez o». Se corrige el detalle de la LOSEP: «y/o servidora o servidor público» ya constaba en la norma (párr. 35 y corpus), no la añade la sentencia. Se añade via (Ley Orgánica Reformatoria de 2024) y la verificación de corpus.'

@@ -1,0 +1,937 @@
+{
+  "fase": "Fase 4D — Profundización de leyes sustantivas restantes + Z3",
+  "z3_version": "5.5.0",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "huella_55_leyes": "2cdae7aae570",
+  "unidades_55_leyes": 4290,
+  "resumen": {
+    "leyes_profundizadas_4d": 55,
+    "solape_con_91_previas": 0,
+    "total_leyes_motor_profundo_acumulado": 146,
+    "hallazgos_previos_verificados": 124,
+    "cobertura_claves_historicas_124": 124,
+    "descartados_historicos_verificados": 161,
+    "duplicados_contra_124_previos": 0,
+    "regresiones_contra_descartados_previos": 0,
+    "total_nuevos_pl": 2,
+    "total_acumulado_proyecto": 126,
+    "propiedades_limpias_z3": 18,
+    "propiedades_limpias_simbolicas_en_vivo": 18,
+    "candidatos_descartados_documentados": 16
+  },
+  "deduplicacion": {
+    "ids_previos_124": [
+      "CC01",
+      "CD01",
+      "CD02",
+      "CI01",
+      "CI02",
+      "CI03",
+      "CI04",
+      "CQ01",
+      "CQ02",
+      "CQ03",
+      "CQ04",
+      "CR01",
+      "CR02",
+      "CR03",
+      "CR04",
+      "CR05",
+      "D01",
+      "D02",
+      "DD01",
+      "DD02",
+      "DD03",
+      "DD04",
+      "DD05",
+      "DD06",
+      "DD07",
+      "DD08",
+      "DD09",
+      "DD10",
+      "DD11",
+      "DD12",
+      "DD13",
+      "DD14",
+      "DD15",
+      "DD16",
+      "DD17",
+      "DD18",
+      "DD19",
+      "DD20",
+      "DD21",
+      "DD22",
+      "DD23",
+      "DD24",
+      "DD25",
+      "DD26",
+      "DD27",
+      "DD28",
+      "DD29",
+      "DD30",
+      "DD31",
+      "DD32",
+      "DD33",
+      "DI01",
+      "EA01",
+      "EA02",
+      "EA03",
+      "EA04",
+      "EA05",
+      "EA06",
+      "EA07",
+      "EA08",
+      "EA09",
+      "EA10",
+      "EA11",
+      "EA12",
+      "EA13",
+      "EA14",
+      "EA15",
+      "EA16",
+      "EA17",
+      "ET01",
+      "ET02",
+      "ET03",
+      "ET04",
+      "ET05",
+      "ET06",
+      "ET07",
+      "IX01",
+      "IX02",
+      "LC01",
+      "PC01",
+      "PC02",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "RC01",
+      "RC02",
+      "RC03",
+      "RM01",
+      "RM02",
+      "RM03",
+      "RM04",
+      "RM05",
+      "RM06",
+      "RM07",
+      "RM08",
+      "RM09",
+      "RM10",
+      "RM11",
+      "RM12",
+      "RM13",
+      "RM14",
+      "RM15",
+      "RM16",
+      "RM17",
+      "RM18",
+      "RM19",
+      "RM20",
+      "RM21",
+      "RM22",
+      "RM23",
+      "T06"
+    ],
+    "total_claves_previas": 253,
+    "descartados_historicos_por_origen": {
+      "z3-a2-anomalias.json:candidatos_descartados": 15,
+      "z3-a3-anomalias.json:candidatos_descartados": 14,
+      "z3-a4-anomalias.json:candidatos_descartados": 18,
+      "z3-a5-anomalias.json:candidatos_descartados": 19,
+      "z3-a6-anomalias.json:candidatos_descartados": 20,
+      "z3-f4-remisiones.json:candidatos_descartados": 19,
+      "z3-f4-cruces-interarea.json:descartados": 37,
+      "z3-f4-codigos-profundo.json:descartados": 19
+    },
+    "total_descartados_historicos_leidos": 161,
+    "total_claves_descartados_previos": 104,
+    "colisiones": 0,
+    "regresiones": 0
+  },
+  "hallazgos": [
+    {
+      "pl_id": "PL01",
+      "area": "A4",
+      "norma": "ley-organica-de-la-defensoria-publica",
+      "titulo_norma": "Ley Orgánica de la Defensoría Pública",
+      "familia": "laguna_punitiva_intraley",
+      "articulos_implicados": [
+        "art-25",
+        "art-26",
+        "art-27"
+      ],
+      "indices_corpus": {
+        "art-25": 24,
+        "art-26": 25,
+        "art-27": 26
+      },
+      "resumen": "Laguna sancionadora intraley acreditada: el art. 25 dispone que el incumplimiento de los consultorios jurídicos gratuitos «será sancionado por faltas leves y graves» y el art. 26 tipifica 5 infracciones leves (literales a–e), pero ninguna unidad vigente de esta ley (0/38, incluyendo remisiones a art. 26 o artículo anterior) fija consecuencia punitiva para las infracciones leves (solo el art. 27 sanciona las 4 graves con suspensión de hasta 30 días y revocatoria por reincidencia).",
+      "parametros_literales_corpus": {
+        "mandato_sancionar_leves_art25": true,
+        "conductas_leves_art26": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ],
+        "sanciones_leves_directas": 0,
+        "referencias_art26_con_pena": 0,
+        "unidades_con_pena_en_ley": [
+          {
+            "articulo_id": "art-27",
+            "menciona_leves": false,
+            "menciona_art26": false
+          },
+          {
+            "articulo_id": "art-28",
+            "menciona_leves": false,
+            "menciona_art26": false
+          }
+        ],
+        "unidades_vigentes_escaneadas": 38,
+        "sancion_graves_susp_max_dias_art27": 30
+      },
+      "hipotesis_normativas_explicitas": [
+        "Principio constitucional de legalidad y tipicidad sancionadora (Art. 76 num. 3 CRE y Art. 29 COA): no cabe imponer sanción administrativa sin consecuencia punitiva previamente establecida en ley.",
+        "Alcance intraley: el escaneo acredita ausencia total de sanción para faltas leves dentro del texto vigente de la Ley Orgánica de la Defensoría Pública (sin perjuicio de una eventual reforma legal posterior)."
+      ],
+      "citas_literales": [
+        {
+          "articulo_id": "art-25",
+          "cita": "El incumplimiento de las disposiciones previstas en esta Ley por parte de los consultorios jurídicos gratuitos que integran la Red Complementaria a la Defensa Jurídica Pública será sancionado por faltas leves y graves."
+        },
+        {
+          "articulo_id": "art-26",
+          "cita": "Se considerarán infracciones leves cometidas por los consultorios jurídicos de las universidades y de otras organizaciones que integran la Red Complementaria a la Defensa Jurídica Pública, las siguientes:"
+        },
+        {
+          "articulo_id": "art-27",
+          "cita": "Constituyen infracciones graves cometidas por los consultorios jurídicos de las universidades y de otras organizaciones que integran la Red Complementaria a la Defensa Jurídica Pública y serán sancionadas con suspensión del funcionamiento del consultorio jurídico hasta por el plazo de treinta (30) días, las siguientes:"
+        }
+      ],
+      "z3": {
+        "resultado_base": "unsat",
+        "mutacion_saneada_con_sancion_leve": "sat",
+        "testigo_mutacion_saneada": 1,
+        "mutacion_sin_hipotesis_legalidad": "sat",
+        "control_invariancia_mas_conductas_sin_sancion": "unsat"
+      }
+    },
+    {
+      "pl_id": "PL02",
+      "area": "A5",
+      "norma": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+      "titulo_norma": "Ley Orgánica de Régimen Especial de la Provincia de Galápagos",
+      "familia": "inversion_polaridad_deontica",
+      "articulos_implicados": [
+        "art-92",
+        "art-108",
+        "art-109"
+      ],
+      "indices_corpus": {
+        "art-92": 91,
+        "art-108": 107,
+        "art-109": 108
+      },
+      "resumen": "Inversión literal de polaridad en el tipo sancionador: el art. 92 literal c) tipifica como infracción administrativa ambiental grave (multa de 6 a 15 RBU Galápagos y, en los casos que sea aplicable, suspensión de 1 a 180 días, decomiso y remediación) «El cumplimiento de las medidas cautelares previstas en la presente Ley» (en lugar de su incumplimiento). Cuando la autoridad adopta válidamente una medida cautelar facultativa (arts. 108–109) obligatoria para el destinatario, acatarla satisface literalmente el tipo sancionador (incompatibilidad deóntica condicionada a medida vigente y obligatoria).",
+      "parametros_literales_corpus": {
+        "medida_cautelar_facultativa_arts108_109": true,
+        "polaridad_literal_art92_c": "cumplimiento",
+        "multa_min_rbu_galapagos": 6,
+        "multa_max_rbu_galapagos": 15,
+        "suspension_accesoria_si_aplicable_dias": [
+          1,
+          180
+        ]
+      },
+      "hipotesis_normativas_explicitas": [
+        "Adopción válida y obligatoriedad: el art. 108 faculta («podrá adoptar») medidas cautelares (art. 109); una vez válidamente adoptada y notificada una medida cautelar, el destinatario queda jurídicamente obligado a acatarla (O(cumplir)).",
+        "Tipicidad estricta (Art. 76 num. 3 CRE): lectura literal del art. 92 lit. c) sin sustitución analógica in malam partem; las sanciones accesorias (suspensión, decomiso, remediación) rigen «en los casos que sea aplicable»."
+      ],
+      "citas_literales": [
+        {
+          "articulo_id": "art-92",
+          "cita": "c) El cumplimiento de las medidas cautelares previstas en la presente Ley."
+        },
+        {
+          "articulo_id": "art-92",
+          "cita": "La comisión de estas infracciones será sancionada con multa de entre seis a quince remuneraciones básicas unificadas que se pagan en la provincia de Galápagos y, en los casos que sea aplicable, con la suspensión del permiso de operación de uno a ciento ochenta días;"
+        },
+        {
+          "articulo_id": "art-108",
+          "cita": "La autoridad pública competente, una vez iniciado el procedimiento administrativo, podrá adoptar, de oficio o a petición de parte, las medidas cautelares que considere necesarias para impedir la provocación de daños o cesarlos, según sea el caso."
+        },
+        {
+          "articulo_id": "art-109",
+          "cita": "Son medidas cautelares administrativas, entre otras: la suspensión de actividades, la clausura temporal, el secuestro o la retención temporal de los bienes con los que se cometió la presunta infracción y la prohibición de enajenar bienes."
+        }
+      ],
+      "z3": {
+        "resultado_base_conducta_licita": "unsat",
+        "mutacion_saneada_incumplimiento": "sat",
+        "testigo_mutacion_saneada_cumplir": true,
+        "mutacion_sin_obligatoriedad_cautelar": "sat",
+        "control_invariancia_multa_10_20_misma_polaridad": "unsat"
+      }
+    }
+  ],
+  "propiedades_limpias": [
+    {
+      "id": "LL01_COPCI_art50_26_27_zonas_francas",
+      "area": "A1",
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "articulos": [
+        "art-50-26",
+        "art-50-27"
+      ],
+      "descripcion": "Escala simbólica de Zonas Francas: ∀ sbu > 0, toda multa leve [10,50] SBU ≤ toda multa grave [50,200] SBU.",
+      "parametros_parseados_en_vivo": {
+        "leves_min": 10,
+        "leves_max": 50,
+        "graves_min": 50,
+        "graves_max": 200
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL02_LOCGE_art26_56_71_caducidades",
+      "area": "A1",
+      "norma": "ley-organica-de-la-contraloria-general-del-estado",
+      "articulos": [
+        "art-26",
+        "art-56",
+        "art-71"
+      ],
+      "descripcion": "Inclusión simbólica de plazos LOCGE: ∀ t ≥ 0, t ≤ 30 d ⇒ t ≤ 180 d < 7 años (2.555 d).",
+      "parametros_parseados_en_vivo": {
+        "aprobacion_d": 30,
+        "informe_d": 180,
+        "resolucion_d": 180,
+        "caducidad_anios": 7
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL03_SaludPrepagada_art51_54_escala",
+      "area": "A1",
+      "norma": "ley-organica-que-regula-a-las-companias-que-financien-servicios-d",
+      "articulos": [
+        "art-51",
+        "art-52",
+        "art-53",
+        "art-54"
+      ],
+      "descripcion": "Escala simbólica Salud Prepagada: ∀ sbu > 0, 0 < 20·sbu < 40·sbu < 60·sbu y 2·20·sbu < 2·40·sbu.",
+      "parametros_parseados_en_vivo": {
+        "leve_sbu": 20,
+        "grave_sbu": 40,
+        "muy_grave_sbu": 60,
+        "reincidencia_factor": 2
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL04_JusticiaLaboral_art69_tabla_pensiones",
+      "area": "A2",
+      "norma": "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+      "articulos": [
+        "art-69"
+      ],
+      "descripcion": "Partición exacta simbólica de años ≥ 0 en 6 tramos disjuntos y exhaustivos (0 huecos, 0 solapes) con pensiones estrictamente crecientes 50 %→100 % SBU.",
+      "parametros_parseados_en_vivo": {
+        "tramos": [
+          [
+            0,
+            10,
+            50
+          ],
+          [
+            11,
+            20,
+            60
+          ],
+          [
+            21,
+            30,
+            70
+          ],
+          [
+            31,
+            35,
+            80
+          ],
+          [
+            36,
+            39,
+            90
+          ],
+          [
+            40,
+            null,
+            100
+          ]
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL05_CarreraSanitaria_art17_18_jornada",
+      "area": "A2",
+      "norma": "ley-organica-de-carrera-sanitaria",
+      "articulos": [
+        "art-17",
+        "art-18"
+      ],
+      "descripcion": "Consistencia simbólica sanitaria: jornada ordinaria 8×5 = 40 h/sem (descanso ≥ 30 min) y toda jornada especial válida (1..120 h/mes) < 160 h/mes.",
+      "parametros_parseados_en_vivo": {
+        "horas_dia": 8,
+        "descanso_min": 30,
+        "horas_semana": 40,
+        "especial_max_mes": 120
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL06_SeguroCampesino_art4_6_escala_y_aporte",
+      "area": "A2",
+      "norma": "ley-de-extension-del-seguro-social-campesino",
+      "articulos": [
+        "art-4",
+        "art-6"
+      ],
+      "descripcion": "Partición exacta simbólica de edad ≥ 65 en 6 escalones disjuntos/exhaustivos (65–70, 71, 72, 73, 74, 75+) con aportes decrecientes (10→5) y prorrateo exacto 0,30+0,35+0,35 = 1,00 %.",
+      "parametros_parseados_en_vivo": {
+        "escalones_edad_aportes": [
+          [
+            65,
+            70,
+            10
+          ],
+          [
+            71,
+            71,
+            9
+          ],
+          [
+            72,
+            72,
+            8
+          ],
+          [
+            73,
+            73,
+            7
+          ],
+          [
+            74,
+            74,
+            6
+          ],
+          [
+            75,
+            null,
+            5
+          ]
+        ],
+        "total_pb": 100,
+        "partes_pb": [
+          30,
+          35,
+          35
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL07_LOEP_art23_tope_retiro",
+      "area": "A3",
+      "norma": "ley-organica-de-empresas-publicas",
+      "articulos": [
+        "art-23"
+      ],
+      "descripcion": "Función simbólica de retiro LOEP (min(7·a, 210)): acotada en [0, 210], monótona y con saturación exacta en 30 años.",
+      "parametros_parseados_en_vivo": {
+        "sbu_por_anio": 7,
+        "tope_sbu": 210,
+        "anios_saturacion": 30
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL08_Vivienda_art60_multas_demora",
+      "area": "A3",
+      "norma": "ley-organica-de-vivienda-de-interes-social",
+      "articulos": [
+        "art-60"
+      ],
+      "descripcion": "Multas simbólicas VIS: ∀ valor > 0, 0 < 10 %·valor < 90 %·valor ≤ 100 %·valor.",
+      "parametros_parseados_en_vivo": {
+        "primera_pct": 10,
+        "reincidencia_pct": 90
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL09_VentasSorteo_art11_tope_utilidad_gastos",
+      "area": "A3",
+      "norma": "ley-de-ventas-por-sorteo",
+      "articulos": [
+        "art-11"
+      ],
+      "descripcion": "Consistencia simbólica Ventas por Sorteo: ∀ valor > 0, utilidades ≤ 50 % y gastos ≤ 50 % implican suma ≤ valor del bien.",
+      "parametros_parseados_en_vivo": {
+        "utilidades_max_pct": 50,
+        "gastos_max_pct": 50
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL10_Ciberseguridad_art6_escala_doble",
+      "area": "A4",
+      "norma": "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+      "articulos": [
+        "art-6"
+      ],
+      "descripcion": "Doble escala simbólica de ciberseguridad (20-S/T/U): continua y monótona ∀ sbu > 0, ∀ vol > 0.",
+      "parametros_parseados_en_vivo": {
+        "sbu": [
+          [
+            1,
+            10
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            20,
+            40
+          ]
+        ],
+        "volumen_pb": [
+          [
+            10,
+            70
+          ],
+          [
+            70,
+            100
+          ],
+          [
+            100,
+            150
+          ]
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL11_GestionRiesgos_art80_escala",
+      "area": "A4",
+      "norma": "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+      "articulos": [
+        "art-80"
+      ],
+      "descripcion": "Escalas simbólicas PN/PJ Gestión de Riesgos: toda multa/suspensión leve ≤ toda multa/suspensión grave ∀ sbu > 0.",
+      "parametros_parseados_en_vivo": {
+        "pn_leve_pct": [
+          10,
+          50
+        ],
+        "pn_grave_sbu": [
+          1,
+          5
+        ],
+        "pj_leve_sbu": [
+          1,
+          10
+        ],
+        "pj_grave_sbu": [
+          10,
+          50
+        ],
+        "susp_dias": [
+          [
+            15,
+            30
+          ],
+          [
+            30,
+            60
+          ]
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL12_DefensaIncendios_art32_escala_y_reparto",
+      "area": "A4",
+      "norma": "ley-de-defensa-contra-incendios",
+      "articulos": [
+        "art-32"
+      ],
+      "descripcion": "Escala simbólica bomberil estrictamente creciente (0,50<1,5<3<6 % RBU) y conservación exacta 30+10+50+10 = 100 % ∀ recaudación > 0.",
+      "parametros_parseados_en_vivo": {
+        "escala_pb": [
+          50,
+          150,
+          300,
+          600
+        ],
+        "distribucion_pct": [
+          30,
+          10,
+          50,
+          10
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL13_Galapagos_art91_93_escala_ambiental",
+      "area": "A5",
+      "norma": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+      "articulos": [
+        "art-91",
+        "art-92",
+        "art-93"
+      ],
+      "descripcion": "Partición entera simbólica exacta de [1,30] RBU en [1,5]/[6,15]/[16,30] y [1,365] d en [1,180]/[181,365] (0 huecos, 0 solapes).",
+      "parametros_parseados_en_vivo": {
+        "rbu": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            16,
+            30
+          ]
+        ],
+        "susp_dias": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            365
+          ]
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL14_LOOTUGS_art109_114_multas",
+      "area": "A5",
+      "norma": "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+      "articulos": [
+        "art-109",
+        "art-114"
+      ],
+      "descripcion": "Escalas simbólicas SOT y GAD continuas y monótonas ∀ sbu > 0 (fronteras 20 y 50 SBU sin inversión).",
+      "parametros_parseados_en_vivo": {
+        "sot_sbu": [
+          [
+            1,
+            20
+          ],
+          [
+            20,
+            50
+          ],
+          [
+            50,
+            100
+          ]
+        ],
+        "gad_centisbu": [
+          [
+            10,
+            5000
+          ],
+          [
+            5000,
+            10000
+          ]
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL15_FTCS_art8_quorum_y_desempate",
+      "area": "A5",
+      "norma": "ley-organica-de-la-funcion-de-transparencia-y-control-social",
+      "articulos": [
+        "art-8"
+      ],
+      "descripcion": "Quórum mitad más uno (⌊n/2⌋ + 1 > n/2) y voto dirimente simbólico sobre (n, presentes, favor, contra, abstenciones); retirar voto dirimente produce empate SAT.",
+      "parametros_parseados_en_vivo": {
+        "mitad_mas_uno": true,
+        "voto_dirimente": true,
+        "mutacion_sin_dirimente": "sat"
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL16_TierrasRurales_art103_plazos_productividad",
+      "area": "A6",
+      "norma": "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+      "articulos": [
+        "art-103"
+      ],
+      "descripcion": "Invarianza simbólica art. 103 Tierras Rurales: ∀ m0 ≥ 0, (m0 + 12) + 6 = m0 + 18 meses.",
+      "parametros_parseados_en_vivo": {
+        "total_lit_c_meses": 18,
+        "plazo_inicial_meses": 12,
+        "plazo_adicional_meses": 6
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL17_CompetitividadEnergetica_art18_utilidades",
+      "area": "A6",
+      "norma": "ley-organica-de-competitividad-energetica",
+      "articulos": [
+        "art-18"
+      ],
+      "descripcion": "Conservación simbólica de participación laboral art. 18: ∀ utilidades > 0, 3 %·u + 12 %·u = 15 %·u.",
+      "parametros_parseados_en_vivo": {
+        "trabajadores_pct": 3,
+        "territorial_pct": 12,
+        "total_pct": 15
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    },
+    {
+      "id": "LL18_PalmaAceitera_art18_escala_sanciones",
+      "area": "A6",
+      "norma": "ley-para-el-fortalecimiento-y-desarrollo-de-la-produccion-comerc",
+      "articulos": [
+        "art-18"
+      ],
+      "descripcion": "Partición entera simbólica exacta de [1,9] SBU en [1,3]/[4,6]/[7,9] (0 huecos, 0 solapes).",
+      "parametros_parseados_en_vivo": {
+        "leves_sbu": [
+          1,
+          3
+        ],
+        "graves_sbu": [
+          4,
+          6
+        ],
+        "muy_graves_sbu": [
+          7,
+          9
+        ]
+      },
+      "usa_variables_simbolicas_z3": true,
+      "z3_veredicto_contraejemplo": "unsat",
+      "estado": "limpia_certificada"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D4D_01",
+      "norma": "ley-organica-de-economia-circular-inclusiva",
+      "articulo_id": "art-53",
+      "estado_esperado": "vigente",
+      "ancla_literal": "los incentivos contemplados en el artículo 53 de esta Ley",
+      "categoria": "ya_certificado_bloque_previo",
+      "motivo_descarte": "Autorreferencia literal al art. 53 en el propio art. 53 num. 1 ya certificada en Bloque 1 (z3-tecnica-y-tablas.json); excluida por deduplicación."
+    },
+    {
+      "id": "D4D_02",
+      "norma": "ley-para-prevenir-y-reducir-la-perdida-y-el-desperdicio-de-alimen",
+      "articulo_id": "art-26",
+      "estado_esperado": "vigente",
+      "ancla_literal": "el literal b) del artículo 26 de esta Ley",
+      "categoria": "ya_certificado_bloque_previo",
+      "motivo_descarte": "Autorreferencia al «literal b) del artículo 26» (en lugar del art. 25) ya certificada en Bloque 1 (z3-tecnica-y-tablas.json); excluida por deduplicación."
+    },
+    {
+      "id": "D4D_03",
+      "norma": "ley-organica-reformatoria-discriminacion-por-edad-sistema-laboral",
+      "articulo_id": "art-2",
+      "estado_esperado": "vigente",
+      "ancla_literal": "Dicha obligación no podrá ser menor del cuatro por ciento de la totalidad de sus trabajadores",
+      "categoria": "ya_certificado_bloque_previo",
+      "motivo_descarte": "Contradicción interna 1 % vs. piso ≥ 4 % del art. 42.3 del Código del Trabajo ya certificada en Paso 2B (z3-auditoria.json); excluida por deduplicación."
+    },
+    {
+      "id": "D4D_04",
+      "norma": "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+      "articulo_id": "art-68",
+      "estado_esperado": "vigente",
+      "ancla_literal": "cumplido al menos sesenta (65) años de edad",
+      "categoria": "ya_certificado_bloque_previo",
+      "motivo_descarte": "Discrepancia letras vs. cifras «sesenta (65) años» ya certificada en bloques previos; excluida por deduplicación."
+    },
+    {
+      "id": "D4D_05",
+      "norma": "ley-organica-para-la-racionalizacion-reutilizacion-y-reduccion-d",
+      "articulo_id": "art-22",
+      "estado_esperado": "vigente",
+      "ancla_literal": "Código Orgánico del Ambiente, desde el artículo 323 hasta el artículo 328",
+      "categoria": "remision_sancionadora_valida",
+      "motivo_descarte": "El art. 21 tipifica infracciones leves, graves y muy graves sin monto propio, pero el art. 22 remite expresamente al régimen económico del COA (arts. 323–328)."
+    },
+    {
+      "id": "D4D_06",
+      "norma": "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+      "articulo_id": "art-6",
+      "estado_esperado": "vigente",
+      "ancla_literal": "sin perjuicio de las responsabilidades administrativas o civiles de sus autoridades o servidores públicos",
+      "categoria": "ambito_subjetivo_diferenciado",
+      "motivo_descarte": "El art. 20-A excluye personas naturales privadas mientras el art. 20-Q lit. a) distingue expresamente la responsabilidad de autoridades y servidores públicos (arts. 20-S/T/U)."
+    },
+    {
+      "id": "D4D_07",
+      "norma": "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+      "articulo_id": "art-109",
+      "estado_esperado": "vigente",
+      "ancla_literal": "entre veinte y cincuenta salarios básicos unificados",
+      "categoria": "extremo_compartido_no_contradictorio",
+      "motivo_descarte": "Los rangos [1,20], [20,50] y [50,100] SBU (y [0,1,50], [50,100] en art. 114) comparten frontera en 20 y 50 SBU pero son no vacíos y monótonos (verificado en LL14)."
+    },
+    {
+      "id": "D4D_08",
+      "norma": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+      "articulo_id": "art-106",
+      "estado_esperado": "vigente",
+      "ancla_literal": "clausura temporal del establecimiento de uno a ciento ochenta días",
+      "categoria": "bandas_solapadas_sin_vacio",
+      "motivo_descarte": "La clausura en bioseguridad (1–180 d grave en art. 106 vs. 90–365 d muy grave en art. 107) tiene intersección no vacía sin imposibilidad; art. 106.c y art. 107.f difieren en finalidad específica."
+    },
+    {
+      "id": "D4D_09",
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "articulo_id": "art-190",
+      "estado_esperado": "vigente",
+      "ancla_literal": "k. Sin texto vigente.",
+      "categoria": "literal_derogado_sin_texto",
+      "motivo_descarte": "El literal k) del art. 190 figura «Sin texto vigente», por lo que su omisión en la tabla sancionadora del art. 191 es consistente."
+    },
+    {
+      "id": "D4D_10",
+      "norma": "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+      "articulo_id": "disposicion-transitoria-cuarta",
+      "estado_esperado": "vigente",
+      "ancla_literal": "dos cientos cuarenta (240) días",
+      "categoria": "variante_ortografica_mismo_valor",
+      "motivo_descarte": "«dos cientos cuarenta (240)» es separación ortográfica equivalente al mismo valor entero 240; no existe discrepancia numérica."
+    },
+    {
+      "id": "D4D_11",
+      "norma": "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+      "articulo_id": "disposicion-transitoria-primera",
+      "estado_esperado": "vigente",
+      "ancla_literal": "octubre de 2023 y octubre de 2024",
+      "categoria": "transitoria_temporal_agotada",
+      "motivo_descarte": "Disposición transitoria agotada respecto a la comparación octubre 2023–octubre 2024."
+    },
+    {
+      "id": "D4D_12",
+      "norma": "ley-organica-de-extincion-de-dominio",
+      "articulo_id": "art-56",
+      "estado_esperado": "vigente",
+      "ancla_literal": "dentro del término de cinco días siguientes a la notificación",
+      "categoria": "lex_specialis_procesal",
+      "motivo_descarte": "El término de 5 días para casación en extinción de dominio responde a especialidad procesal frente a los 30 días generales del COGEP."
+    },
+    {
+      "id": "D4D_13",
+      "norma": "ley-organica-de-la-contraloria-general-del-estado",
+      "articulo_id": "art-71",
+      "estado_esperado": "vigente",
+      "ancla_literal": "caducará en siete años contados desde la fecha",
+      "categoria": "relojes_procedimentales_distintos",
+      "motivo_descarte": "Los plazos de 30 d (aprobación art. 26), 180 d (informe art. 26 y resolución art. 56), 1 año (recursos art. 71), 3 años (declaración patrimonial elección popular art. 71) y 7 años (general art. 71) corresponden a actuaciones diferenciadas."
+    },
+    {
+      "id": "D4D_14",
+      "norma": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+      "articulo_id": "art-90",
+      "estado_esperado": "vigente",
+      "ancla_literal": "multa equivalente al 1 por mil del salario básico unificado",
+      "categoria": "artefacto_consolidacion_sin_contradiccion",
+      "motivo_descarte": "Contiene marca textual de reforma en el inciso primero, pero la fórmula sancionatoria (1‰ SBU/día hasta 1 SBU, exención exterior) es consistente."
+    },
+    {
+      "id": "D4D_15",
+      "norma": "ley-de-turismo",
+      "articulo_id": "art-52",
+      "estado_esperado": "vigente",
+      "ancla_literal": "En caso de reincidencia la multa impuesta podrá duplicarse.",
+      "categoria": "bandas_disjuntas_y_potestad_discrecional",
+      "motivo_descarte": "Las multas USD 100–200 y USD 1.000–5.000 regulan tipos distintos y la duplicación por reincidencia es facultativa («podrá duplicarse»)."
+    },
+    {
+      "id": "D4D_16",
+      "norma": "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+      "articulo_id": "art-56",
+      "estado_esperado": "vigente",
+      "ancla_literal": "En un plazo máximo de tres días el órgano que otorgó la medida de protección inmediata pondrá en conocimiento de los órganos judiciales",
+      "categoria": "divergencia_plazos_cumplibles_conjuntamente",
+      "motivo_descarte": "Candidato preliminar ex-PL03 retirado tras auditoría: art. 55 fija máximo de 24 horas (vulneración actual/consumada) y art. 56 fija máximo de 3 días (solicitud ante riesgo de vulneración). Incluso asumiendo concurrencia de ámbito, ambos límites máximos admiten cumplimiento conjunto no vacío (t ≤ 24 h cumple simultáneamente ambos artículos; verificado por contramodelo Z3 SAT).",
+      "evidencia_z3": {
+        "veredicto_cumplimiento_conjunto": "sat",
+        "testigo_horas": 1
+      }
+    }
+  ]
+}

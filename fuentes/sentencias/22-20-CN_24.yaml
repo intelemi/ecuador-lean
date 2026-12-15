@@ -1,0 +1,26 @@
+sentencia: 22-20-CN/24
+caso: 22-20-CN
+tipo: CN
+fecha: '2024-12-05'
+registro_oficial: Edición Constitucional No. 518, 2025-02-28
+fuente: pdf
+decision_literal: '1. Absolver la consulta de constitucionalidad de norma 22-20-CN y acumulado en los siguientes términos: 1.1 La aplicación de la norma contenida en el artículo 541 numeral 3 del COIP no contraviene los artículos 76 numeral 2 y 77 numeral 9 de la Constitución, siempre y cuando se entienda que la interrupción de la caducidad de la prisión preventiva, producida con una sentencia condenatoria no ejecutoriada, no habilita a mantener a las personas privadas de su libertad bajo esa medida de manera indefinida. 2. Reconocer que el legislador ha incurrido en una laguna estructural consistente en la omisión de aclarar cuál es el límite de la prisión preventiva una vez que se produce la interrupción de su caducidad, supuesto contemplado en el artículo 541 numeral 3 del COIP.'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-541
+  alcance: numeral
+  accion: modulado
+  detalle: La interrupción de la caducidad de la prisión preventiva por sentencia condenatoria no ejecutoriada no habilita mantenerla de forma indefinida. Hasta la reforma legal, los jueces aplican los criterios del decisorio 5 (plazo razonable, medidas alternativas).
+  texto_expulsado: ''
+  texto_modulacion: siempre y cuando se entienda que la interrupción de la caducidad de la prisión preventiva, producida con una sentencia condenatoria no ejecutoriada, no habilita a mantener a las personas privadas de su libertad bajo esa medida de manera indefinida
+  efectos_desde: desde la sentencia; criterios transitorios hasta la vigencia de la reforma del COIP
+  unidad_texto: numeral 3 del artículo 541 (en especial la frase «Dictada la sentencia, se interrumpirán estos plazos», enfatizada por la Corte en el párr. 30)
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: constitucionalidad condicionada (consulta absuelta con interpretación conforme) y declaración de laguna estructural
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El corpus (corte 2026-06-15) mantiene el texto consultado: no consta aún la reforma ordenada.'
+efectos_en_el_tiempo: 'La resolutiva no fija fecha. Criterios del decisorio 5 rigen hasta que entre en vigencia la reforma del COIP. CNJ: proyecto de reforma en 3 meses desde la notificación; Asamblea: aprobarlo en 1 año desde su presentación.'
+fecha_registro_oficial: '2025-02-28'
+notas: Ficha CCE vacía; norma identificada en la resolutiva y en el párr. 30. La extracción decía «inmediato»; es equivalente (la resolutiva no fija fecha).

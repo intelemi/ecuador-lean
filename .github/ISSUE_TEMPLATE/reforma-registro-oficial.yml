@@ -1,0 +1,41 @@
+name: Reforma del Registro Oficial
+description: Reportar una ley nueva, reforma, derogatoria o sentencia CCE publicada en el Registro Oficial.
+title: "[Reforma R.O.] "
+labels: ["reforma-ro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utilice exclusivamente **fuentes oficiales del Ecuador** (Registro Oficial, Asamblea Nacional o Corte Constitucional).
+        Prohibido copiar textos de plataformas comerciales privadas.
+  - type: input
+    id: norma
+    attributes:
+      label: Norma(s) afectada(s)
+      description: Indique el nombre oficial o `slug` en `leyes/` o `reglamentos/`.
+      placeholder: "p. ej. codigo-tributario, ley-de-regimen-tributario-interno"
+    validations:
+      required: true
+  - type: input
+    id: cita_ro
+    attributes:
+      label: Cita exacta del Registro Oficial
+      description: Número, suplemento y fecha de publicación en el Registro Oficial.
+      placeholder: "p. ej. Registro Oficial Suplemento No. 720, 15-01-2027"
+    validations:
+      required: true
+  - type: input
+    id: url_oficial
+    attributes:
+      label: URL oficial (.gob.ec)
+      description: Enlace HTTPS directo al facsímil oficial en `registroficial.gob.ec`, `asambleanacional.gob.ec` o `corteconstitucional.gob.ec`.
+      placeholder: "https://www.registroficial.gob.ec/..."
+    validations:
+      required: true
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Artículos reformados, sustituidos o derogados
+      description: Detalle qué artículos cambian y si resuelve algún hallazgo/issue existente (`#NNN`).
+    validations:
+      required: true

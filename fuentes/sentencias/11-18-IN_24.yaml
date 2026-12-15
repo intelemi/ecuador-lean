@@ -1,0 +1,33 @@
+sentencia: 11-18-IN/24
+caso: 11-18-IN
+tipo: IN
+fecha: '2024-08-29'
+registro_oficial: Edición Constitucional No. 433, 2024-11-11
+fuente: pdf
+decision_literal: '2. Declarar la inconstitucionalidad parcial del artículo innumerado a continuación del artículo 35 de la LOCPCCS en las siguientes palabras: “organización social” y “candidato o ciudadano”. Así, el artículo permanecerá en el ordenamiento jurídico de la siguiente forma: […] Ningún funcionario público, ni un partido o movimiento político podrán realizar actos de proselitismo político de ningún candidato o candidata a consejera o consejero del Consejo de Participación Ciudadana y Control Social, lo cual será considerado infracción electoral, conforme la Ley. […]'
+efectos:
+- slug: ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+  unidad: art-35-innum-3
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se suprimen como sujetos de la prohibición de proselitismo la organización social, el candidato y el ciudadano. La prohibición se mantiene para funcionarios públicos y partidos o movimientos políticos (párrs. 125-138).
+  texto_expulsado: “organización social” y “candidato o ciudadano”
+  texto_modulacion: '[…] Ningún funcionario público, ni un partido o movimiento político podrán realizar actos de proselitismo político de ningún candidato o candidata a consejera o consejero del Consejo de Participación Ciudadana y Control Social, lo cual será considerado infracción electoral, conforme la Ley. […]'
+  efectos_desde: hacia el futuro (párr. 147); sin fecha en la resolutiva
+  unidad_texto: primer párrafo del tercer artículo innumerado a continuación del artículo 35 («Prohibición»), palabras «organización social» y «candidato o ciudadano»
+  norma_nombre: Ley Orgánica del Consejo de Participación Ciudadana y Control Social
+  via: art. 12 de la Ley Orgánica Reformatoria a la LOCPCCS para la aplicación de la pregunta 3 del referéndum de 4-02-2018, que agregó artículos innumerados a continuación del art. 35
+  tipo_decision: inconstitucionalidad parcial por expulsión de palabras
+  en_corpus: false
+  texto_corpus_coincide: sí
+  duda: 'La resolutiva dice «artículo innumerado a continuación del artículo 35», pero el cuerpo precisa «primer párrafo del tercer artículo innumerado». En el corpus, los tres innumerados (Veedurías, Remisión normativa y Prohibición) no tienen ancla y están dentro de art-35. El ancla art-35-innum-1 corresponde al cuarto innumerado (Prohibición para los miembros del CPCCS) y no debe tocarse. El texto que fija la Corte no es una simple supresión de palabras: reordena los sujetos («Ningún funcionario público, ni un partido o movimiento político podrán»), omite «a favor o en contra» y conserva lo demás con «[…]». Si se aplica, conviene usar el texto literal de la Corte y mantener el segundo párrafo del innumerado. El párr. 139 aclara cómo entender el proselitismo de ciudadanos y candidatos.'
+efectos_en_el_tiempo: 'Hacia el futuro respecto de las normas vigentes al expedir la sentencia (párr. 147, art. 95 LOGJCC). R.O.: EC 433, 11-11-2024.'
+fecha_registro_oficial: '2024-11-11'
+desestimadas_ley:
+- art. 20 num. 6 LOCPCCS (título de tercer nivel), sustituido por el art. 3 de la LRLOCPCCS (problema 6.1)
+- art. 20 num. 5 LOCPCCS y art. innumerado a continuación del art. 20, por arts. 3 y 4 de la LRLOCPCCS (seguridad jurídica, problema 6.2)
+- art. 32 LOCPCCS (paridad en la elección), por el art. 10 de la LRLOCPCCS (problema 6.3)
+- art. 23, inciso tercero, LOCPCCS (organizaciones de hecho, problema 6.5)
+- 'tercer innumerado tras el art. 35: la prohibición para funcionarios públicos y para partidos o movimientos políticos queda vigente (párrs. 125-127 y 132-134)'
+notas: La ficha de la CCE viene vacía; la norma se identifica por el resumen y los antecedentes (LRLOCPCCS de 2018).
+correcciones_revision: 'Unidad: no es «art-35-innum-1». Según el cuerpo de la sentencia (problema 6.4, párrs. 103-138), es el primer párrafo del TERCER artículo innumerado a continuación del art. 35 («Prohibición»). En el corpus, «art-35-innum-1» es otro artículo («Prohibición para los miembros del CPCCS»), y el texto juzgado está sin ancla dentro del bloque de art-35. Se registra la unidad «art-35-innum-3» con en_corpus=false, y el texto resultante se transcribe completo.'

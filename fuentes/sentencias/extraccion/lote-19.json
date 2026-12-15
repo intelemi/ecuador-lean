@@ -1,0 +1,339 @@
+[
+  {
+    "sentencia": "56-11-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanzas metropolitanas de Quito 127-2011, 011-2020 y 019-2020 (Código Municipal del DMQ), en el caso 56-11-IN y acumulados 38-12-IN, 75-20-IN y 100-21-IN",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 56-11-IN y acumulados.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "56-21-IN/23",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad, por el fondo, de Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial 153 de 21 de marzo de 1989. 3. Declarar la inconstitucionalidad, por el fondo, de la Ley Interpretativa del Artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial Suplemento 956 de 6 de marzo de 2017. 4. Disponer que la declaratoria de inconstitucionalidad surta los efectos detallados en la sección 7 supra.",
+    "efectos_en_el_tiempo": "Sección 7 (párr. 95-98): efectos inmediatos hacia el futuro para los artículos 1, 2, 3, 6 y final de la Ley de Jubilación Especial; efectos diferidos para los artículos 4 y 5 y para la Ley Interpretativa en su totalidad, hasta la aprobación de una ley orgánica. Si hay incumplimiento, se mantienen vigentes los artículos 4 y 5 y la Ley Interpretativa (párr. 97.iii). El presidente de la República debe presentar el proyecto de ley en 10 meses contados desde la notificación de la sentencia (párr. 97.i); la Asamblea lo tramitará de forma inmediata y prioritaria (párr. 97.ii).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-1",
+        "unidad_texto": "artículo 1",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos inmediatos hacia el futuro",
+        "detalle": "Se expulsa el artículo 1 del ordenamiento; la declaratoria opera hacia el futuro con efectos inmediatos respecto de los beneficiarios de la prestación de jubilación especial.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato hacia el futuro (sección 7, párr. 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-2",
+        "unidad_texto": "artículo 2",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos inmediatos hacia el futuro",
+        "detalle": "Se expulsa el artículo 2; la declaratoria opera hacia el futuro con efectos inmediatos respecto de los beneficiarios de la prestación.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato hacia el futuro (sección 7, párr. 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-3",
+        "unidad_texto": "artículo 3",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos inmediatos hacia el futuro",
+        "detalle": "Se expulsa el artículo 3; la declaratoria opera hacia el futuro con efectos inmediatos respecto de los beneficiarios de la prestación.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato hacia el futuro (sección 7, párr. 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-4",
+        "unidad_texto": "artículo 4",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica",
+        "detalle": "Se expulsa el artículo 4, que es fuente de financiamiento de la prestación; sus efectos quedan diferidos hasta la aprobación de la ley orgánica y el artículo se mantiene vigente mientras tanto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "diferido hasta la aprobación de una ley orgánica (sección 7, párr. 97.iii y 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió. Los efectos diferidos se fijan en la sección 7, no en la resolutiva."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-5",
+        "unidad_texto": "artículo 5",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica",
+        "detalle": "Se expulsa el artículo 5, que es fuente de financiamiento de la prestación; sus efectos quedan diferidos hasta la aprobación de la ley orgánica y el artículo se mantiene vigente mientras tanto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "diferido hasta la aprobación de una ley orgánica (sección 7, párr. 97.iii y 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió. Los efectos diferidos se fijan en la sección 7, no en la resolutiva."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "art-6",
+        "unidad_texto": "artículo 6",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos inmediatos hacia el futuro",
+        "detalle": "Se expulsa el artículo 6; la declaratoria opera hacia el futuro con efectos inmediatos respecto de los beneficiarios de la prestación.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato hacia el futuro (sección 7, párr. 98)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió."
+      },
+      {
+        "norma_nombre": "Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-final-unica",
+        "unidad_texto": "artículo final",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos inmediatos hacia el futuro",
+        "detalle": "Se expulsa el artículo final de la ley; la declaratoria opera hacia el futuro con efectos inmediatos respecto de los beneficiarios de la prestación.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato hacia el futuro (sección 7, párr. 98)",
+        "duda": "La ficha dice «artículo final»; se usó el id canónico disposicion-final-unica, confirmar. La resolutiva no transcribe el texto; no se copió."
+      },
+      {
+        "norma_nombre": "Ley Interpretativa del Artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento (R.O. Suplemento 956, 6-III-2017)",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus (no hay entrada en _indice.tsv)",
+        "unidad_id": "art-unico",
+        "unidad_texto": "artículo único (la ley en su totalidad: artículo único, disposición transitoria y disposición final)",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica",
+        "detalle": "Se declara la inconstitucionalidad de la ley en su totalidad; sus efectos quedan diferidos hasta la aprobación de la ley orgánica y la ley se mantiene vigente mientras tanto.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "diferido hasta la aprobación de una ley orgánica (sección 7, párr. 97.iii, 96 y 98)",
+        "duda": "art-unico no está en la lista canónica de ids; la resolutiva declara la ley entera, no solo el artículo único, y la sección 7 la trata como diferida en su totalidad. Confirmar id y alcance. La resolutiva no transcribe el texto; no se copió."
+      }
+    ]
+  },
+  {
+    "sentencia": "56-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 56-22-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+        "slug_motivo": "",
+        "unidad_id": "art-27",
+        "unidad_texto": "artículo 27",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el artículo 27; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "56-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 56-23-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-264",
+        "unidad_texto": "numerales 1 y 6 del artículo 264",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra los numerales 1 y 6 del artículo 264; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-291",
+        "unidad_texto": "inciso segundo del artículo 291",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el inciso segundo del artículo 291; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "57-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 57-19-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Régimen Tributario Interno",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-regimen-tributario-interno",
+        "slug_motivo": "",
+        "unidad_id": "art-41",
+        "unidad_texto": "literal b) del numeral 2 del artículo 41",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el literal b) del numeral 2 del artículo 41 (fórmula del anticipo del impuesto a la renta); la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El resumen invoca cosa juzgada relativa (sentencia 006-13-SIN-CC) y el texto indica que el precepto fue reformado por la Ley Orgánica de Simplificación y Progresividad Tributaria; la resolutiva solo dice «desestimar», sin pronunciarse sobre la vigencia. La ficha no identifica la norma; se identificó en el texto completo (párr. 3)."
+      }
+    ]
+  },
+  {
+    "sentencia": "57-23-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Revocar la suspensión provisional de la norma ordenada por la Sala de Admisión mediante auto de 29 de septiembre de 2023. 3. Declarar la inconstitucionalidad por la forma y el fondo del artículo 11 de la Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista. En consecuencia, se expulsa la norma del ordenamiento jurídico y se dispone que la declaratoria de inconstitucionalidad surta efectos inmediatos a futuro.",
+    "efectos_en_el_tiempo": "Se revoca la suspensión provisional ordenada por la Sala de Admisión el 29 de septiembre de 2023. La declaratoria surte efectos inmediatos a futuro.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Defensa y Desarrollo del Trabajador Autónomo y del Comerciante Minorista",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-defensa-y-desarrollo-del-trabajador-autonomo-y-del-comerci",
+        "slug_motivo": "",
+        "unidad_id": "art-11",
+        "unidad_texto": "artículo 11",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma y el fondo, con expulsión de la norma",
+        "detalle": "Se expulsa el artículo 11 del ordenamiento; la declaratoria surte efectos inmediatos a futuro. Se llama la atención a la Asamblea Nacional (acápite 7).",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "inmediato a futuro (literal de la resolutiva: «surta efectos inmediatos a futuro»)",
+        "duda": "La resolutiva no transcribe el texto del artículo; no se copió."
+      }
+    ]
+  },
+  {
+    "sentencia": "58-19-IN/23",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Aceptar parcialmente la acción pública de inconstitucionalidad 58-19-IN. 2. Declarar la inconstitucionalidad de la frase “siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal” del párrafo 5 del artículo 25 de la Ley Orgánica de Regulación y Control del Poder de Mercado por contravenir lo dispuesto en el artículo 76.5 de la Constitución.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+        "slug_motivo": "",
+        "unidad_id": "art-25",
+        "unidad_texto": "frase “siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal” del párrafo 5 del artículo 25",
+        "alcance": "expresión",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad parcial (expresión) por contravenir el artículo 76.5 de la Constitución",
+        "detalle": "Se expulsa la frase del párrafo 5 del artículo 25; el resto del artículo queda vigente con la redacción que indica la resolutiva.",
+        "texto_expulsado": "siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal",
+        "texto_modulacion": "Art. 25.- Definición.- Se considera desleal a todo hecho, acto o práctica contrarios a los usos o costumbres honestos en el desarrollo de actividades económicas, incluyendo aquellas conductas realizadas en o a través de la actividad publicitaria. La expresión actividades económicas se entenderá en sentido amplio, que abarque actividades de comercio, profesionales, de servicio y otras. Para la definición de usos honestos se estará a los criterios del comercio nacional; no obstante, cuando se trate de actos o prácticas realizados en el contexto de operaciones internacionales, o que tengan puntos de conexión con más de un país, se atenderá a los criterios que sobre usos honestos prevalezcan en el comercio internacional. La determinación de la existencia de una práctica desleal no requiere acreditar conciencia o voluntad sobre su realización sino que se asume como cuasidelito de conformidad con el Código Civil. Tampoco será necesario acreditar que dicho acto genere un daño efectivo en perjuicio de otro concurrente, los consumidores o el orden público económico, bastando constatar que la generación de dicho daño sea potencial, de acuerdo a lo establecido en esta Ley. Las sanciones impuestas a los infractores de la presente ley no obstan el derecho de los particulares de demandar la indemnización de daños y perjuicios que corresponda de conformidad con las normas del derecho común, así como la imposición de sanciones de índole penal, en caso de constituir delitos. Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia. La protesta social legítima, en el ámbito exclusivo de esta Ley, no será, en ningún caso considerada como boicot.",
+        "efectos_desde": "no especificado en la resolutiva",
+        "duda": "La resolutiva no indica desde cuándo surte efectos la inconstitucionalidad. El texto de texto_modulacion es el artículo tal como queda según la resolutiva (sin el número de párrafo 5 original, que no aparece en la resolutiva)."
+      }
+    ]
+  },
+  {
+    "sentencia": "58-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de constitucionalidad 58-21-IN.",
+    "efectos_en_el_tiempo": "no aplica (norma intacta)",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Educación Intercultural",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-de-educacion-intercultural",
+        "slug_motivo": "",
+        "unidad_id": "art-76",
+        "unidad_texto": "artículo 76",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el artículo 76; la norma queda intacta.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha escribe «EducaciónIntercultural» (sin espacio); el nombre se tomó del título del corpus."
+      }
+    ]
+  },
+  {
+    "sentencia": "58-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo: Convenio Marco de Cooperación Interinstitucional entre el Ministerio Público (MINPEC) y el CODEMPE, Acuerdo 064-MFG-2007 (la ficha lo clasifica como acuerdo, no como ley)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 58-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "59-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo ministerial 0341-2019 del Ministerio de Salud Pública, que aprueba el instructivo «Aplicación de la Historia Clínica Ocupacional» (R.O. Edición Especial 894); la sentencia lo declara inconstitucional con efectos diferidos, pero es un acuerdo, no una norma de rango de ley",
+    "decision_literal": "2. Declarar la inconstitucionalidad con efectos diferidos del acuerdo ministerial 0341-2019, publicado en la Edición Especial del Registro Oficial 894, de 26 de abril de 2019, que aprueba y autoriza la publicación del instructivo denominado “Aplicación de la Historia Clínica Ocupacional” y sus componentes, por resultar incompatible con los artículos 66.19 y 66.20 de la Constitución, relativos al derecho a la protección de datos personales y al derecho a la intimidad.",
+    "efectos_en_el_tiempo": "Efectos diferidos por un año contado desde la notificación de la sentencia (resolutiva 2.1); el MSP debe emitir nueva normativa en ese plazo. Resolutiva 2.13: eliminación de datos en 3 meses desde la notificación.",
+    "efectos": []
+  }
+]

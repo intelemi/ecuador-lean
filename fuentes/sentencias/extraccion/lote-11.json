@@ -1,0 +1,207 @@
+[
+  {
+    "sentencia": "2727-17-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección contra sentencias judiciales; no declara inconstitucional ni condiciona ninguna norma.",
+    "decision_literal": "«Aceptar parcialmente las pretensiones de la acción extraordinaria de protección»; «Dejar sin efecto las sentencias de 4 de junio de 2013 … y de 15 de noviembre de 2016 …»; «Disponer que, previo sorteo, la Presidencia de la Corte Provincial de Justicia de Pichincha resuelva … las acciones de nulidad de laudo arbitral».",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2737-19-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección contra una sentencia judicial y control de mérito de una acción de protección; no declara inconstitucional ni condiciona ninguna norma.",
+    "decision_literal": "«Declarar la vulneración de derecho al debido proceso en la garantía de la motivación»; «Dejar sin efecto la sentencia de 2 de septiembre de 2019»; «Aceptar la acción de protección presentada el 28 de mayo de 2019»; «Declarar la vulneración del derecho constitucional a la propiedad por parte del GAD de Portoviejo».",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2747-25-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección rechazada; no declara inconstitucional ni condiciona ninguna norma.",
+    "decision_literal": "«Rechazar la acción extraordinaria de protección 2747-25-EP.»",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2755-21-EP/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara inconstitucional ni condiciona ninguna norma.",
+    "decision_literal": "«Desestimar la acción extraordinaria de protección 2755-21-EP.»",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "28-18-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la demanda y las disposiciones impugnadas quedan intactas, sin condiciones ni interpretación conforme.",
+    "decision_literal": "«Desestimar la demanda de inconstitucionalidad de la causa 28-18-IN»",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico del Ambiente",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-del-ambiente",
+        "slug_motivo": "",
+        "unidad_id": "art-38",
+        "unidad_texto": "numeral 8 del artículo 38",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda por el fondo",
+        "detalle": "Se desestima la acción contra el numeral 8 del artículo 38; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (la disposición queda vigente sin cambios)",
+        "duda": "La ficha (campo motivo) menciona «artículos 35 y 38, numeral 8»; la demanda y la parte resolutiva hablan del artículo 38 numeral 8 y del artículo 45. Se usó lo que dice el texto de la sentencia."
+      },
+      {
+        "norma_nombre": "Código Orgánico del Ambiente",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-del-ambiente",
+        "slug_motivo": "",
+        "unidad_id": "art-45",
+        "unidad_texto": "artículo 45",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda por el fondo",
+        "detalle": "Se desestima la acción contra el artículo 45; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (la disposición queda vigente sin cambios)",
+        "duda": "La ficha (campo motivo) menciona «artículos 35 y 38, numeral 8»; la demanda y la parte resolutiva hablan del artículo 38 numeral 8 y del artículo 45. Se usó lo que dice el texto de la sentencia."
+      }
+    ]
+  },
+  {
+    "sentencia": "28-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Resolución CD 553 del IESS y reformas al Reglamento Orgánico Funcional del IESS (rango resolución y reglamento, no ley); la parte resolutiva hace además una interpretación conforme sobre ese acto.",
+    "decision_literal": "«Desestimar la acción pública de inconstitucionalidad 28-21-IN.»; «Declarar que el artículo 5 literal k de la CD 553, 7 de la CD 100, la Guía Metodológica y la disposición transitoria tercera no son contrarios a la Constitución» con «interpretación conforme».",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "28-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "«Declarar la constitucionalidad condicionada del artículo 13 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral»; «Declarar la constitucionalidad condicionada del artículo 85 … que sustituyó el artículo 529.1 del Código Orgánico Integral Penal»; «Desestimar el cargo» contra el artículo 14; «Declarar que el artículo 67 … no es incompatible con la Constitución».",
+    "efectos_en_el_tiempo": "La resolutiva no fija diferimiento ni plazos; las condiciones rigen desde la publicación de la sentencia (no especificado de forma expresa).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Seguridad Pública y del Estado",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-seguridad-publica-y-del-estado",
+        "slug_motivo": "",
+        "unidad_id": "art-11",
+        "unidad_texto": "literal a) del artículo 11 (texto sustituido por el artículo 13 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral)",
+        "alcance": "literal",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada (interpretación conforme con el artículo 158 reformado de la Constitución)",
+        "detalle": "El literal a) sustituido queda compatible con la Constitución solo si cualquier intervención de las Fuerzas Armadas sobre protección interna, orden público o combate a la criminalidad se sujeta al artículo 158 reformado (procedimiento, presupuestos, límites, controles y estándares de excepcionalidad, complementariedad, subsidiariedad, proporcionalidad y razonabilidad), sin habilitar una actuación ordinaria, autónoma, principal o sustitutiva respecto de la Policía Nacional.",
+        "texto_expulsado": "",
+        "texto_modulacion": "«dicha disposición será compatible con la Constitución siempre que se entienda y aplique de conformidad con el artículo 158 reformado de la Constitución. En consecuencia, cualquier intervención de las Fuerzas Armadas que, al amparo del artículo 13, se proyecte sobre tareas vinculadas con la protección interna, el mantenimiento del orden público o el combate a la criminalidad deberá sujetarse al procedimiento, presupuestos, límites materiales, límites temporales, controles constitucionales y estándares de excepcionalidad, complementariedad, subsidiariedad, proporcionalidad, razonabilidad, regulación y fiscalización previstos en el referido artículo 158, sin que pueda entenderse que dicha norma habilita una actuación ordinaria, autónoma, principal o sustitutiva de las Fuerzas Armadas respecto de las competencias constitucionales de la Policía Nacional.»",
+        "efectos_desde": "no especificado en la resolutiva",
+        "duda": "La condición se dicta sobre el artículo 13 de la Ley Orgánica Reformatoria, que sustituye el literal a) del artículo 11 de esta ley; se registra el efecto sobre el texto de la LSPE. La Ley Orgánica Reformatoria no tiene slug en el corpus (no está en normas/_indice.tsv)."
+      },
+      {
+        "norma_nombre": "Ley de Seguridad Pública y del Estado",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-seguridad-publica-y-del-estado",
+        "slug_motivo": "",
+        "unidad_id": "art-11",
+        "unidad_texto": "literal b) del artículo 11 (texto sustituido por el artículo 14 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral)",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación del cargo",
+        "detalle": "Se desestima el cargo contra el artículo 14, que sustituye el literal b) del artículo 11; no es inconstitucional.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (la disposición queda vigente sin cambios)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-477-1",
+        "unidad_texto": "artículo 477.1 (texto sustituido por el artículo 67 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "declaración de no incompatibilidad",
+        "detalle": "Se declara que el artículo 67 de la reformatoria, que sustituye el artículo 477.1 del COIP (aseguramiento de datos), no es incompatible con la Constitución.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (la disposición queda vigente sin cambios)",
+        "duda": "El texto del artículo 67 de la reformatoria rotula «Art. 471.1 (sic)»; la sentencia aclara en nota que debería decir «Art. 477.1»."
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-529-1",
+        "unidad_texto": "artículo 529.1 (texto sustituido por el artículo 85 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral)",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada",
+        "detalle": "La identificación física de la persona aprehendida ante la comunidad y los medios solo es compatible con la Constitución si se cumplen cuatro condiciones: solicitud fundamentada de la Fiscalía, decisión motivada del juez de garantías penales tras calificar la aprehensión, justificación concreta de la finalidad, y que se haga solo en calidad de persona aprehendida, sin expresiones que sugieran culpabilidad.",
+        "texto_expulsado": "",
+        "texto_modulacion": "«la identificación física de la persona aprehendida ante la comunidad y ante los medios de comunicación solo será compatible con la Constitución cuando: i) sea solicitada fundamentadamente por la Fiscalía General del Estado; ii) sea aceptada mediante decisión motivada por el juez de garantías penales, una vez calificada la legalidad de la aprehensión; iii) se justifique su vinculación concreta con fines de investigación penal, protección de víctimas, recepción de información relevante, esclarecimiento de hechos conexos u otros fines constitucionalmente legítimos descritos en esta sentencia; y, iv) se realice única y exclusivamente en calidad de persona aprehendida, sin expresiones, formatos o actuaciones que sugieran culpabilidad, peligrosidad o responsabilidad penal antes de sentencia ejecutoriada.»",
+        "efectos_desde": "no especificado en la resolutiva",
+        "duda": "El artículo 529.1 del COIP proviene del artículo 85 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral; la reformatoria no está en el corpus."
+      }
+    ]
+  },
+  {
+    "sentencia": "28-24-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Ordenanza sustitutiva del cantón Rioverde que establece el procedimiento, cobro y control del impuesto anual de patentes municipales y permisos de funcionamiento.",
+    "decision_literal": "«Desestimar la acción pública de inconstitucionalidad 28-24-IN.»",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "2831-21-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara inconstitucional ni condiciona ninguna norma.",
+    "decision_literal": "«Desestimar la acción extraordinaria de protección 2831-21-EP.»",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "29-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "«Aceptar parcialmente la acción pública de inconstitucionalidad 29-21-IN.»; «Declarar la constitucionalidad condicionada del último inciso del artículo 45 del Código Orgánico Administrativo, de tal forma que la frase “cualquiera sea su origen” será constitucional siempre que, tratándose de entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente de la República únicamente se aplique para la modificación de la organización interna, conforme a lo dispuesto en la norma que las creó, no siendo posible suprimirlas.»",
+    "efectos_en_el_tiempo": "La resolutiva no fija diferimiento; ordena notificar a la Presidencia de la República, a la Asamblea Nacional y a la Procuraduría General del Estado, que lo difundirán por 15 días contados desde la notificación.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Administrativo",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-administrativo",
+        "slug_motivo": "",
+        "unidad_id": "art-45",
+        "unidad_texto": "frase «cualquiera sea su origen» del último inciso del artículo 45",
+        "alcance": "expresión",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada",
+        "detalle": "La frase queda constitucional solo si, en entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente se usa únicamente para modificar la organización interna conforme a la norma que las creó, sin suprimirlas.",
+        "texto_expulsado": "",
+        "texto_modulacion": "«será constitucional siempre que, tratándose de entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente de la República únicamente se aplique para la modificación de la organización interna, conforme a lo dispuesto en la norma que las creó, no siendo posible suprimirlas.»",
+        "efectos_desde": "no especificado en la resolutiva",
+        "duda": "La acción recae sobre el Decreto Ejecutivo 1039 (la ficha dice 27 de mayo de 2020; la resolutiva y el texto dicen 08 de mayo de 2020), que por rango queda fuera de alcance; la modulación recae sobre el último inciso del artículo 45 del COA, norma con rango de ley, y es el efecto que se registra. La resolutiva no declara expresamente inconstitucional el decreto."
+      }
+    ]
+  }
+]

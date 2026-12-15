@@ -1,0 +1,29 @@
+-- Generado por scripts/generar_lean_reglas.py desde reglas/ (sha256 corpus: 2f1dd56f5159, reglas: 40a518956582). No editar a mano.
+
+import LeyesEc.Reglas.Base
+import LeyesEc.Reglas.Catalogo
+import LeyesEc.Reglas.Conflictos
+import LeyesEc.Reglas.Frontera.F000
+import LeyesEc.Reglas.Frontera.F001
+import LeyesEc.Reglas.Frontera.F002
+import LeyesEc.Reglas.Frontera.F003
+import LeyesEc.Reglas.Frontera.F004
+import LeyesEc.Reglas.Frontera.F005
+import LeyesEc.Reglas.Frontera.F006
+import LeyesEc.Reglas.Frontera.F007
+import LeyesEc.Reglas.Frontera.F008
+import LeyesEc.Reglas.Frontera.F009
+import LeyesEc.Reglas.Frontera.F010
+import LeyesEc.Reglas.Frontera.F011
+import LeyesEc.Reglas.Frontera.F012
+import LeyesEc.Reglas.Frontera.F013
+import LeyesEc.Reglas.Frontera.F014
+import LeyesEc.Reglas.Frontera.F015
+import LeyesEc.Reglas.Frontera.F016
+import LeyesEc.Reglas.Frontera.F017
+import LeyesEc.Reglas.Frontera.F018
+import LeyesEc.Reglas.Frontera.F019
+import LeyesEc.Reglas.Frontera.F020
+import LeyesEc.Reglas.Frontera.F021
+import LeyesEc.Reglas.Frontera.F022
+import LeyesEc.Reglas.Resumen

@@ -1,0 +1,27 @@
+sentencia: 9-23-CN/25
+caso: 9-23-CN
+tipo: CN
+fecha: '2025-01-09'
+registro_oficial: Edición Constitucional No. 518, 2025-02-28
+fuente: pdf
+decision_literal: 1. Absolver la consulta planteada en el sentido que el artículo 87.1 del COGEP es constitucional, puesto que de una visión integral y no aislada del ordenamiento jurídico ecuatoriano, incluyendo la cláusula de caso fortuito o fuerza mayor como un elemento abarcativo al derecho procesal procedente de los elementos universales del Derecho, permite observar que los operadores de justicia en el marco de la normativa procesal vigente tienen el deber de valorar si, en los casos sometidos a su conocimiento, ha ocurrido un hecho imprevisto e irresistible que justifique la ausencia de esta parte procesal. 2. Declarar que la presente sentencia tiene efectos entre las partes y para casos análogos, de acuerdo con el numeral 2 del artículo 143 de la LOGJCC.
+efectos:
+- slug: codigo-organico-general-de-procesos
+  unidad: art-87
+  alcance: numeral
+  accion: modulado
+  detalle: El numeral sigue vigente; antes de declarar el abandono por inasistencia del actor, el juzgador debe valorar si un caso fortuito o fuerza mayor (hecho imprevisto e irresistible) justifica la ausencia, y en ese caso el abandono no procede (párr. 48 y 54).
+  texto_expulsado: ''
+  texto_modulacion: en el sentido que el artículo 87.1 del COGEP es constitucional, puesto que de una visión integral y no aislada del ordenamiento jurídico ecuatoriano, incluyendo la cláusula de caso fortuito o fuerza mayor como un elemento abarcativo al derecho procesal procedente de los elementos universales del Derecho, permite observar que los operadores de justicia en el marco de la normativa procesal vigente tienen el deber de valorar si, en los casos sometidos a su conocimiento, ha ocurrido un hecho imprevisto e irresistible que justifique la ausencia de esta parte procesal.
+  efectos_desde: desde la sentencia; entre las partes y para casos análogos (art. 143.2 LOGJCC)
+  unidad_texto: 'numeral 1 del artículo 87 (primer inciso: abandono por inasistencia de quien presentó la demanda o solicitud)'
+  norma_nombre: Código Orgánico General de Procesos (COGEP)
+  via: ''
+  tipo_decision: absolución de consulta en el sentido de una interpretación conforme
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'Se clasifica como modulado por la regla 1 del documento («Absolver la consulta en el sentido de…»). Matiz: la Corte declara la norma constitucional porque el juez consultante partió de una premisa errada (párr. 54) y el efecto es entre partes y casos análogos, no erga omnes; si se tratara como absolución simple, pasaría a sin-efecto. El segundo inciso del numeral 1 (suspensión si el actor comparece sin defensor) solo se usa como término de comparación (párr. 53) y no es objeto de la decisión.'
+efectos_en_el_tiempo: Efectos entre las partes y para casos análogos (art. 143.2 LOGJCC), no erga omnes; sin diferimiento ni retroactividad.
+fecha_registro_oficial: '2025-02-28'
+notas: Ficha de la causa vacía; la norma se identifica por la resolutiva y el párr. 12. Consultas acumuladas 9-23-CN y 11-24-CN.
+correcciones_revision: 'Unidad corregida: «artículo 87.1 del COGEP» es el numeral 1 del art. 87 (la sentencia lo transcribe en el párr. 12), no un artículo 87.1; unidad art-87 (no art-87-1, que no existe en el corpus) y alcance numeral (primer inciso del numeral 1). Se añade la verificación de corpus y la causa acumulada 11-24-CN.'

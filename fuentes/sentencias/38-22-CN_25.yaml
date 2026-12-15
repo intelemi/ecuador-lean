@@ -1,0 +1,41 @@
+sentencia: 38-22-CN/25
+caso: 38-22-CN
+tipo: CN
+fecha: '2025-10-08'
+registro_oficial: Edición Constitucional No. 127, 2025-12-02
+fuente: pdf
+decision_literal: '1. Absolver la consulta de constitucionalidad de norma 38-22-CN, en el sentido que: La aplicación del 439 y primer inciso del 654 del COIP, no resulta incompatible con el derecho a recurrir reconocido en el artículo 76 número 7 letra m) de la CRE, siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas. 2. Declarar que la presente sentencia tiene efectos entre las partes y para casos análogos de conformidad con el numeral 2 del artículo 143 de la LOGJCC.'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-439
+  alcance: artículo
+  accion: modulado
+  detalle: La lista de sujetos procesales no impide que la propietaria del vehículo, responsable solidaria, impugne lo relativo a la reparación de las víctimas, aunque no la relación jurídico-penal.
+  texto_expulsado: ''
+  texto_modulacion: siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas
+  efectos_desde: no fijado (entre las partes y casos análogos)
+  unidad_texto: artículo 439 (Sujetos procesales)
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: consulta absuelta con constitucionalidad condicionada de la aplicación (casos análogos)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: codigo-organico-integral-penal
+  unidad: art-654
+  alcance: inciso
+  accion: modulado
+  detalle: La regla de que apelan «los sujetos procesales» se aplica permitiendo que la propietaria del vehículo apele lo relativo a la reparación de las víctimas.
+  texto_expulsado: ''
+  texto_modulacion: siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas
+  efectos_desde: no fijado (entre las partes y casos análogos)
+  unidad_texto: primer inciso del artículo 654 (Trámite del recurso de apelación)
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: consulta absuelta con constitucionalidad condicionada de la aplicación (casos análogos)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El párr. 60 dice «654 segundo inciso», pero la resolutiva y la sección 3 (párr. 16) dicen «inciso primero». Manda la resolutiva.
+efectos_en_el_tiempo: Efectos entre las partes y para casos análogos (art. 143.2 LOGJCC). Sin fecha de inicio fijada.
+fecha_registro_oficial: '2025-12-02'
+notas: Ficha CCE vacía; normas identificadas en el párr. 16.

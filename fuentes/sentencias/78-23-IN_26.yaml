@@ -1,0 +1,26 @@
+sentencia: 78-23-IN/26
+caso: 78-23-IN
+tipo: IN
+fecha: '2026-02-05'
+registro_oficial: Edición Constitucional No. 189, 2026-03-26
+fuente: pdf
+decision_literal: '1. Aceptar la demanda de acción pública de inconstitucionalidad 78-23-IN. 2. Declarar la inconstitucionalidad parcial del artículo 329 numeral 3 del Código Orgánico de la Función Judicial, por cuanto impone una prohibición absoluta e indiferenciada a los profesionales del derecho declarados en interdicción por insolvencia fortuita. 3. En consecuencia, emitir sentencia aditiva, disponiendo que la norma impugnada debe leerse en el siguiente sentido: “Art. 329.- Impedimentos para ejercer la abogacía. - Además, no pueden ejercer la abogacía: (…) 3. Los interdictos, excepto los profesionales del derecho declarados en interdicción por insolvencia fortuita”.'
+efectos:
+- slug: codigo-organico-de-la-funcion-judicial
+  unidad: art-329
+  alcance: numeral
+  accion: modulado
+  detalle: Al impedimento de ejercer la abogacía por interdicción se añade la excepción de los profesionales del derecho declarados en interdicción por insolvencia fortuita; la prohibición se mantiene para insolvencia culpable o fraudulenta (párr. 52) y los demás numerales quedan intactos (párr. 53).
+  texto_expulsado: ''
+  texto_modulacion: 3. Los interdictos, excepto los profesionales del derecho declarados en interdicción por insolvencia fortuita
+  efectos_desde: inmediato desde la sentencia; aplica a procesos en trámite y casos futuros, sin afectar situaciones consolidadas (párr. 54)
+  unidad_texto: numeral 3 del artículo 329
+  norma_nombre: Código Orgánico de la Función Judicial
+  via: ''
+  tipo_decision: inconstitucionalidad parcial con sentencia aditiva
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'Aditiva: no se expulsa texto, se añade la excepción; el numeral sigue vigente con texto nuevo. Se conserva accion «inconstitucional» porque la resolutiva declara la inconstitucionalidad parcial, aunque el ejemplo del documento rotula una aditiva como «modulado». El corpus aún muestra el texto juzgado (sin la excepción). [consolidación: aditiva sin expulsión de texto -> modulado; la resolutiva la rotula inconstitucionalidad aditiva]'
+efectos_en_el_tiempo: 'Párr. 54: efectos erga omnes, vinculantes para autoridades administrativas y judiciales, que deben aplicarla de manera inmediata, exclusivamente en los procesos en trámite, actuaciones posteriores a la expedición de la sentencia y casos futuros, sin afectar situaciones jurídicas consolidadas. Sin diferimiento. Ordena al Consejo de la Judicatura difundirla seis meses por correo institucional.'
+fecha_registro_oficial: '2026-03-26'
+correcciones_revision: Se completan los efectos en el tiempo con el párr. 54 (erga omnes, aplicación inmediata a procesos en trámite, actuaciones posteriores y casos futuros, sin afectar situaciones consolidadas); la extracción solo decía «no fija diferimiento». Se añade el texto juzgado del numeral 3 y la verificación de corpus.

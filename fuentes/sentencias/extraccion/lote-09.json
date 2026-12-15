@@ -1,0 +1,194 @@
+[
+  {
+    "sentencia": "22-19-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 22-19-IN y acumulado por razones de forma. 2. Declarar la inconstitucionalidad por la forma de la disposición derogatoria novena [que deroga única y exclusivamente al Capítulo VIII, Reformas a la Ley del Anciano, de la Ley de Incentivos]; y, de la disposición derogatoria décima [que deroga única y exclusivamente al artículo 5 de la Ley de Finanzas Públicas] de la Ley Orgánica de las Personas Adultas Mayores.",
+    "efectos_en_el_tiempo": "Los efectos de esta declaratoria son a futuro y no implicarían el menoscabo de la seguridad jurídica ni la afectación a un beneficio ya reconocido en favor de un grupo de atención prioritaria, pues la exoneración se mantiene vigente en el ordenamiento jurídico, según lo expresado en el acápite 8 de esta decisión.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de las Personas Adultas Mayores",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-las-personas-adultas-mayores",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-derogatoria-novena",
+        "unidad_texto": "disposición derogatoria novena (deroga el Capítulo VIII, Reformas a la Ley del Anciano, de la Ley de Incentivos)",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma (iniciativa del presidente de la República en materia tributaria)",
+        "detalle": "Se declara inconstitucional por la forma la disposición derogatoria novena de la LOPAM, con efectos a futuro.",
+        "texto_expulsado": "disposición derogatoria novena [que deroga única y exclusivamente al Capítulo VIII, Reformas a la Ley del Anciano, de la Ley de Incentivos]",
+        "texto_modulacion": "",
+        "efectos_desde": "a futuro (según la resolutiva y el acápite 8)",
+        "duda": "El acápite 8 (párrs. 53 a 55) dice que, prima facie, el artículo 47 de la Ley de Incentivos volvería a entrar en vigencia, pero que sus reformas a la Ley del Anciano no surten efectos porque esa ley fue derogada por la disposición derogatoria primera de la LOPAM. La resolutiva no declara nada sobre el artículo 47 de la Ley de Incentivos, así que no se listan como efectos."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de las Personas Adultas Mayores",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-las-personas-adultas-mayores",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-derogatoria-decima",
+        "unidad_texto": "disposición derogatoria décima (deroga el artículo 5 de la Ley de Finanzas Públicas)",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma (iniciativa del presidente de la República en materia tributaria)",
+        "detalle": "Se declara inconstitucional por la forma la disposición derogatoria décima de la LOPAM, con efectos a futuro.",
+        "texto_expulsado": "disposición derogatoria décima [que deroga única y exclusivamente al artículo 5 de la Ley de Finanzas Públicas]",
+        "texto_modulacion": "",
+        "efectos_desde": "a futuro (según la resolutiva y el acápite 8)",
+        "duda": "Igual que en la disposición derogatoria novena: el acápite 8 menciona que el artículo 5 de la Ley de Finanzas volvería a entrar en vigencia prima facie; no se lista como efecto."
+      }
+    ]
+  },
+  {
+    "sentencia": "22-20-CN/24",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1.1 La aplicación de la norma contenida en el artículo 541 numeral 3 del COIP no contraviene los artículos 76 numeral 2 y 77 numeral 9 de la Constitución, siempre y cuando se entienda que la interrupción de la caducidad de la prisión preventiva, producida con una sentencia condenatoria no ejecutoriada, no habilita a mantener a las personas privadas de su libertad bajo esa medida de manera indefinida.",
+    "efectos_en_el_tiempo": "Consulta absuelta con condición. La Corte Nacional de Justicia debe elaborar, en tres meses desde la notificación, un proyecto de reforma al COIP que colme la laguna y presentarlo a la Asamblea Nacional (punto 3). La Asamblea debe conocerlo y aprobarlo en un año desde la presentación del proyecto (punto 4). Hasta que entre en vigencia la reforma del COIP se aplican los criterios de la sentencia (punto 5). Plazos de publicación y difusión: 20 días, 6 meses consecutivos y un mes (puntos 6 y 7).",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-541",
+        "unidad_texto": "numeral 3 del artículo 541",
+        "alcance": "numeral",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada (interpretación conforme)",
+        "detalle": "La norma sobre interrupción de la caducidad de la prisión preventiva por sentencia condenatoria no ejecutoriada es constitucional solo si no habilita la prisión preventiva indefinida. La Corte también reconoce una laguna estructural del legislador y dispone criterios judiciales transitorios.",
+        "texto_expulsado": "",
+        "texto_modulacion": "siempre y cuando se entienda que la interrupción de la caducidad de la prisión preventiva, producida con una sentencia condenatoria no ejecutoriada, no habilita a mantener a las personas privadas de su libertad bajo esa medida de manera indefinida",
+        "efectos_desde": "inmediato (los criterios rigen hasta la entrada en vigencia de la reforma del COIP)",
+        "duda": "Es una consulta de norma absuelta en los términos indicados; la decisión no expulsa texto. Los plazos de la reforma y de la Asamblea se listan en efectos_en_el_tiempo."
+      }
+    ]
+  },
+  {
+    "sentencia": "22-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 22-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-106",
+        "unidad_texto": "artículo 106",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la acción contra el artículo 106 del COFJ; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La acción también demandó el artículo 26 del Reglamento para el Ejercicio de la Potestad Disciplinaria del Consejo de la Judicatura. Es de rango reglamento, así que no se lista."
+      }
+    ]
+  },
+  {
+    "sentencia": "22-23-AN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción por incumplimiento desestimada: no es una acción de inconstitucionalidad y la sentencia no declara ni condiciona el artículo 25 de la Ley de Seguridad Social de la Policía Nacional.",
+    "decision_literal": "1. Desestimar la acción por incumplimiento presentada dentro del caso 22-23-AN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": "La ficha identifica como norma demandada el artículo 25 de la Ley de Seguridad Social de la Policía Nacional (LSSPN). La acción pedía el cumplimiento de ese artículo, no su control de validez, y la resolutiva no lo evalúa. Por eso no se lista entrada desestimada-sin-efecto. Si se quiere registrar la norma, cambiar a una entrada desestimada-sin-efecto sobre art-25 de ley-ordinaria (slug ley-de-seguridad-social-de-la-policia-nacional)."
+  },
+  {
+    "sentencia": "23-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la demanda de acción pública de inconstitucionalidad; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la demanda de acción pública de inconstitucionalidad 23-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-96",
+        "unidad_texto": "artículo 96",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la demanda",
+        "detalle": "Se desestima la demanda contra el artículo 96 del COFJ; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "23-24-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución de la Junta de Política y Regulación Monetaria y Financiera (Codificación de Resoluciones Monetarias, Financieras, de Valores y Seguros, libro I, tomo VIII, artículo 60 del Capítulo XL; el texto la llama artículo 62 renumerado): no es norma con rango de ley. La ficha dice LEY, pero el texto muestra una codificación de resoluciones.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 23-24-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "23-25-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución del Consejo Nacional Electoral PLE-CNE-2-13-3-2025 (artículo 1): no es norma con rango de ley. La Corte la declara con constitucionalidad condicionada en su primera frase, pero la regla de alcance deja el registro fuera.",
+    "decision_literal": "1. Declarar la constitucionalidad condicionada de la primera frase del artículo 1 de la resolución PLE-CNE-2-13-3-2025, “prohibir el uso de dispositivos móviles, eléctricos y/o electrónicos a los electores durante el acto del sufragio en las Juntas Receptoras del Voto”, en tanto se interprete que tal prohibición … no se debe considerar un requisito o una condición adicional para el ejercicio del derecho al sufragio.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "24-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acuerdo ministerial MINEDUC-MINEDUC-2017-00098-A del Ministerio de Educación (artículo único, derogado): rango acuerdo, no ley.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 24-19-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "24-20-CN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Consulta de norma desestimada porque la reforma legal posterior superó los fundamentos de la consulta; el numeral 1 del artículo 153 del COFJ queda intacto.",
+    "decision_literal": "1. Desestimar la consulta de norma 24-20-CN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-153",
+        "unidad_texto": "numeral 1 del artículo 153",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la consulta",
+        "detalle": "Se desestima la consulta sobre el numeral 1 del artículo 153 del COFJ porque la reforma posterior (Reformatoria al COFJ, artículo 38) aclaró la suspensión y superó los fundamentos.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha no identifica la norma; la identifica el texto completo (párr. 4 y 5). Verificar que el numeral 1 del artículo 153 siga igual tras la reforma citada en los párrs. 11 y siguientes."
+      }
+    ]
+  },
+  {
+    "sentencia": "24-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Decreto Ejecutivo No. 1290 (R.O. Suplemento 788, 13-09-2012): rango decreto-ejecutivo, no ley. La acción se negó; el accionante había cambiado el objeto por el Decreto Ejecutivo 1307, pero la resolutiva decide sobre el 1290.",
+    "decision_literal": "1. Negar la acción pública de inconstitucionalidad número 24-21-IN/24.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

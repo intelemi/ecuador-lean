@@ -1,0 +1,43 @@
+sentencia: 106-20-IN/24
+caso: 106-20-IN
+tipo: IN
+fecha: '2024-08-22'
+registro_oficial: Edición Constitucional No. 467, 2024-12-31
+fuente: pdf
+decision_literal: '2. Declarar la constitucionalidad condicionada del siguiente extracto del artículo 386 párrafo tercero numeral 1 del COIP que, en su literalidad, dispone: “que realice un servicio diferente para el que fue autorizado”. Por lo tanto, el antedicho extracto del artículo 386 párrafo tercero numeral 1 del COIP será constitucional siempre que se entienda que el servicio de transporte de pasajeros o bienes que realice el conductor cuente con una regulación que prevea la posibilidad de obtener la respectiva autorización. 3. Declarar la inconstitucionalidad de la no determinación del plazo máximo de la retención vehicular prevista en la norma impugnada. Por lo cual, la Corte dispone un texto sustitutivo de la sanción de retención vehicular prevista en el artículo 386 párrafo tercero numeral 1 del COIP, en donde establece: “y retención del vehículo por el plazo mínimo de siete días”, se sustituye por: “y retención del vehículo por el plazo máximo de siete días”.'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-386
+  alcance: expresión
+  accion: modulado
+  detalle: El extracto sigue vigente, pero solo es constitucional si el servicio de transporte que presta el conductor cuenta con una regulación que permita obtener la autorización.
+  texto_expulsado: ''
+  texto_modulacion: siempre que se entienda que el servicio de transporte de pasajeros o bienes que realice el conductor cuente con una regulación que prevea la posibilidad de obtener la respectiva autorización
+  efectos_desde: 'no especificado en la resolutiva (regla general: hacia el futuro)'
+  unidad_texto: 'artículo 386, párrafo tercero, numeral 1: extracto «que realice un servicio diferente para el que fue autorizado»'
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+- slug: codigo-organico-integral-penal
+  unidad: art-386
+  alcance: expresión
+  accion: inconstitucional
+  detalle: 'La palabra «mínimo» se sustituye por «máximo»: la retención vehicular pasa a tener un techo de siete días.'
+  texto_expulsado: y retención del vehículo por el plazo mínimo de siete días
+  texto_modulacion: y retención del vehículo por el plazo máximo de siete días
+  efectos_desde: 'no especificado en la resolutiva (regla general: hacia el futuro)'
+  unidad_texto: 'artículo 386, párrafo tercero (sanción del numeral 1): «y retención del vehículo por el plazo mínimo de siete días»'
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: inconstitucionalidad por omisión del plazo máximo, con texto sustitutivo (art. 129.2 LOGJCC)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La frase sustituida está en el encabezado del párrafo tercero, que es común a los numerales 1, 2 y 3. La resolutiva y el párr. 66 atan la sustitución al numeral 1, la norma impugnada, y no dicen si alcanza a los numerales 2 y 3. Si se edita el texto del corpus, la sustitución textual afectaría a los tres.
+efectos_en_el_tiempo: 'La resolutiva no fija fecha ni difiere efectos: rige la regla general hacia el futuro (art. 95 LOGJCC). Mientras la Asamblea no legisle, los jueces aplican el texto sustitutivo (resolutivo 4). R.O.: EC 467, 31-12-2024.'
+fecha_registro_oficial: '2024-12-31'
+desestimadas_ley:
+- 'art. 386, párrafo tercero, numeral 1 COIP: cargo de proporcionalidad sancionatoria (tres sanciones simultáneas y falta de gradación), desestimado en la motivación (problema 6.3, párrs. 73-76)'
+notas: El art. 386 del COIP también fue modificado por la sentencia 18-11-IN/25 (numeral 3 del primer inciso). Los resolutivos 4 a 8 (exhortos y órdenes de difusión) no tienen efecto normativo directo.

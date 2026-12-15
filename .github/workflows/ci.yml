@@ -1,0 +1,49 @@
+name: CI — Validación Formal (Corpus + Z3 + Lean 4)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    name: Validar Corpus, Z3 y Lean 4
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar poppler-utils (pdftotext)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar z3-solver
+        run: pip install --no-cache-dir z3-solver
+
+      - name: Instalar elan y toolchain Lean 4.36.0
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Cache de artefactos Lean (.lake/build)
+        uses: actions/cache@v4
+        with:
+          path: lean/.lake/build
+          key: lean-4.36.0-${{ hashFiles('lean/lean-toolchain', 'lean/lakefile.*', 'lean/LeyesEc/Fase6/**', 'lean/LeyesEc/Fase6.lean') }}
+          restore-keys: |
+            lean-4.36.0-
+
+      - name: Ejecutar validación global (bash scripts/validar.sh)
+        run: bash scripts/validar.sh

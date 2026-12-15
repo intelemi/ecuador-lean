@@ -1,0 +1,1928 @@
+{
+  "fase": "5C",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "513f8e116475",
+  "huella_38_leyes": "ff1f7b2bc50b",
+  "trazabilidad_epistemica": {
+    "extraido_en_vivo_desde_corpus": [
+      "catalogo_grupo_a_81 y diferencial exacto 43 (4D) + 38 (5C) desde fase4d-leyes-restantes.json",
+      "183 anclas .vigente con indice exacto verificadas contra corpus/articulos/*.jsonl y LeyesEc.Corpus",
+      "parametros Z3 en vivo para GA01, LP5C_01..LP5C_10 y D5C_01..D5C_11 con mutaciones textuales"
+    ],
+    "formalizacion_manual_lean4": [
+      "funciones ejecutables de dominio en A1GrupoA, A3GrupoA, A4GrupoA, A5GrupoA y A6GrupoA",
+      "abstencion explicita .indeterminadoL4 en remisiones reglamentarias, discrecionalidad y mundo abierto"
+    ],
+    "hipotesis_y_alcance_del_modelo": [
+      "incentivosTarifaSociedadesHistorica2014Art18 modela el texto historico de la reforma 2014 (el texto consolidado posterior en LRTI art. 37 fija tarifa general 25 %)",
+      "ley-de-seguridad-publica-y-del-estado arts. 19 y 20 conviven con referencias moduladas (auto 86-25-IN) en ley-organica-de-inteligencia",
+      "ley-organica-de-hogares-de-proteccion-social arts. 24, 25 y 27 se modelan con abstencion .indeterminadoL4 en 17 y 18 (D5C_11) por clausula abierta del art. 24 y art. 3",
+      "fortalecimientoTurismoTasaCombustibleAviacion aplica la convencion base 2024 = 5 % con reduccion anual de 1 pp hasta 0 % en 2029"
+    ]
+  },
+  "totales": {
+    "grupo_a_total": 81,
+    "grupo_a_profundizadas_4d": 43,
+    "grupo_a_profundizadas_5c": 38,
+    "grupo_a_cobertura_pct": 100.0,
+    "leyes_profundas_previas": 146,
+    "leyes_profundas_acumuladas": 184,
+    "solape_con_146_previas": 0,
+    "solape_anclas_con_previas": 0,
+    "modulos_lean_nuevos": 7,
+    "anclas_nuevas_5c": 183,
+    "anclas_profundas_acumuladas": 1309,
+    "funciones_dominio_5c": 84
+  },
+  "catalogo_grupo_a_81": [
+    "codigo-organico-de-la-produccion-comercio-e-inversiones",
+    "ley-de-camaras-de-comercio",
+    "ley-de-control-tributario-y-financiero",
+    "ley-de-la-comision-de-control-civico-de-la-corrupcion",
+    "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+    "ley-de-reforma-tributaria",
+    "ley-de-regimen-de-maquila",
+    "ley-de-regulacion-del-costo-maximo-efectivo-del-credito",
+    "ley-de-seguridad-publica-y-del-estado",
+    "ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion",
+    "ley-de-situacion-militar-y-ascenso",
+    "ley-de-situacion-policial-y-ascensos-de-la-policia-civil-nacional",
+    "ley-de-turismo",
+    "ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+    "ley-del-registro-unico-de-contribuyentes",
+    "ley-del-sistema-nacional-de-registro-de-datos-publicos",
+    "ley-notarial",
+    "ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes",
+    "ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero",
+    "ley-organica-de-actuacion-en-casos-de-personas-desaparecidas-y-ex",
+    "ley-organica-de-alimentacion-escolar",
+    "ley-organica-de-carrera-sanitaria",
+    "ley-organica-de-competitividad-energetica",
+    "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+    "ley-organica-de-desarrollo-fronterizo",
+    "ley-organica-de-economia-circular-inclusiva",
+    "ley-organica-de-eficiencia-economica-y-generacion-de-empleo",
+    "ley-organica-de-eficiencia-energetica",
+    "ley-organica-de-emprendimiento-e-innovacion",
+    "ley-organica-de-empresas-publicas",
+    "ley-organica-de-extincion-de-dominio",
+    "ley-organica-de-extincion-de-universidades-y-escuelas-politecnica",
+    "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+    "ley-organica-de-hogares-de-proteccion-social",
+    "ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud",
+    "ley-organica-de-inteligencia",
+    "ley-organica-de-la-contraloria-general-del-estado",
+    "ley-organica-de-la-defensoria-del-pueblo",
+    "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+    "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+    "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+    "ley-organica-de-simplificacion-y-progresividad-tributaria",
+    "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+    "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+    "ley-organica-de-transparencia-social",
+    "ley-organica-de-vivienda-de-interes-social",
+    "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social",
+    "ley-organica-del-regimen-de-la-soberania-alimentaria",
+    "ley-organica-del-servicio-exterior",
+    "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+    "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+    "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+    "ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal",
+    "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+    "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+    "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+    "ley-organica-para-el-fortalecimiento-de-las-actividades-turistica",
+    "ley-organica-para-el-fortalecimiento-de-las-areas-protegidas",
+    "ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia",
+    "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+    "ley-organica-para-la-accion-voluntaria",
+    "ley-organica-para-la-atencion-integral-del-cancer",
+    "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+    "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+    "ley-organica-para-la-racionalizacion-reutilizacion-y-reduccion-d",
+    "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+    "ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion",
+    "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p",
+    "ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador",
+    "ley-organica-que-regula-a-las-companias-que-financien-servicios-d",
+    "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+    "ley-organica-que-regula-el-uso-legitimo-de-la-fuerza",
+    "ley-para-el-fortalecimiento-y-desarrollo-de-la-produccion-comerc",
+    "ley-para-formulacion-fabricacion-importacion-comercializacion",
+    "ley-para-la-concesion-de-la-loteria-del-futbol",
+    "ley-para-la-fijacion-de-limites-territoriales-internos",
+    "ley-para-la-reforma-de-las-finanzas-publicas",
+    "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+    "ley-para-prevenir-y-reducir-la-perdida-y-el-desperdicio-de-alimen",
+    "ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete",
+    "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co"
+  ],
+  "grupo_a_43_en_4d": [
+    "codigo-organico-de-la-produccion-comercio-e-inversiones",
+    "ley-de-camaras-de-comercio",
+    "ley-de-control-tributario-y-financiero",
+    "ley-de-regimen-de-maquila",
+    "ley-de-turismo",
+    "ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+    "ley-del-registro-unico-de-contribuyentes",
+    "ley-del-sistema-nacional-de-registro-de-datos-publicos",
+    "ley-notarial",
+    "ley-organica-de-alimentacion-escolar",
+    "ley-organica-de-carrera-sanitaria",
+    "ley-organica-de-competitividad-energetica",
+    "ley-organica-de-desarrollo-fronterizo",
+    "ley-organica-de-economia-circular-inclusiva",
+    "ley-organica-de-eficiencia-economica-y-generacion-de-empleo",
+    "ley-organica-de-eficiencia-energetica",
+    "ley-organica-de-emprendimiento-e-innovacion",
+    "ley-organica-de-empresas-publicas",
+    "ley-organica-de-extincion-de-dominio",
+    "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+    "ley-organica-de-la-contraloria-general-del-estado",
+    "ley-organica-de-la-defensoria-del-pueblo",
+    "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+    "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+    "ley-organica-de-simplificacion-y-progresividad-tributaria",
+    "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+    "ley-organica-de-transparencia-social",
+    "ley-organica-de-vivienda-de-interes-social",
+    "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social",
+    "ley-organica-del-regimen-de-la-soberania-alimentaria",
+    "ley-organica-del-servicio-exterior",
+    "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+    "ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal",
+    "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+    "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+    "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+    "ley-organica-para-la-racionalizacion-reutilizacion-y-reduccion-d",
+    "ley-organica-que-regula-a-las-companias-que-financien-servicios-d",
+    "ley-organica-que-regula-el-uso-legitimo-de-la-fuerza",
+    "ley-para-el-fortalecimiento-y-desarrollo-de-la-produccion-comerc",
+    "ley-para-la-fijacion-de-limites-territoriales-internos",
+    "ley-para-prevenir-y-reducir-la-perdida-y-el-desperdicio-de-alimen",
+    "ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete"
+  ],
+  "grupo_a_38_en_5c": [
+    "ley-de-reforma-tributaria",
+    "ley-de-regulacion-del-costo-maximo-efectivo-del-credito",
+    "ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud",
+    "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+    "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+    "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+    "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+    "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+    "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+    "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p",
+    "ley-para-la-reforma-de-las-finanzas-publicas",
+    "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+    "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+    "ley-de-la-comision-de-control-civico-de-la-corrupcion",
+    "ley-de-seguridad-publica-y-del-estado",
+    "ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion",
+    "ley-de-situacion-militar-y-ascenso",
+    "ley-de-situacion-policial-y-ascensos-de-la-policia-civil-nacional",
+    "ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes",
+    "ley-organica-de-actuacion-en-casos-de-personas-desaparecidas-y-ex",
+    "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+    "ley-organica-de-inteligencia",
+    "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+    "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+    "ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero",
+    "ley-organica-de-hogares-de-proteccion-social",
+    "ley-organica-para-la-accion-voluntaria",
+    "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co",
+    "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+    "ley-organica-de-extincion-de-universidades-y-escuelas-politecnica",
+    "ley-organica-para-el-fortalecimiento-de-las-actividades-turistica",
+    "ley-organica-para-el-fortalecimiento-de-las-areas-protegidas",
+    "ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia",
+    "ley-organica-para-la-atencion-integral-del-cancer",
+    "ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion",
+    "ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador",
+    "ley-para-formulacion-fabricacion-importacion-comercializacion",
+    "ley-para-la-concesion-de-la-loteria-del-futbol"
+  ],
+  "por_area_5c": [
+    {
+      "area": "A1",
+      "modulo": "A1GrupoA",
+      "nombre": "Tributario, Financiero y Monetario",
+      "total_leyes": 12,
+      "total_anclas": 57,
+      "leyes": [
+        {
+          "slug": "ley-de-reforma-tributaria",
+          "titulo": "Ley de Reforma Tributaria",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 25,
+          "ejecutables": 11,
+          "anclas": [
+            "art-6",
+            "art-7",
+            "art-9",
+            "art-61",
+            "art-62"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-6",
+              "indice_corpus": 5,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-9",
+              "indice_corpus": 8,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-61",
+              "indice_corpus": 17,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-62",
+              "indice_corpus": 18,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "reformaTributariaVehiculoExencionYRebaja",
+            "reformaTributariaEsRemisionRotaArt62",
+            "reformaTributariaTopeCompensacionArt62"
+          ]
+        },
+        {
+          "slug": "ley-de-regulacion-del-costo-maximo-efectivo-del-credito",
+          "titulo": "Ley de Regulación del Costo Máximo Efectivo del Crédito",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 24,
+          "ejecutables": 10,
+          "anclas": [
+            "art-5",
+            "art-12",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-tercera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 21,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-tercera",
+              "indice_corpus": 22,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "costoMaximoCreditoReposicionYPlazos",
+            "costoMaximoCreditoTasaValida"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud",
+          "titulo": "Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal",
+          "shard_lean": "LeyesEc.Corpus.C16",
+          "total_vigentes": 57,
+          "ejecutables": 10,
+          "anclas": [
+            "art-4",
+            "art-7",
+            "art-12",
+            "art-18",
+            "disposicion-transitoria-segunda"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-4",
+              "indice_corpus": 3,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-18",
+              "indice_corpus": 17,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 53,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "incentivosResidenciaFiscalArt4",
+            "incentivosExoneracionIndustriaBasicaAnios",
+            "incentivosTarifaSociedadesHistorica2014Art18"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+          "titulo": "Ley Orgánica de Solidaridad y de Corresponsabilidad Ciudadana para la Reconstrucción y Reactivación de las Zonas Afectadas por el Terremoto de 16 de Abril de 2016",
+          "shard_lean": "LeyesEc.Corpus.C17",
+          "total_vigentes": 56,
+          "ejecutables": 26,
+          "anclas": [
+            "art-3",
+            "art-4",
+            "art-5",
+            "art-6",
+            "art-7",
+            "art-16"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-3",
+              "indice_corpus": 2,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-4",
+              "indice_corpus": 3,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-6",
+              "indice_corpus": 5,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "solidaridadMesesRemuneracionArt3",
+            "solidaridadMultaMoraMensualQ",
+            "solidaridadCuotaManoObra75"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+          "titulo": "Ley Orgánica para el Alivio Financiero y el Fortalecimiento Económico de las Generaciones en el Ecuador",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 39,
+          "ejecutables": 18,
+          "anclas": [
+            "art-3",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-octava",
+            "disposicion-transitoria-decima-quinta",
+            "disposicion-transitoria-vigesima-tercera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-3",
+              "indice_corpus": 2,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 9,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-octava",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-decima-quinta",
+              "indice_corpus": 22,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-vigesima-tercera",
+              "indice_corpus": 30,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "alivioSeguroDesempleoElegible",
+            "alivioPlanPagosSriValido"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+          "titulo": "Ley Orgánica para el Cierre de la Crisis Bancaria de 1999",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 54,
+          "ejecutables": 28,
+          "anclas": [
+            "art-9",
+            "art-13",
+            "art-14",
+            "disposicion-general-quinta"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-9",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-13",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-quinta",
+              "indice_corpus": 39,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "crisisBancariaPagoAcreenciaTope75k",
+            "crisisBancariaSancionFiduciaria"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+          "titulo": "Ley Orgánica para el Equilibrio de las Finanzas Públicas",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 22,
+          "ejecutables": 14,
+          "anclas": [
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-quinta",
+            "disposicion-transitoria-sexta",
+            "disposicion-transitoria-duodecima"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-quinta",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-sexta",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-duodecima",
+              "indice_corpus": 20,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "equilibrioRemisionInteresesCgePct",
+            "equilibrioRebajaIceVehiculo30k"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+          "titulo": "Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, y Estabilidad y Equilibrio Fiscal",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 94,
+          "ejecutables": 44,
+          "anclas": [
+            "art-2",
+            "art-5",
+            "art-14",
+            "disposicion-general-novena"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-2",
+              "indice_corpus": 1,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-novena",
+              "indice_corpus": 70,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "fomentoReduccionIessPct",
+            "fomentoFacilidadesSubsistentes"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+          "titulo": "Ley Orgánica para la Reactivación de la Economía, Fortalecimiento de la Dolarización y Modernización de la Gestión Financiera",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 46,
+          "ejecutables": 31,
+          "anclas": [
+            "disposicion-general-decima",
+            "disposicion-transitoria-octava",
+            "disposicion-transitoria-novena",
+            "disposicion-transitoria-decima-cuarta"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "disposicion-general-decima",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-octava",
+              "indice_corpus": 36,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-novena",
+              "indice_corpus": 37,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-decima-cuarta",
+              "indice_corpus": 42,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "reactivacionPlanPagosRangoSbu",
+            "reactivacionRebajaTierrasRuralesTope"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p",
+          "titulo": "Ley Orgánica para la Reestructuración de las Deudas de la Banca Pública, Banca Cerrada y Gestión del Sistema Financiero Nacional y Régimen de Valores",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 37,
+          "ejecutables": 21,
+          "anclas": [
+            "art-3",
+            "art-5",
+            "art-6",
+            "art-7",
+            "art-11",
+            "art-15",
+            "art-16"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-3",
+              "indice_corpus": 2,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-6",
+              "indice_corpus": 5,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-11",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "reestructuracionPlazoYTasa5Pct",
+            "reestructuracionReactivaCoactiva6m",
+            "reestructuracionVinculado25k"
+          ]
+        },
+        {
+          "slug": "ley-para-la-reforma-de-las-finanzas-publicas",
+          "titulo": "Ley para la Reforma de las Finanzas Públicas",
+          "shard_lean": "LeyesEc.Corpus.C21",
+          "total_vigentes": 71,
+          "ejecutables": 23,
+          "anclas": [
+            "art-41",
+            "art-46",
+            "art-48",
+            "disposicion-general-quinta",
+            "disposicion-transitoria-sexta"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-41",
+              "indice_corpus": 40,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-46",
+              "indice_corpus": 45,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-48",
+              "indice_corpus": 47,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-quinta",
+              "indice_corpus": 64,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-sexta",
+              "indice_corpus": 72,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "finanzasPublicasMultaPatrimonio3Pct",
+            "finanzasPublicasTransferencia10Pct"
+          ]
+        },
+        {
+          "slug": "ley-para-la-transformacion-economica-del-ecuador-ley-trole-i",
+          "titulo": "Ley para la Transformación Económica del Ecuador (Trole I)",
+          "shard_lean": "LeyesEc.Corpus.C21",
+          "total_vigentes": 67,
+          "ejecutables": 27,
+          "anclas": [
+            "disposicion-general-sexta",
+            "disposicion-general-decima-tercera",
+            "disposicion-general-decima-quinta",
+            "disposicion-transitoria-decima-quinta"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "disposicion-general-sexta",
+              "indice_corpus": 108,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-decima-tercera",
+              "indice_corpus": 115,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-decima-quinta",
+              "indice_corpus": 117,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-decima-quinta",
+              "indice_corpus": 134,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "troleLimiteVentaSectorPrivado51",
+            "troleTasasInteresDolarYNoCongelacion"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "A3",
+      "modulo": "A3GrupoA",
+      "nombre": "Societario, Mercantil y Civil",
+      "total_leyes": 1,
+      "total_anclas": 5,
+      "leyes": [
+        {
+          "slug": "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+          "titulo": "Ley Orgánica para Impulsar la Economía de las Mujeres Emprendedoras del Ecuador",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 42,
+          "ejecutables": 18,
+          "anclas": [
+            "art-7",
+            "disposicion-reformatoria-sexta",
+            "disposicion-transitoria-primera",
+            "disposicion-transitoria-quinta",
+            "disposicion-transitoria-novena"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-reformatoria-sexta",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 31,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-quinta",
+              "indice_corpus": 35,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-novena",
+              "indice_corpus": 39,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "mujeresEmprendedorasReporteCrediticioValido",
+            "mujeresEmprendedorasPlazosImplementacion"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "A4",
+      "modulo": "A4GrupoA",
+      "nombre": "Procesal, Penal y Administrativo",
+      "total_leyes": 11,
+      "total_anclas": 53,
+      "leyes": [
+        {
+          "slug": "ley-de-la-comision-de-control-civico-de-la-corrupcion",
+          "titulo": "Ley de la Comisión de Control Cívico de la Corrupción",
+          "shard_lean": "LeyesEc.Corpus.C12",
+          "total_vigentes": 26,
+          "ejecutables": 13,
+          "anclas": [
+            "art-10",
+            "art-15",
+            "art-16",
+            "art-19",
+            "art-20",
+            "art-21"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-10",
+              "indice_corpus": 9,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-19",
+              "indice_corpus": 18,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-20",
+              "indice_corpus": 19,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-21",
+              "indice_corpus": 20,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "ccccSuspensionPorCausalDestitucion",
+            "ccccTerminosHabilesProcesoDisciplinario"
+          ]
+        },
+        {
+          "slug": "ley-de-seguridad-publica-y-del-estado",
+          "titulo": "Ley de Seguridad Pública y del Estado",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 63,
+          "ejecutables": 20,
+          "anclas": [
+            "art-19",
+            "art-20",
+            "art-31",
+            "art-40"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-19",
+              "indice_corpus": 24,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-20",
+              "indice_corpus": 25,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-31",
+              "indice_corpus": 41,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-40",
+              "indice_corpus": 50,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "seguridadPublicaDesclasificacionAnios",
+            "seguridadPublicaOperacionEncubiertaPlazo",
+            "seguridadPublicaNotificacionExcepcion48h"
+          ]
+        },
+        {
+          "slug": "ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion",
+          "titulo": "Ley de Servicio Militar Obligatorio en las Fuerzas Armadas Nacionales",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 107,
+          "ejecutables": 29,
+          "anclas": [
+            "art-18",
+            "art-20",
+            "art-67",
+            "art-71",
+            "art-81",
+            "art-96",
+            "art-101"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-18",
+              "indice_corpus": 17,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-20",
+              "indice_corpus": 19,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-67",
+              "indice_corpus": 66,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-71",
+              "indice_corpus": 70,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-81",
+              "indice_corpus": 80,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-96",
+              "indice_corpus": 95,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-101",
+              "indice_corpus": 100,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "servicioMilitarAnticipoYDiferimiento",
+            "servicioMilitarSueldoReservaPct",
+            "servicioMilitarLicenciaFinal55",
+            "servicioMilitarRetornoExterior30d"
+          ]
+        },
+        {
+          "slug": "ley-de-situacion-militar-y-ascenso",
+          "titulo": "Ley de Situación Militar y Ascenso",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 109,
+          "ejecutables": 30,
+          "anclas": [
+            "art-22",
+            "art-31",
+            "art-36",
+            "art-37",
+            "art-97"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-22",
+              "indice_corpus": 21,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-31",
+              "indice_corpus": 30,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-36",
+              "indice_corpus": 35,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-37",
+              "indice_corpus": 36,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-97",
+              "indice_corpus": 96,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "situacionMilitarDisponibilidadYVacante",
+            "situacionMilitarSeleccionMerito"
+          ]
+        },
+        {
+          "slug": "ley-de-situacion-policial-y-ascensos-de-la-policia-civil-nacional",
+          "titulo": "Ley de Situación Policial y Ascensos de la Policía Civil Nacional",
+          "shard_lean": "LeyesEc.Corpus.C13",
+          "total_vigentes": 77,
+          "ejecutables": 25,
+          "anclas": [
+            "art-27",
+            "art-31",
+            "art-73"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-27",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-31",
+              "indice_corpus": 30,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-73",
+              "indice_corpus": 72,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "situacionPolicialVacanteYTransitoria",
+            "situacionPolicialGarantiaPermitida"
+          ]
+        },
+        {
+          "slug": "ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes",
+          "titulo": "Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+          "shard_lean": "LeyesEc.Corpus.C14",
+          "total_vigentes": 53,
+          "ejecutables": 20,
+          "anclas": [
+            "art-40",
+            "art-42",
+            "disposicion-transitoria-primera",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-tercera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-40",
+              "indice_corpus": 45,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-42",
+              "indice_corpus": 47,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 54,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 55,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-tercera",
+              "indice_corpus": 56,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "trataAcogimientoVoluntarioAdultos",
+            "trataPlazosReglamentoYPlan"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-actuacion-en-casos-de-personas-desaparecidas-y-ex",
+          "titulo": "Ley Orgánica de Actuación en Casos de Personas Desaparecidas y Extraviadas",
+          "shard_lean": "LeyesEc.Corpus.C14",
+          "total_vigentes": 81,
+          "ejecutables": 40,
+          "anclas": [
+            "art-22",
+            "art-23",
+            "art-47",
+            "disposicion-transitoria-primera",
+            "disposicion-transitoria-tercera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-22",
+              "indice_corpus": 21,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-23",
+              "indice_corpus": 22,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-47",
+              "indice_corpus": 46,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 71,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-tercera",
+              "indice_corpus": 73,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "desaparecidasBusquedaNoConcluye",
+            "desaparecidasEntregaInformacion5d"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+          "titulo": "Ley Orgánica de Cooperación entre el Estado Ecuatoriano y la Corte Penal Internacional",
+          "shard_lean": "LeyesEc.Corpus.C15",
+          "total_vigentes": 39,
+          "ejecutables": 20,
+          "anclas": [
+            "art-11",
+            "art-14",
+            "art-15",
+            "art-17",
+            "art-20"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-11",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-17",
+              "indice_corpus": 16,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-20",
+              "indice_corpus": 19,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "cpiDetencionYEntregaPlazos",
+            "cpiAterrizajeImprevistoDetencionValida"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-inteligencia",
+          "titulo": "Ley Orgánica de Inteligencia",
+          "shard_lean": "LeyesEc.Corpus.C16",
+          "total_vigentes": 55,
+          "ejecutables": 11,
+          "anclas": [
+            "art-12",
+            "art-17",
+            "art-39",
+            "art-57",
+            "disposicion-transitoria-unica"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-17",
+              "indice_corpus": 16,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-39",
+              "indice_corpus": 38,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-57",
+              "indice_corpus": 56,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-unica",
+              "indice_corpus": 63,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "inteligenciaRequisitosMaximaAutoridad",
+            "inteligenciaInterrupcionPrescripcion"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+          "titulo": "Ley Orgánica de Prevención y Sanción de la Violencia en el Deporte",
+          "shard_lean": "LeyesEc.Corpus.C17",
+          "total_vigentes": 38,
+          "ejecutables": 14,
+          "anclas": [
+            "art-5",
+            "art-12",
+            "disposicion-general-segunda",
+            "disposicion-transitoria-primera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-segunda",
+              "indice_corpus": 33,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 35,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "violenciaDeporteClasificarAsistencia",
+            "violenciaDeporteAutoridadPlan"
+          ]
+        },
+        {
+          "slug": "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+          "titulo": "Ley Orgánica que regula el apoyo complementario y subsidiario de las Fuerzas Armadas a la Policía Nacional de conformidad con lo previsto en el artículo 158 de la Constitución de la República del Ecuador",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 29,
+          "ejecutables": 13,
+          "anclas": [
+            "art-9",
+            "art-10",
+            "art-12",
+            "art-16"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-9",
+              "indice_corpus": 8,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-10",
+              "indice_corpus": 9,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "apoyoFfaaRenovacionValida",
+            "apoyoFfaaPlazosCosepeYCese"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "A5",
+      "modulo": "A5GrupoA",
+      "nombre": "Constitucional, Territorial y Derechos",
+      "total_leyes": 4,
+      "total_anclas": 21,
+      "leyes": [
+        {
+          "slug": "ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero",
+          "titulo": "Ley Orgánica de Acompañamiento y Reparación Transformadora e Integral a Hijas, Hijos, Madres, Padres y demás Familiares de Víctimas de Femicidio y Otras Muertes Violentas por Razones de Género",
+          "shard_lean": "LeyesEc.Corpus.C14",
+          "total_vigentes": 43,
+          "ejecutables": 12,
+          "anclas": [
+            "art-4",
+            "art-15",
+            "disposicion-transitoria-tercera",
+            "disposicion-transitoria-decima-segunda"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-4",
+              "indice_corpus": 3,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-tercera",
+              "indice_corpus": 24,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-decima-segunda",
+              "indice_corpus": 33,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "femicidioExencionTasasArt4",
+            "femicidioCreditoPreferenteArt15",
+            "femicidioPlazosRegistroYReglamento"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-hogares-de-proteccion-social",
+          "titulo": "Ley Orgánica de Hogares de Protección Social",
+          "shard_lean": "LeyesEc.Corpus.C16",
+          "total_vigentes": 63,
+          "ejecutables": 17,
+          "anclas": [
+            "art-8",
+            "art-11",
+            "art-24",
+            "art-25",
+            "art-27",
+            "art-40"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-8",
+              "indice_corpus": 7,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-11",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-24",
+              "indice_corpus": 23,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-25",
+              "indice_corpus": 24,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-27",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-40",
+              "indice_corpus": 39,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "hogaresEnDominioSistemaC",
+            "hogaresEnRangoDescritoArts25y27",
+            "hogaresSistemaCEstablecimiento",
+            "hogaresDirectorGeneralRequisitos"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-la-accion-voluntaria",
+          "titulo": "Ley Orgánica para la Acción Voluntaria",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 37,
+          "ejecutables": 17,
+          "anclas": [
+            "art-9",
+            "art-17",
+            "art-20",
+            "disposicion-transitoria-unica"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-9",
+              "indice_corpus": 8,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-17",
+              "indice_corpus": 16,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-20",
+              "indice_corpus": 19,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-unica",
+              "indice_corpus": 35,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "voluntariadoEdadAdolescenteArt9",
+            "voluntariadoPermisoCapacitacion4d"
+          ]
+        },
+        {
+          "slug": "ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co",
+          "titulo": "Ley sobre Inmunidades, Privilegios y Franquicias Diplomáticas, Consulares y de los Organismos Internacionales",
+          "shard_lean": "LeyesEc.Corpus.C21",
+          "total_vigentes": 103,
+          "ejecutables": 36,
+          "anclas": [
+            "art-22",
+            "art-24",
+            "art-25",
+            "art-27",
+            "art-33",
+            "art-63",
+            "art-69"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-22",
+              "indice_corpus": 21,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-24",
+              "indice_corpus": 23,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-25",
+              "indice_corpus": 24,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-27",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-33",
+              "indice_corpus": 32,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-63",
+              "indice_corpus": 62,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-69",
+              "indice_corpus": 68,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "inmunidadesTopeVehiculoUsd",
+            "inmunidadesFraccionDerechosVenta",
+            "inmunidadesPrimeraInstalacion120d"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "A6",
+      "modulo": "A6GrupoA",
+      "nombre": "Sectorial Económico y Social",
+      "total_leyes": 10,
+      "total_anclas": 47,
+      "leyes": [
+        {
+          "slug": "ley-de-produccion-importacion-comercializacion-y-expendio-de-me",
+          "titulo": "Ley de Producción, Importación, Comercialización y Expendio de Medicamentos Genéricos de Uso Humano",
+          "shard_lean": "LeyesEc.Corpus.C12",
+          "total_vigentes": 26,
+          "ejecutables": 15,
+          "anclas": [
+            "art-14",
+            "art-16",
+            "art-21",
+            "art-23",
+            "art-24",
+            "art-26"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-21",
+              "indice_corpus": 20,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-23",
+              "indice_corpus": 22,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-24",
+              "indice_corpus": 23,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-26",
+              "indice_corpus": 25,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "medicamentosGenericosExpiracionSectorPublico",
+            "medicamentosGenericosSancionArt23"
+          ]
+        },
+        {
+          "slug": "ley-organica-de-extincion-de-universidades-y-escuelas-politecnica",
+          "titulo": "Ley Orgánica de Extinción de las Universidades y Escuelas Politécnicas Suspendidas por el Concejo de Evaluación, Acreditación y Aseguramiento de la Calidad de la Educación Superior (CEAACES) y Mecanismos para Asegurar la Eficiencia en la Distribución y Uso de Recursos Públicos en el Sistema de Educación Superior",
+          "shard_lean": "LeyesEc.Corpus.C15",
+          "total_vigentes": 33,
+          "ejecutables": 11,
+          "anclas": [
+            "art-3",
+            "art-4",
+            "art-12",
+            "disposicion-transitoria-primera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-3",
+              "indice_corpus": 2,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-4",
+              "indice_corpus": 3,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 26,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "extincionUniversidadesPlazosFideicomiso",
+            "extincionUniversidadesAcreenciaExtinguible"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-fortalecimiento-de-las-actividades-turistica",
+          "titulo": "Ley Orgánica para el Fortalecimiento de las Actividades Turísticas y Fomento del Empleo",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 59,
+          "ejecutables": 21,
+          "anclas": [
+            "art-13",
+            "disposicion-general-primera",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-sexta",
+            "disposicion-transitoria-novena"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-13",
+              "indice_corpus": 12,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-primera",
+              "indice_corpus": 38,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 47,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-sexta",
+              "indice_corpus": 51,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-novena",
+              "indice_corpus": 54,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "fortalecimientoTurismoTasaCombustibleAviacion",
+            "fortalecimientoTurismoIvaFeriado8Pct"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-fortalecimiento-de-las-areas-protegidas",
+          "titulo": "Ley Orgánica para el Fortalecimiento de las Áreas Protegidas",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 24,
+          "ejecutables": 10,
+          "anclas": [
+            "art-4",
+            "disposicion-general-primera",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-tercera",
+            "disposicion-transitoria-cuarta"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-4",
+              "indice_corpus": 3,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-primera",
+              "indice_corpus": 8,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 12,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-tercera",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-cuarta",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "areasProtegidasNoPrivatizacionYPlazos"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia",
+          "titulo": "Ley Orgánica para el Fortalecimiento de los Sectores Estratégicos de Minería y Energía",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 33,
+          "ejecutables": 17,
+          "anclas": [
+            "art-5",
+            "art-7",
+            "art-10",
+            "art-14"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-7",
+              "indice_corpus": 6,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-10",
+              "indice_corpus": 9,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "mineriaPatenteConservacion",
+            "mineriaExploracion15AniosYRegalia"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-la-atencion-integral-del-cancer",
+          "titulo": "Ley Orgánica para la Atención Integral del Cáncer",
+          "shard_lean": "LeyesEc.Corpus.C19",
+          "total_vigentes": 78,
+          "ejecutables": 33,
+          "anclas": [
+            "art-5",
+            "art-6",
+            "art-51",
+            "disposicion-transitoria-primera"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-5",
+              "indice_corpus": 4,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-6",
+              "indice_corpus": 5,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-51",
+              "indice_corpus": 50,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 67,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "cancerDerechoOlvidoOncologico",
+            "cancerRegistroCondicionalValido"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion",
+          "titulo": "Ley Orgánica para la Reactivación Económica a Través del Fortalecimiento de la Vinculación del Sector Económico Productivo con la Educación",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 38,
+          "ejecutables": 18,
+          "anclas": [
+            "art-11",
+            "disposicion-transitoria-primera",
+            "disposicion-transitoria-segunda",
+            "disposicion-transitoria-cuarta",
+            "disposicion-transitoria-decima-segunda"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-11",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-primera",
+              "indice_corpus": 22,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-segunda",
+              "indice_corpus": 23,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-cuarta",
+              "indice_corpus": 25,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-decima-segunda",
+              "indice_corpus": 33,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "formacionDualRegimenAcademicoYPlazos"
+          ]
+        },
+        {
+          "slug": "ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador",
+          "titulo": "Ley Orgánica para Prevenir y Erradicar la Malnutrición en el Ecuador",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 39,
+          "ejecutables": 17,
+          "anclas": [
+            "art-11",
+            "art-13",
+            "disposicion-general-primera",
+            "disposicion-transitoria-unica"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-11",
+              "indice_corpus": 10,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-13",
+              "indice_corpus": 12,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-general-primera",
+              "indice_corpus": 35,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "disposicion-transitoria-unica",
+              "indice_corpus": 37,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "malnutricionPaquetePriorizadoElegible"
+          ]
+        },
+        {
+          "slug": "ley-para-formulacion-fabricacion-importacion-comercializacion",
+          "titulo": "Ley para Formulación, Fabricación, Importación, Comercialización y Empleo de Plaguicidas y Productos Afines de Uso Agrícola",
+          "shard_lean": "LeyesEc.Corpus.C20",
+          "total_vigentes": 35,
+          "ejecutables": 16,
+          "anclas": [
+            "art-14",
+            "art-15",
+            "art-16",
+            "art-31",
+            "art-33"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-31",
+              "indice_corpus": 30,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-33",
+              "indice_corpus": 32,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "plaguicidasRequisitosYTasasSbu",
+            "plaguicidasMultaSbuValida"
+          ]
+        },
+        {
+          "slug": "ley-para-la-concesion-de-la-loteria-del-futbol",
+          "titulo": "Ley para la Concesión de la Lotería del Fútbol",
+          "shard_lean": "LeyesEc.Corpus.C21",
+          "total_vigentes": 26,
+          "ejecutables": 11,
+          "anclas": [
+            "art-12",
+            "art-14",
+            "art-15",
+            "art-16",
+            "art-17"
+          ],
+          "anclas_detalle": [
+            {
+              "articulo_id": "art-12",
+              "indice_corpus": 11,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-14",
+              "indice_corpus": 13,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-15",
+              "indice_corpus": 14,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-16",
+              "indice_corpus": 15,
+              "estado": "vigente"
+            },
+            {
+              "articulo_id": "art-17",
+              "indice_corpus": 16,
+              "estado": "vigente"
+            }
+          ],
+          "funciones_dominio": [
+            "loteriaFutbolComisionYPremiosMinimos",
+            "loteriaFutbolRepartoExacto100"
+          ]
+        }
+      ]
+    }
+  ]
+}

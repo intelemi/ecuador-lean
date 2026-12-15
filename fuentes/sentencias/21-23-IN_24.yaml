@@ -1,0 +1,29 @@
+sentencia: 21-23-IN/24
+caso: 21-23-IN
+tipo: IN
+fecha: '2024-04-25'
+registro_oficial: Edición Constitucional No. 367, 2024-05-29
+fuente: pdf
+decision_literal: 1. Aceptar parcialmente la acción pública de inconstitucionalidad y declarar la inconstitucionalidad de la disposición transitoria novena. Por lo tanto, se la expulsa del ordenamiento jurídico y, como consecuencia, a partir de la emisión de esta decisión, todos los sujetos obligados por la LOTAIP deben prescindir de forma inmediata de los formularios web con los datos de los solicitantes, pues la información detallada en el artículo 19 de la LOTAIP debe encontrarse disponible en sus canales de información sin necesidad de un requisito previo.
+efectos:
+- slug: ley-organica-de-transparencia-y-acceso-a-la-informacion-publica
+  unidad: disposicion-transitoria-novena
+  alcance: disposición
+  accion: inconstitucional
+  detalle: Se expulsa la obligación de usar un formulario web con datos personales del solicitante antes de acceder a la información de transparencia activa (art. 19).
+  texto_expulsado: Disposición Transitoria Novena.- Los sujetos obligados según lo dispuesto en el artículo 19 de esta Ley, contarán con el plazo máximo de noventa (90) días desde la publicación de la presente Ley en el Registro Oficial, para desarrollar un formulario web de datos personales para el solicitante, previo a acceder al portal informático web de información, en aras de prevenir el mal uso de la información.
+  texto_modulacion: ''
+  efectos_desde: inmediato, a partir de la emisión de la sentencia (25-04-2024)
+  unidad_texto: disposición transitoria novena
+  norma_nombre: Ley Orgánica de Transparencia y Acceso a la Información Pública
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo con expulsión
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El resumen la llama «disposición general transitoria novena»; la resolutiva y el corpus dicen «disposición transitoria novena».
+efectos_en_el_tiempo: 'Inmediatos: expulsión y abandono de los formularios web «a partir de la emisión de esta decisión» (25-04-2024). R.O.: EC 367, 30-05-2024.'
+fecha_registro_oficial: '2024-05-30'
+desestimadas_ley:
+- 'art. 13 nums. 14 y 15 LOTAIP (atribuciones de la Defensoría del Pueblo): no son contrarios a la Constitución (sección 5.1 y resumen)'
+notas: El índice del corpus clasifica la LOTAIP como ley-ordinaria, aunque su título es Ley Orgánica. Es un dato del índice; no afecta al efecto.
+correcciones_revision: Alcance «artículo» → «disposición» (disposición transitoria novena). Las desestimaciones del art. 13, numerales 14 y 15, pasan de «efectos» a «desestimadas_ley». Unidad, texto y efectos se confirman.

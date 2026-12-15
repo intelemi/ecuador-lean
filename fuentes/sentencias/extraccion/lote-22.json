@@ -1,0 +1,290 @@
+[
+  {
+    "sentencia": "7-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad contra el artículo 13 de la Ley Orgánica de la Procuraduría General del Estado; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 7-22-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de la Procuraduría General del Estado",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-la-procuraduria-general-del-estado",
+        "slug_motivo": "",
+        "unidad_id": "art-13",
+        "unidad_texto": "artículo 13",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 13; la disposición queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "7-25-RC/25",
+    "fuente": "solo-sumario",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Enmienda constitucional (rango: otro): dictamen sobre la vía de reforma para las preguntas 1 a 4 de un referendo (procedimiento de enmienda del artículo 441.1 apto o no apto), no una norma con rango de ley. El paquete no trae texto completo ni identifica norma; la resolutiva ordena control previo de las preguntas 1 y 2.",
+    "decision_literal": "1. Declarar que el procedimiento de enmienda, establecido en el artículo 441.1 de la Constitución, sí es apto para las modificaciones constitucionales contenidas en las preguntas 1 y 2. 2. Declarar que el procedimiento de enmienda, establecido en el artículo 441.1 de la Constitución, no es apto para las modificaciones constitucionales contenidas en las preguntas 3 y 4. 3. Disponer que el expediente vuelva al despacho de la jueza sustanciadora, a efectos de que inicie el respectivo control previo de constitucionalidad de los considerandos y de las preguntas 1 y 2.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "70-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Resoluciones (rango: resolucion): Resolución No. 090-2020, Resolución No. 158-2013 y Resolución No. 053-2014. La acción se desestima.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 70-21-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "71-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad contra el artículo 110 del Código Civil; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 71-21-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Civil",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-civil",
+        "slug_motivo": "",
+        "unidad_id": "art-110",
+        "unidad_texto": "artículo 110",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 110; la disposición queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "71-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad contra el segundo inciso del artículo 277 del Código Orgánico Administrativo; la norma queda intacta.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 71-22-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Administrativo",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-administrativo",
+        "slug_motivo": "",
+        "unidad_id": "art-277",
+        "unidad_texto": "inciso segundo del artículo 277",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el inciso segundo del artículo 277; queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "71-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad del procedimiento para la obtención de autorizaciones judiciales de salida del país para niños, niñas y adolescentes refugiados y solicitantes de asilo que se encuentran en proceso de reasentamiento en otro Estado, por ser incompatible con los derechos al interés superior del niño, a la protección internacional, a migrar, a la reunificación familiar y a la tutela judicial efectiva. En consecuencia, la Corte emite sentencia aditiva al artículo 110 del CNA para que, en adelante, tenga el siguiente texto: [texto transcrito en texto_modulacion]. 3. Declarar que la presente sentencia surtirá sus efectos, de forma obligatoria, desde el día de su publicación, tanto para futuros casos como para aquellos en los que niños, niñas y adolescentes refugiados o solicitantes de asilo ya han iniciado procesos judiciales con miras al reasentamiento.",
+    "efectos_en_el_tiempo": "Desde el día de su publicación, de forma obligatoria, tanto para futuros casos como para los procesos ya iniciados por NNA refugiados o solicitantes de asilo con miras al reasentamiento (resolutiva 3). Órdenes de difusión al Consejo de la Judicatura (3 meses web; 10 días correo) y al Ministerio de Relaciones Exteriores y Movilidad Humana (3 meses) no son efectos sobre normas.",
+    "efectos": [
+      {
+        "norma_nombre": "Código de la Niñez y Adolescencia",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-de-la-ninez-y-adolescencia",
+        "slug_motivo": "",
+        "unidad_id": "art-110",
+        "unidad_texto": "artículo 110",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por el fondo del procedimiento, con sentencia aditiva al artículo",
+        "detalle": "Se declara inconstitucional el procedimiento para obtener autorizaciones judiciales de salida del país de NNA refugiados y solicitantes de asilo en reasentamiento, y se fija el nuevo texto del artículo 110 (citación según interés superior, análisis individualizado y motivado, urgencia del reasentamiento).",
+        "texto_expulsado": "",
+        "texto_modulacion": "CNA, Art. 110.- Formas de otorgar la autorización de salida.- El o los progenitores podrán otorgar la autorización de que trata el artículo anterior ante el Juez o un Notario Público. En casos de negativa, ausencia o incapacidad del padre o de la madre, el otro podrá solicitarla al Juez, quien la otorgará o denegará, con conocimiento de causa, en un plazo no mayor de quince días. En los procesos en que se tramiten autorizaciones judiciales de salida del país para (i) niños, niñas y adolescentes, (ii) extranjeros, (iii) no acompañados, separados o en compañía de un único progenitor (iv) refugiados o solicitantes de asilo y (v) que se encuentren en procesos de reasentamiento en otro Estado, la citación, o no, del o los padres que no han consentido o no puedan consentir la salida del país dependerá del interés superior del niño. Las y los jueces deberán realizar un análisis individualizado en cada caso y pronunciarse de forma motivada al respecto. Para dicho análisis, deberán tomar en cuenta los argumentos que presente el niño, niña o adolescente o quien lo represente en el proceso, así como todos los elementos que consten en el expediente o a los que pudieran acceder las y los jueces. En su análisis para determinar el interés superior del niño, las autoridades judiciales deberán tomar en cuenta, entre otros factores, la urgencia del reasentamiento de la mano con el riesgo de que la citación (per se) o la demora comprometan el acceso efectivo y oportuno a la protección internacional y a la reunificación familiar.",
+        "efectos_desde": "desde el día de su publicación (resolutiva 3)",
+        "duda": "La resolutiva no transcribe el texto anterior del artículo 110, así que no consta qué se expulsa; el texto nuevo va en texto_modulacion. La ficha demanda también el artículo 335 del COGEP y la resolutiva no se pronuncia expresamente sobre él; no se crea entrada para ese artículo."
+      }
+    ]
+  },
+  {
+    "sentencia": "72-24-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "2. Declarar la inconstitucionalidad, por la forma, del artículo 7 de la Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social y, en consecuencia, expulsarla del ordenamiento jurídico.",
+    "efectos_en_el_tiempo": "No se fija plazo de diferimiento en la resolutiva. Órdenes de efecto futuro (no modulan la norma): el presidente presenta en 6 meses un proyecto de reforma que regule el objeto del artículo 7 con financiamiento; la Asamblea lo tramita en 6 meses desde su presentación (resolutivas 4 y 5); la Asamblea debe corregir la antinomia entre los artículos 6 y 9 en el proceso ordinario (resolutiva 8).",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus: la ley reformatoria no figura en normas/_indice.tsv (sus artículos modifican la Ley de Seguridad Social y la Ley del Banco del IESS)",
+        "unidad_id": "art-7",
+        "unidad_texto": "artículo 7 de la Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social",
+        "alcance": "artículo",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad por la forma; expulsión del ordenamiento",
+        "detalle": "Se declara inconstitucional por la forma el artículo 7 (sustituye el texto del artículo 28.1 de la Ley de Seguridad Social, sobre elección del Consejo Directivo del IESS) y se expulsa del ordenamiento jurídico.",
+        "texto_expulsado": "Artículo 7.- Sustitúyase el texto del artículo 28.1 por el siguiente: Artículo 28.1.- De la elección.- En el marco de los principios de participación, de igualdad y de inclusión, el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas, serán elegidos [sic] mediante elección directa a través de un registro electoral […] (texto completo en el .txt del paquete, líneas 141 a 172 aprox.)",
+        "texto_modulacion": "",
+        "efectos_desde": "no especificado en la resolutiva",
+        "duda": "El rango no consta en el paquete: se pone ley-ordinaria porque el título no dice orgánica; verificar. Los artículos 6 y 9 también fueron demandados, pero la resolutiva no los declara inconstitucionales ni desestimados: solo exhorta a la Asamblea a corregir la antinomia entre ambos (resolutiva 8). No se crean entradas para ellos. Artículo 7 se expulsa por la forma; no se transcribe la resolutiva con el texto del artículo completo."
+      }
+    ]
+  },
+  {
+    "sentencia": "73-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Resolución (rango: resolucion): Resolución No. 185-2022, artículos 21 y 23. La acción se desestima.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 73-22-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "73-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad contra las disposiciones demandadas de la Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados; la ley queda intacta.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 73-23-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-23",
+        "unidad_texto": "artículo 23",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 23; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-24",
+        "unidad_texto": "artículo 24",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 24; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-25",
+        "unidad_texto": "artículo 25",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 25; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-27",
+        "unidad_texto": "artículo 27",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 27; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-46",
+        "unidad_texto": "numeral 4 del artículo 46",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el numeral 4 del artículo 46; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "art-47",
+        "unidad_texto": "numeral 7 del artículo 47",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el numeral 7 del artículo 47; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Fomentar la Producción, Comercialización, Industrialización, Consumo y Fijación del Precio de la leche y sus derivados",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-transitoria-quinta",
+        "unidad_texto": "disposición transitoria quinta",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra la disposición transitoria quinta; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La resolutiva desestima la acción sin separar disposiciones; la entrada se crea porque la ficha lo demanda."
+      }
+    ]
+  },
+  {
+    "sentencia": "730-21-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección: deja sin efecto un auto de inadmisión y ordena nueva sustanciación del recurso de casación. No declara inconstitucional ni condiciona ninguna norma con rango de ley (las menciones a la resolución 10-2015 remiten a la sentencia 8-19-IN/21, no a esta).",
+    "decision_literal": "2. Declarar la vulneración al derecho a la defensa en la garantía a recurrir el fallo respecto de Marcelo Agustín Jácome Landeta. 3.1. Dejar sin efecto el auto de inadmisión dictado por la Sala Especializada de lo Penal, Penal Militar, Penal Policial, y Tránsito de la Corte Nacional de Justicia, de fecha 17 de noviembre de 2020. 3.2. Disponer que, la Sala Nacional, previo al sorteo correspondiente y bajo una nueva conformación, convoque a audiencia de fundamentación y resuelva el recurso de casación planteado por Marcelo Agustín Jácome Landeta.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  }
+]

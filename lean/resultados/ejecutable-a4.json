@@ -1,0 +1,1668 @@
+{
+  "bloque": "3D",
+  "huella_corpus": "2f1dd56f5159",
+  "huella_articulos_420": "37ee9ee329cc",
+  "area_a4": {
+    "total_normas": 44,
+    "shards": 6,
+    "motores_profundos": [
+      "codigo-organico-integral-penal",
+      "codigo-organico-general-de-procesos",
+      "ley-de-arbitraje-y-mediacion",
+      "codigo-organico-administrativo",
+      "ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini",
+      "codigo-organico-de-la-funcion-judicial",
+      "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "ley-organica-de-extradicion",
+      "ley-de-armas-municiones-explosivos-y-materiales-relacionados",
+      "ley-organica-de-vigilancia-y-seguridad-privada",
+      "ley-organica-de-prevencion-integral-del-fenomeno-socio-economico"
+    ],
+    "unidades": {
+      "totalCorpus": 5619,
+      "totalVigentes": 5369,
+      "ejecutables": 2034,
+      "l4": 2845,
+      "estructurales": 490,
+      "totalReglas": 3066,
+      "reglasDirectas": 815,
+      "reglasContextuales": 2251
+    },
+    "anclas_verificadas": 141,
+    "anomalias_nuevas": [
+      "EA08",
+      "EA09",
+      "EA10",
+      "EA11"
+    ],
+    "hallazgos_confirmados": 4,
+    "candidatos_descartados": 18,
+    "normas": [
+      {
+        "slug": "codigo-organico-administrativo",
+        "total_corpus": 379,
+        "total_vigentes": 377,
+        "ejecutables": 104,
+        "l4": 243,
+        "estructurales": 30,
+        "reglas": 134,
+        "reglas_directas": 21,
+        "reglas_contextuales": 113
+      },
+      {
+        "slug": "codigo-organico-de-la-funcion-judicial",
+        "total_corpus": 407,
+        "total_vigentes": 382,
+        "ejecutables": 139,
+        "l4": 220,
+        "estructurales": 23,
+        "reglas": 201,
+        "reglas_directas": 59,
+        "reglas_contextuales": 142
+      },
+      {
+        "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+        "total_corpus": 337,
+        "total_vigentes": 335,
+        "ejecutables": 85,
+        "l4": 218,
+        "estructurales": 32,
+        "reglas": 123,
+        "reglas_directas": 27,
+        "reglas_contextuales": 96
+      },
+      {
+        "slug": "codigo-organico-general-de-procesos",
+        "total_corpus": 488,
+        "total_vigentes": 485,
+        "ejecutables": 155,
+        "l4": 286,
+        "estructurales": 44,
+        "reglas": 222,
+        "reglas_directas": 76,
+        "reglas_contextuales": 146
+      },
+      {
+        "slug": "codigo-organico-integral-penal",
+        "total_corpus": 898,
+        "total_vigentes": 873,
+        "ejecutables": 525,
+        "l4": 294,
+        "estructurales": 54,
+        "reglas": 1018,
+        "reglas_directas": 91,
+        "reglas_contextuales": 927
+      },
+      {
+        "slug": "ley-de-arbitraje-y-mediacion",
+        "total_corpus": 67,
+        "total_vigentes": 67,
+        "ejecutables": 30,
+        "l4": 34,
+        "estructurales": 3,
+        "reglas": 39,
+        "reglas_directas": 16,
+        "reglas_contextuales": 23
+      },
+      {
+        "slug": "ley-de-armas-municiones-explosivos-y-materiales-relacionados",
+        "total_corpus": 109,
+        "total_vigentes": 109,
+        "ejecutables": 41,
+        "l4": 61,
+        "estructurales": 7,
+        "reglas": 45,
+        "reglas_directas": 31,
+        "reglas_contextuales": 14
+      },
+      {
+        "slug": "ley-de-defensa-contra-incendios",
+        "total_corpus": 59,
+        "total_vigentes": 41,
+        "ejecutables": 7,
+        "l4": 30,
+        "estructurales": 4,
+        "reglas": 17,
+        "reglas_directas": 2,
+        "reglas_contextuales": 15
+      },
+      {
+        "slug": "ley-de-gracia",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 2,
+        "l4": 5,
+        "estructurales": 1,
+        "reglas": 2,
+        "reglas_directas": 1,
+        "reglas_contextuales": 1
+      },
+      {
+        "slug": "ley-de-la-comision-de-control-civico-de-la-corrupcion",
+        "total_corpus": 26,
+        "total_vigentes": 26,
+        "ejecutables": 13,
+        "l4": 10,
+        "estructurales": 3,
+        "reglas": 16,
+        "reglas_directas": 5,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-de-proteccion-e-inmunidad-de-la-comision-de-la-verdad",
+        "total_corpus": 8,
+        "total_vigentes": 8,
+        "ejecutables": 1,
+        "l4": 6,
+        "estructurales": 1,
+        "reglas": 1,
+        "reglas_directas": 1,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-de-reduccion-de-penas-a-favor-de-los-encarcelados-por-motivo",
+        "total_corpus": 4,
+        "total_vigentes": 4,
+        "ejecutables": 3,
+        "l4": 1,
+        "estructurales": 0,
+        "reglas": 4,
+        "reglas_directas": 0,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-de-seguridad-publica-y-del-estado",
+        "total_corpus": 66,
+        "total_vigentes": 63,
+        "ejecutables": 20,
+        "l4": 38,
+        "estructurales": 5,
+        "reglas": 29,
+        "reglas_directas": 10,
+        "reglas_contextuales": 19
+      },
+      {
+        "slug": "ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion",
+        "total_corpus": 109,
+        "total_vigentes": 107,
+        "ejecutables": 29,
+        "l4": 77,
+        "estructurales": 1,
+        "reglas": 43,
+        "reglas_directas": 15,
+        "reglas_contextuales": 28
+      },
+      {
+        "slug": "ley-de-situacion-militar-y-ascenso",
+        "total_corpus": 109,
+        "total_vigentes": 109,
+        "ejecutables": 30,
+        "l4": 77,
+        "estructurales": 2,
+        "reglas": 41,
+        "reglas_directas": 9,
+        "reglas_contextuales": 32
+      },
+      {
+        "slug": "ley-de-situacion-policial-y-ascensos-de-la-policia-civil-nacional",
+        "total_corpus": 77,
+        "total_vigentes": 77,
+        "ejecutables": 25,
+        "l4": 51,
+        "estructurales": 1,
+        "reglas": 35,
+        "reglas_directas": 8,
+        "reglas_contextuales": 27
+      },
+      {
+        "slug": "ley-del-sistema-nacional-de-archivos",
+        "total_corpus": 32,
+        "total_vigentes": 32,
+        "ejecutables": 8,
+        "l4": 15,
+        "estructurales": 9,
+        "reglas": 8,
+        "reglas_directas": 4,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-del-sistema-nacional-de-registro-de-datos-publicos",
+        "total_corpus": 57,
+        "total_vigentes": 56,
+        "ejecutables": 15,
+        "l4": 31,
+        "estructurales": 10,
+        "reglas": 16,
+        "reglas_directas": 7,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-notarial",
+        "total_corpus": 70,
+        "total_vigentes": 59,
+        "ejecutables": 16,
+        "l4": 39,
+        "estructurales": 4,
+        "reglas": 16,
+        "reglas_directas": 11,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes",
+        "total_corpus": 64,
+        "total_vigentes": 53,
+        "ejecutables": 20,
+        "l4": 24,
+        "estructurales": 9,
+        "reglas": 20,
+        "reglas_directas": 15,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-de-actuacion-en-casos-de-personas-desaparecidas-y-ex",
+        "total_corpus": 81,
+        "total_vigentes": 81,
+        "ejecutables": 40,
+        "l4": 34,
+        "estructurales": 7,
+        "reglas": 40,
+        "reglas_directas": 36,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+        "total_corpus": 39,
+        "total_vigentes": 39,
+        "ejecutables": 20,
+        "l4": 17,
+        "estructurales": 2,
+        "reglas": 36,
+        "reglas_directas": 8,
+        "reglas_contextuales": 28
+      },
+      {
+        "slug": "ley-organica-de-extincion-de-dominio",
+        "total_corpus": 111,
+        "total_vigentes": 110,
+        "ejecutables": 35,
+        "l4": 59,
+        "estructurales": 16,
+        "reglas": 43,
+        "reglas_directas": 16,
+        "reglas_contextuales": 27
+      },
+      {
+        "slug": "ley-organica-de-extradicion",
+        "total_corpus": 49,
+        "total_vigentes": 49,
+        "ejecutables": 20,
+        "l4": 23,
+        "estructurales": 6,
+        "reglas": 33,
+        "reglas_directas": 7,
+        "reglas_contextuales": 26
+      },
+      {
+        "slug": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+        "total_corpus": 130,
+        "total_vigentes": 127,
+        "ejecutables": 34,
+        "l4": 81,
+        "estructurales": 12,
+        "reglas": 42,
+        "reglas_directas": 14,
+        "reglas_contextuales": 28
+      },
+      {
+        "slug": "ley-organica-de-inteligencia",
+        "total_corpus": 69,
+        "total_vigentes": 55,
+        "ejecutables": 11,
+        "l4": 40,
+        "estructurales": 4,
+        "reglas": 11,
+        "reglas_directas": 9,
+        "reglas_contextuales": 2
+      },
+      {
+        "slug": "ley-organica-de-la-defensa-nacional",
+        "total_corpus": 80,
+        "total_vigentes": 79,
+        "ejecutables": 8,
+        "l4": 67,
+        "estructurales": 4,
+        "reglas": 8,
+        "reglas_directas": 3,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-de-la-defensoria-publica",
+        "total_corpus": 38,
+        "total_vigentes": 38,
+        "ejecutables": 7,
+        "l4": 23,
+        "estructurales": 8,
+        "reglas": 8,
+        "reglas_directas": 3,
+        "reglas_contextuales": 5
+      },
+      {
+        "slug": "ley-organica-de-la-procuraduria-general-del-estado",
+        "total_corpus": 25,
+        "total_vigentes": 23,
+        "ejecutables": 6,
+        "l4": 14,
+        "estructurales": 3,
+        "reglas": 8,
+        "reglas_directas": 2,
+        "reglas_contextuales": 6
+      },
+      {
+        "slug": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+        "total_corpus": 293,
+        "total_vigentes": 293,
+        "ejecutables": 113,
+        "l4": 168,
+        "estructurales": 12,
+        "reglas": 217,
+        "reglas_directas": 38,
+        "reglas_contextuales": 179
+      },
+      {
+        "slug": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+        "total_corpus": 118,
+        "total_vigentes": 115,
+        "ejecutables": 32,
+        "l4": 75,
+        "estructurales": 8,
+        "reglas": 47,
+        "reglas_directas": 9,
+        "reglas_contextuales": 38
+      },
+      {
+        "slug": "ley-organica-de-prevencion-integral-del-fenomeno-socio-economico",
+        "total_corpus": 83,
+        "total_vigentes": 83,
+        "ejecutables": 29,
+        "l4": 37,
+        "estructurales": 17,
+        "reglas": 43,
+        "reglas_directas": 12,
+        "reglas_contextuales": 31
+      },
+      {
+        "slug": "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+        "total_corpus": 38,
+        "total_vigentes": 38,
+        "ejecutables": 14,
+        "l4": 23,
+        "estructurales": 1,
+        "reglas": 15,
+        "reglas_directas": 8,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+        "total_corpus": 525,
+        "total_vigentes": 403,
+        "ejecutables": 190,
+        "l4": 167,
+        "estructurales": 46,
+        "reglas": 242,
+        "reglas_directas": 116,
+        "reglas_contextuales": 126
+      },
+      {
+        "slug": "ley-organica-de-vigilancia-y-seguridad-privada",
+        "total_corpus": 125,
+        "total_vigentes": 125,
+        "ejecutables": 55,
+        "l4": 63,
+        "estructurales": 7,
+        "reglas": 72,
+        "reglas_directas": 23,
+        "reglas_contextuales": 49
+      },
+      {
+        "slug": "ley-organica-para-control-del-espacio-aereo-nacional",
+        "total_corpus": 44,
+        "total_vigentes": 44,
+        "ejecutables": 6,
+        "l4": 33,
+        "estructurales": 5,
+        "reglas": 6,
+        "reglas_directas": 2,
+        "reglas_contextuales": 4
+      },
+      {
+        "slug": "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+        "total_corpus": 26,
+        "total_vigentes": 26,
+        "ejecutables": 11,
+        "l4": 6,
+        "estructurales": 9,
+        "reglas": 13,
+        "reglas_directas": 6,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+        "total_corpus": 112,
+        "total_vigentes": 111,
+        "ejecutables": 34,
+        "l4": 62,
+        "estructurales": 15,
+        "reglas": 40,
+        "reglas_directas": 25,
+        "reglas_contextuales": 15
+      },
+      {
+        "slug": "ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini",
+        "total_corpus": 66,
+        "total_vigentes": 66,
+        "ejecutables": 40,
+        "l4": 10,
+        "estructurales": 16,
+        "reglas": 46,
+        "reglas_directas": 30,
+        "reglas_contextuales": 16
+      },
+      {
+        "slug": "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+        "total_corpus": 29,
+        "total_vigentes": 29,
+        "ejecutables": 13,
+        "l4": 12,
+        "estructurales": 4,
+        "reglas": 15,
+        "reglas_directas": 8,
+        "reglas_contextuales": 7
+      },
+      {
+        "slug": "ley-organica-que-regula-el-uso-legitimo-de-la-fuerza",
+        "total_corpus": 125,
+        "total_vigentes": 125,
+        "ejecutables": 39,
+        "l4": 50,
+        "estructurales": 36,
+        "reglas": 39,
+        "reglas_directas": 30,
+        "reglas_contextuales": 9
+      },
+      {
+        "slug": "ley-para-el-fortalecimiento-de-las-fuerzas-armadas-y-policia-nacional",
+        "total_corpus": 11,
+        "total_vigentes": 11,
+        "ejecutables": 0,
+        "l4": 6,
+        "estructurales": 5,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      },
+      {
+        "slug": "ley-para-la-presentacion-y-control-de-las-declaraciones-patrimoniales-juradas",
+        "total_corpus": 22,
+        "total_vigentes": 22,
+        "ejecutables": 9,
+        "l4": 11,
+        "estructurales": 2,
+        "reglas": 12,
+        "reglas_directas": 1,
+        "reglas_contextuales": 11
+      },
+      {
+        "slug": "ley-que-crea-el-instituto-de-criminologia",
+        "total_corpus": 6,
+        "total_vigentes": 6,
+        "ejecutables": 0,
+        "l4": 4,
+        "estructurales": 2,
+        "reglas": 0,
+        "reglas_directas": 0,
+        "reglas_contextuales": 0
+      }
+    ]
+  },
+  "lean": {
+    "modulos_generados_a4": 12,
+    "modulos_totales_ejecutable": 50,
+    "teoremas_nuevos_a4": 31,
+    "teoremas_totales_repo": 3990,
+    "sembradas_negativas_a4": 26,
+    "sembradas_totales_ejecutable": 74
+  },
+  "anclas": [
+    {
+      "id": "COIP-ART16-IMPRESC",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-16",
+      "estado": "vigente",
+      "sha256_texto": "f674611cbaa1",
+      "cita": "genocidio, lesa humanidad, crímenes de guerra, desaparición forzada de personas, peculado, cohecho, concusión, enriquecimiento ilícito, las acciones legales por daños ambientales; y, los delitos contra la integridad sexual y reproductiva cuyas víctimas sean niños, niñas y adolescentes, son imprescriptibles tanto en la acción como en la pena."
+    },
+    {
+      "id": "COIP-ART44-ATEN-AGRAV",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-44",
+      "estado": "vigente",
+      "sha256_texto": "86167bd56212",
+      "cita": "Si existen al menos dos circunstancias atenuantes de la pena se impondrá el mínimo previsto en el tipo penal, reducido en un tercio, siempre que no existan agravantes no constitutivas o modificatorias de la infracción. Si existe al menos una circunstancia agravante no constitutivas o modificatorias de la infracción, se impondrá la pena máxima prevista en el tipo penal, aumentada en un tercio."
+    },
+    {
+      "id": "COIP-ART55-ACUM-40-60",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "df5a4ec53cd2",
+      "cita": "La acumulación de penas privativas de libertad procede hasta un máximo equivalente al doble de la pena más grave, sin que exceda de cuarenta años, salvo cuando la acumulación corresponda a tres o más delitos dolosos, autónomos e independientes y la suma de las penas privativas de libertad individualmente determinadas para cada infracción exceda los cuarenta años. En estos casos, la acumulación procederá hasta el doble de la pena más grave, sin que la pena resultante exceda de sesenta años."
+    },
+    {
+      "id": "COIP-ART55-MULTAS-DOBLE",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-55",
+      "estado": "vigente",
+      "sha256_texto": "df5a4ec53cd2",
+      "cita": "Las multas se acumulan hasta el doble de la máxima impuesta."
+    },
+    {
+      "id": "COIP-ART57-REINC",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-57",
+      "estado": "vigente",
+      "sha256_texto": "819778b04969",
+      "cita": "Si la persona reincide se le impondrá la pena máxima prevista en el tipo penal incrementada en un tercio."
+    },
+    {
+      "id": "COIP-ART59-TOPE-40-60",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-59",
+      "estado": "vigente",
+      "sha256_texto": "39dbcc761671",
+      "cita": "Las penas privativas de libertad tienen una duración de hasta cuarenta años. Cuando se trate de la acumulación correspondiente a tres o más delitos dolosos, autónomos e independientes y la suma de las penas privativas de libertad determinadas para cada infracción exceda de dicho límite, la pena resultante no excederá del doble de la pena más grave ni, en ningún caso, de sesenta años."
+    },
+    {
+      "id": "COIP-ART70-T1",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "bb2b2d518f8e",
+      "cita": "1. En las infracciones sancionadas con pena privativa de libertad de uno a treinta días, se aplicará la multa de veinticinco por ciento de un salario básico unificado del trabajador en general."
+    },
+    {
+      "id": "COIP-ART70-T2",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "bb2b2d518f8e",
+      "cita": "2. En las infracciones sancionadas con pena privativa de libertad de uno a dos meses se aplicará la multa de uno a dos salarios básicos unificados del trabajador en general."
+    },
+    {
+      "id": "COIP-ART70-T3",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "bb2b2d518f8e",
+      "cita": "3. En las infracciones sancionadas con pena privativa de libertad de dos a seis meses se aplicará la multa de dos a tres salarios básicos unificados del trabajador en general."
+    },
+    {
+      "id": "COIP-ART70-T15",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "bb2b2d518f8e",
+      "cita": "15. En las infracciones sancionadas con pena privativa de libertad de veintiséis a treinta años se aplicará la multa de mil a mil quinientos salarios básicos unificados del trabajador en general."
+    },
+    {
+      "id": "COIP-ART70-SIN-PPL",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-70",
+      "estado": "vigente",
+      "sha256_texto": "bb2b2d518f8e",
+      "cita": "En las infracciones en las que no existan penas privativas de libertad se aplicará la multa prevista en cada tipo."
+    },
+    {
+      "id": "COIP-ART385-ALC",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-385",
+      "estado": "vigente",
+      "sha256_texto": "cac1139b3dee",
+      "cita": "1. Si el nivel de alcohol por litro de sangre es de 0,3 a 0,8 gramos, se aplicará multa de un salario básico unificado del trabajador en general, pérdida de cinco puntos"
+    },
+    {
+      "id": "COIP-ART417-PUB-5A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-417",
+      "estado": "vigente",
+      "sha256_texto": "04f53749cbf7",
+      "cita": "En ningún caso, el ejercicio público de la acción prescribirá en menos de cinco años."
+    },
+    {
+      "id": "COIP-ART417-PRIV-6M-2A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-417",
+      "estado": "vigente",
+      "sha256_texto": "04f53749cbf7",
+      "cita": "b) El ejercicio privado de la acción, prescribirá en el plazo de seis meses, contados desde que el delito es cometido."
+    },
+    {
+      "id": "COIP-ART417-PRIV-2A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-417",
+      "estado": "vigente",
+      "sha256_texto": "04f53749cbf7",
+      "cita": "5. En el ejercicio privado de la acción la prescripción se producirá transcurridos dos años a partir de la fecha de la citación de la querella."
+    },
+    {
+      "id": "COIP-ART417-CONTR-3M-1A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-417",
+      "estado": "vigente",
+      "sha256_texto": "04f53749cbf7",
+      "cita": "6. En el caso de contravenciones, el ejercicio de la acción prescribirá en tres meses, contados desde que la infracción se comete. De haberse iniciado el proceso por una contravención, la prescripción operará en el plazo de un año, contados desde el inicio del procedimiento."
+    },
+    {
+      "id": "COIP-ART417-TERR-MITAD",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-417",
+      "estado": "vigente",
+      "sha256_texto": "04f53749cbf7",
+      "cita": "7. En los delitos de terrorismo, financiación del terrorismo y delincuencia organizada, el ejercicio público de la acción prescribirá:"
+    },
+    {
+      "id": "COIP-ART534-PP-REQ",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-534",
+      "estado": "vigente",
+      "sha256_texto": "595b0c5b6202",
+      "cita": "1. Elementos de convicción suficientes sobre la existencia de un delito de ejercicio público de la acción. 2. Elementos de convicción claros, precisos y justificados de que la o el procesado es autor o cómplice de la infracción."
+    },
+    {
+      "id": "COIP-ART534-PP-1A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-534",
+      "estado": "vigente",
+      "sha256_texto": "595b0c5b6202",
+      "cita": "4. Que se trate de una infracción sancionada con pena privativa de libertad superior a un año."
+    },
+    {
+      "id": "COIP-ART541-CAD-6M-1A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-541",
+      "estado": "modulado",
+      "sha256_texto": "38b5d565c447",
+      "cita": "1. No podrá exceder de seis meses, en los delitos sancionados con una pena privativa de libertad de hasta cinco años. 2. No podrá exceder de un año, en los delitos sancionados con una pena privativa de libertad mayor a cinco años."
+    },
+    {
+      "id": "COIP-ART573-HABILES",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-573",
+      "estado": "vigente",
+      "sha256_texto": "fc0ed281a112",
+      "cita": "Para el trámite de los procesos penales y la práctica de los actos procesales son hábiles todos los días y horas, excepto en lo que se refiere a la interposición y fundamentación de recursos."
+    },
+    {
+      "id": "COIP-ART630-SUSP-5A-72H",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-630",
+      "estado": "vigente",
+      "sha256_texto": "beeca8d36418",
+      "cita": "dentro de un plazo de hasta setenta y dos horas desde que se dio la decisión oral, siempre que concurran los siguientes requisitos: 1. Que la pena privativa de libertad prevista para el tipo penal no exceda de cinco años."
+    },
+    {
+      "id": "COIP-ART630-SALIDA-NEC",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-630",
+      "estado": "vigente",
+      "sha256_texto": "beeca8d36418",
+      "cita": "ni haya sido beneficiada por una salida alternativa en otra causa. 3. Que los antecedentes personales del sentenciado, así como la modalidad y gravedad de la conducta sean indicativos de que no existe necesidad de la ejecución de la pena."
+    },
+    {
+      "id": "COIP-ART635-ABREV-10A",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-635",
+      "estado": "vigente",
+      "sha256_texto": "19bd06d80e10",
+      "cita": "1. Las infracciones sancionadas con pena máxima privativa de libertad de hasta diez años, son susceptibles de procedimiento abreviado"
+    },
+    {
+      "id": "COIP-ART635-TOPE-FISCAL",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-635",
+      "estado": "vigente",
+      "sha256_texto": "19bd06d80e10",
+      "cita": "6. En ningún caso la pena por aplicar podrá ser superior o más grave a la sugerida por la o el fiscal."
+    },
+    {
+      "id": "COIP-ART636-REBAJA-TERCIO",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-636",
+      "estado": "vigente",
+      "sha256_texto": "07e789997318",
+      "cita": "Para el caso de la pena privativa de libertad, la rebaja será de hasta un tercio de la pena mínima prevista para el tipo penal."
+    },
+    {
+      "id": "COIP-ART640-DIR-5A-30SBU",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-640",
+      "estado": "vigente",
+      "sha256_texto": "e1f00ff2c0f3",
+      "cita": "2. Procederá únicamente en los delitos calificados como flagrantes sancionados con pena máxima privativa de la libertad de hasta cinco años y los delitos contra la propiedad cuyo monto no exceda de treinta salarios básicos unificados del trabajador en general, calificados como flagrantes."
+    },
+    {
+      "id": "COIP-ART640-AUD-20D",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-640",
+      "estado": "vigente",
+      "sha256_texto": "e1f00ff2c0f3",
+      "cita": "audiencia de juicio directo en el plazo máximo de veinte días"
+    },
+    {
+      "id": "COIP-ART642-EXP-10D",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-642",
+      "estado": "vigente",
+      "sha256_texto": "4a03d75855df",
+      "cita": "audiencia de juzgamiento que deberá realizarse en un plazo máximo de diez días"
+    },
+    {
+      "id": "COIP-ART644-TRAN-3D",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-644",
+      "estado": "vigente",
+      "sha256_texto": "6e4db11f4c14",
+      "cita": "La persona citada podrá impugnar la boleta de tránsito, dentro del término de tres días contados a partir de la citación"
+    },
+    {
+      "id": "COIP-ART657-CAS-5DH",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-657",
+      "estado": "vigente",
+      "sha256_texto": "07f7fa1d1efc",
+      "cita": "1. Dentro de los cinco días hábiles contados a partir de la notificación de la sentencia."
+    },
+    {
+      "id": "COIP-ART725-2-DISC-30D",
+      "norma": "codigo-organico-integral-penal",
+      "articulo_id": "art-725-2",
+      "estado": "vigente",
+      "sha256_texto": "31a56137f193",
+      "cita": "La potestad sancionadora prescribirá en treinta (30) días, término que correrá desde la fecha en que la autoridad tuvo conocimiento de la falta disciplinaria."
+    },
+    {
+      "id": "COGEP-ART73-TERMINO",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-73",
+      "estado": "vigente",
+      "sha256_texto": "fb3f09586741",
+      "cita": "Se entiende por término al tiempo que la ley o la o el juzgador determinan para la realización o práctica de cualquier diligencia o acto judicial. Los términos correrán en días hábiles."
+    },
+    {
+      "id": "COGEP-ART78-INHABILES",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-78",
+      "estado": "vigente",
+      "sha256_texto": "daae6fabeb11",
+      "cita": "No correrán los términos en los días sábados, domingos y feriados."
+    },
+    {
+      "id": "COGEP-ART137-APREMIO-2P",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "34378a2c859d",
+      "cita": "En caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas"
+    },
+    {
+      "id": "COGEP-ART137-AUD-10D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "34378a2c859d",
+      "cita": "convocará a audiencia que deberá realizarse en un término de diez días"
+    },
+    {
+      "id": "COGEP-ART137-TOTAL-30-180D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "34378a2c859d",
+      "cita": "dispondrá el apremio total hasta por treinta días"
+    },
+    {
+      "id": "COGEP-ART137-REINC-180D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "34378a2c859d",
+      "cita": "En caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta días."
+    },
+    {
+      "id": "COGEP-ART137-EXCL-SUBS",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-137",
+      "estado": "vigente",
+      "sha256_texto": "34378a2c859d",
+      "cita": "No cabe apremio personal en contra de las o los obligados subsidiarios ni garantes; o, en contra de personas discapacitadas o que padezcan una enfermedad catastrófica o de alta complejidad que le impidan el ejercicio de actividades laborales."
+    },
+    {
+      "id": "COGEP-ART245-EA11-6M",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-245",
+      "estado": "vigente",
+      "sha256_texto": "129ca23cdd41",
+      "cita": "durante el plazo de seis meses contados desde el día siguiente de la notificación de la última providencia dictada y recaída en alguna gestión útil para dar curso progresivo a los autos o desde el día siguiente al de la actuación procesal ordenada en dicha providencia. Este plazo se contará conforme al artículo 33 del Código Civil."
+    },
+    {
+      "id": "COGEP-ART246-EA11-TERM",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-246",
+      "estado": "vigente",
+      "sha256_texto": "99f747f247c3",
+      "cita": "El término para el abandono contará desde el día siguiente de la última notificación de la última providencia dictada o si es el caso, desde el día siguiente al de la última actuación procesal."
+    },
+    {
+      "id": "COGEP-ART247-EXCEPCIONES",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-247",
+      "estado": "vigente",
+      "sha256_texto": "72677179ae54",
+      "cita": "2. En las causas en las que estén involucrados derechos laborales de los trabajadores."
+    },
+    {
+      "id": "COGEP-ART248-EA11-TERM",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-248",
+      "estado": "vigente",
+      "sha256_texto": "7f85e4f08122",
+      "cita": "Sentada la razón que ha transcurrido el término señalado, la o el juzgador mediante auto, se limitará a declarar de oficio o a solicitud de parte, que ha operado el abandono."
+    },
+    {
+      "id": "COGEP-ART248-NO-RETRO",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-248",
+      "estado": "vigente",
+      "sha256_texto": "7f85e4f08122",
+      "cita": "El abandono no podrá ser declarado por la o el juzgador, ni de oficio ni a solicitud de parte, luego que se haya realizado algún acto o presentado alguna petición, por cualquiera de los sujetos procesales. La o el juzgador está proscrito de declarar el abandono con efecto retroactivo"
+    },
+    {
+      "id": "COGEP-ART249-NUEVA-6M",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-249",
+      "estado": "vigente",
+      "sha256_texto": "95a76d04f2eb",
+      "cita": "el demandante podrá presentar una nueva demanda sobre las mismas pretensiones, después de seis meses contados a partir del auto que lo declaró. Si se declara el abandono por segunda ocasión sobre la misma pretensión, se extinguirá el derecho y no podrá interponerse nueva demanda."
+    },
+    {
+      "id": "COGEP-ART255-ACL-3D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-255",
+      "estado": "vigente",
+      "sha256_texto": "f76a8937cf9e",
+      "cita": "Si se trata de resolución dictada fuera de audiencia o de diligencia se formulará por escrito dentro del término de tres días siguientes a su notificación."
+    },
+    {
+      "id": "COGEP-ART257-APEL-10-5D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-257",
+      "estado": "vigente",
+      "sha256_texto": "83dd2e3facb2",
+      "cita": "se presentará por escrito dentro del término de diez días contados a partir de la notificación de la sentencia o auto escrito."
+    },
+    {
+      "id": "COGEP-ART257-NINEZ-5D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-257",
+      "estado": "vigente",
+      "sha256_texto": "83dd2e3facb2",
+      "cita": "En materia de la niñez y adolescencia, el término será de cinco días."
+    },
+    {
+      "id": "COGEP-ART266-CAS-30D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-266",
+      "estado": "vigente",
+      "sha256_texto": "4d65c6d20f2d",
+      "cita": "Se interpondrá de manera escrita dentro del término de treinta días posteriores a la ejecutoria del auto o sentencia"
+    },
+    {
+      "id": "COGEP-ART280-HECHO-3D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-280",
+      "estado": "vigente",
+      "sha256_texto": "ce365703789f",
+      "cita": "Dentro del término de tres días siguientes al de la notificación de la providencia denegatoria, el recurrente podrá interponer el recurso de hecho"
+    },
+    {
+      "id": "COGEP-ART291-ORD-30D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-291",
+      "estado": "vigente",
+      "sha256_texto": "5387f8469ec8",
+      "cita": "La o el demandado tendrá treinta días para presentar su contestación a la demanda."
+    },
+    {
+      "id": "COGEP-ART333-SUM-15-10D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-333",
+      "estado": "vigente",
+      "sha256_texto": "1caacbd2de6f",
+      "cita": "Para contestar la demanda y la reconvención se tendrá un término de quince días a excepción de la materia de niñez y adolescencia y del despido intempestivo de mujeres embarazadas o en período de lactancia y los dirigentes sindicales que será de 10 días. El Estado y las instituciones del Sector Público contestarán la demanda en el término previsto en el artículo 291 de este Código."
+    },
+    {
+      "id": "COGEP-ART351-EJEC-15D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-351",
+      "estado": "vigente",
+      "sha256_texto": "ca1362791d21",
+      "cita": "El demandado contestará la demanda en el término de quince días."
+    },
+    {
+      "id": "COGEP-ART356-MON-50SBU",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-356",
+      "estado": "vigente",
+      "sha256_texto": "2a95920a09ae",
+      "cita": "líquida, exigible y de plazo vencido, cuyo monto no exceda de cincuenta salarios básicos unificados del trabajador en general, que no conste en título ejecutivo, podrá iniciar un procedimiento monitorio, cuando se pruebe la deuda"
+    },
+    {
+      "id": "COGEP-ART358-MON-15D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-358",
+      "estado": "vigente",
+      "sha256_texto": "f84b39d6b970",
+      "cita": "concederá el término de quince días para el pago"
+    },
+    {
+      "id": "COGEP-ART400-REM-100-75",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-400",
+      "estado": "vigente",
+      "sha256_texto": "06f088a219b4",
+      "cita": "Las posturas presentadas para primer y segundo señalamiento, no podrán ser inferiores al 100% del avalúo pericial efectuado. A partir del tercer señalamiento se admitirán posturas que en ningún caso podrán ser inferiores al 75% del avalúo pericial efectuado."
+    },
+    {
+      "id": "COGEP-ART407-CONS-10D",
+      "norma": "codigo-organico-general-de-procesos",
+      "articulo_id": "art-407",
+      "estado": "vigente",
+      "sha256_texto": "b140c505634f",
+      "cita": "Dentro del término de diez días de ejecutoriado el auto de calificación de posturas"
+    },
+    {
+      "id": "ARB-ART25-LAUDO-150D",
+      "norma": "ley-de-arbitraje-y-mediacion",
+      "articulo_id": "art-25",
+      "estado": "vigente",
+      "sha256_texto": "f62852f5dca3",
+      "cita": "éste tendrá el término máximo de ciento cincuenta días para expedir el laudo."
+    },
+    {
+      "id": "ARB-ART30-ACL-3D",
+      "norma": "ley-de-arbitraje-y-mediacion",
+      "articulo_id": "art-30",
+      "estado": "vigente",
+      "sha256_texto": "f044591c85a8",
+      "cita": "en el término de tres días después de que ha sido notificado a las partes."
+    },
+    {
+      "id": "ARB-ART31-NUL-10D",
+      "norma": "ley-de-arbitraje-y-mediacion",
+      "articulo_id": "art-31",
+      "estado": "vigente",
+      "sha256_texto": "beb0bc8016c1",
+      "cita": "en el término de diez días contado desde la f"
+    },
+    {
+      "id": "ARB-ART33-MULTA-10-100",
+      "norma": "ley-de-arbitraje-y-mediacion",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "ecb6284bb89a",
+      "cita": "serán rechazadas con multa de diez a cien salarios mínimos vitales generales"
+    },
+    {
+      "id": "COA-ART133-EA09-P3D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-133",
+      "estado": "vigente",
+      "sha256_texto": "a19a89fa1d82",
+      "cita": "Asimismo, el órgano competente puede, de oficio, realizar las aclaraciones, rectificaciones y subsanaciones en el plazo de tres días subsiguientes a la expedición de cualquier acto administrativo."
+    },
+    {
+      "id": "COA-ART141-EA09-P10D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-141",
+      "estado": "vigente",
+      "sha256_texto": "51983f5fcca8",
+      "cita": "la administración pública puede resolver, de forma motivada, su inadmisión a trámite en el plazo de diez días contados a partir de su recepción."
+    },
+    {
+      "id": "COA-ART158-EA09-REGLA",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-158",
+      "estado": "vigente",
+      "sha256_texto": "1469b920ef99",
+      "cita": "Los términos solo pueden fijarse en días y los plazos en meses o en años. Se prohíbe la fijación de términos o plazos en horas."
+    },
+    {
+      "id": "COA-ART159-TERM-HAB",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-159",
+      "estado": "vigente",
+      "sha256_texto": "029dc358f204",
+      "cita": "Se excluyen del cómputo de términos los días sábados, domingos y los declarados feriados."
+    },
+    {
+      "id": "COA-ART160-PLAZO-FECHA",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-160",
+      "estado": "vigente",
+      "sha256_texto": "6528abed56f6",
+      "cita": "El plazo se lo computará de fecha a fecha."
+    },
+    {
+      "id": "COA-ART161-AMPL-MITAD",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-161",
+      "estado": "vigente",
+      "sha256_texto": "50ce8217dbf3",
+      "cita": "salvo disposición en contrario, de oficio o a petición de la persona interesada y siempre que no perjudiquen derechos de una tercera persona, pueden conceder la ampliación de los términos o plazos previstos que no excedan de la mitad de los mismos."
+    },
+    {
+      "id": "COA-ART163-ABREV-MITAD",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-163",
+      "estado": "vigente",
+      "sha256_texto": "e6781445ef2d",
+      "cita": "siempre que no se traten de procedimientos sancionatorios o coactivos"
+    },
+    {
+      "id": "COA-ART180-EA09-T48H",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-180",
+      "estado": "vigente",
+      "sha256_texto": "7fe2625fa2a9",
+      "cita": "quien en el término de hasta cuarenta y ocho horas emitirá la orden que incluirá el análisis de legalidad de la respectiva acción."
+    },
+    {
+      "id": "COA-ART189-EA09-T48H",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-189",
+      "estado": "vigente",
+      "sha256_texto": "4b6ea51a1bc0",
+      "cita": "quien en el término de hasta cuarenta y ocho horas, emitirá la orden que incluirá el análisis de legalidad de la respectiva acción."
+    },
+    {
+      "id": "COA-ART203-RES-1M",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-203",
+      "estado": "vigente",
+      "sha256_texto": "7f47ca66cb3a",
+      "cita": "se expedirá y notificará en el plazo máximo de un mes, contado a partir de terminado el plazo de la prueba."
+    },
+    {
+      "id": "COA-ART207-SIL-30D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-207",
+      "estado": "vigente",
+      "sha256_texto": "de080cfeaed5",
+      "cita": "Los reclamos o pedidos dirigidos a las administraciones públicas, con excepción de las solicitudes de acceso a la información pública, deberán ser resueltos en el término de treinta (30) días, vencido el cual, sin que se haya notificado la decisión que lo resuelva, se entenderá que es positiva."
+    },
+    {
+      "id": "COA-ART210-CONFIRM",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-210",
+      "estado": "vigente",
+      "sha256_texto": "2381d8edb853",
+      "cita": "En los casos de silencio administrativo positivo, la resolución expresa, posterior a la producción del acto, solo puede dictarse de ser confirmatoria."
+    },
+    {
+      "id": "COA-ART213-CAD-2M",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-213",
+      "estado": "vigente",
+      "sha256_texto": "1f708c545b81",
+      "cita": "en dos meses contados a partir de la expiración del plazo máximo para dictar el acto administrativo"
+    },
+    {
+      "id": "COA-ART224-APEL-10D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-224",
+      "estado": "vigente",
+      "sha256_texto": "2190329aebe0",
+      "cita": "El término para la interposición del recurso de apelación es de diez días contados a partir de la notificación del acto administrativo"
+    },
+    {
+      "id": "COA-ART230-APEL-1M",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-230",
+      "estado": "vigente",
+      "sha256_texto": "e8e8cd6fa014",
+      "cita": "El plazo máximo para resolver y notificar la resolución es de un mes contado desde la fecha de interposición."
+    },
+    {
+      "id": "COA-ART232-REV-1A-20D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-232",
+      "estado": "vigente",
+      "sha256_texto": "edd3806949e0",
+      "cita": "El recurso extraordinario de revisión se interpondrá, cuando se trate de la causa 1, dentro del plazo de un año siguiente a la fecha de la notificación de la resolución impugnada. En los demás casos, el término es de veinte días"
+    },
+    {
+      "id": "COA-ART233-REV-ADM-20D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-233",
+      "estado": "vigente",
+      "sha256_texto": "1ef7108183b7",
+      "cita": "Transcurrido el término de veinte días desde la interposición del recurso sin haberse dictado y notificado la admisión del recurso, se entenderá desestimado."
+    },
+    {
+      "id": "COA-ART234-REV-RES-1M",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-234",
+      "estado": "vigente",
+      "sha256_texto": "3f8a03b601fb",
+      "cita": "debe ser resuelto en el plazo de un mes, a cuyo término, en caso de que no se haya pronunciado la administración pública de manera expresa se entiende desestimado."
+    },
+    {
+      "id": "COA-ART239-REC-20PCT",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-239",
+      "estado": "vigente",
+      "sha256_texto": "349361f3b2ce",
+      "cita": "con un recargo del 20% más el interés legal hasta la fecha del pago"
+    },
+    {
+      "id": "COA-ART245-PRESC-1-3-5",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-245",
+      "estado": "vigente",
+      "sha256_texto": "421778299ab9",
+      "cita": "1. Al año para las infracciones leves y las sanciones que por ellas se impongan.\n\n2. A los tres años para las infracciones graves y las sanciones que por ellas se impongan.\n\n3. A los cinco años para las infracciones muy graves y las sanciones que por ellas se impongan."
+    },
+    {
+      "id": "COA-ART247-PARAL-1M",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-247",
+      "estado": "vigente",
+      "sha256_texto": "cfaa00aea64d",
+      "cita": "Si las actuaciones de ejecución se paralizan durante más de un mes, por causa no imputable al infractor, se reanudará el cómputo del plazo de prescripción de la sanción por el tiempo restante."
+    },
+    {
+      "id": "COA-ART297-EA09-P5D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-297",
+      "estado": "vigente",
+      "sha256_texto": "fd4bcaee6458",
+      "cita": "concederá un plazo, no mayor a cinco días, que podrá ser prorrogado por una sola vez a petición de la o del perito"
+    },
+    {
+      "id": "COA-ART301-REM-10-15",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-301",
+      "estado": "vigente",
+      "sha256_texto": "9163f61df134",
+      "cita": "el 10% de la postura realizada. Si la postura contempla el pago a plazo, se entregará el 15% de la postura realizada."
+    },
+    {
+      "id": "COA-ART301-EXENTO-EJEC",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-301",
+      "estado": "vigente",
+      "sha256_texto": "9163f61df134",
+      "cita": "El órgano ejecutor podrá participar en el remate con cargo a su crédito estando exento del depósito del 10%, salvo que en la audiencia única se hayan admitido tercerías coadyuvantes, en cuyo caso participará en las mismas condiciones que las o los otros postores."
+    },
+    {
+      "id": "COA-ART306-48H-OBS",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "art-306",
+      "estado": "vigente",
+      "sha256_texto": "f67987d23d1c",
+      "cita": "se notificará dentro de las cuarenta y ocho horas siguientes al de la realización de la audiencia"
+    },
+    {
+      "id": "COA-DT11-EA09-P60D",
+      "norma": "codigo-organico-administrativo",
+      "articulo_id": "disposicion-transitoria-decima-primera",
+      "estado": "vigente",
+      "sha256_texto": "ea680aa62d74",
+      "cita": "la Contraloría General del Estado en un plazo de sesenta días, transferirá todos los valores recaudados"
+    },
+    {
+      "id": "OPT-ART17-SILENCIO",
+      "norma": "ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini",
+      "articulo_id": "art-17",
+      "estado": "vigente",
+      "sha256_texto": "0d6e1ab501e1",
+      "cita": "Cuando se hubiere omitido normar el tiempo respectivo, se entenderá que el término máximo es el previsto para la aplicación del silencio administrativo en el Código Orgánico Administrativo."
+    },
+    {
+      "id": "COFJ-ART105-SANC",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-105",
+      "estado": "vigente",
+      "sha256_texto": "8fd1e77512cd",
+      "cita": "2. Sanción pecuniaria que no exceda del diez por ciento de su remuneración mensual;\n\n3. Suspensión del cargo, sin goce de remuneración, por un plazo que no exceda de treinta días;"
+    },
+    {
+      "id": "COFJ-ART106-PRESC-30-60-1-5",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-106",
+      "estado": "vigente",
+      "sha256_texto": "93d18a070298",
+      "cita": "1. Por infracciones susceptibles de sanción pecuniaria o de amonestación en el plazo de treinta días;\n\n2. Por infracciones susceptibles de sanción de suspensión de funciones sin goce de remuneración en el plazo de sesenta días; y,\n\n3. Por las infracciones susceptibles de destitución, en el plazo de un año, salvo las que estuvieren vinculadas con un delito que prescribirán en cinco años"
+    },
+    {
+      "id": "COFJ-ART106-INTERR-1A",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-106",
+      "estado": "vigente",
+      "sha256_texto": "93d18a070298",
+      "cita": "La iniciación del proceso disciplinario interrumpe la prescripción hasta por un año.\n\nVencido este plazo, la acción disciplinaria prescribe definitivamente."
+    },
+    {
+      "id": "COFJ-ART304-NOT-10",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-304",
+      "estado": "vigente",
+      "sha256_texto": "95e5b58f52ba",
+      "cita": "1. Del ingreso bruto comprendido entre la categoría 5 y 10 de la carrera judicial, el Estado participará en el diez por ciento (10%) del excedente"
+    },
+    {
+      "id": "COFJ-ART304-NOT-20",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-304",
+      "estado": "vigente",
+      "sha256_texto": "95e5b58f52ba",
+      "cita": "2. Del ingreso bruto comprendido entre la categoría 10 de la carrera judicial y el duplo de ésta, el Estado participará en el veinte por ciento (20%) del excedente"
+    },
+    {
+      "id": "COFJ-ART304-NOT-30",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-304",
+      "estado": "vigente",
+      "sha256_texto": "95e5b58f52ba",
+      "cita": "3. Del ingreso bruto comprendido entre el duplo de la categoría 10 de la carrera judicial y el cuádruplo de ésta, el Estado participará en el treinta por ciento (30%) del excedente"
+    },
+    {
+      "id": "COFJ-ART304-NOT-51",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-304",
+      "estado": "vigente",
+      "sha256_texto": "95e5b58f52ba",
+      "cita": "4. Del ingreso bruto superior al monto anterior, el Estado participará en el cincuenta y uno por ciento (51%) del excedente"
+    },
+    {
+      "id": "COESCOP-ART42-ORDEN",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-42",
+      "estado": "vigente",
+      "sha256_texto": "d1b79093f154",
+      "cita": "5. Suspensión de funciones; y,\n\n6. Destitución."
+    },
+    {
+      "id": "COESCOP-ART47-EA10-SUSP",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-47",
+      "estado": "vigente",
+      "sha256_texto": "858d1a60f23a",
+      "cita": "La suspensión de funciones es la separación temporal de la o el servidor de las entidades de seguridad reguladas por este Código, por un plazo de hasta treinta días, sin goce de remuneración, por la reiteración de dos faltas graves en un plazo de trescientos sesenta y cinco días, contados desde la fecha del cometimiento de la primera falta."
+    },
+    {
+      "id": "COESCOP-ART48-EA10-DEST",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-48",
+      "estado": "vigente",
+      "sha256_texto": "84fb34a8740f",
+      "cita": "La destitución es el acto administrativo mediante el cual las servidoras o servidores son cesados definitivamente del servicio o de la entidad de la que dependan orgánicamente por haber cometido una falta administrativa muy grave o por la reincidencia de dos faltas graves en un período de trescientos sesenta y cinco días contados desde el cometimiento de la primera falta"
+    },
+    {
+      "id": "COESCOP-ART56-PRESC",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-56",
+      "estado": "vigente",
+      "sha256_texto": "37f3c8e3e9ca",
+      "cita": "1. Tratándose de faltas administrativas disciplinarias leves, en el plazo de treinta días;\n\n2. Tratándose de faltas administrativas disciplinarias graves, en el plazo de ciento veinte días; y,\n\n3. Tratándose de faltas administrativas disciplinarias muy graves, en el plazo de ciento ochenta días."
+    },
+    {
+      "id": "COESCOP-ART56-SANC-30D",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-56",
+      "estado": "vigente",
+      "sha256_texto": "37f3c8e3e9ca",
+      "cita": "El plazo de prescripción de las sanciones comenzará a contarse desde el día siguiente a aquel en que adquiera firmeza la resolución por la que se impone la sanción. Este plazo será de treinta días."
+    },
+    {
+      "id": "COESCOP-ART57-CAD-90-60D",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-57",
+      "estado": "vigente",
+      "sha256_texto": "43a2c52527a1",
+      "cita": "El plazo máximo para resolver un sumario administrativo es de noventa días."
+    },
+    {
+      "id": "COESCOP-ART293-CSVP",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-293",
+      "estado": "vigente",
+      "sha256_texto": "895550bcecb8",
+      "cita": "La reincidencia en el cometimiento de una o más faltas graves en el periodo de trescientos sesenta y cinco días contados desde el cometimiento de la primera falta, se considerará falta muy grave."
+    },
+    {
+      "id": "COESCOP-ART299-REINC-REIT",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-299",
+      "estado": "vigente",
+      "sha256_texto": "1e870958fbff",
+      "cita": "Cuando el superior jerárquico constate la reincidencia de una o más faltas disciplinarias leves o exista denuncia sobre la reiteración de la misma dentro de un período de trescientos sesenta y cinco días"
+    },
+    {
+      "id": "FFAA-ART125-GEN-19",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-125",
+      "estado": "vigente",
+      "sha256_texto": "3490a757e361",
+      "cita": "| De General de División o su equivalente a General de Ejército o su equivalente | 19,000 |"
+    },
+    {
+      "id": "FFAA-ART125-SOLD-175",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-125",
+      "estado": "vigente",
+      "sha256_texto": "3490a757e361",
+      "cita": "| De Soldado o su equivalente a Cabo Segundo | 17,500 |"
+    },
+    {
+      "id": "FFAA-ART198-SIMPLE-1-5",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-198",
+      "estado": "vigente",
+      "sha256_texto": "91c7a6471a4a",
+      "cita": "prohibición de salir del reparto de uno a cinco días."
+    },
+    {
+      "id": "FFAA-ART199-RIGOR-3-5",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-199",
+      "estado": "vigente",
+      "sha256_texto": "c9c0929c7863",
+      "cita": "prohibición de salir de la habitación asignada entre tres a cinco días"
+    },
+    {
+      "id": "FFAA-ART262-PROF-1-2-3M",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-262",
+      "estado": "vigente",
+      "sha256_texto": "4101ddff3658",
+      "cita": "1. Un mes para las faltas leves; 2. Dos meses para las faltas graves; y, 3. Tres meses para las faltas atentatorias."
+    },
+    {
+      "id": "FFAA-ART264-FORM-5-10-20-30D",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-264",
+      "estado": "vigente",
+      "sha256_texto": "cb5318a15d56",
+      "cita": "1. Cinco días para las faltas leves; 2. Diez días para las faltas graves; 3. Veinte días para las faltas muy graves; y, 4. Treinta días para las faltas atentatorias."
+    },
+    {
+      "id": "LOTT-ART80-LEVE-4",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-80",
+      "estado": "vigente",
+      "sha256_texto": "9531d3848b0e",
+      "cita": "sancionadas con multa de cuatro (4) remuneraciones básicas unificadas del trabajador en general"
+    },
+    {
+      "id": "LOTT-ART81-GRAVE-6",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-81",
+      "estado": "vigente",
+      "sha256_texto": "c42fee400cc4",
+      "cita": "sancionadas con multa de seis (6) remuneraciones básicas unificadas del trabajador en general"
+    },
+    {
+      "id": "LOTT-ART82-MGRAVE-8",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-82",
+      "estado": "vigente",
+      "sha256_texto": "36b3210ec8de",
+      "cita": "sancionadas con multa de ocho (8) remuneraciones básicas unificadas del trabajador en general"
+    },
+    {
+      "id": "LOTT-ART97-30PTS-5A",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-97",
+      "estado": "vigente",
+      "sha256_texto": "37c0f099e6d8",
+      "cita": "Las licencias de conducir serán otorgadas con treinta puntos para su plazo regular de vigencia de cinco años"
+    },
+    {
+      "id": "LOTT-ART98-EA08-TOPE30",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-98",
+      "estado": "vigente",
+      "sha256_texto": "d60eda171be6",
+      "cita": "En ningún caso el conductor podrá recuperar más de treinta (30) puntos durante el período total de vigencia de su licencia."
+    },
+    {
+      "id": "LOTT-ART98A-EA08-15-60D",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-98-a",
+      "estado": "vigente",
+      "sha256_texto": "65e68caaff5a",
+      "cita": "será suspendida de forma automática, por sesenta (60) días y será obligatorio tomar un curso de recuperación de puntos"
+    },
+    {
+      "id": "LOTT-ART98A-EA08-15-120D",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-98-a",
+      "estado": "vigente",
+      "sha256_texto": "65e68caaff5a",
+      "cita": "se suspenderá automáticamente la licencia por ciento veinte (120) días y se deberá aprobar otro curso en los mencionados organismos, para recuperar quince (15) puntos."
+    },
+    {
+      "id": "LOTT-ART98A-EA08-10-1A",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-98-a",
+      "estado": "vigente",
+      "sha256_texto": "65e68caaff5a",
+      "cita": "se suspenderá automáticamente la licencia por un (1) año y se deberá aprobar un curso para recuperar diez (10) puntos."
+    },
+    {
+      "id": "LOTT-ART98C-BONO-4",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-98-c",
+      "estado": "vigente",
+      "sha256_texto": "ed61648b430f",
+      "cita": "gozarán de hasta cuatro (4) puntos extras"
+    },
+    {
+      "id": "LOTT-ART100-REV-2SUSP",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-100",
+      "estado": "vigente",
+      "sha256_texto": "3b314d2429cc",
+      "cita": "cuando el titular haya sido sancionado en dos ocasiones con la suspensión del permiso o la licencia de conducir"
+    },
+    {
+      "id": "LOTT-ART179B-IMPUG-3D",
+      "norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "articulo_id": "art-179-b",
+      "estado": "vigente",
+      "sha256_texto": "d4eb5d7c4303",
+      "cita": "podrá ser impugnada en el término de tres días"
+    },
+    {
+      "id": "LAV-ART79-1-10",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-79",
+      "estado": "vigente",
+      "sha256_texto": "2783b9021dc9",
+      "cita": "Las infracciones leves son sancionadas con multa pecuniaria de uno a diez salarios básicos unificados del trabajador en general."
+    },
+    {
+      "id": "LAV-ART80-11-20",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-80",
+      "estado": "vigente",
+      "sha256_texto": "1c6231faf232",
+      "cita": "Las infracciones graves son sancionadas con una multa pecuniaria de once hasta veinte salarios básicos unificados del trabajador en general."
+    },
+    {
+      "id": "LAV-ART81-21-40",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-81",
+      "estado": "vigente",
+      "sha256_texto": "57eba0fd0d75",
+      "cita": "Las infracciones muy graves son sancionadas con una multa pecuniaria de veinte y un hasta cuarenta salarios básicos unificados del trabajador."
+    },
+    {
+      "id": "LAV-ART84-UMBRAL-10K",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-84",
+      "estado": "vigente",
+      "sha256_texto": "b0ef9b930760",
+      "cita": "cuyo valor sea igual o supere los diez mil dólares de los Estados Unidos de América"
+    },
+    {
+      "id": "LAV-ART87-ADUANA-30",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-87",
+      "estado": "vigente",
+      "sha256_texto": "bc535757d7a2",
+      "cita": "multa administrativa del 30% del total de los valores no declarados o declarados falsamente"
+    },
+    {
+      "id": "LAV-ART88-REINC-50",
+      "norma": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "articulo_id": "art-88",
+      "estado": "vigente",
+      "sha256_texto": "f025373c569e",
+      "cita": "multa equivalente al 50% del total del valor no declarado o declarados falsamente."
+    },
+    {
+      "id": "EXTD-ART46-10PCT",
+      "norma": "ley-organica-de-extincion-de-dominio",
+      "articulo_id": "art-46",
+      "estado": "vigente",
+      "sha256_texto": "c62e4b21d304",
+      "cita": "hasta el 10% del monto total en favor del"
+    },
+    {
+      "id": "EXTR-ART31-PRUEBA-5D",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "art-31",
+      "estado": "vigente",
+      "sha256_texto": "e932ed11bdcd",
+      "cita": "dentro del plazo de cinco días, la Fiscalía General del Estado o la persona requerida podrá anunciar prueba"
+    },
+    {
+      "id": "EXTR-ART33-SENT-5D",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "art-33",
+      "estado": "vigente",
+      "sha256_texto": "20a9b6864323",
+      "cita": "En el plazo de cinco días siguientes al de la audiencia, la Presidenta o el Presidente de la Corte Nacional de Justicia emitirá sentencia"
+    },
+    {
+      "id": "EXTR-ART37-TRASL-30-15D",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "2b48dbdf2e8c",
+      "cita": "tendrá un plazo de treinta días para hacer efectivo su traslado"
+    },
+    {
+      "id": "EXTR-ART37-PRORR-15D",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "art-37",
+      "estado": "vigente",
+      "sha256_texto": "2b48dbdf2e8c",
+      "cita": "podrá solicitar una prórroga de hasta quince días adicionales para efectivizar el traslado."
+    },
+    {
+      "id": "EXTR-ART40-ARCH-2A",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "art-40",
+      "estado": "vigente",
+      "sha256_texto": "2fd767b6e20b",
+      "cita": "Transcurrido el plazo de dos años desde que se emitió la orden de prisión preventiva con fines de extradición"
+    },
+    {
+      "id": "EXTR-DG2-PP-6M-1A",
+      "norma": "ley-organica-de-extradicion",
+      "articulo_id": "disposicion-general-segunda",
+      "estado": "vigente",
+      "sha256_texto": "4a3663ab4970",
+      "cita": "La medida de prisión preventiva con fines de extradición no podrá exceder del plazo de seis meses para aquellos delitos sancionados por la legislación ecuatoriana con pena privativa de libertad de hasta cinco años, ni de un año para aquellos delitos sancionado"
+    },
+    {
+      "id": "ARM-ART83-50-1M",
+      "norma": "ley-de-armas-municiones-explosivos-y-materiales-relacionados",
+      "articulo_id": "art-83",
+      "estado": "vigente",
+      "sha256_texto": "f12920b38124",
+      "cita": "multa equivalente al 50 % de un Salario Básico Unificado, suspensión de la autorización, permiso y/o incautación por 1 mes"
+    },
+    {
+      "id": "ARM-ART84-75-2M",
+      "norma": "ley-de-armas-municiones-explosivos-y-materiales-relacionados",
+      "articulo_id": "art-84",
+      "estado": "vigente",
+      "sha256_texto": "3f9abd52cc8f",
+      "cita": "multa equivalente al 75 % de un Salario Básico Unificado, suspensión de la autorización, permiso y/o incautación por 2 meses"
+    },
+    {
+      "id": "ARM-ART85-100-3M",
+      "norma": "ley-de-armas-municiones-explosivos-y-materiales-relacionados",
+      "articulo_id": "art-85",
+      "estado": "vigente",
+      "sha256_texto": "3cae824e362a",
+      "cita": "multa equivalente al 100 % de un Salario Básico Unificado, suspensión de la autorización, permiso y/o incautación por 3 meses"
+    },
+    {
+      "id": "SEGPR-ART82-LEVE-1-2",
+      "norma": "ley-organica-de-vigilancia-y-seguridad-privada",
+      "articulo_id": "art-82",
+      "estado": "vigente",
+      "sha256_texto": "68cabfa9b700",
+      "cita": "se aplicará la multa equivalente a una remuneración básica unificada del trabajador en general."
+    },
+    {
+      "id": "SEGPR-ART84-GRAVE-6",
+      "norma": "ley-organica-de-vigilancia-y-seguridad-privada",
+      "articulo_id": "art-84",
+      "estado": "vigente",
+      "sha256_texto": "381bfade2f8e",
+      "cita": "se aplicará una multa de seis remuneraciones básicas unificadas del trabajador en general."
+    },
+    {
+      "id": "SEGPR-ART86-CANC-15-20",
+      "norma": "ley-organica-de-vigilancia-y-seguridad-privada",
+      "articulo_id": "art-86",
+      "estado": "vigente",
+      "sha256_texto": "73e613b2fb29",
+      "cita": "multa de entre quince y veinte remuneraciones básicas unificadas del trabajador en general"
+    },
+    {
+      "id": "RIESG-ART80-PJ-10-50",
+      "norma": "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+      "articulo_id": "art-80",
+      "estado": "vigente",
+      "sha256_texto": "412189d4eb38",
+      "cita": "A las personas jurídicas con multa entre diez y cincuenta salarios básicos unificados de los trabajadores en general y suspensión temporal de las actividades entre 30 y hasta 60 días."
+    },
+    {
+      "id": "DROG-ART43-PRESC-180D",
+      "norma": "ley-organica-de-prevencion-integral-del-fenomeno-socio-economico",
+      "articulo_id": "art-43",
+      "estado": "vigente",
+      "sha256_texto": "0ddac74227a4",
+      "cita": "El ejercicio de la facultad para determinar y sancionar las faltas administrativas prescribe en el plazo de ciento ochenta días"
+    }
+  ]
+}

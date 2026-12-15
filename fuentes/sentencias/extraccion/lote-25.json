@@ -1,0 +1,290 @@
+[
+  {
+    "sentencia": "85-21-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento: Reglamento de elecciones y designación de vocales representantes del personal de Tropa y oficiales en servicio pasivo al consejo directivo del ISSFA (se desestima; no es norma con rango de ley)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 85-21-IN y acumulados.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "851-25-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "acción extraordinaria de protección que deja sin efecto una sentencia judicial; no declara inconstitucional ni modula ninguna norma con rango de ley",
+    "decision_literal": "1. Aceptar la acción extraordinaria de protección 851-25-EP. 2. Declarar que la sentencia emitida el 06 de marzo de 2025 por la Sala Multicompetente de la Corte Provincial de Justicia de Orellana dentro del proceso de acción de protección, vulneró el derecho constitucional a la seguridad jurídica del MINEDUC. 3.1. Dejar sin efecto la sentencia impugnada, incluyendo las medidas de reparación dictadas a favor del docente y la declaratoria de vulneración de derechos. 3.2. Disponer el archivo del proceso de acción de protección. 4. Ordenar la devolución del expediente a la judicatura de origen.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "86-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad número 86-20-IN y acumulado.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley para la reparación de las víctimas y la judicialización de graves violaciones de derechos humanos y delitos de lesa humanidad ocurridos en el Ecuador entre el 04 de octubre de 1983 y 31 de diciembre de 2008",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-para-la-reparacion-de-las-victimas-y-la-judicializacion-de-graves-violaciones-de-derechos-humanos-y-delitos-de-lesa-humanidad",
+        "slug_motivo": "",
+        "unidad_id": "art-2",
+        "unidad_texto": "artículo 2",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el artículo 2; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley para la reparación de las víctimas y la judicialización de graves violaciones de derechos humanos y delitos de lesa humanidad ocurridos en el Ecuador entre el 04 de octubre de 1983 y 31 de diciembre de 2008",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-para-la-reparacion-de-las-victimas-y-la-judicializacion-de-graves-violaciones-de-derechos-humanos-y-delitos-de-lesa-humanidad",
+        "slug_motivo": "",
+        "unidad_id": "art-5",
+        "unidad_texto": "artículo 5",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el artículo 5; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "86-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 86-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código de Trabajo",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-del-trabajo",
+        "slug_motivo": "",
+        "unidad_id": "art-36",
+        "unidad_texto": "artículo 36",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el artículo 36; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "la ficha dice «Código de Trabajo»; el slug del corpus es codigo-del-trabajo (título «Código del Trabajo»)"
+      }
+    ]
+  },
+  {
+    "sentencia": "88-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la demanda de acción pública de inconstitucionalidad por el fondo 88-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Regulación y Control del Poder del Mercado",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+        "slug_motivo": "",
+        "unidad_id": "art-69",
+        "unidad_texto": "inciso cuarto del artículo 69",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la demanda por el fondo contra el inciso cuarto del artículo 69; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "la ficha dice «Poder del Mercado»; el slug del corpus usa «Poder de Mercado» (LORCPM)"
+      }
+    ]
+  },
+  {
+    "sentencia": "88-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 88-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley del Deporte, Educación Física y Recreación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-del-deporte-educacion-fisica-y-recreacion",
+        "slug_motivo": "",
+        "unidad_id": "art-14",
+        "unidad_texto": "segunda frase del literal f del artículo 14",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra la segunda frase del literal f del artículo 14; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "el corpus tiene también ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion (versión orgánica posterior); se usa la denominación de la ficha"
+      },
+      {
+        "norma_nombre": "Ley del Deporte, Educación Física y Recreación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-del-deporte-educacion-fisica-y-recreacion",
+        "slug_motivo": "",
+        "unidad_id": "art-36",
+        "unidad_texto": "literal b del artículo 36",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el literal b del artículo 36; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "el corpus tiene también ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion; se usa la denominación de la ficha"
+      },
+      {
+        "norma_nombre": "Ley del Deporte, Educación Física y Recreación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-del-deporte-educacion-fisica-y-recreacion",
+        "slug_motivo": "",
+        "unidad_id": "art-36",
+        "unidad_texto": "literal e del artículo 36",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el literal e del artículo 36; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "el corpus tiene también ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion; se usa la denominación de la ficha"
+      },
+      {
+        "norma_nombre": "Ley del Deporte, Educación Física y Recreación",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-del-deporte-educacion-fisica-y-recreacion",
+        "slug_motivo": "",
+        "unidad_id": "art-36",
+        "unidad_texto": "literal f del artículo 36",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el literal f del artículo 36; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "el corpus tiene también ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion; se usa la denominación de la ficha"
+      }
+    ]
+  },
+  {
+    "sentencia": "89-21-IN/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo: Reglamento General a la Ley Orgánica de Educación Superior (Decreto Ejecutivo 742), cuyas Disposiciones Transitorias cuarta y, del Reglamento de Decreto Ejecutivo 494, tercera se declaran inconstitucionales; no es norma con rango de ley",
+    "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 89-21-IN. 2. Declarar la inconstitucionalidad de la Disposición Transitoria Cuarta del Reglamento General a la Ley Orgánica de Educación Superior, expedido mediante Decreto Ejecutivo 742 de 16 de mayo de 2019 y publicado en el Registro Oficial 503 de 6 de junio de 2019. 3. Declarar la inconstitucionalidad de la Disposición Transitoria Tercera del Reglamento a la Ley Orgánica de Educación Superior, expedido mediante Decreto Ejecutivo 494 y publicado en el Registro Oficial Suplemento 110 de 21 de julio de 2022. 4. Disponer que la declaratoria de inconstitucionalidad de la norma surta efectos a partir de la notificación de esta sentencia y hacia el futuro.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "89-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Declarar la constitucionalidad condicionada del artículo 317 de la LC, siempre y cuando se interprete que la toma a cargo por parte del Estado de las acciones privadas de una compañía de economía mixta cuyo plazo de duración ha vencido, debe regirse, en lo aplicable, por las normas que regulan la transformación de una compañía, salvaguardando particularmente el derecho de separación de los accionistas privados y su correlativo derecho a recibir el pago del valor correspondiente a sus acciones.",
+    "efectos_en_el_tiempo": "La resolutiva no fija plazo de efectos diferidos. Ordena a la Superintendencia de Compañías, Valores y Seguros difundir la sentencia en su página web y redes oficiales en el término máximo de 15 días desde la notificación, por 30 días, y remitir constancias a la Corte dentro de 10 días tras la publicación y dentro de 10 días tras culminar los 30 días.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley de Compañías, publicada en el Registro Oficial Nro. 312 de 5 de enero de 1999",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-de-companias",
+        "slug_motivo": "",
+        "unidad_id": "art-317",
+        "unidad_texto": "artículo 317",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "constitucionalidad condicionada",
+        "detalle": "El artículo 317 queda vigente, pero solo con la interpretación indicada: la toma a cargo por el Estado de las acciones privadas de una compañía de economía mixta vencida se rige, en lo aplicable, por las normas de transformación, con protección del derecho de separación y del pago del valor de las acciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "siempre y cuando se interprete que la toma a cargo por parte del Estado de las acciones privadas de una compañía de economía mixta cuyo plazo de duración ha vencido, debe regirse, en lo aplicable, por las normas que regulan la transformación de una compañía, salvaguardando particularmente el derecho de separación de los accionistas privados y su correlativo derecho a recibir el pago del valor correspondiente a sus acciones",
+        "efectos_desde": "no fijado en la resolutiva; la modulación rige desde la sentencia",
+        "duda": "la resolutiva cita «la LC», que es la Ley de Compañías del índice (slug ley-de-companias)"
+      }
+    ]
+  },
+  {
+    "sentencia": "9-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 9-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Régimen Especial de la Provincia de Galápagos",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+        "slug_motivo": "",
+        "unidad_id": "art-41",
+        "unidad_texto": "numeral 5 del artículo 41",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra el numeral 5 del artículo 41 (residente temporal); la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Régimen Especial de la Provincia de Galápagos",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+        "slug_motivo": "",
+        "unidad_id": "art-69",
+        "unidad_texto": "frase «siempre que fueren residentes permanentes» del artículo 69",
+        "alcance": "expresión",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra la frase «siempre que fueren residentes permanentes» del artículo 69; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Régimen Especial de la Provincia de Galápagos",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-transitoria-cuarta",
+        "unidad_texto": "disposición transitoria cuarta",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la acción contra la disposición transitoria cuarta; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "la sentencia la nombra «disposición transitoria cuarta de la LOREG»; no se abrió el texto de la disposición"
+      }
+    ]
+  },
+  {
+    "sentencia": "9-21-IA/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "acto administrativo de carácter general: Decreto Ejecutivo 151 («Plan de Acción para el Sector Minero»); se desestima por incompetencia porque no produce efectos jurídicos generales",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 9-21-IA.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

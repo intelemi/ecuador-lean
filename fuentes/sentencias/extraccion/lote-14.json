@@ -1,0 +1,356 @@
+[
+  {
+    "sentencia": "36-20-IN/23",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; las normas de rango ley quedan intactas.",
+    "decision_literal": "1. Desestimar la acción pública de constitucionalidad 36-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica para el Fomento Productivo, Atracción de Inversiones, Generación de Empleo, Estabilidad y Equilibrio Fiscal",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-transitoria-quinta",
+        "unidad_texto": "segunda frase de la disposición transitoria quinta",
+        "alcance": "expresión",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por el fondo",
+        "detalle": "Se desestima la impugnación de la segunda frase de la disposición transitoria quinta; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha dice «segunda frase»; el alcance es «expresión» porque la lista no tiene «frase»."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para la Defensa de los Derechos Laborales",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-la-defensa-de-los-derechos-laborales",
+        "slug_motivo": "",
+        "unidad_id": "art-1",
+        "unidad_texto": "inciso primero del artículo 1",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por el fondo",
+        "detalle": "Se desestima la impugnación del inciso primero del artículo 1; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha dice «Ley para la Defensa de los Derechos Laborales» (RO 797, 26-09-2012); el corpus la tiene como ley orgánica."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para la Defensa de los Derechos Laborales",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-la-defensa-de-los-derechos-laborales",
+        "slug_motivo": "",
+        "unidad_id": "art-1",
+        "unidad_texto": "inciso segundo del artículo 1",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por el fondo",
+        "detalle": "Se desestima la impugnación del inciso segundo del artículo 1; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "36-22-CN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma en el marco de los casos en concreto, en los siguientes términos: La aplicación de la disposición de la terminación por el cumplimiento de plazo de un año del contrato especial emergente establecido en el artículo 19 de la LOAH, requiere de una interpretación conforme a la Constitución. Esto es que, en atención a la protección laboral y reforzada de las mujeres embarazadas y en periodo de lactancia, así como los derechos relacionados (en particular, artículos 43, 331 y 332 de la CRE), corresponde: i) la extensión del contrato laboral hasta que finalice el periodo de lactancia, sin que esto implique dar el carácter de estabilidad indefinida al contrato especial emergente; o, ii) que se acuda a otras modalidades de contratación que garantice continuidad y las mismas o mejores condiciones laborales de cargo o remuneración hasta la culminación del periodo de lactancia. Esto en el siguiente supuesto fáctico: cuando la terminación se realizó por cumplimiento del plazo, y la persona trabajadora se encuentra en estado de embarazo o en periodo de lactancia.",
+    "efectos_en_el_tiempo": "Efectos para el caso concreto y para casos análogos (numeral 2 del artículo 143 de la LOGJCC). La resolutiva no fija fecha de inicio.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Apoyo Humanitario para combatir la crisis humanitaria derivada del Covid-19 (LOAH)",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+        "slug_motivo": "",
+        "unidad_id": "art-19",
+        "unidad_texto": "artículo 19",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "consulta absuelta con interpretación conforme (aplicación del artículo 19 condicionada)",
+        "detalle": "La terminación del contrato especial emergente por cumplimiento del plazo de un año, cuando la persona trabajadora está embarazada o en periodo de lactancia, requiere interpretación conforme: extender el contrato hasta que termine la lactancia, sin estabilidad indefinida, o usar otra modalidad con continuidad y las mismas o mejores condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "requiere de una interpretación conforme a la Constitución. Esto es que, en atención a la protección laboral y reforzada de las mujeres embarazadas y en periodo de lactancia, así como los derechos relacionados (en particular, artículos 43, 331 y 332 de la CRE), corresponde: i) la extensión del contrato laboral hasta que finalice el periodo de lactancia, sin que esto implique dar el carácter de estabilidad indefinida al contrato especial emergente; o, ii) que se acuda a otras modalidades de contratación que garantice continuidad y las mismas o mejores condiciones laborales de cargo o remuneración hasta la culminación del periodo de lactancia. Esto en el siguiente supuesto fáctico: cuando la terminación se realizó por cumplimiento del plazo, y la persona trabajadora se encuentra en estado de embarazo o en periodo de lactancia.",
+        "efectos_desde": "no fijado en la resolutiva (efectos para el caso concreto y casos análogos)",
+        "duda": "La ficha no identifica la norma; la identifiqué en el texto completo (LOAH, artículo 19). Es interpretación conforme, no expulsión, y la resolutiva no la llama inconstitucionalidad."
+      }
+    ]
+  },
+  {
+    "sentencia": "36-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; las normas de rango ley quedan intactas.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 36-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "slug_motivo": "",
+        "unidad_id": "art-58-2",
+        "unidad_texto": "primer inciso del artículo 58.2",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la impugnación del primer inciso del artículo 58.2; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "slug_motivo": "",
+        "unidad_id": "art-95",
+        "unidad_texto": "segundo inciso del artículo 95",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la impugnación del segundo inciso del artículo 95; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "37-18-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Ordenanza: Código Municipal para el Distrito Metropolitano de Quito (Ordenanza Metropolitana 001), artículo 315; no es norma con rango de ley.",
+    "decision_literal": "1. Declarar la constitucionalidad condicionada de la norma derivada del artículo 315 del Código Municipal, en cuanto habilita el retiro de productos perecibles comercializados sin autorización en el espacio público siempre que se la interprete en el sentido de que su aplicación por parte de los agentes municipales, basada en la evaluación de su idoneidad, necesidad y proporcionalidad, se sujete a dos condiciones que deben estar apropiadamente reguladas y organizadas por la Administración Pública: (i) el reconocimiento de un cierto margen de tolerancia jurídica a los presuntos infractores; aplicándola como una medida de última ratio y privilegiando la prevención antes que la sanción de las infracciones; y (ii) la garantía de la conservación de los bienes perecibles objeto de la presunta infracción, a través de medios materiales efectivos.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "37-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad; las normas de rango ley quedan intactas.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 37-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Monetario y Financiero",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-monetario-y-financiero",
+        "slug_motivo": "",
+        "unidad_id": "art-458",
+        "unidad_texto": "inciso segundo del artículo 458 (reformado por el artículo 103 de la Ley Orgánica Reformatoria al COMF para la Defensa de la Dolarización)",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por la forma y el fondo (la Corte analiza el fondo)",
+        "detalle": "Se desestima la impugnación del inciso segundo del artículo 458; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Las normas 2, 3, 4, 5, 6, 9, 13, 14 y 16 y la disposición general primera impugnadas son de la Resolución 675-2021-F de la Junta (reglamento, fuera de alcance): no se listan."
+      },
+      {
+        "norma_nombre": "Ley Orgánica Reformatoria al Código Orgánico Monetario y Financiero para la Defensa de la Dolarización",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "no está en el corpus",
+        "unidad_id": "art-104",
+        "unidad_texto": "artículo 104 (derogó el artículo 459 del COMF)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación por el fondo",
+        "detalle": "Se desestima la impugnación del artículo 104, que derogó el artículo 459 del COMF; la derogación queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha dice «la derogatoria del artículo 459»; la norma impugnada es el artículo 104 de la Ley Reformatoria que lo derogó. La ficha también escribe «Regulación No. 675-2025-F»; el texto dice 675-2021-F."
+      }
+    ]
+  },
+  {
+    "sentencia": "37-23-CN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma 37-23-CN en los siguientes términos: 1.1. La aplicación del artículo 126 del Código Civil es inconstitucional por vulnerar el derecho a la igualdad y no discriminación (arts. 11.2 y 66.4 CRE) en el siguiente supuesto fáctico: Cuando quien solicite el divorcio por la causal de abandono injustificado, por más de seis meses ininterrumpidos, sea el cónyuge que se hubiere vuelto persona con discapacidad intelectual o persona sorda, que no puede darse a entender de manera verbal, por escrito o por lengua de señas. 1.2. En tal sentido, ante la demanda de divorcio por abandono injustificado por más de seis meses ininterrumpidos planteada por el cónyuge que se hubiere vuelto persona con discapacidad intelectual o persona sorda, que no puede darse a entender de manera verbal, por escrito o por lengua de señas, el juez pueda conceder su pretensión de disolver el vínculo conyugal, siempre que se observen los parámetros establecidos en la sección 7 supra.",
+    "efectos_en_el_tiempo": "Efectos para el caso concreto y casos análogos (numeral 2 del artículo 143 de la LOGJCC). La resolutiva no fija fecha de inicio. El Consejo de la Judicatura publica la sentencia en su web por un mes.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Civil",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-civil",
+        "slug_motivo": "",
+        "unidad_id": "art-126",
+        "unidad_texto": "artículo 126",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "consulta absuelta; constitucionalidad condicionada de la aplicación en un supuesto",
+        "detalle": "En el divorcio por abandono de más de seis meses pedido por el cónyuge que se volvió persona con discapacidad intelectual o sorda que no puede darse a entender, el juez puede conceder el divorcio siempre que observe los parámetros de la sección 7: curador sin conflicto de intereses que cuide y administre los bienes, condiciones actuales comprobadas con exámenes, ratificación del curador, y consideración de la voluntad y los apoyos de la persona (§§ 88.1 a 88.3 y 89 de la sentencia).",
+        "texto_expulsado": "",
+        "texto_modulacion": "el juez pueda conceder su pretensión de disolver el vínculo conyugal, siempre que se observen los parámetros establecidos en la sección 7 supra",
+        "efectos_desde": "no fijado en la resolutiva (efectos para el caso concreto y casos análogos)",
+        "duda": "La ficha está vacía; la norma aparece en la resolutiva y en el texto (artículo 126 del Código Civil). El texto dice «es inconstitucional» en el supuesto y la ficha dice «constitucionalidad condicionada»; lo clasifiqué como modulado porque no hay expulsión y el artículo sigue vigente. Los parámetros de la sección 7 no están en la resolutiva: el detalle los resume del texto completo."
+      }
+    ]
+  },
+  {
+    "sentencia": "38-21-CN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Consulta absuelta: no existe tensión; las normas quedan intactas (solo entradas desestimada-sin-efecto).",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma 38-21-CN, en el sentido de que no existe tensión entre las normas consultadas (artículos 109 numeral 7, 109.1 y 109.2 del COFJ, relacionados con la Resolución 12-2020 emitida por la Corte Nacional de Justicia y la Resolución 107-2020), dado que las mismas no contravienen el derecho a recurrir en el caso concreto.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-109",
+        "unidad_texto": "numeral 7 del artículo 109",
+        "alcance": "numeral",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "consulta absuelta sin condición",
+        "detalle": "Se absuelve la consulta: el numeral 7 del artículo 109 no contraviene el derecho a recurrir; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha está vacía; la norma aparece en la resolutiva y en el texto. Las resoluciones CNJ 12-2020 y 107-2020 se mencionan pero no se examinan (no son ley)."
+      },
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-109-1",
+        "unidad_texto": "artículo 109.1",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "consulta absuelta sin condición",
+        "detalle": "Se absuelve la consulta: el artículo 109.1 no contraviene el derecho a recurrir; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Código Orgánico de la Función Judicial",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-de-la-funcion-judicial",
+        "slug_motivo": "",
+        "unidad_id": "art-109-2",
+        "unidad_texto": "artículo 109.2",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "consulta absuelta sin condición",
+        "detalle": "Se absuelve la consulta: el artículo 109.2 no contraviene el derecho a recurrir; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "38-22-CN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Absolver la consulta de constitucionalidad de norma 38-22-CN, en el sentido que: La aplicación del 439 y primer inciso del 654 del COIP, no resulta incompatible con el derecho a recurrir reconocido en el artículo 76 número 7 letra m) de la CRE, siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas.",
+    "efectos_en_el_tiempo": "Efectos entre las partes y para casos análogos (numeral 2 del artículo 143 de la LOGJCC). La resolutiva no fija fecha de inicio.",
+    "efectos": [
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-439",
+        "unidad_texto": "artículo 439",
+        "alcance": "artículo",
+        "accion": "modulado",
+        "tipo_decision": "consulta absuelta con condición (constitucionalidad condicionada)",
+        "detalle": "La aplicación del artículo 439 no es incompatible con el derecho a recurrir, siempre que se permita a la propietaria del vehículo impugnar circunstancias de la reparación de las víctimas.",
+        "texto_expulsado": "",
+        "texto_modulacion": "siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas",
+        "efectos_desde": "no fijado en la resolutiva (efectos entre las partes y para casos análogos)",
+        "duda": "La ficha está vacía; la norma está en la resolutiva y en el texto (COIP, artículos 439 y 654, inciso primero)."
+      },
+      {
+        "norma_nombre": "Código Orgánico Integral Penal",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-organico-integral-penal",
+        "slug_motivo": "",
+        "unidad_id": "art-654",
+        "unidad_texto": "primer inciso del artículo 654",
+        "alcance": "inciso",
+        "accion": "modulado",
+        "tipo_decision": "consulta absuelta con condición (constitucionalidad condicionada)",
+        "detalle": "La aplicación del primer inciso del artículo 654 no es incompatible con el derecho a recurrir, siempre que se permita a la propietaria del vehículo impugnar circunstancias de la reparación de las víctimas.",
+        "texto_expulsado": "",
+        "texto_modulacion": "siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas",
+        "efectos_desde": "no fijado en la resolutiva (efectos entre las partes y para casos análogos)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "38-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestiman las acciones públicas de inconstitucionalidad; las normas de rango ley quedan intactas.",
+    "decision_literal": "1. Desestimar las acciones públicas de inconstitucionalidad 38-22-IN, 34-22-IN y 32-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Solidaridad y de Corresponsabilidad Ciudadana para la Reconstrucción y Reactivación de las Zonas Afectadas por el Terremoto de 16 de abril de 2016",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-reformatoria-tercera",
+        "unidad_texto": "inciso segundo de la disposición reformatoria tercera (modifica el artículo 102 de la Ley Orgánica de Régimen Tributario Interno)",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la impugnación del inciso segundo de la disposición reformatoria tercera; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha dice «artículo 102» de esta ley; el texto dice que el inciso impugnado es de la disposición reformatoria tercera, que modifica el artículo 102 de la LORTI. El slug del corpus tiene el título abreviado «Solidaridad, por el terremoto de 16 de abril de 2016»."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para la Prevención, Detección y Erradicación del Delito de Lavado de Activos y del Financiamiento de Delitos",
+        "rango": "ley-organica",
+        "slug_propuesto": null,
+        "slug_motivo": "título distinto en el corpus; probablemente la misma ley: ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos (confirmar)",
+        "unidad_id": "art-26",
+        "unidad_texto": "artículo 26",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación",
+        "detalle": "Se desestima la impugnación del artículo 26; queda vigente.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El título de la ficha no coincide con el del corpus; no lo cambié sin confirmar. La resolución UAFE-DG-2022-0129 (artículos 1 y 3 y disposición general octava) es reglamentaria: fuera de alcance, no se lista."
+      }
+    ]
+  },
+  {
+    "sentencia": "391-25-EP/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no toca una disposición legal.",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección 391-25-EP.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

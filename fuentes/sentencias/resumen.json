@@ -1,0 +1,88 @@
+{
+ "sentencias": 271,
+ "resultado": {
+  "sin-efecto": 122,
+  "fuera-de-alcance": 109,
+  "con-efecto": 40
+ },
+ "con_efecto": [
+  "10-24-IN/25",
+  "106-20-IN/24",
+  "11-18-IN/24",
+  "112-21-IN/25",
+  "129-21-IN/25",
+  "13-17-IN/24",
+  "18-11-IN/25",
+  "21-23-IN/24",
+  "22-19-IN/25",
+  "22-20-CN/24",
+  "28-23-IN/26",
+  "29-21-IN/24",
+  "33-23-IN/26",
+  "36-22-CN/26",
+  "37-23-CN/25",
+  "38-22-CN/25",
+  "4-23-IN/26",
+  "4-24-CN/26",
+  "40-21-IN/25",
+  "43-24-IN/26",
+  "49-20-IN/25",
+  "49-21-CN/25",
+  "51-25-IN/25",
+  "52-25-IN/25",
+  "56-21-IN/23",
+  "57-23-IN/24",
+  "58-19-IN/23",
+  "6-17-IN/25",
+  "6-22-IN/25",
+  "61-18-IN/23",
+  "67-19-IN/24",
+  "67-23-IN/24",
+  "71-23-IN/26",
+  "72-24-IN/25",
+  "78-22-IN/26",
+  "78-23-IN/26",
+  "89-22-IN/26",
+  "9-23-CN/25",
+  "94-24-IN/25",
+  "99-22-IN/26"
+ ],
+ "efectos_por_accion": {
+  "inconstitucional": 66,
+  "modulado": 36
+ },
+ "normas_afectadas": 28,
+ "efectos_sin_slug": 2,
+ "sin_pdf": [],
+ "por_tipo_con_efecto": {
+  "IN": 33,
+  "CN": 7
+ },
+ "unidades_con_varias_sentencias": [
+  [
+   "codigo-organico-integral-penal",
+   "art-386",
+   [
+    "106-20-IN/24",
+    "106-20-IN/24",
+    "18-11-IN/25"
+   ]
+  ],
+  [
+   "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+   "art-19",
+   [
+    "36-22-CN/26",
+    "49-20-IN/25"
+   ]
+  ],
+  [
+   "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+   "art-94",
+   [
+    "4-23-IN/26",
+    "4-24-CN/26"
+   ]
+  ]
+ ]
+}

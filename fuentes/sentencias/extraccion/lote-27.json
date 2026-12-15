@@ -1,0 +1,166 @@
+[
+  {
+    "sentencia": "95-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción; los artículos 104 y 225 de la ley orgánica quedan intactos.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 95-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica para el Desarrollo de la Acuicultura y Pesca",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-el-desarrollo-de-la-acuicultura-y-pesca",
+        "slug_motivo": "",
+        "unidad_id": "art-104",
+        "unidad_texto": "artículo 104",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la demanda contra el artículo 104; la norma queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      },
+      {
+        "norma_nombre": "Ley Orgánica para el Desarrollo de la Acuicultura y Pesca",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-el-desarrollo-de-la-acuicultura-y-pesca",
+        "slug_motivo": "",
+        "unidad_id": "art-225",
+        "unidad_texto": "artículo 225",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la demanda contra el artículo 225; la norma queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "96-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza: Código Municipal para el Distrito Metropolitano de Quito (artículos 1589, 1590 y 1591)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 96-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "96-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución del Pleno del Consejo de la Judicatura N° 143-2022 (22 de junio de 2022) y N° 157-2022 (1 de julio de 2022)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 96-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "97-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo: Decreto Ejecutivo No. 1094 de 10 de julio de 2020",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 97-20-IN y acumulado.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "97-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción; el literal a) del artículo 56 de la ley queda intacto. Los acuerdos ministeriales MRL-2013-0184 (artículo 17) y MDT-2015-054 (artículo 9) son de rango acuerdo, fuera de alcance.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 97-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [
+      {
+        "norma_nombre": "Ley para la Reforma de las Finanzas Públicas",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-para-la-reforma-de-las-finanzas-publicas",
+        "slug_motivo": "",
+        "unidad_id": "art-56",
+        "unidad_texto": "literal a) del artículo 56",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción",
+        "detalle": "Se desestima la demanda contra el literal a) del artículo 56; la norma queda vigente sin condiciones ni interpretación conforme.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La ficha la llama «Ley Reformatoria para las Finanzas Públicas»; el texto de la sentencia dice «Ley para la Reforma de las Finanzas Públicas», que es el nombre del slug. El artículo 56 es el de la ley reformatoria, no un artículo de un código."
+      }
+    ]
+  },
+  {
+    "sentencia": "97-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo: Decreto Ejecutivo No. 1121 (disposición transitoria segunda, penúltimo inciso)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 97-23-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "98-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo: Decreto Ejecutivo No. 95 de 7 de julio de 2021",
+    "decision_literal": "1. Desestimar de demanda de inconstitucionalidad 98-21-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  },
+  {
+    "sentencia": "99-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "1. Declarar la inconstitucionalidad aditiva del segundo inciso del artículo 46.1 del Código del Trabajo, de tal forma que esta norma en adelante establecerá: «La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, ...». 2. Declarar la inconstitucionalidad aditiva del segundo inciso del artículo innumerado a continuación del artículo 24 de la Ley Orgánica de Servicio Público, de tal forma que esta norma en adelante establecerá: «La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, ... y/o servidora o servidor público, ...».",
+    "efectos_en_el_tiempo": "inmediato: la resolutiva no fija diferimiento («en adelante»).",
+    "efectos": [
+      {
+        "norma_nombre": "Código del Trabajo",
+        "rango": "codigo",
+        "slug_propuesto": "codigo-del-trabajo",
+        "slug_motivo": "",
+        "unidad_id": "art-46-1",
+        "unidad_texto": "segundo inciso del artículo 46.1",
+        "alcance": "inciso",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad aditiva",
+        "detalle": "Se integra al segundo inciso del artículo 46.1 el supuesto de acto único («por una sola vez o»), antes de «de forma reiterada». La redacción resultante se transcribe en texto_modulacion.",
+        "texto_expulsado": "",
+        "texto_modulacion": "La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.",
+        "efectos_desde": "inmediato (la resolutiva no fija diferimiento)",
+        "duda": "La resolutiva llama «artículo 46.1» al innumerado seguido del artículo 46; el corpus lo tiene como art-46-1, que es el id que uso. El texto original del inciso no lo transcribí: el alcance se toma de la resolutiva y de los antecedentes."
+      },
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico",
+        "slug_motivo": "",
+        "unidad_id": "art-24-innum-1",
+        "unidad_texto": "segundo inciso del artículo innumerado a continuación del artículo 24",
+        "alcance": "inciso",
+        "accion": "inconstitucional",
+        "tipo_decision": "inconstitucionalidad aditiva",
+        "detalle": "Se integra al segundo inciso del artículo innumerado posterior al 24 el supuesto de acto único («por una sola vez o»), antes de «de forma reiterada». La resolutiva fija además la frase «y/o servidora o servidor público» tras «entre trabajadores»; la redacción resultante se transcribe en texto_modulacion.",
+        "texto_expulsado": "",
+        "texto_modulacion": "La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, y/o servidora o servidor público, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.",
+        "efectos_desde": "inmediato (la resolutiva no fija diferimiento)",
+        "duda": "No verifiqué contra el texto original de la LOSEP qué palabras exactas añade la aditiva; «y/o servidora o servidor público» puede ya constar en la norma o ser la adición, y el detalle lo supone. Revisar antes de dar por cerrado el detalle."
+      }
+    ]
+  },
+  {
+    "sentencia": "99-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento: Reglamento General a la Ley Orgánica de Comunicación (artículo 56 y Disposición General Séptima)",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 99-23-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": []
+  }
+]

@@ -1,0 +1,1181 @@
+{
+  "bloque": "Fase 6C — Leyes (420) vs. Reglamentos Generales Vigentes (16)",
+  "z3_version": "5.5.0",
+  "corpus": {
+    "total_normas": 420,
+    "total_unidades": 31380,
+    "estados_unidades": {
+      "vigente": 30009,
+      "inconstitucional": 165,
+      "derogado": 1110,
+      "modulado": 96
+    },
+    "huella_normas_jsonl": "2f1dd56f5159",
+    "huella_articulos_420": "513f8e116475"
+  },
+  "reglamentos": {
+    "total_reglamentos": 16,
+    "total_unidades": 3459,
+    "estados_unidades": {
+      "vigente": 3416,
+      "derogado": 43,
+      "inconstitucional": 0,
+      "modulado": 0
+    },
+    "huella_catalogo_jsonl": "9aef933307b7",
+    "huella_articulos_reglamentos": "37c21249a0f6",
+    "inventario": [
+      {
+        "slug": "reglamento-a-la-ley-organica-de-educacion-superior",
+        "titulo": "Reglamento General a la Ley Orgánica de Educación Superior",
+        "ley_madre_slug": "ley-organica-de-educacion-superior",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 494",
+        "ro_origen": "R.O. Suplemento 110, 21-07-2022",
+        "ultima_reforma": "2024-01-30",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 305, 30-01-2024",
+        "total_unidades": 98,
+        "sha256_articulos": "b57656c9dd79"
+      },
+      {
+        "slug": "reglamento-a-la-ley-organica-de-la-defensoria-publica",
+        "titulo": "Reglamento a la Ley Orgánica de la Defensoría Pública",
+        "ley_madre_slug": "ley-organica-de-la-defensoria-publica",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 134",
+        "ro_origen": "R.O. Suplemento 484, 24-01-2024",
+        "ultima_reforma": null,
+        "ultima_reforma_ro": "Sin reforma posterior registrada",
+        "total_unidades": 73,
+        "sha256_articulos": "e547b7d5f976"
+      },
+      {
+        "slug": "reglamento-a-la-ley-organica-de-movilidad-humana",
+        "titulo": "Reglamento a la Ley Orgánica de Movilidad Humana",
+        "ley_madre_slug": "ley-organica-de-movilidad-humana",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 354",
+        "ro_origen": "R.O. Tercer Suplemento 18, 10-03-2022",
+        "ultima_reforma": null,
+        "ultima_reforma_ro": "Texto original D.E. 354 (R.O. 3S 18, 10-03-2022)",
+        "total_unidades": 237,
+        "sha256_articulos": "ba0a8204380f"
+      },
+      {
+        "slug": "reglamento-a-la-ley-organica-del-sistema-nacional-de-registro-de-datos-publicos",
+        "titulo": "Reglamento a la Ley Orgánica del Sistema Nacional de Registro de Datos Públicos",
+        "ley_madre_slug": "ley-del-sistema-nacional-de-registro-de-datos-publicos",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 950",
+        "ro_origen": "R.O. Tercer Suplemento 718, 23-03-2016",
+        "ultima_reforma": "2024-09-25",
+        "ultima_reforma_ro": "R.O. Segundo Suplemento 651, 25-09-2024",
+        "total_unidades": 50,
+        "sha256_articulos": "3b7147ac101c"
+      },
+      {
+        "slug": "reglamento-al-codigo-organico-del-ambiente",
+        "titulo": "Reglamento al Código Orgánico del Ambiente",
+        "ley_madre_slug": "codigo-organico-del-ambiente",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 752",
+        "ro_origen": "R.O. Suplemento 507, 12-06-2019",
+        "ultima_reforma": "2025-11-18",
+        "ultima_reforma_ro": "R.O. Sexto Suplemento 166, 18-11-2025",
+        "total_unidades": 915,
+        "sha256_articulos": "d2d129597c7c"
+      },
+      {
+        "slug": "reglamento-de-la-ley-organica-de-la-contraloria-general-del-estado",
+        "titulo": "Reglamento de la Ley Orgánica de la Contraloría General del Estado",
+        "ley_madre_slug": "ley-organica-de-la-contraloria-general-del-estado",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 548",
+        "ro_origen": "R.O. 119, 07-07-2003",
+        "ultima_reforma": "2025-10-03",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+        "total_unidades": 72,
+        "sha256_articulos": "a73a348b7da7"
+      },
+      {
+        "slug": "reglamento-general-a-la-ley-organica-de-comunicacion",
+        "titulo": "Reglamento General a la Ley Orgánica de Comunicación",
+        "ley_madre_slug": "ley-organica-de-comunicacion",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 850",
+        "ro_origen": "R.O. Segundo Suplemento 383, 28-08-2023",
+        "ultima_reforma": "2024-11-25",
+        "ultima_reforma_ro": "D.E. 421 (R.O. 3S 667, 18-10-2024; art. 9 sustituye art. 56) y D.E. 461 (R.O. 4S 690, 25-11-2024; reforma art. 3)",
+        "total_unidades": 81,
+        "sha256_articulos": "1f9f9d8cca80"
+      },
+      {
+        "slug": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+        "titulo": "Reglamento General a la Ley Orgánica del Servicio Público",
+        "ley_madre_slug": "ley-organica-del-servicio-publico",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 710",
+        "ro_origen": "R.O. Suplemento 418, 01-04-2011",
+        "ultima_reforma": "2025-10-03",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+        "total_unidades": 316,
+        "sha256_articulos": "ed809f77f1da"
+      },
+      {
+        "slug": "reglamento-general-a-la-ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-administrativos",
+        "titulo": "Reglamento General a la Ley Orgánica para la Optimización y Eficiencia de Trámites Administrativos",
+        "ley_madre_slug": "ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 743",
+        "ro_origen": "R.O. Suplemento 505, 10-06-2019",
+        "ultima_reforma": "2022-05-06",
+        "ultima_reforma_ro": "R.O. Tercer Suplemento 57, 06-05-2022",
+        "total_unidades": 53,
+        "sha256_articulos": "224f895257e5"
+      },
+      {
+        "slug": "reglamento-general-a-la-ley-organica-para-la-transformacion-digital-y-audiovisual",
+        "titulo": "Reglamento General a la Ley Orgánica para la Transformación Digital y Audiovisual",
+        "ley_madre_slug": "ley-organica-para-la-transformacion-digital-y-audiovisual",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 813",
+        "ro_origen": "R.O. Segundo Suplemento 350, 11-07-2023",
+        "ultima_reforma": "2026-05-22",
+        "ultima_reforma_ro": "R.O. Séptimo Suplemento 290, 22-05-2026",
+        "total_unidades": 108,
+        "sha256_articulos": "97ad7bee6004"
+      },
+      {
+        "slug": "reglamento-general-al-codigo-organico-de-la-economia-social-de-los-conocimientos",
+        "titulo": "Reglamento General al Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación",
+        "ley_madre_slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 1435",
+        "ro_origen": "R.O. Suplemento 9, 07-06-2017",
+        "ultima_reforma": "2025-10-03",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+        "total_unidades": 79,
+        "sha256_articulos": "2526135524ab"
+      },
+      {
+        "slug": "reglamento-general-de-la-ley-organica-de-proteccion-de-datos-personales",
+        "titulo": "Reglamento General de la Ley Orgánica de Protección de Datos Personales",
+        "ley_madre_slug": "ley-organica-de-proteccion-de-datos-personales",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 904",
+        "ro_origen": "R.O. Tercer Suplemento 435, 13-11-2023",
+        "ultima_reforma": null,
+        "ultima_reforma_ro": "Sin reforma posterior registrada",
+        "total_unidades": 92,
+        "sha256_articulos": "9fd650b01c1e"
+      },
+      {
+        "slug": "reglamento-general-de-la-ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "titulo": "Reglamento General de la Ley Orgánica de Transparencia y Acceso a la Información Pública",
+        "ley_madre_slug": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 124",
+        "ro_origen": "R.O. Suplemento 484, 24-01-2024",
+        "ultima_reforma": null,
+        "ultima_reforma_ro": "Texto original D.E. 124 (R.O. S. 484, 24-01-2024)",
+        "total_unidades": 26,
+        "sha256_articulos": "15c9a8b18329"
+      },
+      {
+        "slug": "reglamento-general-de-la-ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "titulo": "Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública",
+        "ley_madre_slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 193",
+        "ro_origen": "R.O. Noveno Suplemento 153, 28-10-2025",
+        "ultima_reforma": "2026-07-30",
+        "ultima_reforma_ro": "R.O. Tercer Suplemento 337, 30-07-2026 (D.E. 461)",
+        "total_unidades": 465,
+        "sha256_articulos": "2af0e2fdfb1c"
+      },
+      {
+        "slug": "reglamento-general-del-codigo-organico-de-planificacion-y-finanzas-publicas",
+        "titulo": "Reglamento General del Código Orgánico de Planificación y Finanzas Públicas",
+        "ley_madre_slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 489",
+        "ro_origen": "R.O. Segundo Suplemento 383, 26-11-2014",
+        "ultima_reforma": "2026-01-19",
+        "ultima_reforma_ro": "R.O. Tercer Suplemento 206, 19-01-2026",
+        "total_unidades": 345,
+        "sha256_articulos": "5911167e329b"
+      },
+      {
+        "slug": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+        "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+        "ley_madre_slug": "ley-de-regimen-tributario-interno",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+        "ro_origen": "R.O. Suplemento 209, 08-06-2010",
+        "ultima_reforma": "2026-06-15",
+        "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+        "total_unidades": 449,
+        "sha256_articulos": "83b78e6fc8dd"
+      }
+    ]
+  },
+  "telemetria_barrido_reglamentos": {
+    "reglamentos_vigentes_incorporados": 16,
+    "unidades_reglamentarias_vigentes": 3416,
+    "articulos_con_remisiones_numeradas": 953,
+    "articulos_con_sanciones_o_multas": 149,
+    "articulos_con_tarifas_o_porcentajes": 238,
+    "articulos_con_plazos_o_terminos": 54,
+    "articulos_con_mencion_ley_derogada": 10,
+    "reglamentos_con_reforma_registrada": 12
+  },
+  "resumen": {
+    "errores_previos_acumulados": 178,
+    "nuevos_frente1_ultra_vires": 3,
+    "nuevos_frente2_desfase_post_reforma": 2,
+    "nuevos_frente3_remisiones_rotas": 4,
+    "total_nuevos_fase6c": 9,
+    "total_acumulado_certificado": 187,
+    "descartes_documentados_fase6c": 18,
+    "descartes_historicos_previos": 272,
+    "total_descartes_acumulados": 290
+  },
+  "deduplicacion": {
+    "hallazgos_previos_verificados": 178,
+    "claves_historicas_previas_verificadas": 314,
+    "duplicados_contra_178_previos": 0,
+    "solapes_clave_contra_178_previos": 0,
+    "descartados_historicos_totales": 272,
+    "regresiones_contra_272_descartes": 0,
+    "descartados_historicos_por_origen": {
+      "z3-a2-anomalias.json:candidatos_descartados": 15,
+      "z3-a3-anomalias.json:candidatos_descartados": 14,
+      "z3-a4-anomalias.json:candidatos_descartados": 18,
+      "z3-a5-anomalias.json:candidatos_descartados": 19,
+      "z3-a6-anomalias.json:candidatos_descartados": 20,
+      "z3-f4-remisiones.json:candidatos_descartados": 19,
+      "z3-f4-cruces-interarea.json:descartados": 37,
+      "z3-f4-codigos-profundo.json:descartados": 19,
+      "z3-f4-leyes-restantes.json:candidatos_descartados": 16,
+      "z3-f5-caceria.json": 25,
+      "z3-f5-hibrido.json": 10,
+      "z3-f5-grupo-a.json": 11,
+      "z3-f5-codigos-ampliado.json": 11,
+      "z3-f6-deriva-rebote.json": 19,
+      "z3-f6-cruces-transversales.json": 19
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "UV6_01",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_reglamento": "art-329",
+      "ley_madre": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_ley": "art-82",
+      "resumen": "RGLOSNCP art. 329 (D.E. 193, vigente al 30-07-2026) exime expresamente a los contratos de seguros públicos de cumplir las cláusulas obligatorias de LOSNCP art. 82 (integridad pública, administración, garantías, multas, tramitación de pago) y prohíbe aplicar multas LOSNCP, contradiciendo el mandato imperativo de LOSNCP art. 82 (sancionado con terminación unilateral) sin habilitación legal en LOSNCP art. 38 (restringido a fase precontractual).",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "jerarquia_ley": 3,
+        "jerarquia_reg": 6,
+        "ley_obliga_art82": true,
+        "ley_38_solo_precontractual": true,
+        "reg_dispensa_art82_y_multas": true,
+        "jerarquia_cre_verificada": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "contrato_seguro_entidad_publica": true,
+          "losncp_art82_exige_clausulas_y_multas": true,
+          "rglosncp_art329_excluye_art82_y_multas": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Sujetar contratos de seguros en RGLOSNCP art. 329 al art. 82 LOSNCP y sus multas",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-general-de-la-ley-organica-del-sistema-nacional-de-contratacion-publica",
+        "titulo": "Reglamento General de la Ley Orgánica del Sistema Nacional de Contratación Pública",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 193",
+        "ultima_reforma_ro": "R.O. Tercer Suplemento 337, 30-07-2026 (D.E. 461)",
+        "articulo_id": "art-329",
+        "estado": "vigente",
+        "indice_reglamento": 341,
+        "sha256_texto": "88e5b132051e",
+        "extracto_verbatim": "…torios del SERCOP, en lo que corresponde a regulaciones de la fase contractual, ni cumplirán con las cláusulas obligatorias del Sistema Nacional de Contratación Pública establecidas en el artículo 82 de la Ley Orgánica del Sistema Nacional de Contratación Pública…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+          "titulo": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+          "articulo_id": "art-82",
+          "estado": "vigente",
+          "indice_corpus": 82,
+          "sha256_texto": "c2917fffa7b5",
+          "extracto_verbatim": "En los contratos sometidos a esta Ley se estipulará obligatoriamente las siguientes cláusulas. El incumplimiento de esta disposición será causal de terminación unilateral y anticipada del contrato. 1. Cláusul…"
+        },
+        {
+          "norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+          "titulo": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+          "articulo_id": "art-38",
+          "estado": "vigente",
+          "indice_corpus": 38,
+          "sha256_texto": "0c911c9d3d19",
+          "extracto_verbatim": "…ública en el Reglamento General a esta Ley, bajo criterios de selectividad, los procedimientos precontractuales de las siguientes contrataciones: 1. Las de adquisición de medicamentos, bienes estratégicos determinados por la autoridad sanitaria nacion…"
+        },
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "titulo": "Constitución de la República del Ecuador",
+          "articulo_id": "art-425",
+          "estado": "vigente",
+          "indice_corpus": 424,
+          "sha256_texto": "7ff733ea56d0",
+          "extracto_verbatim": "El orden jerárquico de aplicación de las normas será el siguiente: La Constitución; los tratados y convenios internacionales; las leyes orgánicas; las leyes or…"
+        },
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "titulo": "Constitución de la República del Ecuador",
+          "articulo_id": "art-147",
+          "estado": "vigente",
+          "indice_corpus": 146,
+          "sha256_texto": "4d0338c8e560",
+          "extracto_verbatim": "…icial. 13. Expedir los reglamentos necesarios para la aplicación de las leyes, sin contravenirlas ni alterarlas, así como los que convengan a la buena marcha de la administración. 14. Convocar a consulta popular en los casos y con los requisitos prev…"
+        }
+      ]
+    },
+    {
+      "id": "UV6_02",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-a-la-ley-organica-de-la-defensoria-publica",
+      "articulo_reglamento": "art-58",
+      "ley_madre": "ley-organica-de-la-defensoria-publica",
+      "articulo_ley": "art-27",
+      "resumen": "RLODP art. 58 num. 5 (D.E. 134, 24-01-2024, sin reforma) vulnera por doble vía la reserva de ley sancionadora (CRE arts. 76 num. 3 y 132 num. 2) y LODP arts. 26–27: lit. b) crea por decreto ejecutivo una suspensión de 15 días término inexistente en LODP art. 26; y lit. c) transforma el techo legal de LODP art. 27 («plazo de 30 días» = 30 días calendario) en «término de 30 días» (30 días hábiles >= 40 días calendario bajo cota exacta N + 2*floor((N-1)/5) sin feriados, exceso >= +10 días). Sin duplicación con PL01 (laguna intraley de LODP art. 26).",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "ley_tope_plazo_dias_cal": 30,
+        "reg_susp_leve_termino_dias": 15,
+        "reg_susp_grave_termino_dias": 30,
+        "reg_grave_min_dias_cal": 40,
+        "lodp_26_sin_sancion_suspension": true,
+        "reserva_ley_cre_verificada": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "dias_calendario_efectivos": 40,
+          "tope_ley_plazo_dias": 30,
+          "exceso_dias_calendario": 10,
+          "reglamento_crea_suspension_15d_sin_ley": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Suprimir lit. b) (15 días término) y ajustar lit. c) al plazo de 30 días de LODP art. 27",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-a-la-ley-organica-de-la-defensoria-publica",
+        "titulo": "Reglamento a la Ley Orgánica de la Defensoría Pública",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 134",
+        "ultima_reforma_ro": "Sin reforma posterior registrada",
+        "articulo_id": "art-58",
+        "estado": "vigente",
+        "indice_reglamento": 56,
+        "sha256_texto": "bb8aef64026b",
+        "extracto_verbatim": "…rio Jurídico Gratuito y de las directrices emitidas para su acreditación anual; b) Suspensión temporal, hasta por el término de quince (15) días, por el cometimiento de las infracciones determinadas en la Ley Orgánica de la Defensoría Pública…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "ley-organica-de-la-defensoria-publica",
+          "titulo": "Ley Orgánica de la Defensoría Pública",
+          "articulo_id": "art-25",
+          "estado": "vigente",
+          "indice_corpus": 24,
+          "sha256_texto": "517ab52f9af0",
+          "extracto_verbatim": "…ntegran la Red Complementaria a la Defensa Jurídica Pública será sancionado por faltas leves y graves."
+        },
+        {
+          "norma": "ley-organica-de-la-defensoria-publica",
+          "titulo": "Ley Orgánica de la Defensoría Pública",
+          "articulo_id": "art-26",
+          "estado": "vigente",
+          "indice_corpus": 25,
+          "sha256_texto": "9f77a52bb00d",
+          "extracto_verbatim": "Se considerarán infracciones leves cometidas por los consultorios jurídicos de las universidades y de otras organizaciones que integran la Red Complementaria a la Defensa Jur…"
+        },
+        {
+          "norma": "ley-organica-de-la-defensoria-publica",
+          "titulo": "Ley Orgánica de la Defensoría Pública",
+          "articulo_id": "art-27",
+          "estado": "vigente",
+          "indice_corpus": 26,
+          "sha256_texto": "1180a0e0dc94",
+          "extracto_verbatim": "…ionadas con suspensión del funcionamiento del consultorio jurídico hasta por el plazo de treinta (30) días, las siguientes: 1. Los responsables de ejercer los patrocinios y asistencia legal de los consultorios jurídicos gratuitos que ac…"
+        },
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "titulo": "Constitución de la República del Ecuador",
+          "articulo_id": "art-76",
+          "estado": "vigente",
+          "indice_corpus": 75,
+          "sha256_texto": "86b0c1126a6d",
+          "extracto_verbatim": "…zgado ni sancionado por un acto u omisión que, al momento de cometerse, no esté tipificado en la ley como infracción penal, administrativa o de otra naturaleza; ni se le aplicará una sanción no prevista por la Constitución o la ley. Sólo se…"
+        },
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "titulo": "Constitución de la República del Ecuador",
+          "articulo_id": "art-132",
+          "estado": "vigente",
+          "indice_corpus": 131,
+          "sha256_texto": "09c767c7fee5",
+          "extracto_verbatim": "…sos: 1. Regular el ejercicio de los derechos y garantías constitucionales. 2. Tipificar infracciones y establecer las sanciones correspondientes. 3. Crear, modificar o suprimir tributos, sin menoscabo de las atribuciones que la Constitució…"
+        }
+      ]
+    },
+    {
+      "id": "UV6_03",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-a-la-ley-organica-de-comunicacion",
+      "articulo_reglamento": "art-56",
+      "ley_madre": "ley-organica-de-comunicacion",
+      "articulo_ley": "art-94",
+      "resumen": "LOC art. 94 (rango orgánico) prohíbe sin excepciones «todo tipo de publicidad o propaganda ... de bebidas alcohólicas»; sin embargo, RGLOC art. 56 (sustituido por D.E. 421, art. 9, R.O. 3S 667, 18-10-2024; texto vigente confirmado en Corte Constitucional Sentencia 99-23-IN/26, 23-04-2026) mantiene la autorización expresa de que «las bebidas que no sobrepasen el 5% de grado alcohólico podrán publicitarse», permitiendo por decreto ejecutivo lo prohibido por ley orgánica.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "ley_prohibe_todo_alcohol": true,
+        "umbral_reglamento_abv_pct": 5
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "grado_alcoholico_pct": 1,
+          "umbral_reglamento_pct": 5,
+          "loc_art94_prohibe": true,
+          "rgloc_art56_permite": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Suprimir en RGLOC art. 56 la autorización de publicidad de bebidas <= 5 % ABV",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-general-a-la-ley-organica-de-comunicacion",
+        "titulo": "Reglamento General a la Ley Orgánica de Comunicación",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 850",
+        "ultima_reforma_ro": "D.E. 421 (R.O. 3S 667, 18-10-2024; art. 9 sustituye art. 56) y D.E. 461 (R.O. 4S 690, 25-11-2024; reforma art. 3)",
+        "articulo_id": "art-56",
+        "estado": "vigente",
+        "indice_reglamento": 55,
+        "sha256_texto": "12ddcb07786e",
+        "extracto_verbatim": "…y de sustancias sujetas a fiscalización. Sin perjuicio de ello, las bebidas que no sobrepasen el 5% de grado alcohólico podrán publicitarse. Cualquier persona natural o jurídica que detectase este tipo de conductas, podrá remitir la inform…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "ley-organica-de-comunicacion",
+          "titulo": "Ley Orgánica de Comunicación",
+          "articulo_id": "art-94",
+          "estado": "vigente",
+          "indice_corpus": 110,
+          "sha256_texto": "1a9453bbc5ca",
+          "extracto_verbatim": "…engañosa así como todo tipo de publicidad o propaganda de pornografía infantil, de bebidas alcohólicas, de cigarrillos y sustancias estupefacientes y psicotrópicas. Los medios de comunicación no podrán publicitar productos cuyo uso regular o…"
+        }
+      ]
+    },
+    {
+      "id": "DR6_01",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+      "articulo_reglamento": "art-90",
+      "ley_madre": "ley-organica-del-servicio-publico",
+      "articulo_ley": "art-44",
+      "resumen": "LOSEP art. 44 (reformado en 2017 y vigente tras Sentencia CC 52-25-IN/25) asigna en exclusiva al Ministerio del Trabajo la sustanciación del sumario administrativo por faltas graves y la imposición de la sanción disciplinaria (sin perjuicio de la potestad de la autoridad nominadora para faltas leves bajo LOSEP art. 42); pero RGLOSEP arts. 90, 92, 97 y 98 (restituidos en su texto pre-2017 por Sentencia CC 52-25-IN/25, R.O. E.C. 96, 03-10-2025) mantienen la potestad de sustanciar y sancionar el sumario en la autoridad nominadora.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "organo_ley": 1,
+        "organo_reg": 2,
+        "ley_asigna_ministerio_trabajo": true,
+        "reg_asigna_autoridad_nominadora": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "organo_losep_art44": 1,
+          "organo_rglosep_90_98": 2,
+          "etiqueta_1": "Ministerio del Trabajo",
+          "etiqueta_2": "Autoridad nominadora de la entidad empleadora"
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Alinear RGLOSEP arts. 90 y 98 a la competencia exclusiva del Ministerio del Trabajo (LOSEP art. 44)",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+        "titulo": "Reglamento General a la Ley Orgánica del Servicio Público",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 710",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+        "articulo_id": "art-90",
+        "estado": "vigente",
+        "indice_reglamento": 92,
+        "sha256_texto": "30b6ea6f5e02",
+        "extracto_verbatim": "…entro del término previsto en el inciso segundo del artículo 92 de la LOSEP, la autoridad nominadora o su delegado podrá disponer el inicio y sustanciación del respectivo sumario administrativo e imponer la sanción correspondiente a través…"
+      },
+      "anclas_reglamento_adicionales": [
+        {
+          "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+          "titulo": "Reglamento General a la Ley Orgánica del Servicio Público",
+          "decreto_ejecutivo": "Decreto Ejecutivo No. 710",
+          "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+          "articulo_id": "art-92",
+          "estado": "vigente",
+          "indice_reglamento": 95,
+          "sha256_texto": "ce831d2e909a",
+          "extracto_verbatim": "…25; y, por la Sentencia 52-25-IN/25) En conocimiento del informe de la UATH, la autoridad nominadora expedirá la respectiva providencia de inicio del sumario administrativo. A partir de la recepción de la providencia de la autoridad nominad…"
+        },
+        {
+          "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+          "titulo": "Reglamento General a la Ley Orgánica del Servicio Público",
+          "decreto_ejecutivo": "Decreto Ejecutivo No. 710",
+          "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+          "articulo_id": "art-97",
+          "estado": "vigente",
+          "indice_reglamento": 100,
+          "sha256_texto": "3280ae4be39d",
+          "extracto_verbatim": "…l análisis de los hechos y de las bases legales y reglamentarias, remitirá a la autoridad nominadora el expediente del sumario administrativo y un informe con las conclusiones y recomendaciones a que hubiera lugar, señalando, de ser el caso…"
+        },
+        {
+          "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+          "titulo": "Reglamento General a la Ley Orgánica del Servicio Público",
+          "decreto_ejecutivo": "Decreto Ejecutivo No. 710",
+          "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+          "articulo_id": "art-98",
+          "estado": "vigente",
+          "indice_reglamento": 101,
+          "sha256_texto": "d74d21d88547",
+          "extracto_verbatim": "…del D.E. 57, R.O. 87-3S, 23-VII2025; Agregado por la Sentencia 52-25-IN/25) La autoridad nominadora, mediante providencia, dispondrá, de ser el caso, y de manera motivada, la aplicación de la sanción correspondiente, providencia que será n…"
+        }
+      ],
+      "anclas_ley": [
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "titulo": "Ley Orgánica del Servicio Público",
+          "articulo_id": "art-44",
+          "estado": "vigente",
+          "indice_corpus": 50,
+          "sha256_texto": "903b5be5a58e",
+          "extracto_verbatim": "Es el proceso administrativo, oral y motivado por el cual el Ministerio del Trabajo determinará el cometimiento o no de las faltas administrativas graves establecidas en la presente Ley, por parte de una servidora o un serv…"
+        }
+      ]
+    },
+    {
+      "id": "DR6_02",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-242",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-90",
+      "resumen": "LRTI art. 90 somete a las contratistas de prestación de servicios hidrocarburíferos a la tarifa general societaria de LRTI art. 37 (25 %, o 28 % con recargo de +3 pp por paraísos fiscales), estando expresamente derogados los antiguos arts. 93 y 94 (la DT 5ª-2 de LRTI es estrictamente residual para contratos previos como Bloque 10); sin embargo, RLRTI art. 242 (vigente al 15-06-2026 con alcance general y permanente) mantiene la «tarifa única del 44.4%» (+19,4 pp sobre 25 %), mientras RLRTI arts. 241 y 249 remiten a los derogados LRTI arts. 93 y 94.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "ley_ir_decimas": 250,
+        "reg_ir_decimas": 444,
+        "ley_90_remite_general": true,
+        "reg_cita_art93_derogado": true,
+        "reg_cita_art94_derogado": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "tarifa_lrti_art37_pct": "25.0",
+          "tarifa_rlrti_art242_pct": "44.4",
+          "sobretasa_puntos_porcentuales": "19.4",
+          "remisiones_vigentes_a_arts_93_94_derogados": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Alinear tarifa de RLRTI art. 242 de 44,4 % a la tarifa general de 25,0 % (LRTI arts. 90 y 37)",
+        "reg_ir_decimas_mutado": 250,
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+        "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+        "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+        "articulo_id": "art-242",
+        "estado": "vigente",
+        "indice_reglamento": 344,
+        "sha256_texto": "939d29b9504a",
+        "extracto_verbatim": "…e determinada con sujeción al artículo anterior se aplicará la tarifa única del 44.4%."
+      },
+      "anclas_reglamento_adicionales": [
+        {
+          "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+          "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+          "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+          "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+          "articulo_id": "art-241",
+          "estado": "vigente",
+          "indice_reglamento": 343,
+          "sha256_texto": "90081d9ad587",
+          "extracto_verbatim": "…resultado se deducirá el gravamen a la actividad petrolera a que se refiere el Art. 93 de la Ley de Régimen Tributario Interno. 3. De este nuevo resultado, se deducirá el valor correspondiente a la participación laboral. El sa…"
+        },
+        {
+          "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+          "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+          "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+          "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+          "articulo_id": "art-249",
+          "estado": "vigente",
+          "indice_reglamento": 351,
+          "sha256_texto": "28869741d6e5",
+          "extracto_verbatim": "Declaración anual.- De conformidad con lo previsto en el tercer inciso del Art. 94 de la Ley de Régimen Tributario Interno, el contratista presentará ante el Servicio de Rentas Internas la declaración anual definitiva hast…"
+        }
+      ],
+      "anclas_ley": [
+        {
+          "norma": "ley-de-regimen-tributario-interno",
+          "titulo": "Ley de Régimen Tributario Interno",
+          "articulo_id": "art-90",
+          "estado": "vigente",
+          "indice_corpus": 181,
+          "sha256_texto": "5d20a0d3b31a",
+          "extracto_verbatim": "…la exploración y explotación de hidrocarburos pagarán el impuesto a la renta de conformidad con esta Ley. La reducción porcentual de la tarifa del pago del impuesto a la renta por efecto de la reinversión no será aplicable. Serán deducibles del…"
+        },
+        {
+          "norma": "ley-de-regimen-tributario-interno",
+          "titulo": "Ley de Régimen Tributario Interno",
+          "articulo_id": "art-37",
+          "estado": "vigente",
+          "indice_corpus": 74,
+          "sha256_texto": "3b7f3d7a33b3",
+          "extracto_verbatim": "…permanentes de sociedades extranjeras no domiciliadas en el país, aplicarán la tarifa del 25% sobre su base imponible. No obstante, la tarifa impositiva será la correspondiente a sociedades más tres (3) puntos porcentuales cuando: a)…"
+        },
+        {
+          "norma": "ley-de-regimen-tributario-interno",
+          "titulo": "Ley de Régimen Tributario Interno",
+          "articulo_id": "art-93",
+          "estado": "derogado",
+          "indice_corpus": 184,
+          "sha256_texto": "3beea9dc55ea",
+          "extracto_verbatim": "(Derogado)."
+        },
+        {
+          "norma": "ley-de-regimen-tributario-interno",
+          "titulo": "Ley de Régimen Tributario Interno",
+          "articulo_id": "art-94",
+          "estado": "derogado",
+          "indice_corpus": 185,
+          "sha256_texto": "3beea9dc55ea",
+          "extracto_verbatim": "(Derogado)."
+        }
+      ]
+    },
+    {
+      "id": "RR6_01",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-173",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-9-1",
+      "resumen": "RLRTI art. 173 (actualizado al 15-06-2026) condiciona la habilitación de sociedades nuevas en la cadena exportadora para devolución de IVA a que realicen inversiones «para acceder al incentivo previsto en el artículo 9.1 de la Ley de Régimen Tributario Interno», norma expresamente derogada por el art. 32 de la Ley Orgánica para el Desarrollo Económico y Sostenibilidad Fiscal (2021, cuya DT 12ª solo preservó inversiones previas con contratos o cronogramas ya cerrados).",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "ley_art9_1_derogado": true,
+        "cita_art9_1_presente": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "rlrti_art173_exige_art9_1": true,
+          "lrti_art9_1_derogado": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Mutar estado de LRTI art. 9-1 a vigente en copia profunda",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+        "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+        "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+        "articulo_id": "art-173",
+        "estado": "vigente",
+        "indice_reglamento": 238,
+        "sha256_texto": "9015ff937c7c",
+        "extracto_verbatim": "…lizar inversiones nuevas y productivas para acceder al incentivo previsto en el artículo 9.1 de la Ley de Régimen Tributario Interno siempre que la sociedad que la constituya o sus titulares de derechos representativos de capital, d…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "ley-de-regimen-tributario-interno",
+          "titulo": "Ley de Régimen Tributario Interno",
+          "articulo_id": "art-9-1",
+          "estado": "derogado",
+          "indice_corpus": 18,
+          "sha256_texto": "3beea9dc55ea",
+          "extracto_verbatim": "(Derogado)."
+        }
+      ]
+    },
+    {
+      "id": "RR6_02",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-general-del-codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_reglamento": "art-179",
+      "ley_madre": "codigo-organico-monetario-y-financiero",
+      "articulo_ley": "disposicion-derogatoria-unica",
+      "resumen": "RGCOPLAFIP art. 179 (actualizado al 19-01-2026) ordena realizar la inversión de activos internacionales del BCE en el extranjero «de acuerdo con lo previsto en el Título III de la Ley de Régimen Monetario y Banco del Estado», ley expresamente derogada en su totalidad por el num. 16 de la Disposición Derogatoria Única del COMF (2014) y ausente del corpus 420.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "cita_titulo3_lrmbe": true,
+        "comf_deroga_lrmbe": true,
+        "ausente_en_420": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "rgcoplafip_art179_remite_titulo3_lrmbe": true,
+          "comf_dd_unica_deroga_lrmbe": true,
+          "ausente_del_catalogo_420": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Actualizar RGCOPLAFIP art. 179 para remitir al COMF vigente en lugar de la derogada LRMBE",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-general-del-codigo-organico-de-planificacion-y-finanzas-publicas",
+        "titulo": "Reglamento General del Código Orgánico de Planificación y Finanzas Públicas",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 489",
+        "ultima_reforma_ro": "R.O. Tercer Suplemento 206, 19-01-2026",
+        "articulo_id": "art-179",
+        "estado": "vigente",
+        "indice_reglamento": 256,
+        "sha256_texto": "09a727b2e04a",
+        "extracto_verbatim": "…ranjero será realizada de acuerdo con lo previsto en el Título III de la Ley de Régimen Monetario y Banco del Estado. La inversión de los demás recursos financieros públicos del Presupuesto General del Estado en el extranjero solo podrá…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "codigo-organico-monetario-y-financiero",
+          "titulo": "Código Orgánico Monetario y Financiero",
+          "articulo_id": "disposicion-derogatoria-unica",
+          "estado": "vigente",
+          "indice_corpus": 647,
+          "sha256_texto": "8c2edc260596",
+          "extracto_verbatim": "…; 15. Ley Orgánica de la Corporación Financiera Nacional; 16. Ley Orgánica de Régimen Monetario y Banco del Estado; 17. Ley Orgánica del Banco Nacional de Fomento; 18. Ley para la Protección del Capital Social que aporten para la Reh…"
+        }
+      ]
+    },
+    {
+      "id": "RR6_03",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-de-la-ley-organica-de-la-contraloria-general-del-estado",
+      "articulo_reglamento": "art-67",
+      "ley_madre": "codigo-organico-integral-penal",
+      "articulo_ley": "art-234",
+      "resumen": "RGLOCGE art. 67 (actualizado al 03-10-2025) funda la concordancia coercitiva de obtención de información de la Contraloría en el «artículo 234 del Código Penal» (cuerpo derogado por COIP DD 1ª); y aun aplicando la sustitución nominal genérica de COIP DR 1ª, la cita aterriza en el vigente COIP art. 234 («acceso no consentido a un sistema informático»), tipo penal de ciberdelito ajeno al control gubernamental.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "cita_cp_234": true,
+        "coip_deroga_cp": true,
+        "coip_dr1_sustituye": true,
+        "coip_234_es_ciberdelito": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "codigo_penal_derogado_coip_dd1": true,
+          "coip_art234_desplazado_a_ciberdelito": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Suprimir en RGLOCGE art. 67 la concordancia rota con el art. 234 del derogado Código Penal",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-de-la-ley-organica-de-la-contraloria-general-del-estado",
+        "titulo": "Reglamento de la Ley Orgánica de la Contraloría General del Estado",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 548",
+        "ultima_reforma_ro": "R.O. Edición Constitucional 96, 03-10-2025",
+        "articulo_id": "art-67",
+        "estado": "vigente",
+        "indice_reglamento": 69,
+        "sha256_texto": "d662a092f0e6",
+        "extracto_verbatim": "…los 31 numeral 31, 47, 76, 80, 81, 88 de su Ley Orgánica, que concuerdan con el artículo 234 del Código Penal, tendrá la facultad para obtener información de las entidades y organismos del sector público; y, exclusivamente para los fines de la audit…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "codigo-organico-integral-penal",
+          "titulo": "Código Orgánico Integral Penal",
+          "articulo_id": "disposicion-derogatoria-primera",
+          "estado": "vigente",
+          "indice_corpus": 871,
+          "sha256_texto": "ba5f56831042",
+          "extracto_verbatim": "Deróguese el Código Penal, publicado en el Suplemento del Registro Oficial No. 147 de 22 de enero de 1971 y todas sus reformas posteriores."
+        },
+        {
+          "norma": "codigo-organico-integral-penal",
+          "titulo": "Código Orgánico Integral Penal",
+          "articulo_id": "disposicion-reformatoria-primera",
+          "estado": "vigente",
+          "indice_corpus": 857,
+          "sha256_texto": "869994dbe953",
+          "extracto_verbatim": "…todas las disposiciones del ordenamiento jurídico nacional en lo que diga: 1. “Código Penal”, por “Código Orgánico Integral Penal” 2. “Código de Procedimiento Penal”, por “Código Orgánico Integral Penal” 3. “Código de Ejecución de…"
+        },
+        {
+          "norma": "codigo-organico-integral-penal",
+          "titulo": "Código Orgánico Integral Penal",
+          "articulo_id": "art-234",
+          "estado": "vigente",
+          "indice_corpus": 255,
+          "sha256_texto": "c0311e55086d",
+          "extracto_verbatim": "1. La persona que sin autorización acceda en todo o en parte a un sistema informático o sistema telemático o de telecomunicaciones o se mantenga dentro del mismo en contra de la voluntad de quien tenga el legítimo derecho sob…"
+        }
+      ]
+    },
+    {
+      "id": "RR6_04",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-39",
+      "ley_madre": "codigo-organico-administrativo",
+      "articulo_ley": "disposicion-derogatoria-segunda",
+      "resumen": "RLRTI art. 39 (actualizado al 15-06-2026) faculta al SRI a exigir traducciones de documentos soporte contables «de conformidad con la Ley de Modernización del Estado, sin perjuicio de las sanciones pertinentes», ley expresamente derogada por la Disposición Derogatoria Segunda del COA (2017) y ausente del catálogo 420/420.",
+      "parametros_extraidos": {
+        "reg_vigente": true,
+        "cita_ley_modernizacion": true,
+        "coa_deroga_ley_modernizacion": true,
+        "ausente_en_420": true
+      },
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo": "SAT",
+        "modelo_testigo": {
+          "rlrti_art39_remite_ley_modernizacion": true,
+          "coa_dd2_deroga_ley_modernizacion": true,
+          "ausente_del_catalogo_420": true
+        }
+      },
+      "mutacion_negativa": {
+        "escenario": "Actualizar RLRTI art. 39 para remitir al COA vigente en lugar de la derogada Ley de Modernización",
+        "coherencia_mutada": "SAT",
+        "testigo_mutado": "UNSAT",
+        "certificado_mutado": false
+      },
+      "certificado": true,
+      "ancla_reglamento": {
+        "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+        "titulo": "Reglamento para la Aplicación de la Ley de Régimen Tributario Interno",
+        "decreto_ejecutivo": "Decreto Ejecutivo No. 374",
+        "ultima_reforma_ro": "R.O. Quinto Suplemento 305, 15-06-2026",
+        "articulo_id": "art-39",
+        "estado": "vigente",
+        "indice_reglamento": 59,
+        "sha256_texto": "6355c7c9dfcb",
+        "extracto_verbatim": "…itar al contribuyente las traducciones respectivas de conformidad con la Ley de Modernización del Estado, sin perjuicio de las sanciones pertinentes. Previa autorización del organismo competente, en su caso, la contabilidad podrá ser bimonetari…"
+      },
+      "anclas_ley": [
+        {
+          "norma": "codigo-organico-administrativo",
+          "titulo": "Código Orgánico Administrativo",
+          "articulo_id": "disposicion-derogatoria-segunda",
+          "estado": "vigente",
+          "indice_corpus": 370,
+          "sha256_texto": "ac841baaa522",
+          "extracto_verbatim": "Derógase la Ley de Modernización del Estado, Privatizaciones y Prestación de Servicios Públicos por parte de la Iniciativa Privada, publicada en el Registro Oficial No. 349, de 31 de…"
+        }
+      ]
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D6C_01",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-general-del-codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_reglamento": "art-120",
+      "ley_madre": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_ley": "art-180",
+      "motivo_clase": "verificacion_primaria_articulo_existe",
+      "motivo": "RGCOPLAFIP arts. 120 y art-innum-66 citan el art. 181 del COPLAFIP; aunque esa unidad no aparece separada en el extracto congelado de COPLAFIP en corpus/, la verificación primaria oficial confirma que COPLAFIP art. 181 («Sanción por falta de envío de información») existe y está vigente. Descartado para evitar falso positivo (se audita en 6D).",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 190,
+      "estado_ley": "vigente",
+      "indice_corpus": 233,
+      "extracto_verbatim": "Periodicidad de los informes de seguimiento y evaluación. - (Sustituido por el Art. 7 del D.E. 1013, R.O. 195-S, 4-V-2020; y, por el Art. 46 del D.E. 1203, R.O. 346-S, 09XII-2020).- El ente rector de las finanzas públicas para el…"
+    },
+    {
+      "id": "D6C_02",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-a-la-ley-organica-de-educacion-superior",
+      "articulo_reglamento": "art-14",
+      "ley_madre": "ley-organica-de-educacion-superior",
+      "articulo_ley": "art-52",
+      "motivo_clase": "errata_tipografica_sin_colision_material",
+      "motivo": "RGLOES art. 14 (D.E. 529) remite al «artículo 5.2 de la LOES», errata tipográfica evidente por «artículo 52» (subrogación o reemplazo de autoridades), cuya materia coincide textualmente y está vigente; no produce incompatibilidad normativa material.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 15,
+      "estado_ley": "vigente",
+      "indice_corpus": 55,
+      "extracto_verbatim": "Subrogación o reemplazo de máximas autoridades.- (Reformado por el Art. 1 num. 2 del D.E. 529, R.O. 142-4S, 6-IX-2022).- Los estatutos de las instituciones de educación superior establecerán los procedimientos de subrogación o reemplazo de…"
+    },
+    {
+      "id": "D6C_03",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_reglamento": "art-15",
+      "ley_madre": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_ley": "art-12",
+      "motivo_clase": "habilitacion_constitucional_contribuciones",
+      "motivo": "RGLOSNCP art. 15 num. 2 (D.E. 461, 30-07-2026) instrumenta la contribución especial del 0,4 % (>= USD 1.000.000) para financiamiento tecnológico del SERCOP; a diferencia de los impuestos, CRE art. 301 inc. 2 habilita acto normativo de órgano competente para tasas y contribuciones y LOSNCP art. 12 num. 2 autoriza contribuciones especiales.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 14,
+      "estado_ley": "vigente",
+      "indice_corpus": 11,
+      "extracto_verbatim": "Del financiamiento del Servicio Nacional de Contratación Pública.- (Sustituido por el Art. 2 del D.E. 461, R.O. 337-3S, 30-VII-2026) Para el cumplimiento de los fines de implementación, desarrollo, mantenimiento y mejora tecnológica…"
+    },
+    {
+      "id": "D6C_04",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_reglamento": "art-424",
+      "ley_madre": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "articulo_ley": "art-116",
+      "motivo_clase": "concordancia_expresa_con_coa",
+      "motivo": "LOSNCP art. 116 remite el recurso de apelación directamente al COA, y RGLOSNCP art. 424 reproduce la regla de suspensión de COA art. 231 y la improcedencia de apelación contra actos de máxima autoridad de COA art. 219 inc. 3.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 437,
+      "estado_ley": "vigente",
+      "indice_corpus": 116,
+      "extracto_verbatim": "Recurso de apelación ante la entidad contratante.- Se podrá interponer recurso de apelación en contra de los actos administrativos expedidos durante la fase precontractual del procedimiento de contratación pública, de conformidad con el…"
+    },
+    {
+      "id": "D6C_05",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-52",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-36",
+      "motivo_clase": "inconstitucionalidad_parcial_historica",
+      "motivo": "Aunque LRTI art. 36 figura marcado como inconstitucional en corpus/ por declaratorias parciales históricas sobre literales específicos, la tabla progresiva del lit. a) para impuesto a la renta de personas naturales invocada por RLRTI arts. 52, 81 y 92 sigue vigente.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 77,
+      "estado_ley": "inconstitucional",
+      "indice_corpus": 72,
+      "extracto_verbatim": "Ingresos de personas naturales por servicios ocasionales.- (Reformado por el Art. 19 del D.E. 539, R.O. 407-3S, 31-XII-2014).- Se entiende por servicios ocasionales los que constan en contratos o convenios cuya duración sea inferior a seis…"
+    },
+    {
+      "id": "D6C_06",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-172",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-72",
+      "motivo_clase": "clausula_de_arrastre_y_reforma_general_de211",
+      "motivo": "El tope periódico del 12 % en devolución de IVA a exportadores (RLRTI art. 172) prevé recuperación del saldo con exportaciones futuras y además quedó tácitamente sustituido por la Disposición General Cuarta del D.E. 211 (R.O. 2S 529, 01-04-2024), que reemplaza el 12 % por la tarifa vigente del IVA; descartado por doble motivo.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 237,
+      "estado_ley": "vigente",
+      "indice_corpus": 139,
+      "extracto_verbatim": "Devolución del impuesto al valor agregado a exportadores de bienes.(Reformado por el Art. 23 del D.E. 732, R.O. 434, 26-IV-2011; por el Art. 3 del D.E. 987, R.O. 608-4S, 30-XII-2011; y, por el Art. 37 del D.E. 539, R.O. 407-3S…"
+    },
+    {
+      "id": "D6C_07",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-28",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-10",
+      "motivo_clase": "clausula_abierta_de_salvaguarda",
+      "motivo": "RLRTI art. 28 menciona a la derogada LOSCCA dentro de una enumeración abierta («Código del Trabajo, contratos colectivos, LOSCCA y demás normas aplicables»), lo que permite absorber a la LOSEP sin bloqueo operativo (a diferencia de RR6_02 y RR6_04).",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 48,
+      "estado_ley": "vigente",
+      "indice_corpus": 25,
+      "extracto_verbatim": "Gastos generales deducibles.- (Reformado por el num. 10 del Art. 11 del D.E. 617, R.O. 392-S, 20-XII-2018).- Bajo las condiciones descritas en el artículo precedente y siempre que no hubieren sido aplicados al costo de producción, son…"
+    },
+    {
+      "id": "D6C_08",
+      "frente": "Frente 3 — Remisiones reglamentarias rotas",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-279",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-102",
+      "motivo_clase": "sustitucion_nominal_generica_coip",
+      "motivo": "RLRTI art. 279 cita genéricamente al «Código Penal» sin especificar un número de artículo desplazado, por lo que opera válidamente la sustitución nominal de COIP DR 1ª num. 1 (a diferencia de RGLOCGE art. 67 en RR6_03, que cita el art. 234).",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 392,
+      "estado_ley": "inconstitucional",
+      "indice_corpus": 207,
+      "extracto_verbatim": "Responsabilidad de los auditores externos.- (Reformado por los nums. 30, 31 y 32 del Art. 2 del D.E. 973, R.O. 736-S, 19-IV-2016; y, por los nums. 40 y 41 del Art. 1 del D.E. 476, R.O. 312-S, 24-VIII-2018).- Los auditores están obligados…"
+    },
+    {
+      "id": "D6C_09",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-a-la-ley-organica-de-comunicacion",
+      "articulo_reglamento": "art-59",
+      "ley_madre": "ley-organica-de-comunicacion",
+      "articulo_ley": "art-103",
+      "motivo_clase": "margen_tecnico_de_medicion",
+      "motivo": "RGLOC art. 59 ratifica expresamente la regla legal del 50 % de música nacional de LOC art. 103 y regula la ventana de cálculo de 12 horas de programación como criterio técnico de verificación, sin contradicción lógica directa como la permisión de UV6_03.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 58,
+      "estado_ley": "vigente",
+      "indice_corpus": 119,
+      "extracto_verbatim": "Difusión de contenidos musicales.- Las radiodifusoras, durante el período de 12 horas de programación, deberán calcular, programar y difundir el contenido musical nacional conforme el criterio de difusión establecido por las mismas…"
+    },
+    {
+      "id": "D6C_10",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-general-a-la-ley-organica-del-servicio-publico",
+      "articulo_reglamento": "art-143",
+      "ley_madre": "ley-organica-del-servicio-publico",
+      "articulo_ley": "art-58",
+      "motivo_clase": "armonizado_con_reforma_y_sentencia_cc",
+      "motivo": "RGLOSEP art. 143 fue armonizado por el D.E. 858 (2019) y la Sentencia CC 048-17-SEP-CC con la regla de necesidad institucional permanente de LOSEP art. 58 (y la Sentencia 52-25-IN/25 dejó sin efecto el D.E. 57).",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 146,
+      "estado_ley": "vigente",
+      "indice_corpus": 93,
+      "extracto_verbatim": "De los contratos de servicios ocasionales.- (Reformado por los Arts. 1, 2 del Decreto 174, R.O. 147-3S, 19-XII-2013; y, por el Art. 3 del D.E. 858, R.O. 31-S, 03-IX-2019; Sustituido por el Art. 3 numeral 32 del D.E. 57, R.O. 87-3S…"
+    },
+    {
+      "id": "D6C_11",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-al-codigo-organico-del-ambiente",
+      "articulo_reglamento": "art-440",
+      "ley_madre": "codigo-organico-del-ambiente",
+      "articulo_ley": "art-184",
+      "motivo_clase": "efectos_diferidos_sentencia_cc",
+      "motivo": "RCOA arts. 440–441 (consulta ambiental, D.E. 754) fueron declarados inconstitucionales por la forma por Sentencia CC 51-23-IN/23 con efectos diferidos vigentes hasta la expedición de la ley orgánica correspondiente por la Asamblea Nacional.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 440,
+      "estado_ley": "modulado",
+      "indice_corpus": 209,
+      "extracto_verbatim": "Competencia del proceso de participación ciudadana para la consulta ambiental.- (Sustituido por el Art. 2 del D.E. 754, R.O. 323-2S, 2-VI-2023).- La Autoridad Ambiental Nacional, así como los Gobiernos Autónomos Descentralizados…"
+    },
+    {
+      "id": "D6C_12",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-al-codigo-organico-del-ambiente",
+      "articulo_reglamento": "art-149-1",
+      "ley_madre": "codigo-organico-del-ambiente",
+      "articulo_ley": "art-314",
+      "motivo_clase": "desarrollo_competencial_armonico",
+      "motivo": "RCOA art. 149-1 (incorporado por D.E. 212, R.O. 166-6S, 18-11-2025) asigna al ente competente en áreas protegidas la sanción de infracciones dentro del SNAP en desarrollo de la Ley Orgánica para el Fortalecimiento de las Áreas Protegidas, sin contradecir el COA.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 148,
+      "estado_ley": "vigente",
+      "indice_corpus": 349,
+      "extracto_verbatim": "Sanciones en el Sistema Nacional de Areas Protegidas.- (Agregado por la Disp. Reformatoria Primera del D.E. 212, R.O. 166-6S, 18-XI-2025) Las infracciones cometidas dentro del Sistema Nacional de Areas Protegidas serán sancionadas por el…"
+    },
+    {
+      "id": "D6C_13",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-de-proteccion-de-datos-personales",
+      "articulo_reglamento": "art-14",
+      "ley_madre": "ley-organica-de-proteccion-de-datos-personales",
+      "articulo_ley": "art-13",
+      "motivo_clase": "desarrollo_procedimental_legitimo",
+      "motivo": "RLOPDP art. 14 (5 días para requerir aclaración y 10 días para subsanar solicitudes incompletas) desarrolla el trámite sin suprimir el término legal de 15 días de respuesta de LOPDP arts. 13–16 ni impedir presentar una nueva solicitud.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 13,
+      "estado_ley": "vigente",
+      "indice_corpus": 12,
+      "extracto_verbatim": "Requerimiento de información adicional.- En caso de que la información constante en la solicitud requiera ser aclarada o ampliada, el responsable podrá requerir al titular, por una sola vez y dentro del término de cinco (5) días de…"
+    },
+    {
+      "id": "D6C_14",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-de-proteccion-de-datos-personales",
+      "articulo_reglamento": "art-55",
+      "ley_madre": "ley-organica-de-proteccion-de-datos-personales",
+      "articulo_ley": "art-48",
+      "motivo_clase": "delegacion_reglamentaria_expresa",
+      "motivo": "RLOPDP arts. 55 y 89 (requisitos del delegado de protección de datos y plazo máximo de conservación en el registro de incumplidos) ejercen habilitaciones expresamente delegadas por LOPDP arts. 48 y 76 al reglamento y a la Autoridad de Protección de Datos.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 54,
+      "estado_ley": "vigente",
+      "indice_corpus": 47,
+      "extracto_verbatim": "Requisitos para ser delegado.- Sin perjuicio de otros requisitos que establezca la Autoridad de Protección de Datos Personales, para ser delegado de protección de datos personales, se requerirá: 1. Estar en goce de los derechos políticos…"
+    },
+    {
+      "id": "D6C_15",
+      "frente": "Frente 1 — Exceso reglamentario / ultra vires",
+      "reglamento": "reglamento-general-de-la-ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_reglamento": "art-22",
+      "ley_madre": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_ley": "art-16",
+      "motivo_clase": "armonia_con_ley_madre",
+      "motivo": "RGLOTAIP art. 22 (D.E. 124, 24-01-2024) prohíbe clasificar información como reservada con posterioridad a la solicitud ciudadana, reforzando la garantía de LOTAIP arts. 16–18.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 21,
+      "estado_ley": "vigente",
+      "indice_corpus": 15,
+      "extracto_verbatim": "Clasificación y desclasificación de información reservada.- En la clasificación y desclasificación de la información reservada se observará el procedimiento establecido en normativa vigente. La clasificación de reserva no podrá efectuarse…"
+    },
+    {
+      "id": "D6C_16",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-a-la-ley-organica-de-movilidad-humana",
+      "articulo_reglamento": "art-123",
+      "ley_madre": "ley-organica-de-movilidad-humana",
+      "articulo_ley": "art-72",
+      "motivo_clase": "cautela_anti_falso_positivo_reforma_reciente",
+      "motivo": "El facsímil institucional disponible de RLOMH corresponde al D.E. 354 (10-03-2022) y la LOMH fue reformada en 2025; por regla anti-falsos positivos se abstiene de certificar desfases en RLOMH hasta contrastar eventuales decretos sectoriales posteriores.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 114,
+      "estado_ley": "vigente",
+      "indice_corpus": 88,
+      "extracto_verbatim": "Limitación para solicitar carta de naturalización. Las personas extranjeras, antes de solicitar la naturalización, podrán ausentarse del territorio nacional por un periodo de ciento ochenta (180) días por año, durante los primeros tres (3)…"
+    },
+    {
+      "id": "D6C_17",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-para-la-aplicacion-de-la-ley-de-regimen-tributario-interno",
+      "articulo_reglamento": "art-246",
+      "ley_madre": "ley-de-regimen-tributario-interno",
+      "articulo_ley": "art-65",
+      "motivo_clase": "reforma_general_ejecutiva_vigente",
+      "motivo": "Aunque RLRTI art. 246 conserva en su texto literal la expresión «tarifa 12% de IVA» frente a la banda legal 13 %–15 % de LRTI art. 65, la Disposición General Tercera del Decreto Ejecutivo No. 211 (R.O. 2S 529, 01-04-2024) ordenó que toda mención reglamentaria a la tarifa del 12 % del IVA se entienda referida a la tarifa vigente del impuesto; descartado en auditoría adversarial para preservar 0 falsos positivos.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 348,
+      "estado_ley": "vigente",
+      "indice_corpus": 128,
+      "extracto_verbatim": "(Sustituido por el Art. 9 del D.E. 825, R.O. 498, 25-VII-2011).- Los valores que por las tarifas deba facturar la contratista al Estado ecuatoriano como consecuencia de la prestación de servicios, están gravados con tarifa 12% de IVA. La…"
+    },
+    {
+      "id": "D6C_18",
+      "frente": "Frente 2 — Desfase post-reforma",
+      "reglamento": "reglamento-de-la-ley-organica-de-la-contraloria-general-del-estado",
+      "articulo_reglamento": "art-56",
+      "ley_madre": "ley-organica-de-la-contraloria-general-del-estado",
+      "articulo_ley": "art-63",
+      "motivo_clase": "armonia_con_ley_madre_organica",
+      "motivo": "Aunque COGEP art. 306 num. 1 fija en 90 días término la demanda subjetiva contencioso-administrativa y LOCGE art. 70 remite genéricamente a la ley procesal, el propio LOCGE art. 63 inc. 3 (vigente en corpus/) dispone expresamente que tras fallarse el recurso de revisión la acción procede «dentro de los sesenta días». RGLOCGE art. 56 lit. b reproduce su ley madre orgánica; la eventual tensión con COGEP art. 306 es interlegal (ley orgánica vs. código orgánico) y no un exceso reglamentario.",
+      "estado_reglamento": "vigente",
+      "indice_reglamento": 58,
+      "estado_ley": "vigente",
+      "indice_corpus": 68,
+      "extracto_verbatim": "Proceso de la determinación de responsabilidades.- De conformidad con lo dispuesto en la ley, en el proceso de determinación de responsabilidades, se procederá de la siguiente manera: a. Para las sanciones de destitución o de multa o de…"
+    }
+  ]
+}

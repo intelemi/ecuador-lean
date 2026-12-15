@@ -1,0 +1,29 @@
+sentencia: 129-21-IN/25
+caso: 129-21-IN
+tipo: IN
+fecha: '2025-06-19'
+registro_oficial: Edición Constitucional No. 78, 2025-09-19
+fuente: pdf
+decision_literal: 2. Declarar la inconstitucionalidad parcial del artículo 294.1 del Código Integral Penal por cuanto incluye un requisito de procedibilidad que limita y supedita el ejercicio de la acción penal pública, contraviniendo el artículo 195 de la Constitución. En consecuencia, se expulsa del ordenamiento las referencias al informe de la Contraloría General del Estado contenidas en el delito de sobreprecios de contratación pública, con efectos hacia el futuro, según en lo expuesto en la presente sentencia y sin que aquello obste la facultad de la Contraloría General del Estado de remitir, en el marco de sus competencias, noticias criminis a la Fiscalía General del Estado.
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-294-1
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se elimina el informe de la Contraloría como requisito de procedibilidad del delito de sobreprecios. El tipo penal y la pena se mantienen.
+  texto_expulsado: y determinado como tal por la Contraloría General del Estado | El informe de la Contraloría General del Estado que determina la existencia del sobreprecio en contratación pública, deberá ser otorgado por dicha entidad, en el plazo máximo de quince días contados a partir de la fecha de la solicitud efectuada por la o el fiscal.
+  texto_modulacion: Sobreprecios en contratación pública. - Las o los servidores públicos, las personas que actúen en virtud de una potestad estatal en alguna de las instituciones del Estado; o, los proveedores del Estado que realicen arbitrariamente los procesos de contratación pública con evidente y comprobado sobreprecio al precio ordinario establecido por el mercado, serán sancionados con pena privativa de libertad de cinco a siete años. Si la conducta prevista en el primer párrafo ha sido cometida aprovechándose de una declaratoria de emergencia o estado de excepción, serán sancionadas con el máximo de la pena.
+  efectos_desde: hacia el futuro (sin fecha en la resolutiva; publicación EC 78, 19-09-2025)
+  unidad_texto: 'artículo 294.1: frase «y determinado como tal por la Contraloría General del Estado» del primer inciso y segundo inciso completo'
+  norma_nombre: Código Orgánico Integral Penal
+  via: art. 294.1 agregado por la Ley Orgánica Reformatoria del COIP en materia Anticorrupción (R.O. 2S 392, 17-02-2021)
+  tipo_decision: inconstitucionalidad parcial (expulsión de las referencias al informe de la CGE) con efectos hacia el futuro
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: La resolutiva no transcribe las frases expulsadas («las referencias al informe…»). texto_expulsado sale de comparar el texto impugnado (párr. 9) con la lectura que fija el párr. 80. La lectura del párr. 80 termina en «el máximo de la pena», mientras que el corpus y el texto de 2021 dicen «la pena prevista». No hay expulsión declarada de «prevista»; parece una transcripción. Recomiendo conservar «prevista».
+efectos_en_el_tiempo: 'COIP: hacia el futuro (resolutivo 2; párr. 79). Si las investigaciones previas en curso pasan a etapas procesales, la acción se ejerce conforme a la sentencia (párr. 82). R.O.: EC 78, 19-09-2025.'
+fecha_registro_oficial: '2025-09-19'
+desestimadas_ley:
+- 'art. 294.1 COIP (resto del tipo): los cargos de seguridad jurídica y legalidad sancionatoria se desestiman porque la conducta típica es clara y determinada (problema 7.2, resumen)'
+notas: 'Resolutivos 3 y 4: inconstitucionalidad por conexidad y con efectos diferidos del Acuerdo 014-CG-2021 de la Contraloría (art. 4.1 y sus literales, párr. 83-84), con orden de reforma en 20 días. Es norma infralegal y queda fuera de alcance. El resolutivo 5 (recordatorio a la Asamblea) no tiene efecto normativo. La ficha dice «artículo 294 numeral 1», pero se trata del artículo 294.1.'
+correcciones_revision: 'Unidad: «art-294» numeral → «art-294-1» (el artículo 294.1, Sobreprecios en contratación pública, ancla art-294-1 en el corpus). Alcance: «expresión», con texto_expulsado literal (frase del primer inciso más el segundo inciso entero) y texto_modulacion con la lectura que fija el párr. 80. El Acuerdo 014-CG-2021 de la Contraloría sale de «efectos» por ser infralegal.'

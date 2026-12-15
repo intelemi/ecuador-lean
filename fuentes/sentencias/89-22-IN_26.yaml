@@ -1,0 +1,25 @@
+sentencia: 89-22-IN/26
+caso: 89-22-IN
+tipo: IN
+fecha: '2026-07-09'
+registro_oficial: Edición Constitucional No. 280, 2026-07-30
+fuente: pdf
+decision_literal: 1. Declarar la constitucionalidad condicionada del artículo 317 de la LC, siempre y cuando se interprete que la toma a cargo por parte del Estado de las acciones privadas de una compañía de economía mixta cuyo plazo de duración ha vencido, debe regirse, en lo aplicable, por las normas que regulan la transformación de una compañía, salvaguardando particularmente el derecho de separación de los accionistas privados y su correlativo derecho a recibir el pago del valor correspondiente a sus acciones.
+efectos:
+- slug: ley-de-companias
+  unidad: art-317
+  alcance: artículo
+  accion: modulado
+  detalle: 'El art. 317 sigue vigente con la interpretación obligatoria: la toma a cargo por el Estado de las acciones privadas de una compañía de economía mixta con plazo vencido se rige, en lo aplicable, por las normas de transformación, con derecho de separación de los accionistas privados y pago del valor de sus acciones.'
+  texto_expulsado: ''
+  texto_modulacion: siempre y cuando se interprete que la toma a cargo por parte del Estado de las acciones privadas de una compañía de economía mixta cuyo plazo de duración ha vencido, debe regirse, en lo aplicable, por las normas que regulan la transformación de una compañía, salvaguardando particularmente el derecho de separación de los accionistas privados y su correlativo derecho a recibir el pago del valor correspondiente a sus acciones.
+  efectos_desde: desde la sentencia (sin diferimiento)
+  unidad_texto: artículo 317
+  norma_nombre: Ley de Compañías
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: false
+  texto_corpus_coincide: sí
+  duda: 'El texto del art. 317 está en normas/ley-de-companias/texto.md (línea 785, sección «Compañía de economía mixta») y coincide con el transcrito en la sentencia (párr. 9), pero el archivo no tiene ancla art-317: sus anclas son solo disposicion-general-unica-N (el artículo cae bajo disposicion-general-unica-7). en_corpus=false se refiere a la falta del ancla, no del texto.'
+efectos_en_el_tiempo: Sin diferimiento ni retroactividad; la interpretación obligatoria (art. 76 LOGJCC, párr. 43) rige desde la sentencia. Ordena a la Superintendencia de Compañías, Valores y Seguros difundirla en 15 días desde la notificación por treinta días y remitir constancias.
+fecha_registro_oficial: '2026-07-30'

@@ -1,0 +1,72 @@
+sentencia: 43-24-IN/26
+caso: 43-24-IN
+tipo: IN
+fecha: '2026-06-25'
+registro_oficial: Edición Constitucional No. 276, 2026-07-24
+fuente: pdf
+decision_literal: 2. Declarar la inconstitucionalidad por la forma de los números 6, 7, 20 y 23 de la Disposición Reformatoria Segunda de la Ley Orgánica Reformatoria de Diversos Cuerpos Legales, para el Fortalecimiento, Protección, Impulso y Promoción de las Organizaciones de la Economía Popular y Solidaria, Artesanos, Pequeños Productores, Microempresas y Emprendimientos. 3. Declarar que la inconstitucionalidad de la norma se realiza con efectos retroactivos, por lo que se deberá retrotraer cualquier efecto jurídico que pudo haber tenido lugar desde la entrada en vigencia de aquellas normas. 4. Disponer al Presidente de la República que envíe al Registro Oficial para su publicación el texto de los números 6, 7, 20 y 23 de la Disposición Reformatoria Segunda […], contenido en la objeción parcial que formuló el entonces Jefe de Estado mediante oficio número T.350- SGJ-23-0016 de 21 de enero de 2023, en un término máximo de 5 días desde la notificación de esta sentencia.
+efectos:
+- slug: ley-organica-de-regulacion-y-control-del-poder-de-mercado
+  unidad: art-9
+  alcance: inciso
+  accion: inconstitucional
+  detalle: El inciso primero del art. 9 incorporado por el num. 6 se expulsa con efecto retroactivo. Debe publicarse en su lugar el texto de la objeción presidencial, que sustituía el art. 9 entero («Artículo 9. Abuso de poder de mercado. … utilizan tal posición para, por cualquier medio, impedir, restringir, falsear, o eliminar la competencia… […]»; la sentencia lo reproduce abreviado).
+  texto_expulsado: Constituye infracción a la presente Ley y está prohibido el abuso de poder de mercado. Se entenderá que se produce abuso de poder de mercado cuando uno o varios operadores económicos, sobre la base de su poder de mercado, por cualquier medio, impidan, restrinjan, falseen o distorsionen la competencia, o afecten negativamente a la eficiencia económica o al bienestar general, incluso potencialmente
+  texto_modulacion: ''
+  efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 6 (R.O. 1S 311, 16-V-2023)'
+  unidad_texto: párrafo (inciso) primero del artículo 9
+  norma_nombre: Ley Orgánica de Regulación y Control del Poder de Mercado
+  via: num. 6 de la Disposición Reformatoria Segunda de la Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el Fortalecimiento… de la Economía Popular y Solidaria… (R.O. 1S 311, 16-V-2023), que sustituyó el párrafo primero del art. 9 de la LORCPM
+  tipo_decision: 'inconstitucionalidad por la forma (art. 138 CRE: texto publicado sin ratificación tras la objeción parcial), con efectos retroactivos'
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El texto de reemplazo (objeción) solo aparece abreviado en la sentencia; hay que tomarlo del R.O. que publique la Presidencia.
+- slug: ley-organica-de-regulacion-y-control-del-poder-de-mercado
+  unidad: art-11
+  alcance: artículo
+  accion: inconstitucional
+  detalle: 'Se expulsa con efecto retroactivo el art. 11 en la versión del num. 7. Debe publicarse el texto de la objeción presidencial («Artículo 11. Prácticas colusorias.»: prácticas colusorias horizontales y verticales), que la sentencia reproduce abreviado.'
+  texto_expulsado: 'Artículo 11.- Acuerdos y prácticas restrictivas.- Están prohibidos todos los acuerdos, decisiones de asociaciones, o prácticas concertadas entre dos o más operadores económicos, que tengan por objeto o efecto impedir, restringir o falsear la competencia, en todo o parte del mercado nacional, y en particular los que consistan en: a) Fijar directa o indirectamente los precios de compra o de venta u otras condiciones comerciales; b) Repartirse mercados, clientes o fuentes de abastecimiento; c) Limitar o controlar la producción, la distribución, el desarrollo técnico o las inversiones; d) Aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que resulte en una desventaja competitiva; y, e) Subordinar la celebración de contratos a la aceptación de prestaciones suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna con el objeto de dichos contratos. Un acuerdo por objeto, será aquel que por su propia naturaleza o propósito impide, restringe o falsea la competencia, y no es necesario demostrar sus efectos en el mercado relevante. Los acuerdos por efecto, serán aquellos que producen un efecto restrictivo a la competencia, siendo necesario demostrar los efectos negativos, actuales o potenciales, en el mercado'
+  texto_modulacion: ''
+  efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 7 (R.O. 1S 311, 16-V-2023)'
+  unidad_texto: artículo 11 (texto sustituido por el num. 7)
+  norma_nombre: Ley Orgánica de Regulación y Control del Poder de Mercado
+  via: num. 7 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que sustituyó el texto del art. 11 de la LORCPM
+  tipo_decision: inconstitucionalidad por la forma (art. 138 CRE), con efectos retroactivos
+  en_corpus: true
+  texto_corpus_coincide: parcial
+  duda: El cuerpo coincide, pero el epígrafe del corpus dice «Acuerdos y prácticas prohibidas» y el texto juzgado «Acuerdos y prácticas restrictivas». El texto de reemplazo (objeción) está abreviado en la sentencia.
+- slug: ley-organica-de-regulacion-y-control-del-poder-de-mercado
+  unidad: art-78
+  alcance: literal
+  accion: inconstitucional
+  detalle: 'Las letras i) y j) ya habían sido derogadas por la Disposición Derogatoria Primera de la Ley Orgánica de Regulación contra la Competencia Desleal (3S R.O. 113, 29-VIII-2025; párr. 23). La Corte las declara inconstitucionales para retrotraer sus efectos. El texto de la objeción que ordena publicar agrega una sola letra: «i) Los actos de competencia desleal que afecten de forma generalizada, a los usuarios y consumidores.»'
+  texto_expulsado: i) Los actos de competencia desleal que afecten o puedan afectar de forma generalizada, a los usuarios y consumidores. j) No haber cumplido con lo establecido en la Ley Orgánica Reformatoria de diversos cuerpos legales, para el Fortalecimiento, Protección, Impulso y Promoción de las Organizaciones de la Economía Popular y Solidaria, Artesanos, Pequeños Productores, Microempresas y Emprendimientos.
+  texto_modulacion: ''
+  efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 20 (R.O. 1S 311, 16-V-2023) hasta su derogación en 2025'
+  unidad_texto: letras i) y j) del número 1 del artículo 78 (infracciones leves)
+  norma_nombre: Ley Orgánica de Regulación y Control del Poder de Mercado
+  via: num. 20 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que agregó las letras i) y j) al núm. 1 del art. 78 de la LORCPM
+  tipo_decision: inconstitucionalidad por la forma (art. 138 CRE) de norma derogada, juzgada por sus efectos ultractivos (sección 5.2), con efectos retroactivos
+  en_corpus: false
+  texto_corpus_coincide: no-aplica
+  duda: 'Las letras i) y j) no están en el corpus (derogadas). Pero la misma derogatoria de la LORCD derogó también las letras a) y b) del núm. 1 y la c) del núm. 2 del art. 78, que el corpus aún muestra: el corpus de la LORCPM parece no recoger esa derogatoria. Queda abierto si, al publicarse la objeción, revive una letra i) que el legislador derogó después.'
+- slug: ley-organica-de-regulacion-y-control-del-poder-de-mercado
+  unidad: art-80
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Se expulsa con efecto retroactivo el art. 80 en la versión del num. 23. El texto de la objeción que ordena publicar (Tabla 2) es igual en los criterios a)-g), pero añade «La Junta de Regulación podrá desarrollar metodologías de cálculo basadas en estos criterios.» y termina «La Junta de Regulación establecerá la metodología para su cálculo.» en lugar de la Superintendencia.
+  texto_expulsado: 'Artículo 80.- Criterios para la determinación del importe de las sanciones. - El importe de las sanciones para el cometimiento de conductas anticompetitivas se fijará atendiendo, entre otros, a los siguientes criterios: a) La dimensión y características del mercado afectado por la infracción. b) La cuota de mercado del operador u operadores económicos responsables. c) El alcance de la infracción. d) d. [sic] La duración de la infracción. e) El efecto de la infracción sobre los derechos y legítimos intereses de los consumidores y usuarios o sobre otros operadores económicos. f) Los beneficios obtenidos como consecuencia de la infracción. g) Las circunstancias agravantes y atenuantes que concurran en relación con cada una de las empresas u operadores económicos responsables. No será obligatoria la atención de los criterios precedentes en la fijación del importe de sanciones que su impusieren en los procedimientos administrativos sancionadores que no se deriven del presunto cometimiento de conductas anticompetitivas. La Superintendencia de Competencia Económica establecerá la metodología para su cálculo.'
+  texto_modulacion: ''
+  efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 23 (R.O. 1S 311, 16-V-2023)'
+  unidad_texto: artículo 80 (texto sustituido por el num. 23)
+  norma_nombre: Ley Orgánica de Regulación y Control del Poder de Mercado
+  via: num. 23 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que sustituyó el texto del art. 80 de la LORCPM
+  tipo_decision: inconstitucionalidad por la forma (art. 138 CRE), con efectos retroactivos
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: El corpus no repite «d. [sic]»; por lo demás coincide.
+efectos_en_el_tiempo: 'Retroactivos desde la entrada en vigencia de los numerales (publicados en el R.O. Primer Suplemento 311, 16-V-2023): se retrotrae todo efecto jurídico (resolutiva 3; párrs. 64-65). Además, por el allanamiento tácito, el Presidente debe enviar al R.O. en 5 días el texto alternativo de la objeción parcial de 21-I-2023 (resolutiva 4; párr. 66); ese texto pasa a regir como contenido de esos numerales.'
+fecha_registro_oficial: '2026-07-24'
+notas: La ley reformatoria no está en el corpus como norma propia; sus numerales viven en la LORCPM. La ficha y la resolutiva hablan de «números» (renumerados 6, 7, 20 y 23; en el proyecto eran 6, 7, 25 y 28; nota 4). Las resolutivas 5 y 6 (llamado de atención y capacitación a la Asamblea) no tienen efecto normativo.
+correcciones_revision: 'Slug: la extracción dejó slug null en la ley reformatoria. Por la regla 6, los cuatro numerales están incorporados en la Ley Orgánica de Regulación y Control del Poder de Mercado (LORCPM): los efectos van en ese slug, con la unidad de la LORCPM y la vía en `via` (num. 6 → inciso primero del art. 9; num. 7 → art. 11; num. 20 → letras i) y j) del núm. 1 del art. 78; num. 23 → art. 80). Se corrige además la duda de la extracción: la sentencia sí reproduce el texto de la objeción presidencial (Tabla 2, párr. 47), completo para los arts. 78 y 80 y abreviado con […] para los arts. 9 y 11.'

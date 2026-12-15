@@ -1,0 +1,61 @@
+sentencia: 51-25-IN/25
+caso: 51-25-IN
+tipo: IN
+fecha: '2025-09-26'
+registro_oficial: Edición Constitucional No. 96, 2025-10-03
+fuente: pdf
+decision_literal: 1. Declarar la inconstitucionalidad por la forma de la totalidad de disposiciones de la Ley Orgánica de Solidaridad Nacional, con efecto retroactivo, a partir de su publicación en el registro oficial. 2. Declarar la inconstitucionalidad conexa del Reglamento a la Ley Orgánica de Solidaridad.
+efectos:
+- slug: ley-organica-de-solidaridad-nacional
+  unidad: null
+  alcance: ley
+  accion: inconstitucional
+  detalle: La ley se expulsa completa, con efecto retroactivo desde su publicación. Por conexidad cae también su Reglamento (párr. 124; fuera de alcance por rango).
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo a la publicación en el R.O. (6S 56, 10-VI-2025)
+  unidad_texto: totalidad de disposiciones de la ley (arts. 1-18, disposiciones generales, reformatorias primera a octava, transitorias, derogatorias y final)
+  norma_nombre: Ley Orgánica de Solidaridad Nacional
+  via: ''
+  tipo_decision: inconstitucionalidad por la forma (unidad de materia, art. 136 CRE; trámite de urgencia económica indebido, art. 140 CRE), total, con efecto retroactivo
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: 'La sentencia no dice nada expreso sobre la reviviscencia de lo derogado o sustituido (párr. 124 y resolutiva 1 son lo único que regula el efecto). Verificación C09 de las 8 reformatorias y 2 derogatorias contra el corpus: solo el COFJ art. 230.1 conserva texto de la LOSN (efecto propio en esta lista). Sin texto LOSN: LRTI (en el corpus el art. 10 llega solo hasta el num. 9.1, así que no figura el num. 19 lit. j) derogado por la DD primera; tampoco el innumerado de rebaja por donaciones a Policía/FF.AA. de la reformatoria primera: tras el art. 10 solo están art-10-innum-1 y art-10-innum-2; un texto casi igual solo aparece en el corpus como disposicion-reformatoria-unica de la Ley para el Fortalecimiento de las FF.AA. y Policía Nacional, R.O. 151-9S, 24-X-2025, que no está incorporado en la LRTI); COIP (no existen arts. 139.1, 139.2, 267.1, 362.1, 474.5, 534.1, 542.1, 651.7 ni 699.1; los arts. 228, 262, 264, 265 y 266 conservan el texto previo: 228 «Cantidad admisible para uso o consumo personal», no «Parámetros…»; 262 «de seis meses a un año», no «de seis a ocho años»; 264 «a. Mínima escala, de dos a seis meses», no «de uno a tres años»; 265 «Con las mismas penas del artículo anterior», sin escalas propias; 266 «de cinco a siete años», no «de once a trece años»; tampoco están los añadidos cortos a los arts. 47 (núms. 25-26), 72 (núm. 8 «Indulto anticipado»), 77, 480, 482, 536 y 562, ni la frase «conflicto armado interno» en todo el código; art. 296 presente; los demás aciertos del cruce (arts. 220, 247, 360.1, 474.2, 474.4, 529, 537, 594, 640) son frases compartidas con artículos que la LOSN no reformó); LO de Personal y Disciplina de FF.AA. (arts. 117 y 120 sin el inciso final de la LOSN); ley de lavado de activos (sin art. 17.1 ni lit. m) del art. 65.3); LOMH (el num. 9 «Visa de transeúnte» del art. 66 sí existe, pero con la redacción de la Ley Orgánica Reformatoria a la LOMH, R.O. 151-7S, 24-X-2025: «transitar por el Estado ecuatoriano, otorgada a las personas de las nacionalidades que determine la autoridad de movilidad humana», distinta de la LOSN); COOTAD (sin art. 249.1); Ley de Compañías (el innumerado «Prohibiciones» de las SAS conserva la redacción previa, sin «sectores estratégicos, de minería»). La propia LOSN del corpus no incorpora las reformas que le hizo la Disp. Reformatoria Quinta de la LOIP (irrelevante: cae entera).'
+- slug: codigo-organico-de-la-funcion-judicial
+  unidad: art-230-1
+  alcance: artículo
+  accion: inconstitucional
+  detalle: La redacción del art. 230.1 introducida por la LOSN (que añade «conflicto armado interno» a la competencia de los jueces especializados) cae con la ley, con efecto retroactivo a su publicación. El texto_expulsado incluye el epígrafe, que la LOSN también sustituyó, y omite la nota de reforma del corpus. La sentencia no dice qué texto vuelve a regir.
+  texto_expulsado: |-
+    De las juezas y los jueces especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y conflicto armado interno.- En jurisdicción distrital de carácter nacional, con sede en la ciudad de Quito, habrá el número de juezas y jueces de garantías penales especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y en conflicto armado interno que amparen los siguientes bienes jurídicos protegidos: humanidad, derechos de libertad, derechos de la propiedad, eficiencia de la administración pública, delitos económicos, producción o tráfico ilícito de sustancias catalogadas sujetas a fiscalización, delitos cometidos en el marco de un conflicto armado interno, delitos contra los recursos mineros, delitos contra la actividad hidrocarburífera, derivados de hidrocarburos, gas licuado de petróleo y biocombustibles, contra la estructura del estado constitucional y, terrorismo y su financiación.
+
+    El Consejo de la Judicatura, determinará las circunstancias complementarias de los delitos que afecten los bienes jurídicos protegidos antes señalados, para que sean conocidos por las o los jueces especializados o por los jueces ordinarios.
+
+    Mediante resolución motivada, el Consejo de la Judicatura podrá crear unidades distritales especializadas donde exista más carga procesal delimitando el territorio que corresponda a cada distrito. Las juezas y los jueces especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y en conflicto armado interno serán competentes para:
+
+    1. Conocer los casos de investigaciones sobre delitos contra la eficiencia de la administración pública, sobre crimen organizado, cometidos en el marco de un conflicto armado interno, y sus delitos conexos, de conformidad con lo que se determine por el Consejo de la Judicatura mediante Resolución;
+
+    2. Garantizar los derechos de la persona investigada o procesada durante las diferentes fases preprocesales o procesales, conforme con las facultades y deberes que les otorga la ley;
+
+    3. Ordenar y practicar los actos probatorios o diligencias investigativas urgentes que requieran autorización;
+
+    4. Dictar las medidas cautelares y de protección;
+
+    5. Conocer y resolver los requerimientos preprocesales relacionados con actuaciones y técnicas especiales de investigación, así como también medidas cautelares de incautación y detención con fines investigativos, sin necesidad de audiencia;
+
+    6. Conocer y resolver los requerimientos de reserva judicial para la investigación previa por los plazos establecidos en el artículo 585 del Código Orgánico Integral Penal; y,
+
+    7. Las demás que determine la Ley.
+  texto_modulacion: ''
+  efectos_desde: retroactivo a la publicación de la LOSN en el R.O. (6S 56, 10-VI-2025)
+  unidad_texto: artículo 230.1 (texto sustituido por la LOSN)
+  norma_nombre: Código Orgánico de la Función Judicial
+  via: Disposición Reformatoria Quinta de la Ley Orgánica de Solidaridad Nacional (R.O. 56-6S, 10-VI-2025), que sustituyó el art. 230.1 del COFJ
+  tipo_decision: inconstitucionalidad por la forma de la totalidad de la LOSN, con efecto retroactivo; alcanza a la sustitución que su reformatoria quinta hizo en el COFJ
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'La sentencia (párr. 124 y resolutiva 1) no dice qué texto del art. 230.1 vuelve a regir tras la expulsión retroactiva de la sustitución. Lo previsible es la redacción anterior (agregada por el Art. 45 de la Ley s/n, R.O. 345-S, 08-XII-2020, titulada «…delitos relacionados con corrupción y crimen organizado»), que figura en las otras_fuentes del COFJ (base-consolidada 03-25), pero la Corte no lo declara: no se reconstruye aquí. El texto expulsado coincide palabra por palabra (normalizado) con la reformatoria quinta de la LOSN del corpus. Ninguna ley posterior del inventario (_descargas/lit/ro_*.txt) vuelve a promulgar este texto: solo aparece en ro_5 (LOSN). El COFJ del corpus tiene reformas aplicadas hasta el R.O. 64-5S (20-VI-2025).'
+efectos_en_el_tiempo: 'Retroactivo hasta la publicación de la ley en el Registro Oficial Sexto Suplemento 56 de 10 de junio de 2025 (resolutiva 1: «con efecto retroactivo, a partir de su publicación en el registro oficial»). La sentencia no se pronuncia en ningún párrafo sobre el destino particular de las disposiciones reformatorias, derogatorias o transitorias ni sobre la reviviscencia de lo derogado o sustituido: solo el párr. 124 («cuando la totalidad de una ley es declarada inconstitucional por vicios formales, la consecuencia necesaria es la expulsión de dicha ley del ordenamiento jurídico») y la resolutiva 1 («la totalidad de disposiciones»).'
+fecha_registro_oficial: '2025-10-03'
+notas: 'La Corte no entró a los cargos de fondo porque la ley cae entera por la forma. La resolutiva 3 (llamado de atención a la Asamblea y a la Presidencia) no tiene efecto normativo. Revisión C09: comprobado con grep de «Solidaridad Nacional», «56-6S», «10-VI-2025» y de cada artículo o frase añadidos por las reformatorias primera a octava, y con un cruce automático de ventanas de texto de las reformatorias y derogatorias de la LOSN contra todos los normas/*/texto.md: los únicos aciertos fuera del COFJ son texto previo compartido (COIP 262-266, 640) o re-promulgaciones posteriores (el texto de la reformatoria primera, LRTI, solo coincide con la disposicion-reformatoria-unica de la Ley para el Fortalecimiento de las FF.AA., R.O. 151-9S, no con la LRTI; LOMH art. 66 núm. 9 por R.O. 151-7S).'
+correcciones_revision: 'Revisión C09 (efectos sobre otras normas del corpus): se añade 1 efecto nuevo, COFJ art. 230.1, sustituido por la Disp. Reformatoria Quinta de la LOSN y todavía vigente en el corpus con esa redacción. Se mantiene el efecto de la ley entera (unidad null) y se actualiza su «duda» con la verificación hecha en los demás cuerpos reformados. Antes (rev-A03): Ajuste menor: alcance null → «ley» (declaratoria total). Se resuelve la duda de la extracción: «con efecto retroactivo, a partir de su publicación» es una sola indicación, que retrotrae los efectos a la publicación de la ley (R.O. 6S 56, 10-VI-2025). Resultado, norma y acción confirmados.'

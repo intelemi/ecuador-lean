@@ -1,0 +1,27 @@
+sentencia: 61-18-IN/23
+caso: 61-18-IN
+tipo: IN
+fecha: '2023-12-20'
+registro_oficial: Edición Constitucional No. 319, 2024-02-26
+fuente: pdf
+decision_literal: 1. Aceptar la acción pública de inconstitucionalidad 61-18-IN. 2. Declarar la inconstitucionalidad por el fondo de la frase “pena privativa de libertad de cinco a quince días” del artículo 383 del Código Orgánico Integral Penal, dejando a salvo las otras penas no privativas de libertad previstas en el mismo artículo en los términos del párrafo 70 ut supra, por lo que su incumplimiento debe continuarse vigilando y, de ser el caso, sancionando a través del procedimiento correspondiente.
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-383
+  alcance: expresión
+  accion: inconstitucional
+  detalle: Se expulsa la pena privativa de libertad de la contravención de conducir con llantas lisas o en mal estado. Subsisten la disminución de cinco puntos, la duplicación para transporte público y la retención del vehículo; el párr. 70 fija la nueva lectura del artículo.
+  texto_expulsado: pena privativa de libertad de cinco a quince días
+  texto_modulacion: La persona que conduzca un vehículo cuyas llantas se encuentren lisas o en mal estado, será sancionada con la disminución de cinco puntos en la licencia de conducir. En caso de transporte público, la pena será el doble de la prevista en el inciso anterior. Además, en ambos supuestos, se retendrá el vehículo hasta superar la causa de la infracción.
+  efectos_desde: general hacia el futuro (art. 95 LOGJCC), sin diferimiento
+  unidad_texto: frase “pena privativa de libertad de cinco a quince días” del artículo 383
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: inconstitucionalidad por el fondo (expulsión de una frase) por desproporción de la pena
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'El corpus aún contiene la frase expulsada. La lectura del párr. 70 no se limita a suprimir la frase: cambia «con pena privativa… y disminución» por «con la disminución» y añade «en ambos supuestos» a la retención del vehículo. Es la redacción que la Corte fija por remisión de la resolutiva.'
+efectos_en_el_tiempo: Efectos generales hacia el futuro (art. 95 LOGJCC, párr. 69), sin diferimiento. Se mantiene la favorabilidad penal (art. 76.5 CRE) para quienes fueron condenados a pena privativa de libertad con base en la frase.
+fecha_registro_oficial: '2024-02-27'
+notas: El exhorto a la Asamblea para graduar las penas del art. 383 (párr. 73) no es efecto sobre la norma.
+correcciones_revision: Sin cambios de fondo. Se añade en texto_modulacion la lectura del art. 383 fijada en el párr. 70, al que remite la resolutiva, y se anota que el corpus aún contiene la frase expulsada.

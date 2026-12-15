@@ -1,0 +1,30 @@
+sentencia: 18-11-IN/25
+caso: 18-11-IN
+tipo: IN
+fecha: '2025-01-09'
+registro_oficial: Edición Constitucional No. 511, 2025-02-21
+fuente: pdf
+decision_literal: '2. Declarar la inconstitucionalidad por el fondo de la pena privativa de libertad de tres días, únicamente, en relación con la contravención tipificada en el numeral 3 del primer inciso del artículo 386 del COIP. Para este fin se realiza la siguiente adición a esta disposición: 3. La o el conductor que con un vehículo automotor, exceda los límites de velocidad fuera del rango moderado, establecidos en el reglamento correspondiente. Esta contravención no será sancionada con pena privativa de la libertad.'
+efectos:
+- slug: codigo-organico-integral-penal
+  unidad: art-386
+  alcance: numeral
+  accion: inconstitucional
+  detalle: El exceso de velocidad fuera del rango moderado deja de tener pena privativa de libertad. Se mantienen la multa y la reducción de puntos, y la pena de tres días sigue para los numerales 1 y 2.
+  texto_expulsado: ''
+  texto_modulacion: 3. La o el conductor que con un vehículo automotor, exceda los límites de velocidad fuera del rango moderado, establecidos en el reglamento correspondiente. Esta contravención no será sancionada con pena privativa de la libertad.
+  efectos_desde: 'no consta en la resolutiva (regla general: hacia el futuro)'
+  unidad_texto: artículo 386, primer inciso, numeral 3 (exceso de velocidad fuera del rango moderado)
+  norma_nombre: Código Orgánico Integral Penal
+  via: ''
+  tipo_decision: inconstitucionalidad parcial por el fondo, aditiva (sin reducción de texto; la Corte añade una oración al numeral 3)
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: 'La resolutiva numera dos veces «3.»: el primero es parte del texto añadido y el segundo es «Notifíquese».'
+efectos_en_el_tiempo: 'La resolutiva no difiere ni fija fecha; rige la regla general hacia el futuro (art. 95 LOGJCC). R.O.: EC 511, 21-02-2025.'
+fecha_registro_oficial: '2025-02-21'
+desestimadas_ley:
+- 'LOTTTSV arts. 15, 16 inc. 2, 17, 18, 20.17, 23 inc. 2, 29 nums. 3 y 14, 29.25, 29.26, 192.1, 96 y 188 (problemas 5.1-5.9: desestimados)'
+- 'COIP art. 386 inc. 1 num. 1 e inc. 3 num. 2, art. 387 num. 2 y art. 383 (problemas 5.10-5.11: no declarados inconstitucionales)'
+notas: La ficha de la CCE viene vacía. La norma se identifica por la resolutiva (COIP) y por el resumen (LOTTTSV). El art. 386 del COIP también fue modificado por la 106-20-IN/24 (párrafo tercero, numeral 1).
+correcciones_revision: 'Alcance «expresión» → «numeral» (numeral 3 del primer inciso). texto_expulsado vacío: la frase «pena privativa de libertad de tres días» está en el encabezado común a los numerales 1-3 y NO se suprime. La Corte añade una oración al numeral 3, así que la acción pasa a «modulado» (sentencia aditiva), con el texto añadido en texto_modulacion. Revisión cierre2-correcciones2 (2026-12-09, hallazgo 6 de la revisión Sol 2): la acción vuelve a «inconstitucional». La resolutiva 2 declara «la inconstitucionalidad por el fondo de la pena privativa de libertad de tres días» para el numeral 3 y fija el texto por adición; es una inconstitucionalidad parcial aditiva que cambia el texto (criterio del corpus: texto sustitutivo fijado → se cambia el texto y el anterior va en nota), no una modulación. Así figura ya en normas/codigo-organico-integral-penal (sentencias_aplicadas y línea Estado). El texto añadido sigue en texto_modulacion. fuentes/sentencias/aplicar.yaml conserva «modulado» y debe regenerarse.'

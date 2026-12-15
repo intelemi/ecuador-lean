@@ -1,0 +1,27 @@
+sentencia: 29-21-IN/24
+caso: 29-21-IN
+tipo: IN
+fecha: '2024-11-21'
+registro_oficial: Edición Constitucional No. 512, 2025-02-25
+fuente: pdf
+decision_literal: 1. Aceptar parcialmente la acción pública de inconstitucionalidad 29-21-IN. 2. Declarar la constitucionalidad condicionada del último inciso del artículo 45 del Código Orgánico Administrativo, de tal forma que la frase “cualquiera sea su origen” será constitucional siempre que, tratándose de entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente de la República únicamente se aplique para la modificación de la organización interna, conforme a lo dispuesto en la norma que las creó, no siendo posible suprimirlas.
+efectos:
+- slug: codigo-organico-administrativo
+  unidad: art-45
+  alcance: expresión
+  accion: modulado
+  detalle: Sobre entidades de la administración pública central creadas por la Constitución o la ley, el Presidente solo puede modificar su organización interna, conforme a la norma que las creó; no puede suprimirlas por decreto.
+  texto_expulsado: ''
+  texto_modulacion: será constitucional siempre que, tratándose de entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente de la República únicamente se aplique para la modificación de la organización interna, conforme a lo dispuesto en la norma que las creó, no siendo posible suprimirlas.
+  efectos_desde: a futuro (párr. 46)
+  unidad_texto: frase «cualquiera sea su origen» del último inciso del artículo 45
+  norma_nombre: Código Orgánico Administrativo
+  via: ''
+  tipo_decision: constitucionalidad condicionada
+  en_corpus: true
+  texto_corpus_coincide: sí
+  duda: ''
+efectos_en_el_tiempo: A futuro (párr. 46). Difusión por Presidencia, Asamblea y PGE durante 15 días desde la notificación.
+fecha_registro_oficial: '2025-02-25'
+notas: También se impugnó el Decreto Ejecutivo 1039 de 08-05-2020 (la ficha dice 27-05-2020), que fue desestimado por estar derogado, sin ultractividad ni unidad normativa. Por su rango queda fuera de alcance.
+correcciones_revision: 'efectos_desde: «no especificado» → «a futuro» (párr. 46: «Esta constitucionalidad condicionada surtirá efectos a futuro»). Se precisa la unidad (último inciso del art. 45, frase «cualquiera sea su origen») y se añade el decreto 1039 desestimado a las notas.'

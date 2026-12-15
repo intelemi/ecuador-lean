@@ -1,0 +1,92 @@
+[
+  {
+    "sentencia": "1-19-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción pública de inconstitucionalidad. El paquete no identifica la norma demandada (ficha vacía) y la resolutiva no la nombra; no se abrió el texto completo, así que no consta si la norma tiene rango de ley (duda: podría ser fuera-de-alcance si es ordenanza o reglamento).",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 1-19-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-19-IO/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad por omisión; no declara ni condiciona ninguna disposición.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad por omisión 1-19-IO.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-20-IC/24",
+    "fuente": "solo-sumario",
+    "resultado": "sin-efecto",
+    "motivo": "Acción de interpretación de normas constitucionales, rechazada; no recae sobre una disposición legal.",
+    "decision_literal": "1. Rechazar la acción de interpretación 1-20-IC.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la demanda de inconstitucionalidad. El paquete no identifica la norma demandada (ficha vacía) y la resolutiva no la nombra; no se abrió el texto completo, así que no consta si la norma tiene rango de ley (duda: podría ser fuera-de-alcance si es ordenanza o reglamento).",
+    "decision_literal": "1. Desestimar la demanda de inconstitucionalidad 1-20-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-22-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La norma demandada es una ordenanza municipal (tasa de habilitación del cantón Guayaquil), que queda fuera de alcance aunque la resolutiva la declara inconstitucional.",
+    "decision_literal": "2. Declarar la inconstitucionalidad por el fondo de la “Ordenanza que regula la emisión de la tasa de habilitación y control de actividades económicas en establecimientos en el cantón Guayaquil”, publicada en el del Registro Oficial 613, suplemento, de 7 de enero de 2012. 3. Declarar que, de conformidad con el artículo 95 de la LOGJCC, esta declaratoria de inconstitucionalidad tiene efectos diferidos. Por tanto, al finalizar el ejercicio fiscal en curso, esto es el 31 de diciembre de 2025, la “Ordenanza que regula la emisión de la tasa de habilitación y control de actividades económicas en establecimientos en el cantón Guayaquil” quedará expulsada del ordenamiento jurídico.",
+    "efectos_en_el_tiempo": "Diferidos (artículo 95 LOGJCC): al finalizar el ejercicio fiscal en curso, 31 de diciembre de 2025, la ordenanza quedará expulsada del ordenamiento jurídico.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-22-IO/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad por omisión; no declara ni condiciona ninguna disposición.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad por omisión 1-22-IO.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-23-IA/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La norma demandada es una ordenanza municipal (Primera Reforma a la Ordenanza de contratación de mano de obra del cantón San Lorenzo), que queda fuera de alcance aunque la resolutiva declara inconstitucional el literal c del artículo 7.",
+    "decision_literal": "2. Declarar la inconstitucionalidad del literal c del artículo 7 de la “Primera Reforma a la Ordenanza que regula el actual modo de contratación de mano de obra en los sectores productivos en el cantón de San Lorenzo”, discutida y aprobada el 17 y 24 de enero de 2023 por el Gobierno Autónomo Descentralizado Municipal del cantón San Lorenzo, por ser contraria al artículo 66 numerales 13 y 15 de la CRE.",
+    "efectos_en_el_tiempo": "No se establecen efectos diferidos en la resolutiva.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-24-CP/24",
+    "fuente": "solo-sumario",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Dictamen sobre una consulta popular (plebiscito), no una norma con rango de ley; el texto completo no está disponible y el análisis se basa solo en la resolutiva del paquete.",
+    "decision_literal": "1. Emitir dictamen favorable respecto a los considerandos y preguntas 2, 4, 5, 6, 7 y 9 propuestas en la consulta popular-plebiscito 1-24-CP, con las consideraciones y modulaciones expresas realizadas en el análisis por parte de esta Corte. 2. Emitir dictamen desfavorable respecto de los considerandos y de las preguntas 1, 3, 8 y 10, por no cumplir con los requisitos establecidos en los artículos 104 y 105 de la LOGJCC, según el análisis realizado en este dictamen.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-25-CP/25",
+    "fuente": "solo-sumario",
+    "resultado": "fuera-de-alcance",
+    "motivo": "Dictamen sobre una propuesta de consulta popular, no una norma con rango de ley; el texto completo no está disponible.",
+    "decision_literal": "1. Declarar que la propuesta de consulta popular 1-25-CP no cumple con los parámetros de control previstos en la Constitución de la República y la LOGJCC. 2. Negar y archivar la solicitud de dictamen previo de constitucionalidad de la propuesta de consulta popular 1-25-CP.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "1-25-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La norma demandada son decretos ejecutivos (rango decreto-ejecutivo), que quedan fuera de alcance. Duda: la ficha del paquete dice Decretos 494 y 500, pero la resolutiva dice 500 y 505; se usa la resolutiva, que manda.",
+    "decision_literal": "2. Declarar la inconstitucionalidad de los Decretos Ejecutivos 500 de 07 de enero de 2025 y 505 de 16 de enero de 2025, expedidos por el presidente de la República.",
+    "efectos_en_el_tiempo": "No se establecen efectos diferidos en la resolutiva.",
+    "efectos": []
+  }
+]

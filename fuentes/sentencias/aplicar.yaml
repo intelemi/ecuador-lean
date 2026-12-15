@@ -1,0 +1,1795 @@
+generado: '2026-12-09'
+criterio: por slug; efectos ordenados por fecha del R.O. y luego de la sentencia. NO aplicado a normas/.
+normas:
+  codigo-civil:
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-192
+    alcance: expresión
+    unidad_texto: artículo 192, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-266
+    alcance: expresión
+    unidad_texto: artículo 266, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-478
+    alcance: expresión
+    unidad_texto: artículo 478, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-479
+    alcance: expresión
+    unidad_texto: artículo 479, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-480
+    alcance: expresión
+    unidad_texto: artículo 480, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-481
+    alcance: expresión
+    unidad_texto: artículo 481, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-482
+    alcance: expresión
+    unidad_texto: artículo 482, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-483
+    alcance: expresión
+    unidad_texto: artículo 483, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-484
+    alcance: expresión
+    unidad_texto: artículo 484, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-485
+    alcance: expresión
+    unidad_texto: artículo 485, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-486
+    alcance: expresión
+    unidad_texto: artículo 486, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-487
+    alcance: expresión
+    unidad_texto: artículo 487, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-489
+    alcance: expresión
+    unidad_texto: artículo 489, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-496
+    alcance: expresión
+    unidad_texto: artículo 496, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-518
+    alcance: expresión
+    unidad_texto: artículo 518, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-530
+    alcance: expresión
+    unidad_texto: artículo 530, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-738
+    alcance: expresión
+    unidad_texto: artículo 738, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1010
+    alcance: expresión
+    unidad_texto: artículo 1010, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1012
+    alcance: expresión
+    unidad_texto: artículo 1012, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1043
+    alcance: expresión
+    unidad_texto: artículo 1043, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1231
+    alcance: expresión
+    unidad_texto: artículo 1231, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1463
+    alcance: expresión
+    unidad_texto: artículo 1463, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-1602
+    alcance: expresión
+    unidad_texto: artículo 1602, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El artículo no contiene «demente» ni «trastorno mental» (la reforma de la LOSM no tenía nada que sustituir aquí): solo «demencia» en una frase como «estado de demencia». La resolutiva declara inconstitucional «demencia», pero ordena usar «persona con demencia» y el cuerpo (párrs. 57-59) solo analiza «demente»; no hay cambio textual derivable. Recomiendo no tocar el texto.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-2219
+    alcance: expresión
+    unidad_texto: artículo 2219, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: art-2409
+    alcance: expresión
+    unidad_texto: artículo 2409, expresión «demente»/«demencia»
+    tipo_decision: inconstitucionalidad por el fondo de expresión con texto sustitutivo fijado por la Corte
+    detalle: Se declara inconstitucional la expresión y se ordena sustituir «demente», «el demente», «del demente», «los dementes» por «la persona con demencia», «de la persona con demencia» y «personas con demencia», según corresponda.
+    texto_expulsado: “demente” y “demencia”
+    texto_modulacion: 'se deberá sustituir en el Código Civil –específicamente en los artículos 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409– los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “la persona con demencia”, “de la persona con demencia” y “personas con demencia”, según corresponda.'
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'El corpus no contiene «demente»: lleva la redacción de la reforma expulsada («persona(s) con trastorno(s) mental(es)»). Para aplicar la sentencia hay que reemplazar esas expresiones por «la persona con demencia», «de la persona con demencia» o «personas con demencia», según corresponda. La resolutiva también nombra «demencia», pero el término que la Corte impone la contiene y el cuerpo (párrs. 57-59) solo analiza «demente»: la palabra «demencia» del corpus no debe suprimirse.'
+  - sentencia: 37-23-CN/25
+    fecha: '2025-09-11'
+    fecha_registro_oficial: '2025-11-26'
+    registro_oficial: Edición Constitucional No. 111, 2025-11-26
+    accion: modulado
+    unidad: art-126
+    alcance: artículo
+    unidad_texto: artículo 126
+    tipo_decision: inconstitucionalidad de la aplicación en un supuesto fáctico (control concreto, casos análogos), con parámetros para el juez
+    detalle: 'La prohibición de divorcio no se aplica cuando quien demanda por abandono injustificado de más de seis meses es el propio cónyuge con discapacidad intelectual o sordo que no puede darse a entender. El juez puede concederlo observando los parámetros de los párrs. 88-89: curador sin conflicto de intereses, condición actual comprobada, ratificación del curador, y voluntad y preferencias de la persona.'
+    texto_expulsado: ''
+    texto_modulacion: ante la demanda de divorcio por abandono injustificado por más de seis meses ininterrumpidos planteada por el cónyuge que se hubiere vuelto persona con discapacidad intelectual o persona sorda, que no puede darse a entender de manera verbal, por escrito o por lengua de señas, el juez pueda conceder su pretensión de disolver el vínculo conyugal, siempre que se observen los parámetros establecidos en la sección 7 supra.
+    efectos_desde: no fijado (caso concreto y casos análogos)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La resolutiva dice «es inconstitucional» la aplicación en el supuesto, pero el artículo no se expulsa y sigue vigente fuera de él: se clasifica como modulado.'
+  codigo-de-la-ninez-y-adolescencia:
+  - sentencia: 71-23-IN/26
+    fecha: '2026-05-21'
+    fecha_registro_oficial: '2026-06-16'
+    registro_oficial: Edición Constitucional No. 260, 2026-06-16
+    accion: modulado
+    unidad: art-110
+    alcance: inciso
+    unidad_texto: artículo 110 (se añade un tercer inciso)
+    tipo_decision: inconstitucionalidad por el fondo del procedimiento (omisión normativa del art. 110, párr. 65), subsanada con sentencia aditiva (párrs. 74-75)
+    detalle: 'Se añade al art. 110 un tercer inciso: en autorizaciones judiciales de salida de NNA extranjeros, no acompañados, separados o con un único progenitor, refugiados o solicitantes de asilo y en reasentamiento, la citación del padre o madre que no consiente depende del interés superior del niño, con análisis individualizado y motivado.'
+    texto_expulsado: ''
+    texto_modulacion: En los procesos en que se tramiten autorizaciones judiciales de salida del país para (i) niños, niñas y adolescentes, (ii) extranjeros, (iii) no acompañados, separados o en compañía de un único progenitor (iv) refugiados o solicitantes de asilo y (v) que se encuentren en procesos de reasentamiento en otro Estado, la citación, o no, del o los padres que no han consentido o no puedan consentir la salida del país dependerá del interés superior del niño. Las y los jueces deberán realizar un análisis individualizado en cada caso y pronunciarse de forma motivada al respecto. Para dicho análisis, deberán tomar en cuenta los argumentos que presente el niño, niña o adolescente o quien lo represente en el proceso, así como todos los elementos que consten en el expediente o a los que pudieran acceder las y los jueces. En su análisis para determinar el interés superior del niño, las autoridades judiciales deberán tomar en cuenta, entre otros factores, la urgencia del reasentamiento de la mano con el riesgo de que la citación (per se) o la demora comprometan el acceso efectivo y oportuno a la protección internacional y a la reunificación familiar.
+    efectos_desde: desde el día de su publicación, incluso para procesos ya iniciados (resolutiva 3)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El texto que fija la resolutiva repite literalmente los dos incisos vigentes, que el corpus trae iguales, y añade el tercero, que el corpus no tiene. La resolutiva habla de «inconstitucionalidad del procedimiento», pero no expulsa ningún texto.
+  codigo-del-trabajo:
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: modulado
+    unidad: art-169
+    alcance: numeral
+    unidad_texto: numeral 6 del artículo 169 (caso fortuito o fuerza mayor), en la interpretación auténtica fijada por la disposición interpretativa única de la LOAH
+    tipo_decision: constitucionalidad condicionada (interpretación conforme)
+    detalle: El «cese total y definitivo» de la actividad exigido por la interpretación de la fuerza mayor no impide que el empleador retome, superada la crisis, la misma actividad u otra nueva (párrs. 364-365).
+    texto_expulsado: ''
+    texto_modulacion: Esta disposición no impide al empleador realizar cualquier actividad económica de forma permanente, ya sea aquella que desarrollaba antes de la crisis o una nueva.
+    efectos_desde: desde la expedición de la ley (párr. 379)
+    via: disposición interpretativa única de la Ley Orgánica de Apoyo Humanitario, que interpreta el numeral 6 del art. 169 del Código del Trabajo (el corpus la incorpora bajo el art. 169)
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La disposición juzgada es formalmente de la LOAH (en su corpus, el párrafo «Única.- Interprétese…», sin ancla); se ubica en el CT porque ahí está incorporada.
+  - sentencia: 99-22-IN/26
+    fecha: '2026-02-19'
+    fecha_registro_oficial: '2026-04-09'
+    registro_oficial: Edición Constitucional No. 212, 2026-04-09
+    accion: inconstitucional
+    unidad: art-46-1
+    alcance: expresión
+    unidad_texto: frase «(ejercido) de forma reiterada» del segundo inciso del artículo 46.1
+    tipo_decision: inconstitucionalidad aditiva
+    detalle: 'La Corte declara inconstitucional la frase «de forma reiterada» y la integra como «por una sola vez o de forma reiterada» (párr. 64): el cambio neto es insertar «por una sola vez o» tras «ejercido»; el resto del inciso queda intacto.'
+    texto_expulsado: de forma reiterada
+    texto_modulacion: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.
+    efectos_desde: desde la sentencia, hacia el futuro
+    via: El art. 46.1 lo introdujo el art. 2 del Capítulo 1 de la Ley Orgánica Reformatoria para la Erradicación de la Violencia y el Acoso en Todas las Modalidades de Trabajo (R.O. 559-S, 16-V-2024), que sustituyó el innumerado a continuación del art. 46 impugnado en la demanda (párr. 27-32)
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El corpus aún muestra el texto juzgado (sin «por una sola vez o»). El Resumen y el párr. 41 identifican la frase como «ejercido de forma reiterada»; el párr. 64, como «de forma reiterada». Aditiva: se conserva accion «inconstitucional» (lo que declara la resolutiva), aunque el inciso sigue vigente con texto añadido.'
+  codigo-organico-administrativo:
+  - sentencia: 29-21-IN/24
+    fecha: '2024-11-21'
+    fecha_registro_oficial: '2025-02-25'
+    registro_oficial: Edición Constitucional No. 512, 2025-02-25
+    accion: modulado
+    unidad: art-45
+    alcance: expresión
+    unidad_texto: frase «cualquiera sea su origen» del último inciso del artículo 45
+    tipo_decision: constitucionalidad condicionada
+    detalle: Sobre entidades de la administración pública central creadas por la Constitución o la ley, el Presidente solo puede modificar su organización interna, conforme a la norma que las creó; no puede suprimirlas por decreto.
+    texto_expulsado: ''
+    texto_modulacion: será constitucional siempre que, tratándose de entidades de administración pública central creadas por la Constitución o la ley, la potestad de organización del Presidente de la República únicamente se aplique para la modificación de la organización interna, conforme a lo dispuesto en la norma que las creó, no siendo posible suprimirlas.
+    efectos_desde: a futuro (párr. 46)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 40-21-IN/25
+    fecha: '2025-10-08'
+    fecha_registro_oficial: '2026-01-13'
+    registro_oficial: Edición Constitucional No. 149, 2026-01-13
+    accion: inconstitucional
+    unidad: art-281
+    alcance: inciso
+    unidad_texto: inciso cuarto del artículo 281
+    tipo_decision: inconstitucionalidad sustitutiva
+    detalle: 'El inciso cuarto se sustituye por el texto fijado en la resolutiva 3: la póliza o garantía bancaria para levantar las medidas cautelares cubre el valor del título de crédito y los intereses devengados hasta su emisión. Se suprime la exigencia de cubrir los intereses del año siguiente y las costas del procedimiento (párrs. 58-59).'
+    texto_expulsado: por el valor total del capital, los intereses devengados y aquellos que se generen en el siguiente año y las costas del procedimiento
+    texto_modulacion: La o el coactivado puede hacer que cesen las medidas cautelares presentando, a satisfacción del órgano ejecutor, una póliza o garantía bancaria, incondicional y de cobro inmediato, por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo y los intereses devengados hasta la fecha de su emisión.
+    efectos_desde: hacia el futuro, sin fecha especial (sin diferimiento)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El corpus todavía muestra el inciso original sin sustituir.
+  codigo-organico-de-la-funcion-judicial:
+  - sentencia: 51-25-IN/25
+    fecha: '2025-09-26'
+    fecha_registro_oficial: '2025-10-03'
+    registro_oficial: Edición Constitucional No. 96, 2025-10-03
+    accion: inconstitucional
+    unidad: art-230-1
+    alcance: artículo
+    unidad_texto: artículo 230.1 (texto sustituido por la LOSN)
+    tipo_decision: inconstitucionalidad por la forma de la totalidad de la LOSN, con efecto retroactivo; alcanza a la sustitución que su reformatoria quinta hizo en el COFJ
+    detalle: La redacción del art. 230.1 introducida por la LOSN (que añade «conflicto armado interno» a la competencia de los jueces especializados) cae con la ley, con efecto retroactivo a su publicación. El texto_expulsado incluye el epígrafe, que la LOSN también sustituyó, y omite la nota de reforma del corpus. La sentencia no dice qué texto vuelve a regir.
+    texto_expulsado: |-
+      De las juezas y los jueces especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y conflicto armado interno.- En jurisdicción distrital de carácter nacional, con sede en la ciudad de Quito, habrá el número de juezas y jueces de garantías penales especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y en conflicto armado interno que amparen los siguientes bienes jurídicos protegidos: humanidad, derechos de libertad, derechos de la propiedad, eficiencia de la administración pública, delitos económicos, producción o tráfico ilícito de sustancias catalogadas sujetas a fiscalización, delitos cometidos en el marco de un conflicto armado interno, delitos contra los recursos mineros, delitos contra la actividad hidrocarburífera, derivados de hidrocarburos, gas licuado de petróleo y biocombustibles, contra la estructura del estado constitucional y, terrorismo y su financiación.
+
+      El Consejo de la Judicatura, determinará las circunstancias complementarias de los delitos que afecten los bienes jurídicos protegidos antes señalados, para que sean conocidos por las o los jueces especializados o por los jueces ordinarios.
+
+      Mediante resolución motivada, el Consejo de la Judicatura podrá crear unidades distritales especializadas donde exista más carga procesal delimitando el territorio que corresponda a cada distrito. Las juezas y los jueces especializados para el juzgamiento de los delitos relacionados con corrupción, crimen organizado y en conflicto armado interno serán competentes para:
+
+      1. Conocer los casos de investigaciones sobre delitos contra la eficiencia de la administración pública, sobre crimen organizado, cometidos en el marco de un conflicto armado interno, y sus delitos conexos, de conformidad con lo que se determine por el Consejo de la Judicatura mediante Resolución;
+
+      2. Garantizar los derechos de la persona investigada o procesada durante las diferentes fases preprocesales o procesales, conforme con las facultades y deberes que les otorga la ley;
+
+      3. Ordenar y practicar los actos probatorios o diligencias investigativas urgentes que requieran autorización;
+
+      4. Dictar las medidas cautelares y de protección;
+
+      5. Conocer y resolver los requerimientos preprocesales relacionados con actuaciones y técnicas especiales de investigación, así como también medidas cautelares de incautación y detención con fines investigativos, sin necesidad de audiencia;
+
+      6. Conocer y resolver los requerimientos de reserva judicial para la investigación previa por los plazos establecidos en el artículo 585 del Código Orgánico Integral Penal; y,
+
+      7. Las demás que determine la Ley.
+    texto_modulacion: ''
+    efectos_desde: retroactivo a la publicación de la LOSN en el R.O. (6S 56, 10-VI-2025)
+    via: Disposición Reformatoria Quinta de la Ley Orgánica de Solidaridad Nacional (R.O. 56-6S, 10-VI-2025), que sustituyó el art. 230.1 del COFJ
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La sentencia (párr. 124 y resolutiva 1) no dice qué texto del art. 230.1 vuelve a regir tras la expulsión retroactiva de la sustitución. Lo previsible es la redacción anterior (agregada por el Art. 45 de la Ley s/n, R.O. 345-S, 08-XII-2020, titulada «…delitos relacionados con corrupción y crimen organizado»), que figura en las otras_fuentes del COFJ (base-consolidada 03-25), pero la Corte no lo declara: no se reconstruye aquí. El texto expulsado coincide palabra por palabra (normalizado) con la reformatoria quinta de la LOSN del corpus. Ninguna ley posterior del inventario (_descargas/lit/ro_*.txt) vuelve a promulgar este texto: solo aparece en ro_5 (LOSN). El COFJ del corpus tiene reformas aplicadas hasta el R.O. 64-5S (20-VI-2025).'
+  - sentencia: 78-23-IN/26
+    fecha: '2026-02-05'
+    fecha_registro_oficial: '2026-03-26'
+    registro_oficial: Edición Constitucional No. 189, 2026-03-26
+    accion: modulado
+    unidad: art-329
+    alcance: numeral
+    unidad_texto: numeral 3 del artículo 329
+    tipo_decision: inconstitucionalidad parcial con sentencia aditiva
+    detalle: Al impedimento de ejercer la abogacía por interdicción se añade la excepción de los profesionales del derecho declarados en interdicción por insolvencia fortuita; la prohibición se mantiene para insolvencia culpable o fraudulenta (párr. 52) y los demás numerales quedan intactos (párr. 53).
+    texto_expulsado: ''
+    texto_modulacion: 3. Los interdictos, excepto los profesionales del derecho declarados en interdicción por insolvencia fortuita
+    efectos_desde: inmediato desde la sentencia; aplica a procesos en trámite y casos futuros, sin afectar situaciones consolidadas (párr. 54)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'Aditiva: no se expulsa texto, se añade la excepción; el numeral sigue vigente con texto nuevo. Se conserva accion «inconstitucional» porque la resolutiva declara la inconstitucionalidad parcial, aunque el ejemplo del documento rotula una aditiva como «modulado». El corpus aún muestra el texto juzgado (sin la excepción). [consolidación: aditiva sin expulsión de texto -> modulado; la resolutiva la rotula inconstitucionalidad aditiva]'
+  - sentencia: 78-22-IN/26
+    fecha: '2026-07-30'
+    fecha_registro_oficial: '2026-08-27'
+    registro_oficial: Edición Constitucional No. 296, 2026-08-27
+    accion: modulado
+    unidad: art-324
+    alcance: expresión
+    unidad_texto: expresión “título de abogada o abogado” del numeral 1 del artículo 324 (la sentencia escribe «324.1» = numeral 1)
+    tipo_decision: constitucionalidad condicionada
+    detalle: La expresión sigue vigente, pero solo es constitucional si se entiende que comprende a quienes tienen título extranjero inscrito como de tercer nivel en el campo del Derecho, sea cual sea su denominación (p. ej. «licenciado en Derecho»).
+    texto_expulsado: ''
+    texto_modulacion: estas expresiones serán constitucionales siempre que se interpreten en el sentido de que comprenden a las personas cuyo título extranjero haya sido inscrito por la autoridad competente como correspondiente al tercer nivel de formación y al campo del Derecho (luego del reconocimiento, homologación u revalidación respectiva), independientemente de la denominación utilizada por la institución de educación superior extranjera que lo expidió.
+    efectos_desde: desde la sentencia (sin diferimiento)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 78-22-IN/26
+    fecha: '2026-07-30'
+    fecha_registro_oficial: '2026-08-27'
+    registro_oficial: Edición Constitucional No. 296, 2026-08-27
+    accion: modulado
+    unidad: art-332
+    alcance: expresión
+    unidad_texto: expresión “abogadas y abogados graduados en el extranjero” del artículo 332 (epígrafe)
+    tipo_decision: constitucionalidad condicionada
+    detalle: 'Misma condición interpretativa que para el art. 324 numeral 1: comprende a los titulados en el extranjero con título inscrito como tercer nivel en Derecho, con independencia de su denominación.'
+    texto_expulsado: ''
+    texto_modulacion: estas expresiones serán constitucionales siempre que se interpreten en el sentido de que comprenden a las personas cuyo título extranjero haya sido inscrito por la autoridad competente como correspondiente al tercer nivel de formación y al campo del Derecho (luego del reconocimiento, homologación u revalidación respectiva), independientemente de la denominación utilizada por la institución de educación superior extranjera que lo expidió.
+    efectos_desde: desde la sentencia (sin diferimiento)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La expresión solo aparece en el epígrafe del artículo 332; el cuerpo habla de «quienes hayan obtenido su título en el extranjero». La sentencia transcribe «prácticas profesionales» en el segundo inciso y el corpus dice «prácticas preprofesionales»; no afecta a la expresión juzgada.
+  codigo-organico-general-de-procesos:
+  - sentencia: 9-23-CN/25
+    fecha: '2025-01-09'
+    fecha_registro_oficial: '2025-02-28'
+    registro_oficial: Edición Constitucional No. 518, 2025-02-28
+    accion: modulado
+    unidad: art-87
+    alcance: numeral
+    unidad_texto: 'numeral 1 del artículo 87 (primer inciso: abandono por inasistencia de quien presentó la demanda o solicitud)'
+    tipo_decision: absolución de consulta en el sentido de una interpretación conforme
+    detalle: El numeral sigue vigente; antes de declarar el abandono por inasistencia del actor, el juzgador debe valorar si un caso fortuito o fuerza mayor (hecho imprevisto e irresistible) justifica la ausencia, y en ese caso el abandono no procede (párr. 48 y 54).
+    texto_expulsado: ''
+    texto_modulacion: en el sentido que el artículo 87.1 del COGEP es constitucional, puesto que de una visión integral y no aislada del ordenamiento jurídico ecuatoriano, incluyendo la cláusula de caso fortuito o fuerza mayor como un elemento abarcativo al derecho procesal procedente de los elementos universales del Derecho, permite observar que los operadores de justicia en el marco de la normativa procesal vigente tienen el deber de valorar si, en los casos sometidos a su conocimiento, ha ocurrido un hecho imprevisto e irresistible que justifique la ausencia de esta parte procesal.
+    efectos_desde: desde la sentencia; entre las partes y para casos análogos (art. 143.2 LOGJCC)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'Se clasifica como modulado por la regla 1 del documento («Absolver la consulta en el sentido de…»). Matiz: la Corte declara la norma constitucional porque el juez consultante partió de una premisa errada (párr. 54) y el efecto es entre partes y casos análogos, no erga omnes; si se tratara como absolución simple, pasaría a sin-efecto. El segundo inciso del numeral 1 (suspensión si el actor comparece sin defensor) solo se usa como término de comparación (párr. 53) y no es objeto de la decisión.'
+  - sentencia: 6-22-IN/25
+    fecha: '2025-05-15'
+    fecha_registro_oficial: '2025-07-07'
+    registro_oficial: Edición Constitucional No. 47, 2025-07-07
+    accion: modulado
+    unidad: art-363
+    alcance: numeral
+    unidad_texto: numeral 5 del artículo 363
+    tipo_decision: constitucionalidad condicionada (interpretación conforme) con efecto retroactivo
+    detalle: El numeral 5 sigue vigente, pero los laudos arbitrales expedidos en el extranjero se tratan como títulos de ejecución sin homologación. La exigencia de homologación era una barrera irrazonable a la tutela judicial efectiva (párr. 39, que sigue la sentencia 3232-19-EP/24).
+    texto_expulsado: ''
+    texto_modulacion: se interprete que los laudos arbitrales expedidos en el extranjero se considerarán títulos de ejecución que no requieren homologación para tal efecto
+    efectos_desde: retroactivo, desde la expedición de la LFP (R.O. Suplemento 309, 21-VIII-2018)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El condicionamiento se pronuncia solo sobre los laudos arbitrales expedidos en el extranjero; la sentencia no dice nada de las sentencias ni de las actas de mediación extranjeras que menciona el mismo numeral.
+  codigo-organico-integral-penal:
+  - sentencia: 61-18-IN/23
+    fecha: '2023-12-20'
+    fecha_registro_oficial: '2024-02-26'
+    registro_oficial: Edición Constitucional No. 319, 2024-02-26
+    accion: inconstitucional
+    unidad: art-383
+    alcance: expresión
+    unidad_texto: frase “pena privativa de libertad de cinco a quince días” del artículo 383
+    tipo_decision: inconstitucionalidad por el fondo (expulsión de una frase) por desproporción de la pena
+    detalle: Se expulsa la pena privativa de libertad de la contravención de conducir con llantas lisas o en mal estado. Subsisten la disminución de cinco puntos, la duplicación para transporte público y la retención del vehículo; el párr. 70 fija la nueva lectura del artículo.
+    texto_expulsado: pena privativa de libertad de cinco a quince días
+    texto_modulacion: La persona que conduzca un vehículo cuyas llantas se encuentren lisas o en mal estado, será sancionada con la disminución de cinco puntos en la licencia de conducir. En caso de transporte público, la pena será el doble de la prevista en el inciso anterior. Además, en ambos supuestos, se retendrá el vehículo hasta superar la causa de la infracción.
+    efectos_desde: general hacia el futuro (art. 95 LOGJCC), sin diferimiento
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El corpus aún contiene la frase expulsada. La lectura del párr. 70 no se limita a suprimir la frase: cambia «con pena privativa… y disminución» por «con la disminución» y añade «en ambos supuestos» a la retención del vehículo. Es la redacción que la Corte fija por remisión de la resolutiva.'
+  - sentencia: 67-23-IN/24
+    fecha: '2024-02-05'
+    fecha_registro_oficial: '2024-04-04'
+    registro_oficial: Edición Constitucional No. 341, 2024-04-04
+    accion: modulado
+    unidad: art-144
+    alcance: artículo
+    unidad_texto: artículo 144
+    tipo_decision: constitucionalidad condicionada
+    detalle: El tipo de homicidio sigue vigente. No se sanciona al médico que lo ejecute cuando la persona, con consentimiento inequívoco, libre e informado (o por su representante), solicite eutanasia activa por intenso sufrimiento derivado de una lesión corporal grave e irreversible o de una enfermedad grave e incurable.
+    texto_expulsado: ''
+    texto_modulacion: será constitucional siempre y cuando no sea sancionado (i) el médico que ejecute la conducta tipificada en el artículo 144 del COIP en el supuesto en el que (ii) una persona, expresando su consentimiento inequívoco, libre e informado (o a través de su representante cuando no pueda expresarlo), solicite acceder a un procedimiento de eutanasia activa; (iii) por el padecimiento de intenso sufrimiento proveniente de una lesión corporal grave e irreversible o de una enfermedad grave e incurable
+    efectos_desde: inmediatos, desde la notificación de la sentencia (párrs. 102, 104 y 107)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 67-19-IN/24
+    fecha: '2024-04-11'
+    fecha_registro_oficial: '2024-06-10'
+    registro_oficial: Edición Constitucional No. 374, 2024-06-10
+    accion: modulado
+    unidad: art-300
+    alcance: expresión
+    unidad_texto: frase “sin que el tenedor de las mismas acredite su legal importación o legítima adquisición en el país, dentro de las setenta y dos horas siguientes al requerimiento de la autoridad aduanera competente” del artículo 300
+    tipo_decision: constitucionalidad condicionada (interpretación conforme con parámetros de aplicación)
+    detalle: 'La frase sigue vigente. No presume la culpabilidad: la falta de acreditación en 72 horas es solo un primer indicio que habilita a la Fiscalía a iniciar la acción penal. Su constitucionalidad depende de que se respeten los parámetros a–d.'
+    texto_expulsado: ''
+    texto_modulacion: no configura per se una presunción de culpabilidad, sino que identifica un primer indicio que habilita a la Fiscalía General del Estado al inicio de la acción penal, No obstante, en observancia de los estándares establecidos en la sentencia 14-19-CN/20, la constitucionalidad de la disposición jurídica in examine dependerá, en igual medida, de que en la práctica procesal se respeten al menos los parámetros que se enuncian a continuación. a. Antes de transcurridas las 72 horas desde el requerimiento de la autoridad competente, no existirá el elemento de convicción normativo esencial para poder iniciar el ejercicio de la acción penal, en consecuencia, los presuntos sujetos activos del tipo no podrán ser procesados como si se tratase de un delito flagrante. b. Por su parte, la no presentación de la documentación que acredite la legal importación o legitima adquisición de la mercancía dentro de las 72 horas constituye per se un indicio, sin que la sola falta de presentación de dichos documentos pueda ser considerada como la verificación de todos los elementos del tipo penal ni los demás elementos dogmáticos del delito. Así tampoco, la falta de presentación de estos documentos por sí sola servirá para presumir el origen ilícito de la mercancía extranjera. La falta de esta documentación faculta a la Fiscalía a iniciar el ejercicio de la acción penal. c. Iniciado el ejercicio de la acción penal, la Fiscalía deberá probar todos los elementos objetivos y subjetivos del delito; especialmente le corresponde al titular de la acción penal demostrar que el presunto responsable haya sabido o debido saber que las mercancías extranjeras han sido o son objeto de los tipos a los que se refiere el capítulo quinto, sección sexta del COIP, “Delitos contra la administración aduanera”. d. Finalmente, el investigado o procesado en cualquier momento podrá presentar la documentación justifique la legal importación o legitima adquisición de la mercancía extranjera.
+    efectos_desde: no fijado en la sentencia; se infiere la regla general del art. 95 LOGJCC (hacia el futuro)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La sentencia analiza el texto del art. 300 reformado por la ley publicada en el R.O. Quinto Suplemento 525 de 27-VIII-2021, porque la frase impugnada se mantuvo tras la reforma (párrs. 10, 11 y 18). Es el texto que trae el corpus.
+  - sentencia: 106-20-IN/24
+    fecha: '2024-08-22'
+    fecha_registro_oficial: '2024-12-31'
+    registro_oficial: Edición Constitucional No. 467, 2024-12-31
+    accion: modulado
+    unidad: art-386
+    alcance: expresión
+    unidad_texto: 'artículo 386, párrafo tercero, numeral 1: extracto «que realice un servicio diferente para el que fue autorizado»'
+    tipo_decision: constitucionalidad condicionada
+    detalle: El extracto sigue vigente, pero solo es constitucional si el servicio de transporte que presta el conductor cuenta con una regulación que permita obtener la autorización.
+    texto_expulsado: ''
+    texto_modulacion: siempre que se entienda que el servicio de transporte de pasajeros o bienes que realice el conductor cuente con una regulación que prevea la posibilidad de obtener la respectiva autorización
+    efectos_desde: 'no especificado en la resolutiva (regla general: hacia el futuro)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 106-20-IN/24
+    fecha: '2024-08-22'
+    fecha_registro_oficial: '2024-12-31'
+    registro_oficial: Edición Constitucional No. 467, 2024-12-31
+    accion: inconstitucional
+    unidad: art-386
+    alcance: expresión
+    unidad_texto: 'artículo 386, párrafo tercero (sanción del numeral 1): «y retención del vehículo por el plazo mínimo de siete días»'
+    tipo_decision: inconstitucionalidad por omisión del plazo máximo, con texto sustitutivo (art. 129.2 LOGJCC)
+    detalle: 'La palabra «mínimo» se sustituye por «máximo»: la retención vehicular pasa a tener un techo de siete días.'
+    texto_expulsado: y retención del vehículo por el plazo mínimo de siete días
+    texto_modulacion: y retención del vehículo por el plazo máximo de siete días
+    efectos_desde: 'no especificado en la resolutiva (regla general: hacia el futuro)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La frase sustituida está en el encabezado del párrafo tercero, que es común a los numerales 1, 2 y 3. La resolutiva y el párr. 66 atan la sustitución al numeral 1, la norma impugnada, y no dicen si alcanza a los numerales 2 y 3. Si se edita el texto del corpus, la sustitución textual afectaría a los tres.
+  - sentencia: 18-11-IN/25
+    fecha: '2025-01-09'
+    fecha_registro_oficial: '2025-02-21'
+    registro_oficial: Edición Constitucional No. 511, 2025-02-21
+    accion: inconstitucional
+    unidad: art-386
+    alcance: numeral
+    unidad_texto: artículo 386, primer inciso, numeral 3 (exceso de velocidad fuera del rango moderado)
+    tipo_decision: inconstitucionalidad parcial por el fondo, aditiva (sin reducción de texto; la Corte añade una oración al numeral 3)
+    detalle: El exceso de velocidad fuera del rango moderado deja de tener pena privativa de libertad. Se mantienen la multa y la reducción de puntos, y la pena de tres días sigue para los numerales 1 y 2.
+    texto_expulsado: ''
+    texto_modulacion: 3. La o el conductor que con un vehículo automotor, exceda los límites de velocidad fuera del rango moderado, establecidos en el reglamento correspondiente. Esta contravención no será sancionada con pena privativa de la libertad.
+    efectos_desde: 'no consta en la resolutiva (regla general: hacia el futuro)'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La resolutiva numera dos veces «3.»: el primero es parte del texto añadido y el segundo es «Notifíquese».'
+  - sentencia: 22-20-CN/24
+    fecha: '2024-12-05'
+    fecha_registro_oficial: '2025-02-28'
+    registro_oficial: Edición Constitucional No. 518, 2025-02-28
+    accion: modulado
+    unidad: art-541
+    alcance: numeral
+    unidad_texto: numeral 3 del artículo 541 (en especial la frase «Dictada la sentencia, se interrumpirán estos plazos», enfatizada por la Corte en el párr. 30)
+    tipo_decision: constitucionalidad condicionada (consulta absuelta con interpretación conforme) y declaración de laguna estructural
+    detalle: La interrupción de la caducidad de la prisión preventiva por sentencia condenatoria no ejecutoriada no habilita mantenerla de forma indefinida. Hasta la reforma legal, los jueces aplican los criterios del decisorio 5 (plazo razonable, medidas alternativas).
+    texto_expulsado: ''
+    texto_modulacion: siempre y cuando se entienda que la interrupción de la caducidad de la prisión preventiva, producida con una sentencia condenatoria no ejecutoriada, no habilita a mantener a las personas privadas de su libertad bajo esa medida de manera indefinida
+    efectos_desde: desde la sentencia; criterios transitorios hasta la vigencia de la reforma del COIP
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El corpus (corte 2026-06-15) mantiene el texto consultado: no consta aún la reforma ordenada.'
+  - sentencia: 49-21-CN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-04-02'
+    registro_oficial: Edición Constitucional No. 15, 2025-04-02
+    accion: inconstitucional
+    unidad: art-536
+    alcance: expresión
+    unidad_texto: frase «tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia», que forma el último inciso del artículo 536 (el inciso tercero, agregado por el art. 89 de la ley publicada en el R.O.S. 107 de 24-XII-2019, según la nota 9)
+    tipo_decision: 'consulta de norma con efectos de control abstracto: inconstitucionalidad parcial por el fondo (igualdad)'
+    detalle: Se expulsa la prohibición absoluta de sustituir la prisión preventiva en casos de reincidencia; el juez debe valorar la sustitución caso a caso.
+    texto_expulsado: tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia
+    texto_modulacion: ''
+    efectos_desde: hacia el futuro, con efectos generales (art. 143.1 LOGJCC); favorabilidad cuando corresponda
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La frase sigue en el corpus. En el corpus el art. 536 es un solo párrafo y su redacción difiere de la versión que transcribe la sentencia («No cabe la sustitución en los delitos de peculado…», sin la referencia a penas superiores a cinco años): habría que revisar la vigencia del resto del artículo en el corpus.'
+  - sentencia: 129-21-IN/25
+    fecha: '2025-06-19'
+    fecha_registro_oficial: '2025-09-19'
+    registro_oficial: Edición Constitucional No. 78, 2025-09-19
+    accion: inconstitucional
+    unidad: art-294-1
+    alcance: expresión
+    unidad_texto: 'artículo 294.1: frase «y determinado como tal por la Contraloría General del Estado» del primer inciso y segundo inciso completo'
+    tipo_decision: inconstitucionalidad parcial (expulsión de las referencias al informe de la CGE) con efectos hacia el futuro
+    detalle: Se elimina el informe de la Contraloría como requisito de procedibilidad del delito de sobreprecios. El tipo penal y la pena se mantienen.
+    texto_expulsado: y determinado como tal por la Contraloría General del Estado | El informe de la Contraloría General del Estado que determina la existencia del sobreprecio en contratación pública, deberá ser otorgado por dicha entidad, en el plazo máximo de quince días contados a partir de la fecha de la solicitud efectuada por la o el fiscal.
+    texto_modulacion: Sobreprecios en contratación pública. - Las o los servidores públicos, las personas que actúen en virtud de una potestad estatal en alguna de las instituciones del Estado; o, los proveedores del Estado que realicen arbitrariamente los procesos de contratación pública con evidente y comprobado sobreprecio al precio ordinario establecido por el mercado, serán sancionados con pena privativa de libertad de cinco a siete años. Si la conducta prevista en el primer párrafo ha sido cometida aprovechándose de una declaratoria de emergencia o estado de excepción, serán sancionadas con el máximo de la pena.
+    efectos_desde: hacia el futuro (sin fecha en la resolutiva; publicación EC 78, 19-09-2025)
+    via: art. 294.1 agregado por la Ley Orgánica Reformatoria del COIP en materia Anticorrupción (R.O. 2S 392, 17-02-2021)
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La resolutiva no transcribe las frases expulsadas («las referencias al informe…»). texto_expulsado sale de comparar el texto impugnado (párr. 9) con la lectura que fija el párr. 80. La lectura del párr. 80 termina en «el máximo de la pena», mientras que el corpus y el texto de 2021 dicen «la pena prevista». No hay expulsión declarada de «prevista»; parece una transcripción. Recomiendo conservar «prevista».
+  - sentencia: 38-22-CN/25
+    fecha: '2025-10-08'
+    fecha_registro_oficial: '2025-12-02'
+    registro_oficial: Edición Constitucional No. 127, 2025-12-02
+    accion: modulado
+    unidad: art-439
+    alcance: artículo
+    unidad_texto: artículo 439 (Sujetos procesales)
+    tipo_decision: consulta absuelta con constitucionalidad condicionada de la aplicación (casos análogos)
+    detalle: La lista de sujetos procesales no impide que la propietaria del vehículo, responsable solidaria, impugne lo relativo a la reparación de las víctimas, aunque no la relación jurídico-penal.
+    texto_expulsado: ''
+    texto_modulacion: siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas
+    efectos_desde: no fijado (entre las partes y casos análogos)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 38-22-CN/25
+    fecha: '2025-10-08'
+    fecha_registro_oficial: '2025-12-02'
+    registro_oficial: Edición Constitucional No. 127, 2025-12-02
+    accion: modulado
+    unidad: art-654
+    alcance: inciso
+    unidad_texto: primer inciso del artículo 654 (Trámite del recurso de apelación)
+    tipo_decision: consulta absuelta con constitucionalidad condicionada de la aplicación (casos análogos)
+    detalle: La regla de que apelan «los sujetos procesales» se aplica permitiendo que la propietaria del vehículo apele lo relativo a la reparación de las víctimas.
+    texto_expulsado: ''
+    texto_modulacion: siempre que se permita la impugnación de la propietaria del vehículo respecto de circunstancias relacionadas al establecimiento de la reparación de las víctimas
+    efectos_desde: no fijado (entre las partes y casos análogos)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El párr. 60 dice «654 segundo inciso», pero la resolutiva y la sección 3 (párr. 16) dicen «inciso primero». Manda la resolutiva.
+  - sentencia: 28-23-IN/26
+    fecha: '2026-05-07'
+    fecha_registro_oficial: '2026-06-15'
+    registro_oficial: Edición Constitucional No. 257, 2026-06-15
+    accion: modulado
+    unidad: art-529-1
+    alcance: artículo
+    unidad_texto: artículo 529.1 (Identificación en caso de delito flagrante)
+    tipo_decision: constitucionalidad condicionada
+    detalle: 'La identificación física del aprehendido ante la comunidad y los medios solo es constitucional si: la pide fundamentadamente la Fiscalía; la acepta el juez de garantías penales con decisión motivada tras calificar la aprehensión; se justifica en un fin legítimo concreto; y se hace solo en calidad de aprehendido, sin sugerir culpabilidad.'
+    texto_expulsado: ''
+    texto_modulacion: 'la identificación física de la persona aprehendida ante la comunidad y ante los medios de comunicación solo será compatible con la Constitución cuando: i) sea solicitada fundamentadamente por la Fiscalía General del Estado; ii) sea aceptada mediante decisión motivada por el juez de garantías penales, una vez calificada la legalidad de la aprehensión; iii) se justifique su vinculación concreta con fines de investigación penal, protección de víctimas, recepción de información relevante, esclarecimiento de hechos conexos u otros fines constitucionalmente legítimos descritos en esta sentencia; y, iv) se realice única y exclusivamente en calidad de persona aprehendida, sin expresiones, formatos o actuaciones que sugieran culpabilidad, peligrosidad o responsabilidad penal antes de sentencia ejecutoriada.'
+    efectos_desde: no fijado en la resolutiva
+    via: art. 85 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral, que sustituyó el art. 529.1 del COIP
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 33-23-IN/26
+    fecha: '2026-08-27'
+    fecha_registro_oficial: '2026-10-02'
+    registro_oficial: Edición Constitucional No. 314, 2026-10-02
+    accion: inconstitucional
+    unidad: art-529
+    alcance: inciso
+    unidad_texto: párrafos agregados al artículo 529 por el art. 84 de la LRS (tras el inciso sobre la audiencia en 24 horas); el vicio está en el inciso final («hasta cuarenta y ocho horas posteriores a la aprehensión...»)
+    tipo_decision: inconstitucionalidad sustitutiva con efectos a futuro
+    detalle: Se suprime el plazo de 48 horas para zonas fronterizas de difícil acceso, que queda subsumido en «zonas de difícil acceso». Para caso fortuito o fuerza mayor la audiencia se hace dentro de 24 horas desde que se supera el impedimento, y el juez debe verificarlo.
+    texto_expulsado: |-
+      En los casos de aprehensiones en situación de flagrancia en zonas de difícil acceso o en altamar, la audiencia de calificación de flagrancia tendrá lugar dentro de las veinte y cuatro horas subsiguientes del arribo a un centro poblado o puerto seguro.
+      En este caso, el juzgador verificará que la intervención de los funcionarios aprehensores se haya dado en cumplimiento del plazo que razonablemente se requiere para su desplazamiento desde el lugar de aprehensión hasta el centro poblado o puerto seguro, con observancia de los derechos y garantías consagrados en la Constitución e instrumentos internacionales, conservando la escena del hecho tal como fue encontrada al momento de la intervención en lo que fuere posible, así como los indicios encontrados.
+      La audiencia oral se realizará hasta cuarenta y ocho horas posteriores a la aprehensión cuando esta se realice en zonas fronterizas de difícil acceso o en caso fortuito o fuerza mayor debidamente comprobados que imposibilite el traslado de la persona aprehendida.
+    texto_modulacion: |-
+      En los casos de aprehensiones en situación de flagrancia en zonas de difícil acceso o en altamar, la audiencia de calificación de flagrancia tendrá lugar dentro de las veinte y cuatro horas subsiguientes del arribo a un centro poblado o puerto seguro.
+      En caso fortuito o fuerza mayor debidamente comprobados que imposibilite el traslado de la persona aprehendida, la audiencia oral se realizará hasta en veinticuatro horas desde que se supere el caso fortuito o fuerza mayor.
+      En estos casos, el juzgador verificará que la intervención de los funcionarios aprehensores se haya dado en cumplimiento del plazo que razonablemente se requiere para su desplazamiento desde el lugar de aprehensión hasta el centro poblado, puerto seguro o desde que se supere el caso fortuito o fuerza mayor, con observancia de los derechos y garantías consagradas en la Constitución e instrumentos internacionales, conservando la escena del hecho tal como fue encontrada al momento de la intervención en lo que fuere posible, así como los indicios encontrados.
+    efectos_desde: a futuro, desde la publicación de la sentencia en el Registro Oficial
+    via: art. 84 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral (R.O. 279-1S, 29-03-2023), que agregó párrafos al art. 529 del COIP
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'Coincide salvo «consagradas» (corpus) / «consagrados» (Tabla 1). El primer párrafo agregado no cambia; cambian el segundo (reordenado, «En estos casos», «o desde que se supere...») y el último. El art. 529 fue sustituido por la disp. reformatoria segunda de la Ley Orgánica de Integridad Pública, declarada inconstitucional en su totalidad por la 52-25-IN/25: rige el texto de la LRS (párr. 35). Decisorio 4 (acreditación del caso fortuito) solo enfatiza, no es una modulación adicional.'
+  ley-de-companias:
+  - sentencia: 89-22-IN/26
+    fecha: '2026-07-09'
+    fecha_registro_oficial: '2026-07-30'
+    registro_oficial: Edición Constitucional No. 280, 2026-07-30
+    accion: modulado
+    unidad: art-317
+    alcance: artículo
+    unidad_texto: artículo 317
+    tipo_decision: constitucionalidad condicionada
+    detalle: 'El art. 317 sigue vigente con la interpretación obligatoria: la toma a cargo por el Estado de las acciones privadas de una compañía de economía mixta con plazo vencido se rige, en lo aplicable, por las normas de transformación, con derecho de separación de los accionistas privados y pago del valor de sus acciones.'
+    texto_expulsado: ''
+    texto_modulacion: siempre y cuando se interprete que la toma a cargo por parte del Estado de las acciones privadas de una compañía de economía mixta cuyo plazo de duración ha vencido, debe regirse, en lo aplicable, por las normas que regulan la transformación de una compañía, salvaguardando particularmente el derecho de separación de los accionistas privados y su correlativo derecho a recibir el pago del valor correspondiente a sus acciones.
+    efectos_desde: desde la sentencia (sin diferimiento)
+    via: ''
+    en_corpus: false
+    texto_corpus_coincide: sí
+    duda: 'El texto del art. 317 está en normas/ley-de-companias/texto.md (línea 785, sección «Compañía de economía mixta») y coincide con el transcrito en la sentencia (párr. 9), pero el archivo no tiene ancla art-317: sus anclas son solo disposicion-general-unica-N (el artículo cae bajo disposicion-general-unica-7). en_corpus=false se refiere a la falta del ancla, no del texto.'
+  ley-de-defensa-y-desarrollo-del-trabajador-autonomo-y-del-comerci:
+  - sentencia: 57-23-IN/24
+    fecha: '2024-09-12'
+    fecha_registro_oficial: '2024-11-08'
+    registro_oficial: Edición Constitucional No. 427, 2024-11-08
+    accion: inconstitucional
+    unidad: art-11
+    alcance: artículo
+    unidad_texto: artículo 11
+    tipo_decision: inconstitucionalidad por la forma y por el fondo; expulsión del ordenamiento
+    detalle: 'Se expulsa el artículo 11 (régimen especial de afiliación al IESS de trabajadores autónomos y comerciantes minoristas). Por la forma: se aprobó sin estudios actuariales; por el fondo: prestaciones sin fuente de financiamiento (arts. 34, 368 y 369 CRE). Los trabajadores autónomos pueden seguir afiliándose voluntariamente (párr. 55).'
+    texto_expulsado: Art. 11.- Seguridad Social. Las y los trabajadores autónomos y las y los comerciantes minoristas tendrán derecho a afiliarse al Instituto Ecuatoriano de Seguridad Social y gozarán a través de un régimen especial y gozarán de todos los beneficios que éste otorgue.
+    texto_modulacion: ''
+    efectos_desde: inmediatos a futuro (resolutiva 3)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El corpus (fuente base-consolidada) aún contiene el artículo expulsado.
+  ley-de-jubilacion-especial-de-los-trabajadores-de-la-industria-de:
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: inconstitucional
+    unidad: art-1
+    alcance: artículo
+    unidad_texto: artículo 1
+    tipo_decision: inconstitucionalidad por el fondo (arts. 34, 368 y 369 CRE), efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+    detalle: Se expulsa el derecho de jubilación especial. Solo lo conservan los grupos del párr. 100 hasta que se dicte la ley orgánica.
+    texto_expulsado: Art. 1.- Establécese [sic] en beneficio de los trabajadores de la industria del cemento, el derecho de jubilación especial a cargo del Instituto Ecuatoriano de Seguridad Social, una vez que hayan acreditado, por lo menos, trescientas imposiciones, cualquiera sea su edad.
+    texto_modulacion: ''
+    efectos_desde: inmediato hacia el futuro desde la sentencia (9-XI-2023), con ultractividad del párr. 100
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: inconstitucional
+    unidad: art-2
+    alcance: artículo
+    unidad_texto: artículo 2
+    tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+    detalle: Se expulsa el requisito de imposiciones exclusivamente en la industria del cemento (ultractividad del párr. 100).
+    texto_expulsado: Art. 2.- Las imposiciones a las que refiere el artículo 1 deberán provenir, exclusivamente, de las actividades ejercidas en la industria del cemento.
+    texto_modulacion: ''
+    efectos_desde: inmediato hacia el futuro, con ultractividad del párr. 100
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El corpus dice «deberá» y la sentencia «deberán».
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: inconstitucional
+    unidad: art-3
+    alcance: artículo
+    unidad_texto: artículo 3
+    tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro con ultractividad para beneficiarios determinados
+    detalle: Se expulsa la pensión del 100 % del último sueldo (ultractividad del párr. 100).
+    texto_expulsado: Art. 3.- Quienes se acojan al derecho de jubilación especial establecido en esta Ley, gozarán de una pensión mensual equivalente al ciento por ciento del último sueldo o salario que hubiere [sic] percibido.
+    texto_modulacion: ''
+    efectos_desde: inmediato hacia el futuro, con ultractividad del párr. 100
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El corpus dice «gozará» y la sentencia «gozarán».
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: modulado
+    unidad: art-4
+    alcance: artículo
+    unidad_texto: 'artículo 4 (fuente de financiamiento: dos centavos por kilo de cemento)'
+    tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+    detalle: Declarado inconstitucional, pero sigue vigente para no cortar el financiamiento de la prestación hasta que se apruebe la ley orgánica ordenada. Si no se cumple, se mantiene vigente (párr. 97.iii).
+    texto_expulsado: Art. 4.- Increméntase [sic] en dos centavos el precio ex-fábrica de cada kilo de cemento, cuyos valores, incluyendo la proporción correspondiente a la aplicación del impuesto existente a las Transacciones Mercantiles y Prestación de Servicios, se destinarán en su totalidad a financiar el beneficio de jubilación especial que se establece en esta Ley.
+    texto_modulacion: ''
+    efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 96.iii, 97, 102-103)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El corpus dice «Increméntese» (la sentencia, «Increméntase [sic]») y añade una nota editorial. No se pudo verificar si ya se aprobó la ley orgánica que activaría la expulsión.
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: modulado
+    unidad: art-5
+    alcance: artículo
+    unidad_texto: artículo 5 (agentes de retención)
+    tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+    detalle: Declarado inconstitucional, pero sigue vigente como fuente de financiamiento hasta la ley orgánica (párrs. 97.iii, 102-103).
+    texto_expulsado: Art. 5.- Las empresas que conforman la industria del cemento serán los agentes de retención del incremento establecido en el artículo 4 de esta Ley, debiendo remitir mensualmente al Instituto Ecuatoriano de Seguridad Social, la totalidad de los valores recaudados.
+    texto_modulacion: ''
+    efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 96.iii, 97, 102-103)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: No se pudo verificar si ya se aprobó la ley orgánica.
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: inconstitucional
+    unidad: art-6
+    alcance: artículo
+    unidad_texto: artículo 6
+    tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro
+    detalle: Se expulsa la regla de que la falta de reglamentación no impide el ejercicio del derecho.
+    texto_expulsado: Art. 6.- La falta de reglamentación no impedirá el ejercicio del derecho establecido en esta Ley.
+    texto_modulacion: ''
+    efectos_desde: inmediato hacia el futuro (párr. 98)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 56-21-IN/23
+    fecha: '2023-11-09'
+    fecha_registro_oficial: '2024-02-08'
+    registro_oficial: Edición Constitucional No. 311, 2024-02-08
+    accion: inconstitucional
+    unidad: disposicion-final-unica
+    alcance: artículo
+    unidad_texto: «ARTICULO FINAL» (prevalencia de la ley especial y vigencia)
+    tipo_decision: inconstitucionalidad por el fondo, efectos inmediatos hacia el futuro
+    detalle: Se expulsa el artículo final de la ley.
+    texto_expulsado: ARTICULO FINAL.- La presente Ley, por su carácter de especial, prevalecerá sobre las disposiciones legales que se le opongan y entrará en vigencia a partir de su publicación en el Registro Oficial.
+    texto_modulacion: ''
+    efectos_desde: inmediato hacia el futuro (párr. 98)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'En el corpus no tiene ancla propia: el texto cuelga del ancla art-6. El id canónico disposicion-final-unica es una convención; confirmar.'
+  ley-de-seguridad-publica-y-del-estado:
+  - sentencia: 28-23-IN/26
+    fecha: '2026-05-07'
+    fecha_registro_oficial: '2026-06-15'
+    registro_oficial: Edición Constitucional No. 257, 2026-06-15
+    accion: modulado
+    unidad: art-11
+    alcance: literal
+    unidad_texto: literal a) del artículo 11
+    tipo_decision: constitucionalidad condicionada
+    detalle: Toda intervención de las Fuerzas Armadas al amparo de este literal sobre protección interna, orden público o combate a la criminalidad se sujeta al art. 158 reformado de la CRE, sin habilitar una actuación ordinaria, autónoma, principal o sustitutiva de la Policía Nacional.
+    texto_expulsado: ''
+    texto_modulacion: dicha disposición será compatible con la Constitución siempre que se entienda y aplique de conformidad con el artículo 158 reformado de la Constitución. En consecuencia, cualquier intervención de las Fuerzas Armadas que, al amparo del artículo 13, se proyecte sobre tareas vinculadas con la protección interna, el mantenimiento del orden público o el combate a la criminalidad deberá sujetarse al procedimiento, presupuestos, límites materiales, límites temporales, controles constitucionales y estándares de excepcionalidad, complementariedad, subsidiariedad, proporcionalidad, razonabilidad, regulación y fiscalización previstos en el referido artículo 158, sin que pueda entenderse que dicha norma habilita una actuación ordinaria, autónoma, principal o sustitutiva de las Fuerzas Armadas respecto de las competencias constitucionales de la Policía Nacional.
+    efectos_desde: no fijado en la resolutiva
+    via: art. 13 de la Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales y la Seguridad Integral (R.O. 279-1S, 29-03-2023), que sustituyó el literal a) del art. 11 de la LSPE
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El texto de la reformatoria citado en la sentencia (párr. 12) empieza «a) Defensa nacional: Ente rector de la defensa nacional...»; el corpus omite «Defensa nacional:». El resto del literal coincide.'
+  ley-de-seguridad-social:
+  - sentencia: 72-24-IN/25
+    fecha: '2025-01-09'
+    fecha_registro_oficial: '2025-03-20'
+    registro_oficial: Edición Constitucional No. 2, 2025-03-20
+    accion: inconstitucional
+    unidad: art-28-1
+    alcance: artículo
+    unidad_texto: artículo 28.1 (De la elección), en el texto sustituido por el artículo 7 de la Ley Reformatoria
+    tipo_decision: 'inconstitucionalidad por la forma (arts. 135, 286 y 287 CRE: aumento del gasto público sin iniciativa presidencial ni estudio de factibilidad financiera); expulsión del ordenamiento'
+    detalle: Se expulsa el mecanismo de elección directa, organizada por el CNE, de los vocales del Consejo Directivo del IESS que representan a afiliados, jubilados y empleadores. La Corte reconoce que se genera un vacío normativo y ordena una reforma con financiamiento.
+    texto_expulsado: Artículo 28.1.- De la elección.- En el marco de los principios de participación, de igualdad y de inclusión, el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas, serán elegidos mediante elección directa a través de un registro electoral de la información que proporcione el Instituto Ecuatoriano de Seguridad Social al Consejo Nacional Electoral, de su base de datos. La elección del representante de los empleadores se realizará a través de un registro electoral segmentado, de la información que proporcione el Instituto Ecuatoriano de Seguridad Social al Consejo Nacional Electoral, de su base de datos del registro de empleadores. Este proceso electoral estará a cargo del Consejo Nacional Electoral conforme el Código de la Democracia. La elección de los miembros del Consejo Directivo del Instituto Ecuatoriano de Seguridad Social es de carácter unipersonal y resultarán electos los que obtengan la mayoría de los votos. El Consejo Nacional Electoral elaborará el reglamento de elecciones, y generará los padrones electorales conforme el número de electores y por género, distribuidos por provincias de acuerdo con el registro de empleadores y el vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas. Los registros electorales deberán ser proporcionados por el Director General del Instituto Ecuatoriano de Seguridad Social de manera actualizada y obligatoria, que deberá ser contrastada con las bases de datos de Registro Civil, Servicio de Rentas Internas, y el ente rector de registro de datos públicos. En los casos, en los que una persona pertenezca a más de un registro; afiliado con relación de dependencia, afiliado sin relación de dependencia, jubilado, o empleador agremiado, autónomos e independientes, corresponde que éste defina, conforme su voluntad, el sector en el que votará. El Consejo Nacional Electoral (CNE) determinará en el reglamento respectivo la normativa secundaria necesaria. El costo operativo del proceso electoral para elegir a los miembros del Consejo Directivo del Instituto Ecuatoriano de Seguridad Social será elaborado por el Consejo Nacional Electoral, el mismo que será enviado al Ministerio de Economía y Finanzas con cargo al Presupuesto General del Estado. Los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas que tengan interés en participar como candidatos para integrar el Consejo Directivo del Instituto Ecuatoriano de Seguridad Social deberán ser previamente calificados por la Superintendencia de Bancos. Una vez calificados deberán presentar el respaldo del dos por ciento (2%), del registro electoral al que corresponda conforme los formularios proporcionados por el Consejo Nacional Electoral, lo mismo se realizará en el caso de los empleadores. No podrán ser candidatas las personas que tengan conflicto de intereses con el sistema financiero y quienes estén impedidos de ejercer cargo público. El sufragio es voluntario, para la elección del vocal que represente a los afiliados en relación de dependencia públicos y privados; los afiliados sin relación de dependencia y las personas jubiladas; y, para la elección del vocal en representación de los empleadores al Consejo Directivo del Instituto Ecuatoriano de Seguridad Social. La logística del proceso electoral será coordinada entre el Instituto Ecuatoriano de Seguridad Social y el Consejo Nacional Electoral.
+    texto_modulacion: ''
+    efectos_desde: general hacia el futuro (párr. 63), sin diferimiento (párr. 60)
+    via: art. 7 de la Ley Reformatoria a la Ley de Seguridad Social y a la Ley del Banco del Instituto Ecuatoriano de Seguridad Social (R.O. Suplemento 605, 22-VII-2024), que sustituyó el texto del art. 28.1 de la LSS
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La sentencia transcribe «serán elegidos [sic]»; el «[sic]» es anotación de la Corte y se omite. El corpus coincide con el texto sustituido en todos sus incisos. La sentencia no dice que reviva el texto anterior del art. 28.1: habla de vacío normativo (párr. 60).'
+  ley-del-deporte-educacion-fisica-y-recreacion:
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-15
+    alcance: artículo
+    unidad_texto: artículo 15 (texto sustituido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Cae la redacción del art. 15 dada por el Decreto-ley (Sociedades Anónimas Deportivas, prohibición de facilitar el lavado de activos); por la retroactividad vuelve el texto previo, que el corpus conserva como art-15-2.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 (Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos) sustituyó el art. 15
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: 'La atribución al DL 477 sale de la nota editorial del corpus (auto de admisión de 94-24-IN), no de la sentencia. La vuelta del texto previo (art-15-2: «Las organizaciones que contemple esta Ley son entidades de derecho privado sin fines de lucro con finalidad social y pública…») es consecuencia de la retroactividad, no frase literal de la resolutiva.'
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-16-1
+    alcance: artículo
+    unidad_texto: artículo 16.1 (añadido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 añadió el art. 16.1
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: Atribución tomada de la nota editorial del corpus («el texto antes de la reforma del Decreto Ley 477 no contenía el artículo que antecede»), no de la sentencia.
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-16-2
+    alcance: artículo
+    unidad_texto: artículo 16.2 (añadido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 añadió el art. 16.2
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-16-3
+    alcance: artículo
+    unidad_texto: artículo 16.3 (añadido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 añadió el art. 16.3
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-16-4
+    alcance: artículo
+    unidad_texto: artículo 16.4 (añadido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Artículo añadido por el Decreto-ley (Sociedades Anónimas Deportivas, S.A.D.); queda expulsado con efecto retroactivo.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 añadió el art. 16.4
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+  - sentencia: 94-24-IN/25
+    fecha: '2025-01-23'
+    fecha_registro_oficial: '2025-03-27'
+    registro_oficial: Edición Constitucional No. 8, 2025-03-27
+    accion: inconstitucional
+    unidad: art-16-5
+    alcance: artículo
+    unidad_texto: artículo 16.5 (añadido por el Decreto-ley 477)
+    tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+    detalle: Artículo añadido por el Decreto-ley (liga profesional); queda expulsado con efecto retroactivo.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+    via: Decreto-ley 477 añadió el art. 16.5
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+  ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar:
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: inconstitucional
+    unidad: art-16
+    alcance: artículo
+    unidad_texto: artículo 16
+    tipo_decision: inconstitucionalidad por el fondo (intangibilidad de derechos laborales), efectos hacia el futuro
+    detalle: Se expulsan los acuerdos de preservación de fuentes de trabajo.
+    texto_expulsado: Artículo 16.- De los acuerdos de preservación de fuentes de trabajo. - Los trabajadores y empleadores podrán, de común acuerdo, modificar las condiciones económicas de la relación laboral con la finalidad de preservar las fuentes de trabajo y garantizar estabilidad a los trabajadores. […] Si el juez presume la existencia de un delito vinculado a la celebración del acuerdo, lo dará a conocer a la Fiscalía General del Estado para las investigaciones y acciones correspondientes.
+    texto_modulacion: ''
+    efectos_desde: hacia el futuro (párr. 379)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: inconstitucional
+    unidad: art-17
+    alcance: inciso
+    unidad_texto: primer inciso del artículo 17
+    tipo_decision: inconstitucionalidad por el fondo, efectos hacia el futuro
+    detalle: Se expulsa la sanción por incumplir el acuerdo de preservación. El segundo inciso (indemnización x1.5 por fuerza mayor invocada injustificadamente) queda vigente.
+    texto_expulsado: Cualquiera de las partes de la relación laboral que incumpla con el acuerdo será sancionada de conformidad con lo dispuesto en el Código del Trabajo y demás normativa vigente.
+    texto_modulacion: ''
+    efectos_desde: hacia el futuro (párr. 379)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: En el corpus el art. 17 es un solo párrafo; el «primer inciso» es su primera oración.
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: inconstitucional
+    unidad: art-18
+    alcance: artículo
+    unidad_texto: artículo 18
+    tipo_decision: inconstitucionalidad por el fondo, efectos hacia el futuro
+    detalle: Se expulsan las condiciones mínimas de validez de los acuerdos de preservación.
+    texto_expulsado: 'Artículo 18.- Condiciones mínimas para la validez de los acuerdos. - Las condiciones mínimas para la validez de los acuerdos serán las siguientes: […] Durante la duración del acuerdo, el uso doloso de recursos de la empresa a favor de sus accionistas o administradores será considerado causal de quiebra fraudulenta y dará lugar a la anulación del acuerdo y a la sanción establecida por el Código Orgánico Integral Penal.'
+    texto_modulacion: ''
+    efectos_desde: hacia el futuro (párr. 379)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'Variantes menores: el corpus dice «en favor de … administradores, será» y la sentencia «a favor de … administradores será».'
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: inconstitucional
+    unidad: art-19
+    alcance: expresión
+    unidad_texto: frase «o si la terminación se da por decisión unilateral del empleador» del penúltimo inciso del artículo 19 (contrato especial emergente)
+    tipo_decision: inconstitucionalidad parcial por el fondo, efectos hacia el futuro
+    detalle: Ante la terminación unilateral y anticipada del contrato especial emergente por el empleador rigen las reglas generales del Código del Trabajo, incluida la indemnización por despido intempestivo (párr. 254).
+    texto_expulsado: o si la terminación se da por decisión unilateral del empleador
+    texto_modulacion: ''
+    efectos_desde: hacia el futuro (párr. 379)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El texto real sigue «…del empleador o trabajador antes del plazo indicado». La resolutiva y el párr. 379 expulsan solo «o si la terminación se da por decisión unilateral del empleador», mientras que el párr. 254 cita «o si la terminación se da por decisión unilateral del empleador antes del plazo indicado». La expulsión literal deja suelto «o trabajador antes del plazo indicado»; se usa la literal de la resolutiva. Por unidad normativa cae también el art. 17 del Reglamento (fuera de alcance).
+  - sentencia: 36-22-CN/26
+    fecha: '2026-05-14'
+    fecha_registro_oficial: '2026-06-15'
+    registro_oficial: Edición Constitucional No. 257, 2026-06-15
+    accion: modulado
+    unidad: art-19
+    alcance: artículo
+    unidad_texto: artículo 19 (regla de terminación del contrato especial emergente por cumplimiento del plazo máximo de un año)
+    tipo_decision: consulta absuelta con interpretación conforme (control concreto, efectos inter partes y para casos análogos)
+    detalle: Si al vencer el plazo la trabajadora está embarazada o en lactancia, se extiende el contrato hasta el fin de la lactancia, sin volverlo indefinido, o se usa otra modalidad con continuidad y condiciones iguales o mejores.
+    texto_expulsado: ''
+    texto_modulacion: 'requiere de una interpretación conforme a la Constitución. Esto es que, en atención a la protección laboral y reforzada de las mujeres embarazadas y en periodo de lactancia, así como los derechos relacionados (en particular, artículos 43, 331 y 332 de la CRE), corresponde: i) la extensión del contrato laboral hasta que finalice el periodo de lactancia, sin que esto implique dar el carácter de estabilidad indefinida al contrato especial emergente; o, ii) que se acuda a otras modalidades de contratación que garantice continuidad y las mismas o mejores condiciones laborales de cargo o remuneración hasta la culminación del periodo de lactancia. Esto en el siguiente supuesto fáctico: cuando la terminación se realizó por cumplimiento del plazo, y la persona trabajadora se encuentra en estado de embarazo o en periodo de lactancia.'
+    efectos_desde: no fijado (caso concreto y casos análogos)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'La sentencia no individualiza un inciso: la regla juzgada combina el inciso segundo (plazo máximo de un año) y el de terminación al vencer el plazo; se mantiene «artículo».'
+  ley-organica-de-gestion-de-la-identidad-y-datos-civiles:
+  - sentencia: 6-17-IN/25
+    fecha: '2025-12-04'
+    fecha_registro_oficial: '2026-03-09'
+    registro_oficial: Edición Constitucional No. 176, 2026-03-09
+    accion: modulado
+    unidad: art-37
+    alcance: inciso
+    unidad_texto: segundo inciso del artículo 37
+    tipo_decision: inconstitucionalidad por el fondo con efectos diferidos (sin plazo), condicionada a la emisión de una regulación legislativa
+    detalle: El segundo inciso, que fija el orden de los apellidos solo al momento de la inscripción, es incompatible con el derecho a la identidad de NNA (arts. 45 y 66.28 CRE). Sigue vigente hasta que la Asamblea regule la posibilidad de modificar el orden de los apellidos de NNA; entonces opera la inconstitucionalidad.
+    texto_expulsado: El padre y la madre de común acuerdo, podrán convenir el orden de los apellidos al momento de la inscripción. El orden de los apellidos que la pareja haya escogido para el primer hijo regirá para el resto de la descendencia de este vínculo.
+    texto_modulacion: difiere los efectos de esta decisión hasta que la Asamblea Nacional emita una regulación que garantice que, una vez realizado el registro de nacimiento, las niñas, niños y adolescentes cuenten con la posibilidad, bajo razones justificadas, de modificar el orden de sus apellidos de acuerdo con la evolución de sus facultades y su desarrollo integral.
+    efectos_desde: diferido hasta que la Asamblea Nacional emita la regulación que permita a NNA modificar el orden de sus apellidos (párr. 110); sin plazo en la resolutiva
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: La resolutiva dice «artículo 37», pero el problema jurídico (párrs. 52 y 59), la conclusión (párr. 80) y los efectos (párrs. 108 y 110) limitan la inconstitucionalidad al segundo inciso; se registra como inciso. El corpus dice «convenir cambiar el orden» y la sentencia transcribe «convenir el orden» (párr. 9). Se clasifica como modulado porque la disposición sigue vigente mientras dure el diferimiento; si se prefiere la etiqueta literal de la resolutiva, sería «inconstitucional con efectos diferidos».
+  - sentencia: 4-24-CN/26
+    fecha: '2026-02-05'
+    fecha_registro_oficial: '2026-03-25'
+    registro_oficial: Edición Constitucional No. 183, 2026-03-25
+    accion: modulado
+    unidad: art-94
+    alcance: inciso
+    unidad_texto: inciso del artículo 94 que empieza «Voluntariamente, al cumplir la mayoría de edad y por una sola vez…» (requisito de mayoría de edad para rectificar la mención de sexo o género); en el corpus es el párrafo que sigue a la lista de 17 numerales y al párrafo sobre la fotografía
+    tipo_decision: 'consulta de norma: inconstitucionalidad de la aplicación en un supuesto fáctico definido, con efectos inter partes y para casos análogos (art. 143.2 LOGJCC)'
+    detalle: El requisito de mayoría de edad no puede aplicarse a una persona adolescente que pide la rectificación acompañada de sus representantes legales y con informes psicosociales que acrediten madurez suficiente; en esos casos el Registro Civil debe proceder al cambio. El texto no se expulsa.
+    texto_expulsado: ''
+    texto_modulacion: 'La aplicación de la regla normativa que establece el requisito de mayoría de edad para la rectificación del dato relativo a la identidad de género, reproducida en los artículos 94 de la LOGIDC y 32 del Reglamento, resulta inconstitucional en el siguiente supuesto fáctico: i) cuando la solicitud de rectificación de la mención del género en los documentos de identidad es presentada por una persona adolescente; ii) con el acompañamiento de sus representantes legales, y, iii) se encuentra respaldada por informes psicosociales que acreditan, a partir de una evaluación individualizada, que cuenta con un grado suficiente de madurez para adoptar decisiones libres, informadas y voluntarias en relación con su identidad de género. […] En consecuencia, ante solicitudes de rectificación de la mención del género presentadas por personas adolescentes ante el Registro Civil, procederá el cambio del dato bajo los siguientes requisitos concurrentes: el acompañamiento de sus representantes legales y el respaldo de informes psicosociales provenientes de profesionales acreditados o de órganos técnicos públicos competentes que sean considerados por dicha autoridad administrativa de conformidad con lo dispuesto en la sección 6 supra.'
+    efectos_desde: sin fecha en la resolutiva; rige desde la sentencia para el caso concreto y casos análogos (art. 143.2 LOGJCC)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El inciso siguiente del mismo artículo dice que el ejercicio de este derecho «en ningún caso podrá estar condicionado a la presentación de un informe médico o psicológico»; la regla para adolescentes exige informes psicosociales, y la sentencia no aclara cómo se articula. El índice del corpus clasifica la ley como ley-ordinaria aunque es orgánica. El art. 32 del Reglamento también queda alcanzado, pero es reglamento: fuera de alcance.'
+  - sentencia: 4-23-IN/26
+    fecha: '2026-08-27'
+    fecha_registro_oficial: '2026-11-23'
+    registro_oficial: Edición Constitucional No. 341, 2026-11-23
+    accion: modulado
+    unidad: art-94
+    alcance: numeral
+    unidad_texto: numeral 17 del artículo 94
+    tipo_decision: inconstitucionalidad aditiva con efectos diferidos (por conexidad)
+    detalle: El dato «Condición de discapacidad y porcentaje» se omite de la cédula si el titular o su representante pidió expresamente ocultarlo. El resto del art. 94 no cambia (nota 37).
+    texto_expulsado: ''
+    texto_modulacion: 17. Condición de discapacidad y porcentaje, salvo que el titular, de forma directa o a través de su representante legal, haya manifestado de forma expresa su voluntad de ocultar del documento dicha información.
+    efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: Rango de ley en cualquier caso; normas/_indice.tsv clasifica la ley como ley-ordinaria aunque su título dice Orgánica (R.O. 684-2S, 04-02-2016).
+  ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud:
+  - sentencia: 22-19-IN/25
+    fecha: '2025-01-24'
+    fecha_registro_oficial: '2025-04-15'
+    registro_oficial: Edición Constitucional No. 23, 2025-04-15
+    accion: modulado
+    unidad: art-47
+    alcance: artículo
+    unidad_texto: artículo 47 (Capítulo VIII, Reformas a la Ley del Anciano)
+    tipo_decision: reviviscencia prima facie sin efectos jurídicos (acápite 8, párrs. 53-54), consecuencia de la inconstitucionalidad por la forma de la derogatoria novena de la LOPAM
+    detalle: Al caer la derogatoria novena, el art. 47 volvería a entrar en vigencia prima facie, pero no surte efectos porque reformaba el art. 14 de la Ley del Anciano de 1991, derogada por la derogatoria primera de la LOPAM (no impugnada). La exoneración sigue en el art. 14 de la LOPAM (párr. 55). La sentencia transcribe el texto del art. 47 en el párr. 28.
+    texto_expulsado: ''
+    texto_modulacion: 'Una vez que se ha verificado la inconstitucionalidad por la forma de las normas impugnadas, esta Corte encuentra importante aclarar los efectos de esta decisión. Esta declaratoria de inconstitucionalidad implica que tanto el artículo 47 de la Ley de Incentivos como el artículo 5 de la Ley de Finanzas, derogados por las normas impugnadas, prima facie, volverían a entrar en vigencia. No obstante, se verifica que las normas antedichas realizaron modificaciones a la Ley del Anciano de 1991. Tales reformas no surten efectos en el plano jurídico puesto que la Ley del Anciano de 1991 fue derogada por la disposición derogatoria primera de la Ley Orgánica de las Personas Adultas Mayores al disponer lo siguiente: “[d]eróguese la Ley del Anciano No. 127, publicada en el Registro Oficial No. 806 de 6 de noviembre de 1991”; la misma que no ha sido impugnada.'
+    efectos_desde: a futuro, desde la sentencia (decisorio 2 y párr. 51; publicada en la Edición Constitucional 23 del R.O., 15-IV-2025)
+    via: Disposición derogatoria novena de la LOPAM (interpretada por el art. 58 de la Ley Orgánica de Simplificación y Progresividad Tributaria, R.O. 111-S, 31-XII-2019), declarada inconstitucional; derogaba el Capítulo VIII (art. 47)
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: 'La Corte declara que el artículo «prima facie, volvería a entrar en vigencia», pero que no surte efectos en el plano jurídico: la nota del corpus «(Derogado por el Art. 58 de la Ley s/n…)» deja de ser exacta y el artículo no tiene efecto práctico. El corpus no tiene el texto del art. 47 (solo la nota de derogación). El que revive prima facie lo transcribe la sentencia en el párr. 28: «Artículo 47. – Sustitúyase el inciso primero del artículo 14 por el siguiente: “Toda persona mayor de sesenta y cinco años de edad y con ingresos mensuales estimados en un máximo de cinco remuneraciones básicas unificadas o que tuviere un patrimonio que no exceda de quinientas remuneraciones básicas unificadas, estará exonerada del pago de impuestos fiscales y municipales. En cuanto a los impuestos administrados por el Servicio de Rentas Internas se estará a lo dispuesto en la ley”». La sentencia no se pronuncia sobre el art. 58 de la Ley de Simplificación (norma interpretativa de la derogatoria expulsada), que sigue en el corpus. La acción «modulado» es la más cercana del esquema; no se retira texto.'
+  ley-organica-de-integridad-publica:
+  - sentencia: 52-25-IN/25
+    fecha: '2025-09-26'
+    fecha_registro_oficial: '2025-10-03'
+    registro_oficial: Edición Constitucional No. 96, 2025-10-03
+    accion: inconstitucional
+    unidad: null
+    alcance: ley
+    unidad_texto: la ley en su totalidad
+    tipo_decision: inconstitucionalidad por la forma (unidad de materia, publicidad y deliberación, trámite de urgencia económica), total, con efectos hacia el futuro y retroactivos en segmentos puntuales
+    detalle: La LOIP se expulsa completa. Rige hacia el futuro, salvo retroactividad en las reformas penales y de ejecución de penas, las reformas al CONA (restablecer el estándar previo) y las actuaciones de movilidad humana hechas al amparo de reglas LOIP.
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: desde la publicación de la sentencia en el R.O. (hacia el futuro); retroactivo solo en los tres segmentos de la resolutiva 2
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: 'El corpus todavía contiene la LOIP como norma propia aunque fue expulsada. Verificación C09 de los cuerpos reformados (arts. 5 y 6 y reformatorias primera a décimo octava) con un cruce automático de ventanas de texto de la LOIP contra todos los normas/*/texto.md, separando lo que ya existía en la versión 03-2025 (otras_fuentes) y buscando el resto en _descargas/lit/ro_*.txt: (a) texto previo, no introducido por la LOIP: COIP (arts. 268, 272, 277, 360 y otros; testigos de que la LOIP no está: el art. 61 conserva «Procede en delitos sancionados con pena privativa de libertad mayor a cinco años» y no «Procede en todos los delitos…»; no existen arts. 61.1 ni 633.1; no aparecen «colaborar eficazmente» como núm. 8 del art. 45 (solo el núm. 6 previo), «Indulto presidencial con efecto diferido» (art. 72), «o la entidad rectora del Sistema Nacional de Inteligencia» (art. 480), «calificar la actuación de la o el Fiscal» (art. 529) ni «pertenencia a grupos armados organizados» (arts. 698-699)), CONA (arts. 331, 342, 343, 385…; el art. 331 sigue con «noventa días»; sin «ciento ochenta»), LOSEP (no existe art. 80.1 ni «deficiencia laboral grave»; sin el inciso final del art. 10 sobre extranjeros), LOCGE (fuente 03-2025, sin art. 57.1), COA (sin el inciso final del art. 45; ninguna mención de «integridad pública»), COGEP salvo arts. 146, 326 y 327, Código Tributario art. 22, COPLAFIP, LOEP, LOTTTSV art. 30.3-A (su lit. e) dice «evitar mecanismos de enriquecimiento injustificado», no la redacción LOIP), LOFL, COESCCI; el COFJ del corpus está cortado en el R.O. 64-5S (20-VI-2025), anterior a la LOIP. (b) texto que coincide con la LOIP pero fue re-promulgado por leyes posteriores a la sentencia, así que no lo alcanza: LOSNCP (arts. 1, 3, 5, 7-10, 12, 13, 17, 19-22, 30, 35, 37, 38, 42, 43, 46-48, 50, 51, 61-63, 65, 66, 68-70, 81, 82, 84, 86, 87, generales novena a décimo segunda y transitorias; su transitoria primera menciona contratos «al amparo de la Ley Orgánica de Integridad Pública») y COGEP arts. 146, 326 (lit. e, en el corpus «ocupaciones temporales», como roconf1, no «forzosas» como la LOIP) y 327, por la Ley Orgánica Reformatoria a la LOSNCP (roconf1; fuentes/leyes-2024-2026.csv: «R.O. No. 141, Séptimo Suplemento, de 08-10-2025», con fe de erratas; la cabecera de su OCR dice «Cuarto Suplemento Nº 140», martes 7 de octubre de 2025); COMYF (arts. 13-26, 33, 36, 38, 57.2, transitoria quincuagésima tercera) por la Ley Orgánica Reformatoria del COMYF, R.O. 142-6S, 13-X-2025 (ro_20); LOMH (arts. 68, 141.3, 143, 144, 144.2, 147) por la Ley Orgánica Reformatoria a la LOMH, R.O. 151-7S, 24-X-2025; en la LOMH, además, el art. 64 núm. 5 conserva «en el Ecuador» y el inciso de los cuarenta años del art. 141 dice «deportación o expulsión por grave conmoción interna originada en el ámbito de seguridad» (redacción de la R.O. 151-7S), no «deportación en conflicto armado interno» (LOIP). Las ventanas que solo aparecían en la LOIP se revisaron a mano en el OCR de roconf1 y ro_20 y resultaron ruido de OCR (guiones, numerales, palabras pegadas). (c) texto de la LOIP en el corpus sin re-promulgación: no se encontró ninguno con el cruce de ventanas de 60-90 caracteres ni con los testigos citados; el método puede no detectar cambios de una sola palabra o cifra en artículos no revisados a mano. Derogatorias de la LOIP: siguen en el corpus LOSEP art. 89, Ley de Hidrocarburos art. 5, Ley de Seguridad Social art. 109, Servicio Exterior arts. 168 y 177 y COMYF arts. 25.2, 47.1 a 47.8 (cada ancla comprobada) y 52; no están LOSNCP arts. 22.1 y 59.1 ni COIP art. 699.1 (este lo había agregado la LOSN, también expulsada). La sentencia no se pronuncia sobre la reviviscencia de lo derogado por la LOIP.'
+  ley-organica-de-las-personas-adultas-mayores:
+  - sentencia: 22-19-IN/25
+    fecha: '2025-01-24'
+    fecha_registro_oficial: '2025-04-15'
+    registro_oficial: Edición Constitucional No. 23, 2025-04-15
+    accion: inconstitucional
+    unidad: disposicion-derogatoria-novena
+    alcance: disposición
+    unidad_texto: 'disposición derogatoria novena (interpretada por el art. 58 de la Ley de Simplificación y Progresividad Tributaria: deroga única y exclusivamente el Capítulo VIII, Reformas a la Ley del Anciano, de la Ley Orgánica de Incentivos a la Producción y Prevención del Fraude Fiscal)'
+    tipo_decision: inconstitucionalidad por la forma (falta de iniciativa presidencial en materia tributaria, art. 135 CRE)
+    detalle: Se expulsa la derogatoria novena con efectos a futuro. La reviviscencia del art. 47 de la Ley de Incentivos no tiene efecto práctico porque esa norma reformaba la Ley del Anciano, ya derogada.
+    texto_expulsado: Novena. - Deróguese la Ley sin número, publicada en el Registro Oficial No. 405 de 29 de diciembre de 2014.
+    texto_modulacion: ''
+    efectos_desde: a futuro, desde la sentencia (no se fija fecha distinta)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: En texto.md la disposición existe bajo «## Disposiciones» pero sin ancla propia (no hay <a id="disposicion-derogatoria-novena">); la nota de interpretación aparece truncada en el corpus.
+  - sentencia: 22-19-IN/25
+    fecha: '2025-01-24'
+    fecha_registro_oficial: '2025-04-15'
+    registro_oficial: Edición Constitucional No. 23, 2025-04-15
+    accion: inconstitucional
+    unidad: disposicion-derogatoria-decima
+    alcance: disposición
+    unidad_texto: 'disposición derogatoria décima (interpretada por el art. 59 de la Ley de Simplificación y Progresividad Tributaria: deroga única y exclusivamente el art. 5 de la Ley Orgánica para el Equilibrio de las Finanzas Públicas)'
+    tipo_decision: inconstitucionalidad por la forma (falta de iniciativa presidencial en materia tributaria, art. 135 CRE)
+    detalle: Se expulsa la derogatoria décima con efectos a futuro. La reviviscencia del art. 5 de la Ley de Finanzas Públicas no tiene efecto práctico porque esa norma reformaba la Ley del Anciano, ya derogada.
+    texto_expulsado: Décima. - Deróguese la Ley sin número, publicado [sic] en el Registro Oficial No. 744 de 29 de abril de 2016.
+    texto_modulacion: ''
+    efectos_desde: a futuro, desde la sentencia (no se fija fecha distinta)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'Igual que la novena: en el corpus no tiene ancla propia y la nota está truncada.'
+  ley-organica-de-las-personas-con-discapacidad:
+  - sentencia: 4-23-IN/26
+    fecha: '2026-08-27'
+    fecha_registro_oficial: '2026-11-23'
+    registro_oficial: Edición Constitucional No. 341, 2026-11-23
+    accion: modulado
+    unidad: art-110
+    alcance: inciso
+    unidad_texto: artículo 110, inciso primero
+    tipo_decision: inconstitucionalidad aditiva con efectos diferidos
+    detalle: Se añade que la condición, tipo o nivel de discapacidad no consta en la cédula si el titular o su representante pide expresamente ocultarla. El inciso segundo no cambia.
+    texto_expulsado: ''
+    texto_modulacion: Art. 110.- Procedimiento de acreditación.- Una vez realizada la calificación de la discapacidad y el registro por parte de la unidad competente, el ente rector del Sistema Nacional de Salud remitirá la información a la Dirección General de Registro Civil, Identificación y Cedulación, para que se incluya en la cédula de identidad la condición de discapacidad, su tipo o nivel, salvo que el titular, de forma directa o a través de su representante legal, manifieste de forma expresa su voluntad de ocultar del documento dicha información. Las personas con discapacidad residentes en el exterior que han sido acreditadas, podrán solicitar su retorno al país, donde recibirán el apoyo económico y social de conformidad con el reglamento de esta Ley.
+    efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 4-23-IN/26
+    fecha: '2026-08-27'
+    fecha_registro_oficial: '2026-11-23'
+    registro_oficial: Edición Constitucional No. 341, 2026-11-23
+    accion: modulado
+    unidad: art-111
+    alcance: inciso
+    unidad_texto: artículo 111, segunda oración («Así mismo es el único documento requerido para todo trámite en los sectores público y privado»)
+    tipo_decision: inconstitucionalidad aditiva con efectos diferidos (por conexidad)
+    detalle: 'Se añade una excepción: si la información fue ocultada a pedido del titular, este acredita su condición mediante el mecanismo alternativo del Registro Civil.'
+    texto_expulsado: ''
+    texto_modulacion: Art. 111.- Documento habilitante.- La cédula de identidad que acredite la condición de discapacidad, de acuerdo con la calificación y el registro correspondiente, es suficiente para acogerse a los derechos y medidas de acción afirmativa de esta Ley. Así mismo es el único documento requerido para todo trámite en los sectores público y privado, salvo que la información sobre discapacidad haya sido ocultada por solicitud del titular o de su representante legal, en cuyo caso podrá acreditar su condición mediante el mecanismo alternativo implementado por la Dirección General del Registro Civil, Identificación y Cedulación. El certificado de votación no será exigido para ningún trámite público o privado.
+    efectos_desde: diferido 6 meses desde la publicación de la sentencia en el R.O.
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  ley-organica-de-movilidad-humana:
+  - sentencia: 13-17-IN/24
+    fecha: '2024-12-19'
+    fecha_registro_oficial: '2025-02-13'
+    registro_oficial: Edición Constitucional No. 508, 2025-02-13
+    accion: inconstitucional
+    unidad: art-144
+    alcance: inciso
+    unidad_texto: artículo 144, inciso segundo
+    tipo_decision: inconstitucionalidad por el fondo con expulsión del inciso y orden de reforma legislativa en dos años
+    detalle: Se expulsa el inciso que atribuye a la misma autoridad de control migratorio iniciar, sustanciar y resolver la deportación (falta de separación entre función instructora y sancionadora, párrs. 300-301).
+    texto_expulsado: La autoridad de control migratorio será la competente para iniciar, sustanciar y resolver el procedimiento administrativo para la deportación, de conformidad con la Ley.
+    texto_modulacion: ''
+    efectos_desde: según la resolutiva, inmediato y sin diferimiento (ver duda)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). El corpus aún tiene el inciso segundo expulsado y, a continuación, un inciso nuevo que ordena que cada fase la ejecuten distintos funcionarios: es la respuesta legislativa. Hay que verificar si la reforma de 2025 volvió a promulgar el inciso segundo o si el corpus simplemente no lo retiró. Además, el párr. 303 habla de diferir los efectos al expulsar «los referidos incisos», en plural. La resolutiva solo difiere la del Reglamento.'
+  - sentencia: 13-17-IN/24
+    fecha: '2024-12-19'
+    fecha_registro_oficial: '2025-02-13'
+    registro_oficial: Edición Constitucional No. 508, 2025-02-13
+    accion: modulado
+    unidad: art-108
+    alcance: inciso
+    unidad_texto: artículo 108, inciso final (tercer inciso de la versión juzgada)
+    tipo_decision: 'inconstitucionalidad aditiva: se añade texto al inciso final'
+    detalle: La revocatoria de la protección internacional por condena queda limitada a delitos graves que constituyan una amenaza para la comunidad del país (párrs. 434-439). Se añaden «grave» y «y que constituya una amenaza para la comunidad del país».
+    texto_expulsado: ''
+    texto_modulacion: También será revocada la protección internacional de una persona refugiada cuando exista sentencia condenatoria ejecutoriada por el cometimiento de un delito grave previsto en la Ley penal ecuatoriana y que constituya una amenaza para la comunidad del país
+    efectos_desde: no fijado en la resolutiva (hacia el futuro); la Asamblea debe delimitar los delitos en dos años
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). El texto juzgado tenía la revocatoria por condena en el inciso final. El corpus reestructura el art. 108 en una lista y la recoge como numeral 2 del segundo inciso («…por el cometimiento de un delito previsto en la ley penal ecuatoriana»), sin la adición de la Corte. Hay que decidir si la condición se traslada al numeral 2 o si la reforma de 2025 la desplazó.
+  - sentencia: 13-17-IN/24
+    fecha: '2024-12-19'
+    fecha_registro_oficial: '2025-02-13'
+    registro_oficial: Edición Constitucional No. 508, 2025-02-13
+    accion: modulado
+    unidad: art-64
+    alcance: numeral
+    unidad_texto: artículo 64, numeral 4 (medios de vida lícitos)
+    tipo_decision: constitucionalidad condicionada
+    detalle: El requisito de acreditar medios de vida lícitos para la residencia debe aplicarse caso por caso, subordinado a la convivencia familiar y al interés superior de NNA.
+    texto_expulsado: ''
+    texto_modulacion: siempre y cuando se encuentre supeditado a los principios de convivencia familiar e interés superior de NNA, estándares internacionales de derechos humanos, en particular sobre movilidad humana, y analizar las situaciones caso por caso, primando principios como el de interés superior de los NNA para no obstruir vínculos familiares y para no vulnerar los derechos de las personas en condición de movilidad humana
+    efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'En el texto original era el numeral 5 (problema 5.7: «artículo 64, numeral 5 –ahora numeral 4»); el corpus lo tiene como numeral 4.'
+  - sentencia: 13-17-IN/24
+    fecha: '2024-12-19'
+    fecha_registro_oficial: '2025-02-13'
+    registro_oficial: Edición Constitucional No. 508, 2025-02-13
+    accion: modulado
+    unidad: art-143
+    alcance: artículo
+    unidad_texto: artículo 143 (causales de deportación)
+    tipo_decision: constitucionalidad condicionada (excepción de aplicación para refugiados y personas con necesidad de protección internacional)
+    detalle: Las causales 1, 2, 3, 4, 5, 6 y 8 no se aplican a refugiados, solicitantes de refugio ni personas con necesidad de protección internacional; las 7 y 9 sí (párrs. 421 y 423).
+    texto_expulsado: ''
+    texto_modulacion: siempre y cuando se tome en cuenta que existe una excepción de aplicación de los numerales 1, 2, 3, 4, 5, 6 y 8 respecto a los refugiados, solicitantes de refugio o personas que tienen necesidad de protección internacional, en los términos de la resolución del problema jurídico 5.13
+    efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: 'El corpus de la LOMH incorpora reformas hasta el R.O. 151, 7S, 24-10-2025, posteriores a la sentencia (EC 508, 13-02-2025). La Corte juzgó la versión con reformas a junio de 2024 (cuadro 14: 9 numerales; el numeral 8 dice «mayor a cinco años»). El corpus tiene 11 numerales y el numeral 8 sin «mayor a cinco años». La numeración citada (1-6 y 8) puede no corresponder 1:1 con la vigente.'
+  - sentencia: 13-17-IN/24
+    fecha: '2024-12-19'
+    fecha_registro_oficial: '2025-02-13'
+    registro_oficial: Edición Constitucional No. 508, 2025-02-13
+    accion: modulado
+    unidad: art-52
+    alcance: artículo
+    unidad_texto: artículo 52 (derecho a la salud)
+    tipo_decision: constitucionalidad condicionada (interpretación conforme)
+    detalle: La exigencia de seguro médico no puede impedir la atención médica a extranjeros en situación irregular o sin visa.
+    texto_expulsado: ''
+    texto_modulacion: se entenderá compatible con la CRE siempre y cuando se tome en cuenta que la falta de regularidad de una persona extranjera o su falta de visa no impedirán que se le preste atención médica por parte de las instituciones de salud
+    efectos_desde: no fijado en la resolutiva; la norma sigue vigente con la condición
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: La resolutiva condiciona todo el artículo 52, pero el párr. 374 vincula la condición al mandato de contar con seguro médico (inciso tercero).
+  ley-organica-de-regulacion-y-control-del-poder-de-mercado:
+  - sentencia: 58-19-IN/23
+    fecha: '2023-11-15'
+    fecha_registro_oficial: '2024-01-22'
+    registro_oficial: Edición Constitucional No. 301, 2024-01-22
+    accion: inconstitucional
+    unidad: art-25
+    alcance: expresión
+    unidad_texto: frase del párrafo (inciso) 5 del artículo 25
+    tipo_decision: inconstitucionalidad parcial por el fondo (expulsión de una frase) por vulnerar el principio de favorabilidad (art. 76.5 CRE)
+    detalle: 'Se elimina del quinto inciso del art. 25 la remisión que obligaba a aplicar la sanción mayor prevista en otra norma; el inciso queda: «Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.»'
+    texto_expulsado: siempre que en la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal
+    texto_modulacion: Se aplicará las sanciones previstas en esta ley, sin perjuicio de otras medidas que se puedan tomar para prevenir o impedir que las prácticas afecten a la competencia.
+    efectos_desde: general hacia el futuro (art. 95 LOGJCC); la resolutiva no fija fecha
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: 'no'
+    duda: 'La frase entrecomillada en la resolutiva («siempre que en la práctica no esté…») no coincide con el texto legal transcrito en el párr. 7.2 y la nota 2 («siempre que la práctica no esté tipificada como infracción administrativa con una sanción mayor en otra norma legal,»). La porción realmente expulsada del texto legal es esta última (con su coma). El corpus ya no contiene la frase: el quinto inciso coincide con el texto que la sentencia dice que queda, es decir, el corpus ya aplica la decisión.'
+  - sentencia: 43-24-IN/26
+    fecha: '2026-06-25'
+    fecha_registro_oficial: '2026-07-24'
+    registro_oficial: Edición Constitucional No. 276, 2026-07-24
+    accion: inconstitucional
+    unidad: art-9
+    alcance: inciso
+    unidad_texto: párrafo (inciso) primero del artículo 9
+    tipo_decision: 'inconstitucionalidad por la forma (art. 138 CRE: texto publicado sin ratificación tras la objeción parcial), con efectos retroactivos'
+    detalle: El inciso primero del art. 9 incorporado por el num. 6 se expulsa con efecto retroactivo. Debe publicarse en su lugar el texto de la objeción presidencial, que sustituía el art. 9 entero («Artículo 9. Abuso de poder de mercado. … utilizan tal posición para, por cualquier medio, impedir, restringir, falsear, o eliminar la competencia… […]»; la sentencia lo reproduce abreviado).
+    texto_expulsado: Constituye infracción a la presente Ley y está prohibido el abuso de poder de mercado. Se entenderá que se produce abuso de poder de mercado cuando uno o varios operadores económicos, sobre la base de su poder de mercado, por cualquier medio, impidan, restrinjan, falseen o distorsionen la competencia, o afecten negativamente a la eficiencia económica o al bienestar general, incluso potencialmente
+    texto_modulacion: ''
+    efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 6 (R.O. 1S 311, 16-V-2023)'
+    via: num. 6 de la Disposición Reformatoria Segunda de la Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el Fortalecimiento… de la Economía Popular y Solidaria… (R.O. 1S 311, 16-V-2023), que sustituyó el párrafo primero del art. 9 de la LORCPM
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El texto de reemplazo (objeción) solo aparece abreviado en la sentencia; hay que tomarlo del R.O. que publique la Presidencia.
+  - sentencia: 43-24-IN/26
+    fecha: '2026-06-25'
+    fecha_registro_oficial: '2026-07-24'
+    registro_oficial: Edición Constitucional No. 276, 2026-07-24
+    accion: inconstitucional
+    unidad: art-11
+    alcance: artículo
+    unidad_texto: artículo 11 (texto sustituido por el num. 7)
+    tipo_decision: inconstitucionalidad por la forma (art. 138 CRE), con efectos retroactivos
+    detalle: 'Se expulsa con efecto retroactivo el art. 11 en la versión del num. 7. Debe publicarse el texto de la objeción presidencial («Artículo 11. Prácticas colusorias.»: prácticas colusorias horizontales y verticales), que la sentencia reproduce abreviado.'
+    texto_expulsado: 'Artículo 11.- Acuerdos y prácticas restrictivas.- Están prohibidos todos los acuerdos, decisiones de asociaciones, o prácticas concertadas entre dos o más operadores económicos, que tengan por objeto o efecto impedir, restringir o falsear la competencia, en todo o parte del mercado nacional, y en particular los que consistan en: a) Fijar directa o indirectamente los precios de compra o de venta u otras condiciones comerciales; b) Repartirse mercados, clientes o fuentes de abastecimiento; c) Limitar o controlar la producción, la distribución, el desarrollo técnico o las inversiones; d) Aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que resulte en una desventaja competitiva; y, e) Subordinar la celebración de contratos a la aceptación de prestaciones suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna con el objeto de dichos contratos. Un acuerdo por objeto, será aquel que por su propia naturaleza o propósito impide, restringe o falsea la competencia, y no es necesario demostrar sus efectos en el mercado relevante. Los acuerdos por efecto, serán aquellos que producen un efecto restrictivo a la competencia, siendo necesario demostrar los efectos negativos, actuales o potenciales, en el mercado'
+    texto_modulacion: ''
+    efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 7 (R.O. 1S 311, 16-V-2023)'
+    via: num. 7 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que sustituyó el texto del art. 11 de la LORCPM
+    en_corpus: true
+    texto_corpus_coincide: parcial
+    duda: El cuerpo coincide, pero el epígrafe del corpus dice «Acuerdos y prácticas prohibidas» y el texto juzgado «Acuerdos y prácticas restrictivas». El texto de reemplazo (objeción) está abreviado en la sentencia.
+  - sentencia: 43-24-IN/26
+    fecha: '2026-06-25'
+    fecha_registro_oficial: '2026-07-24'
+    registro_oficial: Edición Constitucional No. 276, 2026-07-24
+    accion: inconstitucional
+    unidad: art-78
+    alcance: literal
+    unidad_texto: letras i) y j) del número 1 del artículo 78 (infracciones leves)
+    tipo_decision: inconstitucionalidad por la forma (art. 138 CRE) de norma derogada, juzgada por sus efectos ultractivos (sección 5.2), con efectos retroactivos
+    detalle: 'Las letras i) y j) ya habían sido derogadas por la Disposición Derogatoria Primera de la Ley Orgánica de Regulación contra la Competencia Desleal (3S R.O. 113, 29-VIII-2025; párr. 23). La Corte las declara inconstitucionales para retrotraer sus efectos. El texto de la objeción que ordena publicar agrega una sola letra: «i) Los actos de competencia desleal que afecten de forma generalizada, a los usuarios y consumidores.»'
+    texto_expulsado: i) Los actos de competencia desleal que afecten o puedan afectar de forma generalizada, a los usuarios y consumidores. j) No haber cumplido con lo establecido en la Ley Orgánica Reformatoria de diversos cuerpos legales, para el Fortalecimiento, Protección, Impulso y Promoción de las Organizaciones de la Economía Popular y Solidaria, Artesanos, Pequeños Productores, Microempresas y Emprendimientos.
+    texto_modulacion: ''
+    efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 20 (R.O. 1S 311, 16-V-2023) hasta su derogación en 2025'
+    via: num. 20 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que agregó las letras i) y j) al núm. 1 del art. 78 de la LORCPM
+    en_corpus: false
+    texto_corpus_coincide: no-aplica
+    duda: 'Las letras i) y j) no están en el corpus (derogadas). Pero la misma derogatoria de la LORCD derogó también las letras a) y b) del núm. 1 y la c) del núm. 2 del art. 78, que el corpus aún muestra: el corpus de la LORCPM parece no recoger esa derogatoria. Queda abierto si, al publicarse la objeción, revive una letra i) que el legislador derogó después.'
+  - sentencia: 43-24-IN/26
+    fecha: '2026-06-25'
+    fecha_registro_oficial: '2026-07-24'
+    registro_oficial: Edición Constitucional No. 276, 2026-07-24
+    accion: inconstitucional
+    unidad: art-80
+    alcance: artículo
+    unidad_texto: artículo 80 (texto sustituido por el num. 23)
+    tipo_decision: inconstitucionalidad por la forma (art. 138 CRE), con efectos retroactivos
+    detalle: Se expulsa con efecto retroactivo el art. 80 en la versión del num. 23. El texto de la objeción que ordena publicar (Tabla 2) es igual en los criterios a)-g), pero añade «La Junta de Regulación podrá desarrollar metodologías de cálculo basadas en estos criterios.» y termina «La Junta de Regulación establecerá la metodología para su cálculo.» en lugar de la Superintendencia.
+    texto_expulsado: 'Artículo 80.- Criterios para la determinación del importe de las sanciones. - El importe de las sanciones para el cometimiento de conductas anticompetitivas se fijará atendiendo, entre otros, a los siguientes criterios: a) La dimensión y características del mercado afectado por la infracción. b) La cuota de mercado del operador u operadores económicos responsables. c) El alcance de la infracción. d) d. [sic] La duración de la infracción. e) El efecto de la infracción sobre los derechos y legítimos intereses de los consumidores y usuarios o sobre otros operadores económicos. f) Los beneficios obtenidos como consecuencia de la infracción. g) Las circunstancias agravantes y atenuantes que concurran en relación con cada una de las empresas u operadores económicos responsables. No será obligatoria la atención de los criterios precedentes en la fijación del importe de sanciones que su impusieren en los procedimientos administrativos sancionadores que no se deriven del presunto cometimiento de conductas anticompetitivas. La Superintendencia de Competencia Económica establecerá la metodología para su cálculo.'
+    texto_modulacion: ''
+    efectos_desde: 'retroactivo: desde la entrada en vigencia del num. 23 (R.O. 1S 311, 16-V-2023)'
+    via: num. 23 de la Disposición Reformatoria Segunda de la misma ley reformatoria (R.O. 1S 311, 16-V-2023), que sustituyó el texto del art. 80 de la LORCPM
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El corpus no repite «d. [sic]»; por lo demás coincide.
+  ley-organica-de-salud-mental:
+  - sentencia: 10-24-IN/25
+    fecha: '2025-01-30'
+    fecha_registro_oficial: '2025-03-13'
+    registro_oficial: Edición Constitucional No. 529, 2025-03-13
+    accion: inconstitucional
+    unidad: disposicion-reformatoria-segunda
+    alcance: disposición
+    unidad_texto: disposición reformatoria segunda
+    tipo_decision: inconstitucionalidad por el fondo
+    detalle: 'Se expulsa la disposición reformatoria segunda, que había reemplazado en el Código Civil «demente» por «persona con trastorno mental» y variantes (párr. 51). La Corte no revive el texto anterior: fija directamente «persona con demencia» en el Código Civil (párrs. 53-59).'
+    texto_expulsado: 'Segunda. - Refórmese en el Código Civil las siguientes disposiciones: 1. Reemplácese en el Título XXII del Libro I; y, en los artículos: 192, 266, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 489, 496, 518, 530, 738, 1010, 1012, 1043, 1231, 1463, 1602, 2219, 2409, los términos: “demente”, “el demente”, “del demente”, “los dementes”, por los términos: “persona con trastorno mental”, “la persona con trastorno mental”, “de la persona con trastorno mental” o “las personas con trastornos mentales”, según corresponda.'
+    texto_modulacion: ''
+    efectos_desde: 'inmediato: desde la publicación de la sentencia en el R.O. (EC 529, 13-03-2025), según la propia resolutiva'
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  ley-organica-de-solidaridad-nacional:
+  - sentencia: 51-25-IN/25
+    fecha: '2025-09-26'
+    fecha_registro_oficial: '2025-10-03'
+    registro_oficial: Edición Constitucional No. 96, 2025-10-03
+    accion: inconstitucional
+    unidad: null
+    alcance: ley
+    unidad_texto: totalidad de disposiciones de la ley (arts. 1-18, disposiciones generales, reformatorias primera a octava, transitorias, derogatorias y final)
+    tipo_decision: inconstitucionalidad por la forma (unidad de materia, art. 136 CRE; trámite de urgencia económica indebido, art. 140 CRE), total, con efecto retroactivo
+    detalle: La ley se expulsa completa, con efecto retroactivo desde su publicación. Por conexidad cae también su Reglamento (párr. 124; fuera de alcance por rango).
+    texto_expulsado: ''
+    texto_modulacion: ''
+    efectos_desde: retroactivo a la publicación en el R.O. (6S 56, 10-VI-2025)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: 'La sentencia no dice nada expreso sobre la reviviscencia de lo derogado o sustituido (párr. 124 y resolutiva 1 son lo único que regula el efecto). Verificación C09 de las 8 reformatorias y 2 derogatorias contra el corpus: solo el COFJ art. 230.1 conserva texto de la LOSN (efecto propio en esta lista). Sin texto LOSN: LRTI (en el corpus el art. 10 llega solo hasta el num. 9.1, así que no figura el num. 19 lit. j) derogado por la DD primera; tampoco el innumerado de rebaja por donaciones a Policía/FF.AA. de la reformatoria primera: tras el art. 10 solo están art-10-innum-1 y art-10-innum-2; un texto casi igual solo aparece en el corpus como disposicion-reformatoria-unica de la Ley para el Fortalecimiento de las FF.AA. y Policía Nacional, R.O. 151-9S, 24-X-2025, que no está incorporado en la LRTI); COIP (no existen arts. 139.1, 139.2, 267.1, 362.1, 474.5, 534.1, 542.1, 651.7 ni 699.1; los arts. 228, 262, 264, 265 y 266 conservan el texto previo: 228 «Cantidad admisible para uso o consumo personal», no «Parámetros…»; 262 «de seis meses a un año», no «de seis a ocho años»; 264 «a. Mínima escala, de dos a seis meses», no «de uno a tres años»; 265 «Con las mismas penas del artículo anterior», sin escalas propias; 266 «de cinco a siete años», no «de once a trece años»; tampoco están los añadidos cortos a los arts. 47 (núms. 25-26), 72 (núm. 8 «Indulto anticipado»), 77, 480, 482, 536 y 562, ni la frase «conflicto armado interno» en todo el código; art. 296 presente; los demás aciertos del cruce (arts. 220, 247, 360.1, 474.2, 474.4, 529, 537, 594, 640) son frases compartidas con artículos que la LOSN no reformó); LO de Personal y Disciplina de FF.AA. (arts. 117 y 120 sin el inciso final de la LOSN); ley de lavado de activos (sin art. 17.1 ni lit. m) del art. 65.3); LOMH (el num. 9 «Visa de transeúnte» del art. 66 sí existe, pero con la redacción de la Ley Orgánica Reformatoria a la LOMH, R.O. 151-7S, 24-X-2025: «transitar por el Estado ecuatoriano, otorgada a las personas de las nacionalidades que determine la autoridad de movilidad humana», distinta de la LOSN); COOTAD (sin art. 249.1); Ley de Compañías (el innumerado «Prohibiciones» de las SAS conserva la redacción previa, sin «sectores estratégicos, de minería»). La propia LOSN del corpus no incorpora las reformas que le hizo la Disp. Reformatoria Quinta de la LOIP (irrelevante: cae entera).'
+  ley-organica-de-transparencia-y-acceso-a-la-informacion-publica:
+  - sentencia: 21-23-IN/24
+    fecha: '2024-04-25'
+    fecha_registro_oficial: '2024-05-29'
+    registro_oficial: Edición Constitucional No. 367, 2024-05-29
+    accion: inconstitucional
+    unidad: disposicion-transitoria-novena
+    alcance: disposición
+    unidad_texto: disposición transitoria novena
+    tipo_decision: inconstitucionalidad por el fondo con expulsión
+    detalle: Se expulsa la obligación de usar un formulario web con datos personales del solicitante antes de acceder a la información de transparencia activa (art. 19).
+    texto_expulsado: Disposición Transitoria Novena.- Los sujetos obligados según lo dispuesto en el artículo 19 de esta Ley, contarán con el plazo máximo de noventa (90) días desde la publicación de la presente Ley en el Registro Oficial, para desarrollar un formulario web de datos personales para el solicitante, previo a acceder al portal informático web de información, en aras de prevenir el mal uso de la información.
+    texto_modulacion: ''
+    efectos_desde: inmediato, a partir de la emisión de la sentencia (25-04-2024)
+    via: ''
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: El resumen la llama «disposición general transitoria novena»; la resolutiva y el corpus dicen «disposición transitoria novena».
+  ley-organica-del-consejo-de-participacion-ciudadana-y-control-social:
+  - sentencia: 11-18-IN/24
+    fecha: '2024-08-29'
+    fecha_registro_oficial: '2024-11-11'
+    registro_oficial: Edición Constitucional No. 433, 2024-11-11
+    accion: inconstitucional
+    unidad: art-35-innum-3
+    alcance: expresión
+    unidad_texto: primer párrafo del tercer artículo innumerado a continuación del artículo 35 («Prohibición»), palabras «organización social» y «candidato o ciudadano»
+    tipo_decision: inconstitucionalidad parcial por expulsión de palabras
+    detalle: Se suprimen como sujetos de la prohibición de proselitismo la organización social, el candidato y el ciudadano. La prohibición se mantiene para funcionarios públicos y partidos o movimientos políticos (párrs. 125-138).
+    texto_expulsado: “organización social” y “candidato o ciudadano”
+    texto_modulacion: '[…] Ningún funcionario público, ni un partido o movimiento político podrán realizar actos de proselitismo político de ningún candidato o candidata a consejera o consejero del Consejo de Participación Ciudadana y Control Social, lo cual será considerado infracción electoral, conforme la Ley. […]'
+    efectos_desde: hacia el futuro (párr. 147); sin fecha en la resolutiva
+    via: art. 12 de la Ley Orgánica Reformatoria a la LOCPCCS para la aplicación de la pregunta 3 del referéndum de 4-02-2018, que agregó artículos innumerados a continuación del art. 35
+    en_corpus: false
+    texto_corpus_coincide: sí
+    duda: 'La resolutiva dice «artículo innumerado a continuación del artículo 35», pero el cuerpo precisa «primer párrafo del tercer artículo innumerado». En el corpus, los tres innumerados (Veedurías, Remisión normativa y Prohibición) no tienen ancla y están dentro de art-35. El ancla art-35-innum-1 corresponde al cuarto innumerado (Prohibición para los miembros del CPCCS) y no debe tocarse. El texto que fija la Corte no es una simple supresión de palabras: reordena los sujetos («Ningún funcionario público, ni un partido o movimiento político podrán»), omite «a favor o en contra» y conserva lo demás con «[…]». Si se aplica, conviene usar el texto literal de la Corte y mantener el segundo párrafo del innumerado. El párr. 139 aclara cómo entender el proselitismo de ciudadanos y candidatos.'
+  ley-organica-del-servicio-publico:
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: modulado
+    unidad: art-25-innum-1
+    alcance: inciso
+    unidad_texto: inciso tercero del artículo innumerado «Del teletrabajo» a continuación del artículo 25 (implementación del teletrabajo «en nombramientos o contratos que se encuentren en curso»)
+    tipo_decision: constitucionalidad condicionada (interpretación conforme)
+    detalle: 'La resolutiva condiciona toda la disposición reformatoria tercera, pero el cuerpo (párrs. 329-335) limita el problema al supuesto de nombramientos o contratos en curso: para aplicarles el teletrabajo hace falta el consentimiento del servidor, salvo situación excepcionalísima (p. ej., la pandemia, párr. 333).'
+    texto_expulsado: ''
+    texto_modulacion: Es necesario el consentimiento de los servidores públicos para que se les aplique la modalidad del teletrabajo, salvo que se trate de una situación excepcionalísima.
+    efectos_desde: desde la expedición de la ley (párr. 379)
+    via: disposición reformatoria tercera de la Ley Orgánica de Apoyo Humanitario, que agregó el art. innumerado «Del teletrabajo» a continuación del art. 25 de la LOSEP
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: Si se prefiere seguir la letra de la resolutiva, el alcance sería el artículo innumerado entero.
+  - sentencia: 49-20-IN/25
+    fecha: '2025-02-14'
+    fecha_registro_oficial: '2025-03-28'
+    registro_oficial: Edición Constitucional No. 9, 2025-03-28
+    accion: modulado
+    unidad: art-135
+    alcance: expresión
+    unidad_texto: oración «Exceptúase del beneficio…» del primer inciso del artículo 135, en la causal «o que, hayan sido sentenciados por delitos de…»
+    tipo_decision: constitucionalidad condicionada (interpretación conforme)
+    detalle: La exclusión de la pensión vitalicia de ex mandatarios sentenciados exige sentencias ejecutoriadas (párrs. 350-352).
+    texto_expulsado: ''
+    texto_modulacion: Las sentencias a las que se refiere la norma impugnada deben estar ejecutoriadas.
+    efectos_desde: desde la expedición de la ley (párr. 379)
+    via: disposición reformatoria cuarta de la Ley Orgánica de Apoyo Humanitario, que reformó el primer inciso del art. 135 de la LOSEP incorporando la excepción a la pensión vitalicia
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: ''
+  - sentencia: 99-22-IN/26
+    fecha: '2026-02-19'
+    fecha_registro_oficial: '2026-04-09'
+    registro_oficial: Edición Constitucional No. 212, 2026-04-09
+    accion: inconstitucional
+    unidad: art-24-innum-1
+    alcance: expresión
+    unidad_texto: frase «(ejercido) de forma reiterada» del segundo inciso del artículo innumerado a continuación del artículo 24
+    tipo_decision: inconstitucionalidad aditiva
+    detalle: 'Igual que en el Código del Trabajo: «de forma reiterada» pasa a «por una sola vez o de forma reiterada». La frase «y/o servidora o servidor público» ya estaba en la norma; la sentencia no la añade.'
+    texto_expulsado: de forma reiterada
+    texto_modulacion: La violencia y el acoso laboral comprende el comportamiento atentatorio a la dignidad de la persona, ejercido por una sola vez o de forma reiterada, y potencialmente lesivo, cometido en el lugar de trabajo o en cualquier momento en contra de una de las partes de la relación laboral o entre trabajadores, y/o servidora o servidor público, que tenga como resultado el menoscabo, maltrato, humillación o bien que amenace o perjudique a sus derechos adquiridos y obligados a una situación laboral de la persona violentada o acosada laboralmente.
+    efectos_desde: desde la sentencia, hacia el futuro
+    via: El innumerado lo reformó el art. 10 de la Ley Orgánica Reformatoria para la Erradicación de la Violencia y el Acoso en Todas las Modalidades del Trabajo (nota 7); se juzga por unidad normativa (párr. 35-37)
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: 'El corpus aún muestra el texto juzgado. Aditiva: mismo criterio de accion que en el CT.'
+  ley-organica-del-servicio-publico-de-energia-electrica:
+  - sentencia: 112-21-IN/25
+    fecha: '2025-12-11'
+    fecha_registro_oficial: '2026-03-26'
+    registro_oficial: Edición Constitucional No. 189, 2026-03-26
+    accion: inconstitucional
+    unidad: art-25
+    alcance: numeral
+    unidad_texto: numeral 1 del artículo 25
+    tipo_decision: inconstitucionalidad por el fondo (delegación excepcional, art. 316 CRE)
+    detalle: Se expulsa la causal de delegación a la iniciativa privada y a la economía popular y solidaria basada en el «interés público, colectivo o general». Queda la causal del numeral 2 y el inciso sobre energías renovables no convencionales.
+    texto_expulsado: 1. Cuando sea necesario para satisfacer el interés público, colectivo o general.
+    texto_modulacion: ''
+    efectos_desde: 'hacia el futuro: desde la publicación en el R.O. (EC 189, 26-03-2026), según el párr. 79'
+    via: art. 4 num. 1 de la Ley Orgánica Reformatoria de la LOSPEE (R.O. 4S 452, 14-05-2021), que sustituyó el art. 25. La Corte juzgó el texto vigente por unidad normativa (párrs. 33-35)
+    en_corpus: true
+    texto_corpus_coincide: sí
+    duda: En el corpus el art. 25 es un solo párrafo con los numerales en línea. Al expulsar el numeral 1, el chapeau «en cualquiera de los siguientes casos:» queda con un solo caso (numeral 2).
+  ley-organica-para-el-equilibrio-de-las-finanzas-publicas:
+  - sentencia: 22-19-IN/25
+    fecha: '2025-01-24'
+    fecha_registro_oficial: '2025-04-15'
+    registro_oficial: Edición Constitucional No. 23, 2025-04-15
+    accion: modulado
+    unidad: art-5
+    alcance: artículo
+    unidad_texto: artículo 5 (reformas al art. 14 de la Codificación de la Ley del Anciano)
+    tipo_decision: reviviscencia prima facie sin efectos jurídicos (acápite 8, párrs. 53-54), consecuencia de la inconstitucionalidad por la forma de la derogatoria décima de la LOPAM
+    detalle: Al caer la derogatoria décima, el art. 5 volvería a entrar en vigencia prima facie, pero no surte efectos porque reformaba el art. 14 de la Ley del Anciano, derogada por la derogatoria primera de la LOPAM (no impugnada). La exoneración sigue en el art. 14 de la LOPAM (párr. 55). La sentencia transcribe parte del art. 5 en el párr. 28 y lo resume en el párr. 47.
+    texto_expulsado: ''
+    texto_modulacion: 'Una vez que se ha verificado la inconstitucionalidad por la forma de las normas impugnadas, esta Corte encuentra importante aclarar los efectos de esta decisión. Esta declaratoria de inconstitucionalidad implica que tanto el artículo 47 de la Ley de Incentivos como el artículo 5 de la Ley de Finanzas, derogados por las normas impugnadas, prima facie, volverían a entrar en vigencia. No obstante, se verifica que las normas antedichas realizaron modificaciones a la Ley del Anciano de 1991. Tales reformas no surten efectos en el plano jurídico puesto que la Ley del Anciano de 1991 fue derogada por la disposición derogatoria primera de la Ley Orgánica de las Personas Adultas Mayores al disponer lo siguiente: “[d]eróguese la Ley del Anciano No. 127, publicada en el Registro Oficial No. 806 de 6 de noviembre de 1991”; la misma que no ha sido impugnada.'
+    efectos_desde: a futuro, desde la sentencia (decisorio 2 y párr. 51; publicada en la Edición Constitucional 23 del R.O., 15-IV-2025)
+    via: Disposición derogatoria décima de la LOPAM (interpretada por el art. 59 de la Ley Orgánica de Simplificación y Progresividad Tributaria, R.O. 111-S, 31-XII-2019), declarada inconstitucional; derogaba el art. 5
+    en_corpus: true
+    texto_corpus_coincide: no-aplica
+    duda: 'En el corpus el art. 5 está vacío («**Art. 5.- 5.-**»), sin nota de derogación ni texto. El texto que revive prima facie lo describe la sentencia: párr. 28 («Artículo 5. – En la Codificación de la Ley del Anciano, que fuera publicada en el Registro Oficial No. 376 del 13 de octubre de 2006, efectúense las siguientes reformas: 1. Suprímase al final del primer inciso del artículo 14 la siguiente frase: “En cuanto a los impuestos administrados por el Servicios [sic] de Rentas Internas se estará a lo dispuesto en la ley”. 2. Agréguese al final del artículo 14 el siguiente inciso: […]») y párr. 47 (el inciso agregado: «Sobre impuestos nacionales administrados por el Servicio de Rentas Internas solo serán aplicables los beneficios expresamente señalados en las leyes tributarias que establecen dichos tributos»). La extracción del PDF corta el numeral 2 en el párr. 28. La Corte dice que no surte efectos en el plano jurídico. No se pronuncia sobre el art. 59 de la Ley de Simplificación, que sigue en el corpus. La acción «modulado» es la más cercana del esquema; no se retira texto.'
+sin_slug:
+- sentencia: 56-21-IN/23
+  fecha: '2023-11-09'
+  fecha_registro_oficial: '2024-02-08'
+  registro_oficial: Edición Constitucional No. 311, 2024-02-08
+  accion: modulado
+  unidad: null
+  alcance: ley
+  unidad_texto: la ley en su totalidad (artículo único, disposición transitoria y disposición final)
+  tipo_decision: inconstitucionalidad por el fondo con efectos diferidos hasta la aprobación de una ley orgánica; vigente entretanto
+  detalle: Declarada inconstitucional en su totalidad, pero sigue vigente como parte de la fuente de financiamiento hasta la ley orgánica. Si no se cumple, se mantiene vigente (párr. 97.iii).
+  texto_expulsado: Artículo Único.- Interprétese el artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento, publicada en el Registro Oficial No. 153 de 21 de marzo de 1989, en el sentido de que para establecer el valor en dólares de los Estados Unidos de América del incremento en dos centavos de sucre del precio ex fábrica de cada kilo de cemento, a partir del 13 de marzo de 2000 se requiere obtener la proporción del valor adicional al precio, que representaban los dos centavos de sucre, respecto del precio promedio del kilo de cemento al año 1989; para luego mantener dicha proporción y aplicarla al precio promedio del kilo de cemento de cada año a partir del año 2000. […]
+  texto_modulacion: ''
+  efectos_desde: diferido hasta la aprobación de la ley orgánica (párrs. 95-96, 97.iii, 102-103)
+  via: ''
+  en_corpus: false
+  texto_corpus_coincide: no-aplica
+  duda: No se pudo verificar si ya se aprobó la ley orgánica.
+  norma_nombre: Ley Interpretativa del Artículo 4 de la Ley de Jubilación Especial de los Trabajadores de la Industria del Cemento (R.O. Suplemento 956, 6-III-2017)
+  motivo: no está en el corpus (_indice.tsv no registra la Ley Interpretativa del Artículo 4)
+- sentencia: 94-24-IN/25
+  fecha: '2025-01-23'
+  fecha_registro_oficial: '2025-03-27'
+  registro_oficial: Edición Constitucional No. 8, 2025-03-27
+  accion: inconstitucional
+  unidad: ''
+  alcance: ley
+  unidad_texto: toda la ley (Decreto-ley 477)
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos
+  detalle: Se expulsa toda la ley por vicio de procedimiento (art. 140 CRE), insubsanable y originario; la ley se tiene como si nunca hubiera entrado en vigencia.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  via: ''
+  en_corpus: false
+  texto_corpus_coincide: no-aplica
+  duda: La sentencia no enumera las leyes que reformó el Decreto-ley; solo menciona su contenido tributario (impuesto a la venta de vehículos usados), deportivo y de comercio electrónico (párr. 15). En el corpus solo hay rastro en la Ley del Deporte (efectos siguientes); no se halló referencia al DL 477 / R.O. 700 en leyes tributarias ni en otras.
+  norma_nombre: Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos (Decreto-ley 477, Quinto Suplemento R.O. 700, 10-XII-2024)
+  motivo: El Decreto-ley 477 como cuerpo autónomo no está en normas/_indice.tsv; no confundir con la Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos.

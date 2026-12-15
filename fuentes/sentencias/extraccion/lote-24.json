@@ -1,0 +1,198 @@
+[
+  {
+    "sentencia": "79-20-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "Desestimar las acciones públicas de inconstitucionalidad presentadas en las causas 79-20-IN, 123-21-IN, 83-20-IN y 68-22-IN.",
+    "efectos_en_el_tiempo": "No aplica a la norma: se desestima la demanda y el artículo 39 queda vigente sin condiciones. La resolutiva fija plazos de 30 días solo para el Consejo Nacional Electoral (adecuar la normativa infra legal y difundir la decisión), no para la disposición.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica Reformatoria a la Ley Orgánica Electoral y de Organizaciones Políticas, Código de la Democracia",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "slug_motivo": "El índice solo tiene el código consolidado (rango ley-ordinaria en el índice); la ley reformatoria no tiene entrada propia.",
+        "unidad_id": "art-39",
+        "unidad_texto": "artículo 39 de la Ley Orgánica Reformatoria (sustituye el numeral 2 del artículo 95 del Código de la Democracia)",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el artículo 39; la disposición no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": "La ficha no indica si el artículo 39 es de la ley reformatoria o del código; el texto completo (líneas 75 y 198) confirma que es de la reformatoria. La resolutiva no lo precisa."
+      }
+    ]
+  },
+  {
+    "sentencia": "794-21-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; la resolutiva no declara ni condiciona ninguna norma con rango de ley. El caso versa sobre un acto del Consejo de la Judicatura.",
+    "decision_literal": "Desestimar la acción extraordinaria de protección 794-21-EP.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "8-21-IA/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "resolución del Comité de Operaciones de Emergencia Nacional (COE) de 29 de noviembre de 2021 (acto administrativo con efectos generales, numeral 2). La Corte verifica que ya estaba derogada. Desestimada por improcedente.",
+    "decision_literal": "Desestimar por improcedente la acción pública de inconstitucionalidad 8-21-IA.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "8-22-IN/26",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 8-22-IN.",
+    "efectos_en_el_tiempo": "No aplica: se desestima la acción y las disposiciones demandadas quedan vigentes sin condiciones.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Extinción de Dominio",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-extincion-de-dominio",
+        "slug_motivo": "",
+        "unidad_id": "art-19",
+        "unidad_texto": "literal g del artículo 19",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el literal g del artículo 19; el literal no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": "La resolutiva desestima la acción en su conjunto y no enumera literales; la entrada sigue la ficha de la causa."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Extinción de Dominio",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-extincion-de-dominio",
+        "slug_motivo": "",
+        "unidad_id": "art-19",
+        "unidad_texto": "literal l del artículo 19",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el literal l del artículo 19; el literal no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": "La resolutiva desestima la acción en su conjunto y no enumera literales; la entrada sigue la ficha de la causa."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Extinción de Dominio",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-extincion-de-dominio",
+        "slug_motivo": "",
+        "unidad_id": "art-30",
+        "unidad_texto": "literal d del artículo 30",
+        "alcance": "literal",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el literal d del artículo 30; el literal no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": "La resolutiva desestima la acción en su conjunto y no enumera literales; la entrada sigue la ficha de la causa."
+      },
+      {
+        "norma_nombre": "Ley Orgánica de Extinción de Dominio",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-extincion-de-dominio",
+        "slug_motivo": "",
+        "unidad_id": "art-37",
+        "unidad_texto": "artículo 37",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el artículo 37; no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": ""
+      }
+    ]
+  },
+  {
+    "sentencia": "80-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo, Decreto Ejecutivo No. 1020 (artículo 1 demandado)",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 80-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "80-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento, Reglamento a la Ley Orgánica de Educación Superior (artículos 5, 39, 41, 51 y 67 demandados)",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 80-22-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "80-24-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "ordenanza, Ordenanza Municipal No. E-039-WEA del Cantón Santo Domingo, reforma al código municipal, libro III, título III (disposición transitoria quinta, inciso primero, demandada)",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 80-24-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "81-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "decreto ejecutivo, Decreto Ejecutivo No. 571 de 3 de octubre de 2022 (reglamento para la designación del representante de asegurados y empleadores; artículos 1 a 4 y disposición derogatoria única)",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 81-22-IN respecto de los artículos 1, 2, 3, 4 y la disposición derogatoria única del Decreto 571",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  },
+  {
+    "sentencia": "82-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "con-efecto",
+    "motivo": "",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad No. 82-21-IN.",
+    "efectos_en_el_tiempo": "No aplica: se desestima la acción y la disposición demandada queda vigente sin condiciones.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica del Servicio Público de Energía Eléctrica",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-del-servicio-publico-de-energia-electrica",
+        "slug_motivo": "",
+        "unidad_id": "art-33",
+        "unidad_texto": "inciso primero del artículo 33",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la demanda contra el inciso primero del artículo 33; no se expulsa ni se modula.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (desestimada)",
+        "duda": "El Reglamento General (artículos 139 y 140, también demandados) es reglamento y queda fuera de esta lista."
+      }
+    ]
+  },
+  {
+    "sentencia": "85-20-IN/25",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "reglamento, Reforma al Reglamento para la Democracia Interna de las Organizaciones Políticas (disposición transitoria segunda, inciso tercero, demandada)",
+    "decision_literal": "Desestimar la acción pública de inconstitucionalidad 85-20-IN.",
+    "efectos_en_el_tiempo": "",
+    "efectos": [],
+    "duda": ""
+  }
+]

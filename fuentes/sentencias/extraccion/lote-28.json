@@ -1,0 +1,69 @@
+[
+ {
+  "sentencia": "69-22-IN/26",
+  "fuente": "pdf",
+  "resultado": "fuera-de-alcance",
+  "motivo": "Norma juzgada: Disposición Derogatoria Única del Reglamento de Educación Militar de las Fuerzas Armadas (12-jun-2019), un reglamento; ya derogado, sin reproducción ni efectos ultractivos (párr. 24-28). Fuera de alcance por rango.",
+  "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 69-22-IN. 2. Notifíquese y archívese.",
+  "efectos_en_el_tiempo": "",
+  "efectos": []
+ },
+ {
+  "sentencia": "78-24-IN/26",
+  "fuente": "pdf",
+  "resultado": "sin-efecto",
+  "motivo": "Se desestima la acción: por el fondo no se hace control del art. 20 ni de la Disposición General Cuarta de la ley de lavado de activos 2024 porque ya estaban derogados (sin unidad normativa ni efectos ultractivos, párr. 26-29); por la forma se descarta el vicio del trámite legislativo (objeción parcial presidencial extemporánea, arts. 137 y 139 CRE).",
+  "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 78-24-IN. 2. Notifíquese, publíquese y archívese.",
+  "efectos_en_el_tiempo": "",
+  "efectos": [
+   {
+    "norma_nombre": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de otros Delitos",
+    "rango": "ley-organica",
+    "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+    "slug_motivo": "",
+    "unidad_id": "ley",
+    "unidad_texto": "totalidad de la ley (cargos por la forma)",
+    "alcance": "ley",
+    "accion": "desestimada-sin-efecto",
+    "tipo_decision": "desestimación de la acción",
+    "detalle": "Se desestima la acción por la forma contra toda la ley; la ley queda vigente sin condiciones.",
+    "texto_expulsado": "",
+    "texto_modulacion": "",
+    "efectos_desde": "no aplica (norma intacta)",
+    "duda": ""
+   },
+   {
+    "norma_nombre": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de otros Delitos",
+    "rango": "ley-organica",
+    "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+    "slug_motivo": "",
+    "unidad_id": "art-20",
+    "unidad_texto": "artículo 20 (por el fondo)",
+    "alcance": "artículo",
+    "accion": "desestimada-sin-efecto",
+    "tipo_decision": "desestimación de la acción",
+    "detalle": "No se controla el fondo: el art. 20 estaba derogado (inciso 1 por la LOIN, R.O. 57-4S, 11-06-2025; inciso 2 por la Ley Orgánica de Transparencia Social, R.O. 112-3S, 28-08-2025). Sin efecto sobre el texto.",
+    "texto_expulsado": "",
+    "texto_modulacion": "",
+    "efectos_desde": "no aplica (norma intacta)",
+    "duda": ""
+   },
+   {
+    "norma_nombre": "Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de otros Delitos",
+    "rango": "ley-organica",
+    "slug_propuesto": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+    "slug_motivo": "",
+    "unidad_id": "disposicion-general-cuarta",
+    "unidad_texto": "Disposición General Cuarta (por el fondo)",
+    "alcance": "disposición",
+    "accion": "desestimada-sin-efecto",
+    "tipo_decision": "desestimación de la acción",
+    "detalle": "No se controla el fondo: derogada por la Disposición Derogatoria Tercera de la LOIN (R.O. 57-4S, 11-06-2025). Sin efecto sobre el texto.",
+    "texto_expulsado": "",
+    "texto_modulacion": "",
+    "efectos_desde": "no aplica (norma intacta)",
+    "duda": ""
+   }
+  ]
+ }
+]

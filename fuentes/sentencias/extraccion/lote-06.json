@@ -1,0 +1,207 @@
+[
+  {
+    "sentencia": "14-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; el paquete no identifica la norma demandada, así que no se listan efectos. Duda: La ficha del paquete está vacía (sin norma, tipo ni artículos) y la resolutiva no nombra la norma. No se abrió el texto completo porque la resolutiva no remite a nada. Si hace falta el rango de la norma, revisar 14-20-IN_24.txt.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 14-20-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "14-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La norma demandada es el Decreto Ejecutivo 604, de rango decreto-ejecutivo, fuera del alcance de normas con rango de ley. Rango: decreto-ejecutivo. Se registra sin entrada de efectos, como en lote-01.",
+    "decision_literal": "1. Aceptar la acción pública de inconstitucionalidad 14-23-IN y acumulado. 2. Declarar la inconstitucionalidad diferida del Decreto Ejecutivo 604 por ser contrario al principio de reserva de ley previsto en el artículo 133 número 2 de la Constitución, hasta que la Asamblea Nacional legisle integralmente sobre la consulta prelegislativa respecto de toda medida normativa o administrativa que puedan afectar derechos colectivos.",
+    "efectos_en_el_tiempo": "Inconstitucionalidad diferida: produce efecto hasta que la Asamblea Nacional legisle integralmente sobre la consulta prelegislativa respecto de toda medida normativa o administrativa que pueda afectar derechos colectivos. El seguimiento se incorpora al caso 38-13-IS/19.",
+    "efectos": []
+  },
+  {
+    "sentencia": "15-19-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestiman las acciones de inconstitucionalidad; el paquete no identifica la norma demandada, así que no se listan efectos. Duda: La ficha del paquete está vacía (sin norma, tipo ni artículos) y la resolutiva no nombra la norma. No se abrió el texto completo porque la resolutiva no remite a nada. Si hace falta el rango de la norma, revisar 15-19-IN_25.txt.",
+    "decision_literal": "1. Desestimar las acciones públicas de inconstitucionalidad 15-19-IN y 99-24-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "15-20-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; el paquete no identifica la norma demandada, así que no se listan efectos. Duda: La ficha del paquete está vacía (sin norma, tipo ni artículos) y la resolutiva no nombra la norma. No se abrió el texto completo porque la resolutiva no remite a nada. Si hace falta el rango de la norma, revisar 15-20-IN_24.txt.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 15-20-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "15-23-IN/26",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestiman las acciones; la Ley Orgánica para Impulsar la Economía Violeta queda intacta.",
+    "decision_literal": "1. Desestimar las acciones públicas de inconstitucionalidad en los casos 15-23-IN, 3-23-IN y 8-23-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica para Impulsar la Economía Violeta",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-impulsar-la-economia-violeta",
+        "slug_motivo": "",
+        "unidad_id": "art-24",
+        "unidad_texto": "artículo 24",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 24; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Los artículos 24 y 25 vienen de la ficha del paquete; la resolutiva no los nombra. Se listan los dos."
+      },
+      {
+        "norma_nombre": "Ley Orgánica para Impulsar la Economía Violeta",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-para-impulsar-la-economia-violeta",
+        "slug_motivo": "",
+        "unidad_id": "art-25",
+        "unidad_texto": "artículo 25",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 25; la norma queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "Los artículos 24 y 25 vienen de la ficha del paquete; la resolutiva no los nombra. Se listan los dos."
+      }
+    ]
+  },
+  {
+    "sentencia": "1505-20-EP/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Acción extraordinaria de protección desestimada; no declara inconstitucional ni condiciona ninguna norma con rango de ley.",
+    "decision_literal": "1. Desestimar la acción extraordinaria de protección en el caso 1505-20-EP. 2. Disponer la devolución del expediente al juzgado de origen.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "16-21-IN/25",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; el inciso cuarto del artículo 46 queda intacto.",
+    "decision_literal": "1. Desestimar la acción de inconstitucionalidad 16-21-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+        "rango": "ley-organica",
+        "slug_propuesto": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+        "slug_motivo": "",
+        "unidad_id": "art-46",
+        "unidad_texto": "inciso cuarto del artículo 46",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el inciso cuarto del artículo 46; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El inciso viene de la ficha del paquete («Artículo 46 inciso 4»); la resolutiva no lo nombra."
+      }
+    ]
+  },
+  {
+    "sentencia": "16-22-CN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Consulta de norma desestimada por cosa juzgada constitucional relativa; no declara ni condiciona norma alguna. Duda: La ficha del paquete está vacía y la resolutiva no nombra la norma consultada. Si hace falta, revisar 16-22-CN_24.txt.",
+    "decision_literal": "1. Desestimar la consulta de norma 16-22-CN, por existir cosa juzgada constitucional relativa.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  },
+  {
+    "sentencia": "16-22-IN/24",
+    "fuente": "pdf",
+    "resultado": "sin-efecto",
+    "motivo": "Se desestima la acción de inconstitucionalidad; las disposiciones demandadas quedan intactas.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 16-22-IN.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": [
+      {
+        "norma_nombre": "Constitución de la República del Ecuador",
+        "rango": "constitucion",
+        "slug_propuesto": "constitucion-de-la-republica-del-ecuador",
+        "slug_motivo": "",
+        "unidad_id": "art-114",
+        "unidad_texto": "artículo 114",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el artículo 114; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El artículo viene de la ficha del paquete; la resolutiva no lo nombra."
+      },
+      {
+        "norma_nombre": "Constitución de la República del Ecuador",
+        "rango": "constitucion",
+        "slug_propuesto": "constitucion-de-la-republica-del-ecuador",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-general-primera",
+        "unidad_texto": "disposición general primera",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra la disposición general primera; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La disposición viene de la ficha del paquete; la resolutiva no la nombra."
+      },
+      {
+        "norma_nombre": "Constitución de la República del Ecuador",
+        "rango": "constitucion",
+        "slug_propuesto": "constitucion-de-la-republica-del-ecuador",
+        "slug_motivo": "",
+        "unidad_id": "disposicion-general-segunda",
+        "unidad_texto": "disposición general segunda",
+        "alcance": "artículo",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra la disposición general segunda; queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "La disposición viene de la ficha del paquete; la resolutiva no la nombra."
+      },
+      {
+        "norma_nombre": "Código de la Democracia (Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador)",
+        "rango": "ley-ordinaria",
+        "slug_propuesto": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+        "slug_motivo": "",
+        "unidad_id": "art-93",
+        "unidad_texto": "inciso segundo del artículo 93",
+        "alcance": "inciso",
+        "accion": "desestimada-sin-efecto",
+        "tipo_decision": "desestimación de la acción pública de inconstitucionalidad",
+        "detalle": "Se desestima la acción contra el inciso segundo del artículo 93; la disposición queda vigente sin condiciones.",
+        "texto_expulsado": "",
+        "texto_modulacion": "",
+        "efectos_desde": "no aplica (norma intacta)",
+        "duda": "El índice clasifica la norma como ley-ordinaria y la ficha la llama Código de la Democracia; se usa el slug de la Ley Orgánica Electoral, que el índice da como equivalente."
+      }
+    ]
+  },
+  {
+    "sentencia": "17-20-IA/23",
+    "fuente": "pdf",
+    "resultado": "fuera-de-alcance",
+    "motivo": "La acción recae sobre un acto administrativo con efectos generales (rango otro, no ley); fuera del alcance. Duda: La ficha del paquete está vacía (sin norma ni artículos). El acto concreto y su tipo (acuerdo, resolución u otro) no se pudieron determinar; no se listan desestimaciones porque el acto no tiene rango de ley. Si hace falta, revisar 17-20-IA_23.txt.",
+    "decision_literal": "1. Desestimar la acción pública de inconstitucionalidad 17-20-IA.",
+    "efectos_en_el_tiempo": "No aplica.",
+    "efectos": []
+  }
+]

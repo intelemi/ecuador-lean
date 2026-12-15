@@ -1,0 +1,668 @@
+# tipo	valor	slug (catálogo suplementario de siglas y alias; los 420 títulos oficiales se cargan desde corpus/normas.jsonl)
+alias	ALA/CFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias	Autonomía y Descentralización ecuatoriano	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias	Banca abierta	ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech
+alias	CC	codigo-civil
+alias	CCo	codigo-de-comercio
+alias	CNA	codigo-de-la-ninez-y-adolescencia
+alias	COA	codigo-organico-administrativo
+alias	COA	codigo-organico-del-ambiente
+alias	COA-M	codigo-organico-del-ambiente
+alias	COAM	codigo-organico-del-ambiente
+alias	COESCOP	codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico
+alias	COFJ	codigo-organico-de-la-funcion-judicial
+alias	COGEP	codigo-organico-general-de-procesos
+alias	COIP	codigo-organico-integral-penal
+alias	COMF	codigo-organico-monetario-y-financiero
+alias	CONCLAFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias	COOTAD	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias	COPCEI	codigo-organico-de-la-produccion-comercio-e-inversiones
+alias	COPCI	codigo-organico-de-la-produccion-comercio-e-inversiones
+alias	COPFP	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	COPLAFIP	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	COPYFP	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	COTAD	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias	CPCCS	ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+alias	CRE	constitucion-de-la-republica-del-ecuador
+alias	CREACIÓN DEL CANTÓN ARCHIDONA	creacion-del-canton-archidona
+alias	CREACIÓN DEL CANTÓN ATAHUALPA	creacion-del-canton-atahualpa
+alias	CREACIÓN DEL CANTÓN CATAMAYO	creacion-del-canton-catamayo
+alias	CREACIÓN DEL CANTÓN ECHEANDÍA - LCCEchandía	creacion-del-canton-echeandia-lccechandia
+alias	CREACIÓN DEL CANTÓN EL TRIUNFO	creacion-del-canton-el-triunfo
+alias	CREACIÓN DEL CANTÓN HUAQUILLAS	creacion-del-canton-huaquillas
+alias	CREACIÓN DEL CANTÓN LA TRONCAL	creacion-del-canton-la-troncal
+alias	CREACIÓN DEL CANTÓN MIRA	creacion-del-canton-mira
+alias	CREACIÓN DEL CANTÓN MONTALVO	creacion-del-canton-montalvo
+alias	CREACIÓN DEL CANTÓN PEDRO CARBO	creacion-del-canton-pedro-carbo
+alias	CREACIÓN DEL CANTÓN TOSAGUA	creacion-del-canton-tosagua
+alias	CREACIÓN DEL CANTÓN YANTZAZA	creacion-del-canton-yantzaza
+alias	CT	codigo-del-trabajo
+alias	CTributario	codigo-tributario
+alias	Carta Magna	constitucion-de-la-republica-del-ecuador
+alias	Codificacion de la Ley de Inquilinato	ley-de-inquilinato
+alias	Codificación No. 2005-013	ley-de-propiedad-horizontal
+alias	Codificación de la Ley de Propiedad Horizontal	ley-de-propiedad-horizontal
+alias	Codigo Civil	codigo-civil
+alias	Codigo Organico Administrativo	codigo-organico-administrativo
+alias	Codigo Organico General de Procesos	codigo-organico-general-de-procesos
+alias	Codigo Organico Integral Penal	codigo-organico-integral-penal
+alias	Codigo Organico de Organizacion Territorial Autonomia y Descentralizacion	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias	Codigo Organico de la Funcion Judicial	codigo-organico-de-la-funcion-judicial
+alias	Codigo Organico de la Produccion Comercio e Inversiones	codigo-organico-de-la-produccion-comercio-e-inversiones
+alias	Codigo de Comercio	codigo-de-comercio
+alias	Codigo de la Ninez y Adolescencia	codigo-de-la-ninez-y-adolescencia
+alias	Codigo del Trabajo	codigo-del-trabajo
+alias	Competencia desleal	ley-organica-de-regulacion-contra-la-competencia-desleal
+alias	Constitución de Montecristi	constitucion-de-la-republica-del-ecuador
+alias	Constitución del Ecuador	constitucion-de-la-republica-del-ecuador
+alias	Constitución ecuatoriana	constitucion-de-la-republica-del-ecuador
+alias	Contratación Pública	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias	Cuidados Paliativos	ley-organica-de-cuidados-paliativos
+alias	Código Civil ecuatoriano	codigo-civil
+alias	Código Ingenios	codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion
+alias	Código Orgánico Administrativo ecuatoriano	codigo-organico-administrativo
+alias	Código Orgánico General de Procesos	codigo-organico-general-de-procesos
+alias	Código Orgánico Monetario y Financiero	codigo-organico-monetario-y-financiero
+alias	Código Orgánico Tributario	codigo-tributario
+alias	Código Orgánico de Entidades de Seguridad Ciudadana y Orden Público	codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico
+alias	Código Orgánico de Organización Territorial	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias	Código Orgánico de Planificación y Finanzas Públicas	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	Código Orgánico de la Funcion Judicial	codigo-organico-de-la-funcion-judicial
+alias	Código Orgánico de la Niñez y Adolescencia	codigo-de-la-ninez-y-adolescencia
+alias	Código Orgánico del Ambiente	codigo-organico-del-ambiente
+alias	Código Tributario del Ecuador	codigo-tributario
+alias	Código Tributario ecuatoriano	codigo-tributario
+alias	Código de la Democracia	ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador
+alias	Código del Trabajo	codigo-del-trabajo
+alias	DECLÁRASE OBLIGATORIA PARA TODO EL PAÍS LA YODIZACIÓN DE LA SAL P	declarase-obligatoria-para-todo-el-pais-la-yodizacion-de-la-sal-p
+alias	DECRETO LEY DE URGENCIA ECONÓMICA DE CREACIÓN DEL IMPUESTO REDIMI	decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi
+alias	Decreto Ley 877	decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi
+alias	Decreto Supremo No. 1404	ley-notarial
+alias	Decreto-Ley 877	decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi
+alias	Educación financiera	ley-organica-de-educacion-financiera
+alias	Equidad Tributaria	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias	Finanzas Públicas	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	Fintech	ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech
+alias	Fortalecimiento de las Fuerzas Armadas y Policía Nacional	ley-para-el-fortalecimiento-de-las-fuerzas-armadas-y-policia-nacional
+alias	Fortalecimiento de las Áreas Protegidas	ley-organica-para-el-fortalecimiento-de-las-areas-protegidas
+alias	Función de Transparencia y Control Social	ley-organica-de-la-funcion-de-transparencia-y-control-social
+alias	Garantias Jurisdiccionales	ley-organica-de-garantias-jurisdiccionales-y-control-constitucional
+alias	IRBP	decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi
+alias	ISD	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias	Impuesto Redimible a las Botellas Plásticas No Retornables	decreto-ley-de-urgencia-economica-de-creacion-del-impuesto-redimi
+alias	Impuesto a la Salida de Divisas	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias	LBIESS	ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social
+alias	LC	ley-de-companias
+alias	LCACAYAP	ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores
+alias	LCC	ley-de-camaras-de-comercio
+alias	LCC Puerto Quito	ley-de-creacion-del-canton-puerto-quito
+alias	LCC Sevilla de Oro	ley-de-creacion-del-canton-sevilla-de-oro
+alias	LCNA	ley-de-la-camara-nacional-de-acuacultura
+alias	LCPTur	ley-de-camaras-provinciales-de-turismo-y-de-su-federacion-nacional
+alias	LDA	ley-de-defensa-del-artesano
+alias	LEY CONSTITUTIVA DE LA DIRECCIÓN DE INDUSTRIA AERONÁUTICA DE LA F	ley-constitutiva-de-la-direccion-de-industria-aeronautica-de-la-f
+alias	LEY CONSTITUTIVA DEL INSTITUTO NACIONAL DE INVESTIGACIONES AGROPE	ley-constitutiva-del-instituto-nacional-de-investigaciones-agrope
+alias	LEY DE AMPARO LABORAL DE LA MUJER	ley-de-amparo-laboral-de-la-mujer
+alias	LEY DE APROVISIONAMIENTO Y UTILIZACIÓN DE SANGRE Y SUS DERIVADOS	ley-de-aprovisionamiento-y-utilizacion-de-sangre-y-sus-derivados
+alias	LEY DE CONCURSO PREVENTIVO	ley-de-concurso-preventivo
+alias	LEY DE CONDONACIÓN DE TRIBUTOS, INTERESES DE MORA Y MULTAS POR OB	ley-de-condonacion-de-tributos-intereses-de-mora-y-multas-por-ob
+alias	LEY DE CONDONACIÓN DEL PAGO DE LOS INTERESES NORMALES Y DE MORA D	ley-de-condonacion-del-pago-de-los-intereses-normales-y-de-mora-d
+alias	LEY DE CONTROL TRIBUTARIO Y FINANCIERO	ley-de-control-tributario-y-financiero
+alias	LEY DE CREACIÓN DE FONDOS DE DESARROLLO GREMIAL AGROPECUARIO	ley-de-creacion-de-fondos-de-desarrollo-gremial-agropecuario
+alias	LEY DE CREACIÓN DE FONDOS PARA EL DESARROLLO DE LA INFANCIA	ley-de-creacion-de-fondos-para-el-desarrollo-de-la-infancia
+alias	LEY DE CREACIÓN DE LA CASA DE MONTALVO	ley-de-creacion-de-la-casa-de-montalvo
+alias	LEY DE CREACIÓN DE LA PROVINCIA DE ORELLANA	ley-de-creacion-de-la-provincia-de-orellana
+alias	LEY DE CREACIÓN DE LA PROVINCIA DE SANTA ELENA	ley-de-creacion-de-la-provincia-de-santa-elena
+alias	LEY DE CREACIÓN DE LA PROVINCIA DE SANTO DOMINGO DE LOS TSÁCHILAS	ley-de-creacion-de-la-provincia-de-santo-domingo-de-los-tsachilas
+alias	LEY DE CREACIÓN DE LA PROVINCIA DE SUCUMBÍOS	ley-de-creacion-de-la-provincia-de-sucumbios
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD BOLIVARIANA DEL ECUADOR	ley-de-creacion-de-la-universidad-bolivariana-del-ecuador
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD DE INVESTIGACIÓN DE TECNOLOGÍA	ley-de-creacion-de-la-universidad-de-investigacion-de-tecnologia
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD DE LAS ARTES	ley-de-creacion-de-la-universidad-de-las-artes
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD DE SEGURIDAD CIUDADANA Y CIENCI	ley-de-creacion-de-la-universidad-de-seguridad-ciudadana-y-cienci
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD DEL RÍO-UDR	ley-de-creacion-de-la-universidad-del-rio-udr
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD ESTATAL AMAZÓNICA	ley-de-creacion-de-la-universidad-estatal-amazonica
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD INTERCULTURAL DE LAS NACIONALID	ley-de-creacion-de-la-universidad-intercultural-de-las-nacionalid
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD NACIONAL DE EDUCACIÓN, UNAE	ley-de-creacion-de-la-universidad-nacional-de-educacion-unae
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD PÚBLICA DE SANTO DOMINGO DE LOS	ley-de-creacion-de-la-universidad-publica-de-santo-domingo-de-los
+alias	LEY DE CREACIÓN DE LA UNIVERSIDAD REGIONAL AMAZÓNICA IKIAM	ley-de-creacion-de-la-universidad-regional-amazonica-ikiam
+alias	LEY DE CREACIÓN DEL CANTÓN ALFREDO BAQUERIZO MORENO	ley-de-creacion-del-canton-alfredo-baquerizo-moreno
+alias	LEY DE CREACIÓN DEL CANTÓN ARAJUNO	ley-de-creacion-del-canton-arajuno
+alias	LEY DE CREACIÓN DEL CANTÓN ATACAMES	ley-de-creacion-del-canton-atacames
+alias	LEY DE CREACIÓN DEL CANTÓN BALAO	ley-de-creacion-del-canton-balao
+alias	LEY DE CREACIÓN DEL CANTÓN BALSAS	ley-de-creacion-del-canton-balsas
+alias	LEY DE CREACIÓN DEL CANTÓN BOLÍVAR - LCC Bolívar	ley-de-creacion-del-canton-bolivar-lcc-bolivar
+alias	LEY DE CREACIÓN DEL CANTÓN BUENA FE	ley-de-creacion-del-canton-buena-fe
+alias	LEY DE CREACIÓN DEL CANTÓN CAMILO PONCE ENRÍQUEZ	ley-de-creacion-del-canton-camilo-ponce-enriquez
+alias	LEY DE CREACIÓN DEL CANTÓN CARLOS JULIO AROSEMENA TOLA	ley-de-creacion-del-canton-carlos-julio-arosemena-tola
+alias	LEY DE CREACIÓN DEL CANTÓN CENTINELA DEL CÓNDOR	ley-de-creacion-del-canton-centinela-del-condor
+alias	LEY DE CREACIÓN DEL CANTÓN CEVALLOS - LCC Cantón Cevallos	ley-de-creacion-del-canton-cevallos-lcc-canton-cevallos
+alias	LEY DE CREACIÓN DEL CANTÓN CHAGUARPAMBA	ley-de-creacion-del-canton-chaguarpamba
+alias	LEY DE CREACIÓN DEL CANTÓN CHAMBO	ley-de-creacion-del-canton-chambo
+alias	LEY DE CREACIÓN DEL CANTÓN CHILLA	ley-de-creacion-del-canton-chilla
+alias	LEY DE CREACIÓN DEL CANTÓN CHORDELEG	ley-de-creacion-del-canton-chordeleg
+alias	LEY DE CREACIÓN DEL CANTÓN COLIMES	ley-de-creacion-del-canton-colimes
+alias	LEY DE CREACIÓN DEL CANTÓN CUYABENO	ley-de-creacion-del-canton-cuyabeno
+alias	LEY DE CREACIÓN DEL CANTÓN DURÁN	ley-de-creacion-del-canton-duran
+alias	LEY DE CREACIÓN DEL CANTÓN DÉLEG	ley-de-creacion-del-canton-deleg
+alias	LEY DE CREACIÓN DEL CANTÓN EL CHACO	ley-de-creacion-del-canton-el-chaco
+alias	LEY DE CREACIÓN DEL CANTÓN EL PAN EN LA PROVINCIA DEL AZUAY	ley-de-creacion-del-canton-el-pan-en-la-provincia-del-azuay
+alias	LEY DE CREACIÓN DEL CANTÓN EL PANGUI	ley-de-creacion-del-canton-el-pangui
+alias	LEY DE CREACIÓN DEL CANTÓN EL TAMBO	ley-de-creacion-del-canton-el-tambo
+alias	LEY DE CREACIÓN DEL CANTÓN FLAVIO ALFARO	ley-de-creacion-del-canton-flavio-alfaro
+alias	LEY DE CREACIÓN DEL CANTÓN GENERAL ANTONIO ELIZALDE	ley-de-creacion-del-canton-general-antonio-elizalde
+alias	LEY DE CREACIÓN DEL CANTÓN GONZALO PIZARRO	ley-de-creacion-del-canton-gonzalo-pizarro
+alias	LEY DE CREACIÓN DEL CANTÓN GUACHAPALA	ley-de-creacion-del-canton-guachapala
+alias	LEY DE CREACIÓN DEL CANTÓN HUAMBOYA	ley-de-creacion-del-canton-huamboya
+alias	LEY DE CREACIÓN DEL CANTÓN ISIDRO AYORA	ley-de-creacion-del-canton-isidro-ayora
+alias	LEY DE CREACIÓN DEL CANTÓN JAMA	ley-de-creacion-del-canton-jama
+alias	LEY DE CREACIÓN DEL CANTÓN LA CONCORDIA	ley-de-creacion-del-canton-la-concordia
+alias	LEY DE CREACIÓN DEL CANTÓN LA JOYA DE LOS SACHAS	ley-de-creacion-del-canton-la-joya-de-los-sachas
+alias	LEY DE CREACIÓN DEL CANTÓN LA MANÁ - LCC La Maná	ley-de-creacion-del-canton-la-mana-lcc-la-mana
+alias	LEY DE CREACIÓN DEL CANTÓN LAS NAVES	ley-de-creacion-del-canton-las-naves
+alias	LEY DE CREACIÓN DEL CANTÓN LOGROÑO	ley-de-creacion-del-canton-logrono
+alias	LEY DE CREACIÓN DEL CANTÓN LOMAS DE SARGENTILLO	ley-de-creacion-del-canton-lomas-de-sargentillo
+alias	LEY DE CREACIÓN DEL CANTÓN LORETO	ley-de-creacion-del-canton-loreto
+alias	LEY DE CREACIÓN DEL CANTÓN MARCABELÍ	ley-de-creacion-del-canton-marcabeli
+alias	LEY DE CREACIÓN DEL CANTÓN MOCACHE	ley-de-creacion-del-canton-mocache
+alias	LEY DE CREACIÓN DEL CANTÓN MOCHA	ley-de-creacion-del-canton-mocha
+alias	LEY DE CREACIÓN DEL CANTÓN NABÓN	ley-de-creacion-del-canton-nabon
+alias	LEY DE CREACIÓN DEL CANTÓN NANGARITZA	ley-de-creacion-del-canton-nangaritza
+alias	LEY DE CREACIÓN DEL CANTÓN NOBOL	ley-de-creacion-del-canton-nobol
+alias	LEY DE CREACIÓN DEL CANTÓN OLMEDO	ley-de-creacion-del-canton-olmedo
+alias	LEY DE CREACIÓN DEL CANTÓN OLMEDO (LOJA)	ley-de-creacion-del-canton-olmedo-loja
+alias	LEY DE CREACIÓN DEL CANTÓN OÑA	ley-de-creacion-del-canton-ona
+alias	LEY DE CREACIÓN DEL CANTÓN PABLO SEXTO	ley-de-creacion-del-canton-pablo-sexto
+alias	LEY DE CREACIÓN DEL CANTÓN PALANDA	ley-de-creacion-del-canton-palanda
+alias	LEY DE CREACIÓN DEL CANTÓN PALESTINA	ley-de-creacion-del-canton-palestina
+alias	LEY DE CREACIÓN DEL CANTÓN PALLATANGA	ley-de-creacion-del-canton-pallatanga
+alias	LEY DE CREACIÓN DEL CANTÓN PEDERNALES	ley-de-creacion-del-canton-pedernales
+alias	LEY DE CREACIÓN DEL CANTÓN PEDRO VICENTE MALDONADO	ley-de-creacion-del-canton-pedro-vicente-maldonado
+alias	LEY DE CREACIÓN DEL CANTÓN PICHINCHA	ley-de-creacion-del-canton-pichincha
+alias	LEY DE CREACIÓN DEL CANTÓN PINDAL	ley-de-creacion-del-canton-pindal
+alias	LEY DE CREACIÓN DEL CANTÓN PLAYAS	ley-de-creacion-del-canton-playas
+alias	LEY DE CREACIÓN DEL CANTÓN TAISHA	ley-de-creacion-del-canton-taisha
+alias	LEY DE CÁMARAS DE MINERÍA DEL ECUADOR	ley-de-camaras-de-mineria-del-ecuador
+alias	LFCS	ley-de-financiamiento-de-las-centrales-sindicales
+alias	LMGYAI	ley-de-maternidad-gratuita-y-atencion-a-la-infancia
+alias	LOCPCCS	ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+alias	LODC	ley-organica-de-defensa-del-consumidor
+alias	LODYTO	ley-organica-de-donacion-y-trasplante-de-organos-tejidos-y-celulas
+alias	LOEE	ley-organica-de-eficiencia-energetica
+alias	LOEF	ley-organica-de-educacion-financiera
+alias	LOEP	ley-organica-de-empresas-publicas
+alias	LOEPS	ley-organica-de-economia-popular-y-solidaria
+alias	LOES	ley-organica-de-educacion-superior
+alias	LOFTCS	ley-organica-de-la-funcion-de-transparencia-y-control-social
+alias	LOGJCC	ley-organica-de-garantias-jurisdiccionales-y-control-constitucional
+alias	LOI	ley-organica-de-inteligencia
+alias	LOIPEVCM	ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres
+alias	LOOTUGS	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+alias	LOPC	ley-organica-de-participacion-ciudadana
+alias	LOPDP	ley-organica-de-proteccion-de-datos-personales
+alias	LORCP	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+alias	LORCPM	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+alias	LORYCT	ley-organica-para-la-regulacion-y-control-del-tabaco
+alias	LOSEP	ley-organica-del-servicio-publico
+alias	LOSNCP	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias	LOSPEE	ley-organica-del-servicio-publico-de-energia-electrica
+alias	LOTUGS	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+alias	LOVIS	ley-organica-de-vivienda-de-interes-social
+alias	LPICV	ley-de-proteccion-e-inmunidad-de-la-comision-de-la-verdad
+alias	LRETE	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias	LRTI	ley-de-regimen-tributario-interno
+alias	LRUC	ley-del-registro-unico-de-contribuyentes
+alias	LSS	ley-de-seguridad-social
+alias	LSSFFAA	ley-de-seguridad-social-de-las-fuerzas-armadas
+alias	LSSPN	ley-de-seguridad-social-de-la-policia-nacional
+alias	LT	ley-de-turismo
+alias	Lavado de Activos	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias	Ley 2000-4	ley-para-la-transformacion-economica-del-ecuador-ley-trole-i
+alias	Ley 69-17	ley-no-69-17
+alias	Ley APP e Inversion Extranjera	ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera
+alias	Ley Fintech	ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech
+alias	Ley General de Seguros	codigo-organico-monetario-y-financiero
+alias	Ley ISSFA	ley-de-seguridad-social-de-las-fuerzas-armadas
+alias	Ley ISSPOL	ley-de-seguridad-social-de-la-policia-nacional
+alias	Ley No. 173 de corredores de bienes raices	ley-de-los-corredores-de-bienes-raices
+alias	Ley No. 2002-97	ley-de-turismo
+alias	Ley No. 69-17	ley-no-69-17
+alias	Ley Notarial Ecuador	ley-notarial
+alias	Ley Notarial ecuatoriana	ley-notarial
+alias	Ley Organica Integral para Prevenir y Erradicar la Violencia contra las Mujeres	ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres
+alias	Ley Organica a la Inversion Extranjera	ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera
+alias	Ley Organica contra la Trata de Personas y el Trafico Ilicito de Migrantes	ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes
+alias	Ley Organica de Acompanamiento y Reparacion Transformadora e Integral a Hijas, Hijos, Madres, Padres y demas Familiares de Victimas de Femicidio y Otras Muertes Violentas por Razones de Genero	ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero
+alias	Ley Organica de Alimentacion Escolar	ley-organica-de-alimentacion-escolar
+alias	Ley Organica de Competitividad Energetica	ley-organica-de-competitividad-energetica
+alias	Ley Organica de Cuidados Paliativos	ley-organica-de-cuidados-paliativos
+alias	Ley Organica de Donacion y Trasplante de Organos Tejidos y Celulas	ley-organica-de-donacion-y-trasplante-de-organos-tejidos-y-celulas
+alias	Ley Organica de Economia Popular y Solidaria	ley-organica-de-economia-popular-y-solidaria
+alias	Ley Organica de Educacion Superior	ley-organica-de-educacion-superior
+alias	Ley Organica de Eficiencia Economica y Generacion de Empleo	ley-organica-de-eficiencia-economica-y-generacion-de-empleo
+alias	Ley Organica de Empresas Publicas	ley-organica-de-empresas-publicas
+alias	Ley Organica de Garantias Jurisdiccionales y Control Constitucional	ley-organica-de-garantias-jurisdiccionales-y-control-constitucional
+alias	Ley Organica de Incentivos para Asociaciones Publico-Privadas y la Inversion Extranjera	ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera
+alias	Ley Organica de Inteligencia	ley-organica-de-inteligencia
+alias	Ley Organica de Pago en Plazos Justos Primero las MYPES	ley-organica-de-pagos-en-plazos-justos-primero-las-mypes
+alias	Ley Organica de Pagos en Plazos Justos Primero las MYPES	ley-organica-de-pagos-en-plazos-justos-primero-las-mypes
+alias	Ley Organica de Salud Mental	ley-organica-de-salud-mental
+alias	Ley Organica de Urgencia Economica Ley Organica de Eficiencia Economica y Generacion de Empleo	ley-organica-de-eficiencia-economica-y-generacion-de-empleo
+alias	Ley Organica de la Economia Popular y Solidaria	ley-organica-de-economia-popular-y-solidaria
+alias	Ley Organica de la Primera Infancia	ley-organica-de-la-primera-infancia
+alias	Ley Organica del Deporte, la Educacion Fisica y la Recreacion	ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion
+alias	Ley Organica del Servicio Publico	ley-organica-del-servicio-publico
+alias	Ley Organica para Impulsar la Economia de las Mujeres Emprendedoras del Ecuador	ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador
+alias	Ley Organica para Prevenir y Erradicar la Malnutricion en el Ecuador	ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador
+alias	Ley Organica para el Alivio Financiero y el Fortalecimiento Economico de las Generaciones en el Ecuador	ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador
+alias	Ley Organica para el fortalecimiento de las Areas Protegidas	ley-organica-para-el-fortalecimiento-de-las-areas-protegidas
+alias	Ley Organica para la Atencion Integral del Cancer	ley-organica-para-la-atencion-integral-del-cancer
+alias	Ley Organica para la Igualdad Salarial entre Mujeres y Hombres	ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres
+alias	Ley Organica para la Regulacion y Control del Tabaco	ley-organica-para-la-regulacion-y-control-del-tabaco
+alias	Ley Organica que Regula el Uso Legitimo de la Fuerza	ley-organica-que-regula-el-uso-legitimo-de-la-fuerza
+alias	Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres	ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres
+alias	Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrantes	ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes
+alias	Ley Orgánica de Acompañamiento y Reparación Transformadora e Integral a Hijas, Hijos, Madres, Padres y demás Familiares de Víctimas de Femicidio y Otras Muertes Violentas por Razones de Género	ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero
+alias	Ley Orgánica de Agrobiodiversidad, Semillas y Fomento de la Agricultura Sustentable	ley-organica-de-agrobiodiversidad-semillas-y-fomento-de-la-agricultura-sustentable
+alias	Ley Orgánica de Carrera Sanitaria	ley-organica-de-carrera-sanitaria
+alias	Ley Orgánica de Control del Poder de Mercado	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+alias	Ley Orgánica de Cultura	ley-organica-de-cultura
+alias	Ley Orgánica de Defensa del Consumidor ecuatoriana	ley-organica-de-defensa-del-consumidor
+alias	Ley Orgánica de Defensa y Desarrollo de la Economía Familiar Campesina	ley-organica-para-la-defensa-y-desarrollo-de-la-economia-familiar
+alias	Ley Orgánica de Desarrollo Económico y Sostenibilidad Fiscal	ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal
+alias	Ley Orgánica de Educación Superior	ley-organica-de-educacion-superior
+alias	Ley Orgánica de Eficiencia Energetica	ley-organica-de-eficiencia-energetica
+alias	Ley Orgánica de Eficiencia Energética	ley-organica-de-eficiencia-energetica
+alias	Ley Orgánica de Extinción de Dominio	ley-organica-de-extincion-de-dominio
+alias	Ley Orgánica de Incentivos para Asociaciones Público-Privadas y la Inversión Extranjera	ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera
+alias	Ley Orgánica de Navegación, Gestión de la Seguridad y Protección Marítima y Fluvial en los Espacios Acuáticos	ley-organica-de-navegacion-gestion-de-la-seguridad-y-proteccion-maritima-y-fluvial-en-los-espacios-acuaticos
+alias	Ley Orgánica de Ordenamiento Territorial Uso y Gestión de Suelo	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+alias	Ley Orgánica de Personal y Disciplina de las Fuerzas Armadas	ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas
+alias	Ley Orgánica de Protección de Datos Personales ecuatoriana	ley-organica-de-proteccion-de-datos-personales
+alias	Ley Orgánica de Regulación y Control del Poder de Mercado ecuatoriana	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+alias	Ley Orgánica de Régimen Especial de la Provincia de Galápagos	ley-organica-de-regimen-especial-de-la-provincia-de-galapagos
+alias	Ley Orgánica de Régimen del Distrito Metropolitano de Quito	ley-de-regimen-para-el-distrito-metropolitano-de-quito
+alias	Ley Orgánica de Salud Mental	ley-organica-de-salud-mental
+alias	Ley Orgánica de Sanidad Agropecuaria	ley-organica-de-sanidad-agropecuaria
+alias	Ley Orgánica de Telecomunicaciones	ley-organica-de-telecomunicaciones
+alias	Ley Orgánica de Vivienda de Interés Social Ecuador	ley-organica-de-vivienda-de-interes-social
+alias	Ley Orgánica de la Defensa Nacional	ley-organica-de-la-defensa-nacional
+alias	Ley Orgánica de la Defensoría Pública	ley-organica-de-la-defensoria-publica
+alias	Ley Orgánica de la Defensoría del Pueblo	ley-organica-de-la-defensoria-del-pueblo
+alias	Ley Orgánica de la Función Legislativa	ley-organica-de-la-funcion-legislativa
+alias	Ley Orgánica de la Procuraduría General del Estado	ley-organica-de-la-procuraduria-general-del-estado
+alias	Ley Orgánica de las Juventudes	ley-organica-de-juventudes
+alias	Ley Orgánica de las Personas Adultas Mayores	ley-organica-de-las-personas-adultas-mayores
+alias	Ley Orgánica del Derecho al Cuidado Humano	ley-organica-del-derecho-al-cuidado-humano
+alias	Ley Orgánica del Servicio Público de Energía Eléctrica	ley-organica-del-servicio-publico-de-energia-electrica
+alias	Ley Orgánica del Servicio Público ecuatoriana	ley-organica-del-servicio-publico
+alias	Ley Orgánica del Sistema Nacional de Contratación Pública	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias	Ley Orgánica del Sistema Nacional de Registro de Datos Públicos	ley-del-sistema-nacional-de-registro-de-datos-publicos
+alias	Ley Orgánica para Impulsar la Economía Violeta	ley-organica-para-impulsar-la-economia-violeta
+alias	Ley Orgánica para Prevenir y Erradicar la Malnutrición en el Ecuador	ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador
+alias	Ley Orgánica para la Igualdad Salarial entre Mujeres y Hombres	ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres
+alias	Ley Orgánica para la Planificación Integral de la Circunscripción Territorial Especial Amazónica (nombre original, 2018)	ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica
+alias	Ley Propiedad Horizontal Ecuador	ley-de-propiedad-horizontal
+alias	Ley RUC	ley-del-registro-unico-de-contribuyentes
+alias	Ley Reformatoria sobre Discriminación por Edad Laboral	ley-organica-reformatoria-discriminacion-por-edad-sistema-laboral
+alias	Ley Trole	ley-para-la-transformacion-economica-del-ecuador-ley-trole-i
+alias	Ley Trole I	ley-para-la-transformacion-economica-del-ecuador-ley-trole-i
+alias	Ley de Alimentación Escolar Ecuador	ley-organica-de-alimentacion-escolar
+alias	Ley de Alivio Financiero	ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador
+alias	Ley de Centros Agrícolas	ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores
+alias	Ley de Centros Agrícolas y Cámaras de Agricultura	ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores
+alias	Ley de Centros Agrícolas, Cámaras de Agricultura y Asociaciones de Productores	ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores
+alias	Ley de Companias	ley-de-companias
+alias	Ley de Compañías	ley-de-companias
+alias	Ley de Competencia Desleal	ley-organica-de-regulacion-contra-la-competencia-desleal
+alias	Ley de Competitividad Energetica	ley-organica-de-competitividad-energetica
+alias	Ley de Corredores de Bienes Raíces Ecuador	ley-de-los-corredores-de-bienes-raices
+alias	Ley de Creación del Cantón Puerto López	ley-de-creacion-del-canton-puerto-lopez
+alias	Ley de Creación del Cantón Puerto Quito	ley-de-creacion-del-canton-puerto-quito
+alias	Ley de Creación del Cantón San Juan Bosco	ley-de-creacion-del-canton-san-juan-bosco
+alias	Ley de Creación del Cantón Sevilla de Oro	ley-de-creacion-del-canton-sevilla-de-oro
+alias	Ley de Cámara Nacional de Acuacultura	ley-de-la-camara-nacional-de-acuacultura
+alias	Ley de Cámaras Provinciales de Turismo	ley-de-camaras-provinciales-de-turismo-y-de-su-federacion-nacional
+alias	Ley de Cámaras Provinciales de Turismo y de su Federación Nacional	ley-de-camaras-provinciales-de-turismo-y-de-su-federacion-nacional
+alias	Ley de Cámaras de Comercio	ley-de-camaras-de-comercio
+alias	Ley de Defensa del Artesano	ley-de-defensa-del-artesano
+alias	Ley de Defensa del Artesano Ecuador	ley-de-defensa-del-artesano
+alias	Ley de Defensa del Consumidor	ley-organica-de-defensa-del-consumidor
+alias	Ley de Discriminación por Edad en el Sistema Laboral	ley-organica-reformatoria-discriminacion-por-edad-sistema-laboral
+alias	Ley de Donacion y Trasplantes Ecuador	ley-organica-de-donacion-y-trasplante-de-organos-tejidos-y-celulas
+alias	Ley de Educación Financiera	ley-organica-de-educacion-financiera
+alias	Ley de Eficiencia Economica y Generacion de Empleo	ley-organica-de-eficiencia-economica-y-generacion-de-empleo
+alias	Ley de Ejercicio Profesional de los Artistas Plásticos del Ecuador	ley-de-ejercicio-profesional-de-los-artistas-plasticos-del-ecuado
+alias	Ley de Equidad Tributaria	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias	Ley de Escalafón y Sueldos de los Economistas y Doctores en Ciencias Económicas del Ecuador	ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc
+alias	Ley de Escalafón y Sueldos de los Ingenieros Químicos del Ecuador	ley-de-escalafon-y-sueldos-de-los-ingenieros-quimicos-del-ecuador
+alias	Ley de Facilitación de las Exportaciones y del Transporte Acuático	ley-de-facilitacion-de-las-exportaciones-y-del-transporte-acuatic
+alias	Ley de Financiamiento de las Centrales Sindicales	ley-de-financiamiento-de-las-centrales-sindicales
+alias	Ley de Fortalecimiento de Minería y Energía	ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia
+alias	Ley de Fortalecimiento y Desarrollo del Transporte Acuático y Actividades Conexas	ley-de-fortalecimiento-y-desarrollo-del-transporte-acuatico-y-act
+alias	Ley de Incremento de las Pensiones Jubilares del Instituto Ecuatoriano de Seguridad Social - IESS	ley-de-incremento-de-las-pensiones-jubilares-del-instituto-ecuato
+alias	Ley de Inquilinato Ecuador	ley-de-inquilinato
+alias	Ley de Inquilinato ecuatoriana	ley-de-inquilinato
+alias	Ley de Lavado de Activos	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias	Ley de Maternidad Gratuita y Atención a la Infancia	ley-de-maternidad-gratuita-y-atencion-a-la-infancia
+alias	Ley de Mercado de Valores	codigo-organico-monetario-y-financiero
+alias	Ley de Minería y Energía	ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia
+alias	Ley de Mujeres Emprendedoras	ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador
+alias	Ley de Ordenamiento Territorial Uso y Gestión del Suelo	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+alias	Ley de Participación Ciudadana	ley-organica-de-participacion-ciudadana
+alias	Ley de Personas con Discapacidad	ley-organica-de-las-personas-con-discapacidad
+alias	Ley de Progresividad Tributaria	ley-organica-de-simplificacion-y-progresividad-tributaria
+alias	Ley de Proteccion e Inmunidad de la Comision de la Verdad	ley-de-proteccion-e-inmunidad-de-la-comision-de-la-verdad
+alias	Ley de Protección de Datos Personales Ecuador	ley-organica-de-proteccion-de-datos-personales
+alias	Ley de Protección e Inmunidad de la Comisión de la Verdad	ley-de-proteccion-e-inmunidad-de-la-comision-de-la-verdad
+alias	Ley de Reactivación Económica y Vinculación Productiva con la Educación	ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion
+alias	Ley de Reducción de Penas a Favor de los Encarcelados, por Motivo del Año Jubilar 2000	ley-de-reduccion-de-penas-a-favor-de-los-encarcelados-por-motivo
+alias	Ley de Registro Ecuador	ley-de-registro
+alias	Ley de Registro ecuatoriana	ley-de-registro
+alias	Ley de Regulación de la Producción y Comercialización de Combustibles en el Ecuador	ley-de-regulacion-de-la-produccion-y-comercializacion-de-combusti
+alias	Ley de Régimen Tributario Interno	ley-de-regimen-tributario-interno
+alias	Ley de Régimen Tributario Interno del Ecuador	ley-de-regimen-tributario-interno
+alias	Ley de Seguridad Social	ley-de-seguridad-social
+alias	Ley de Seguridad Social Policial	ley-de-seguridad-social-de-la-policia-nacional
+alias	Ley de Seguridad Social de FF.AA.	ley-de-seguridad-social-de-las-fuerzas-armadas
+alias	Ley de Simplificación Tributaria	ley-organica-de-simplificacion-y-progresividad-tributaria
+alias	Ley de Sostenibilidad Crediticia	ley-de-fortalecimiento-y-sostenibilidad-crediticia
+alias	Ley de Sostenibilidad Fiscal	ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal
+alias	Ley de Tabaco Ecuador	ley-organica-para-la-regulacion-y-control-del-tabaco
+alias	Ley de Transparencia Social	ley-organica-de-transparencia-social
+alias	Ley de Turismo Ecuador	ley-de-turismo
+alias	Ley de Uso Legítimo de la Fuerza	ley-organica-que-regula-el-uso-legitimo-de-la-fuerza
+alias	Ley de Vinculación del Sector Productivo con la Educación	ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion
+alias	Ley de Vivienda de Interés Social	ley-organica-de-vivienda-de-interes-social
+alias	Ley de la Cámara Nacional de Acuacultura	ley-de-la-camara-nacional-de-acuacultura
+alias	Ley de los Corredores de Bienes Raices	ley-de-los-corredores-de-bienes-raices
+alias	Ley del BIESS	ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social
+alias	Ley del Banco del IESS	ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social
+alias	Ley del CPCCS	ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+alias	Ley del Cáncer	ley-organica-para-la-atencion-integral-del-cancer
+alias	Ley del Deporte	ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion
+alias	Ley del Deporte, Educación Física y Recreación	ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion
+alias	Ley del Registro Unico de Contribuyentes	ley-del-registro-unico-de-contribuyentes
+alias	Ley del Registro Único de Contribuyentes	ley-del-registro-unico-de-contribuyentes
+alias	Ley del Sistema Nacional de Registro de Datos Públicos	ley-del-sistema-nacional-de-registro-de-datos-publicos
+alias	Ley para el Fortalecimiento de las Fuerzas Armadas y Policia Nacional	ley-para-el-fortalecimiento-de-las-fuerzas-armadas-y-policia-nacional
+alias	Ley para la Presentación y Control de las Declaraciones Patrimoniales Juradas	ley-para-la-presentacion-y-control-de-las-declaraciones-patrimoniales-juradas
+alias	Ley para la Transformación Económica del Ecuador (Trolebús)	ley-para-la-transformacion-economica-del-ecuador-ley-trole-i
+alias	PLAFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias	Personas con discapacidad	ley-organica-de-las-personas-con-discapacidad
+alias	Planificación Pública	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	Primera Infancia	ley-organica-de-la-primera-infancia
+alias	Primero las MYPES	ley-organica-de-pagos-en-plazos-justos-primero-las-mypes
+alias	SERCOP	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias	SINARDAP	ley-del-sistema-nacional-de-registro-de-datos-publicos
+alias	SINFIP	codigo-organico-de-planificacion-y-finanzas-publicas
+alias	SNRDP	ley-del-sistema-nacional-de-registro-de-datos-publicos
+alias	Sandbox regulatorio	ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech
+alias	Servicios Financieros Tecnológicos	ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech
+alias	Simplificación y Progresividad Tributaria	ley-organica-de-simplificacion-y-progresividad-tributaria
+alias	Sostenibilidad crediticia	ley-de-fortalecimiento-y-sostenibilidad-crediticia
+alias	UAFE	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+alias_extra	Código Orgánico Monetario Financiero	codigo-organico-monetario-y-financiero
+alias_extra	Código Orgánico de Ambiente	codigo-organico-del-ambiente
+alias_extra	Código Orgánico de Función Judicial	codigo-organico-de-la-funcion-judicial
+alias_extra	Código Orgánico de Producción	codigo-organico-de-la-produccion-comercio-e-inversiones
+alias_extra	Código Orgánico de la Economía Social de los Conocimientos y Creatividad e Innovación	codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion
+alias_extra	Código Tributario	codigo-tributario
+alias_extra	Código de Organización Territorial	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+alias_extra	Código de Planificación y Finanzas Públicas	codigo-organico-de-planificacion-y-finanzas-publicas
+alias_extra	Código de la Niñez y la Adolescencia	codigo-de-la-ninez-y-adolescencia
+alias_extra	Ley Orgánica Integral para Prevenir la Violencia contra las Mujeres	ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres
+alias_extra	Ley Orgánica de Consejos Nacionales para la Igualdad	ley-organica-de-los-consejos-nacionales-para-la-igualdad
+alias_extra	Ley Orgánica de Defensa Nacional	ley-organica-de-la-defensa-nacional
+alias_extra	Ley Orgánica de Defensa al Consumidor	ley-organica-de-defensa-del-consumidor
+alias_extra	Ley Orgánica de Defensa de los Consumidores	ley-organica-de-defensa-del-consumidor
+alias_extra	Ley Orgánica de Fomento Productivo	ley-organica-para-el-fomento-productivo-atraccion-de-inversiones
+alias_extra	Ley Orgánica de Prevención Integral del Fenómeno Socioeconómico de las Drogas	ley-organica-de-prevencion-integral-del-fenomeno-socio-economico
+alias_extra	Ley Orgánica de Regulación de Control del Poder de Mercado	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+alias_extra	Ley Orgánica de Régimen Tributario Interno	ley-de-regimen-tributario-interno
+alias_extra	Ley Orgánica de Servicio Público	ley-organica-del-servicio-publico
+alias_extra	Ley Orgánica de Solidaridad y Corresponsabilidad Ciudadana para la Reconstrucción y Reactivación de las Zonas Afectadas por el Terremoto	ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2
+alias_extra	Ley Orgánica de Solidaridad y de Corresponsabilidad Ciudadana para la Reconstrucción y Reactivación de las Zonas Afectadas por el Terremoto	ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2
+alias_extra	Ley Orgánica de Transparencia y Acceso a Información Pública	ley-organica-de-transparencia-y-acceso-a-la-informacion-publica
+alias_extra	Ley Orgánica del Distrito Metropolitano de Quito	ley-de-regimen-para-el-distrito-metropolitano-de-quito
+alias_extra	Ley Orgánica del Régimen Especial de la Provincia de Galápagos	ley-organica-de-regimen-especial-de-la-provincia-de-galapagos
+alias_extra	Ley Orgánica del Servicio Nacional de Contratación Pública	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias_extra	Ley Orgánica del Sistema Nacional de Compras Públicas	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias_extra	Ley Orgánica del Sistema de Contratación Pública	ley-organica-del-sistema-nacional-de-contratacion-publica
+alias_extra	Ley Orgánica para el Fortalecimiento de Áreas Protegidas	ley-organica-para-el-fortalecimiento-de-las-areas-protegidas
+alias_extra	Ley Orgánica para la Optimización y Eficiencia de los Trámites Administrativos	ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini
+alias_extra	Ley Orgánica para la Planificación Integral de la Circunscripción Territorial Amazónica	ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica
+alias_extra	Ley Orgánica para la Planificación de la Circunscripción Territorial Especial Amazónica	ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica
+alias_extra	Ley Orgánica que Regula a las Compañías que Financien Servicios de Atención Integral de Salud Prepagada	ley-organica-que-regula-a-las-companias-que-financien-servicios-d
+alias_extra	Ley de Alimentación Escolar	ley-organica-de-alimentacion-escolar
+alias_extra	Ley de Comercio Electrónico y Mensajes de Datos	ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos
+alias_extra	Ley de Creación del Cantón Sevilla Don Bosco	ley-para-la-creacion-del-canton-sevilla-don-bosco-en-la-provincia
+alias_extra	Ley de Defensa del Artesanado	ley-de-defensa-del-artesano
+alias_extra	Ley de Economía Popular y Solidaria	ley-organica-de-economia-popular-y-solidaria
+alias_extra	Ley de Empresas Públicas	ley-organica-de-empresas-publicas
+alias_extra	Ley de Inmunidades	ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co
+alias_extra	Ley de Protección de Datos Personales	ley-organica-de-proteccion-de-datos-personales
+alias_extra	Ley de Régimen Tributaria Interna	ley-de-regimen-tributario-interno
+alias_extra	Ley de Servicio Militar Obligatorio	ley-de-servicio-militar-obligatorio-en-las-fuerzas-armadas-nacion
+alias_extra	Ley de Servicio Público	ley-organica-del-servicio-publico
+alias_extra	Ley de Servicio Público de Energía Eléctrica	ley-organica-del-servicio-publico-de-energia-electrica
+alias_extra	Ley de Simplificación y Progresividad Tributaria	ley-organica-de-simplificacion-y-progresividad-tributaria
+alias_extra	Ley de Transparencia y Acceso a la Información Pública	ley-organica-de-transparencia-y-acceso-a-la-informacion-publica
+alias_extra	Ley de Vigilancia y Seguridad Privada	ley-organica-de-vigilancia-y-seguridad-privada
+alias_extra	Ley de la Contraloría General del Estado	ley-organica-de-la-contraloria-general-del-estado
+alias_extra	Ley del Fondo Permanente de Desarrollo Universitario y Politécnico	ley-que-crea-el-fondo-permanente-de-desarrollo-universitario-y-po
+alias_extra	Ley del Mercado de Valores	codigo-organico-monetario-y-financiero
+alias_extra	Ley del Sistema Ecuatoriano de Calidad	ley-del-sistema-ecuatoriano-de-la-calidad
+alias_extra	Ley para el Cierre de la Crisis Bancaria de 1999	ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999
+alias_extra	Ley para el Fomento Productivo	ley-organica-para-el-fomento-productivo-atraccion-de-inversiones
+alias_extra	Ley para la Equidad Tributaria	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+alias_extra	Ley para la Optimización y Eficiencia de Trámites Administrativos	ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini
+alias_extra	Ley para la Planificación y Desarrollo Integral de la Circunscripción Territorial Especial Amazónica	ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica
+alias_extra	Ley sobre Inmunidades	ley-sobre-inmunidades-privilegios-y-franquicias-diplomaticas-co
+sigla	ALA/CFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+sigla	CC	codigo-civil
+sigla	CCo	codigo-de-comercio
+sigla	CILAT	ley-de-creacion-del-comite-interinstitucional-de-lucha-antituberc
+sigla	CNA	codigo-de-la-ninez-y-adolescencia
+sigla	COA	codigo-organico-administrativo
+sigla	COA	codigo-organico-del-ambiente
+sigla	COAM	codigo-organico-del-ambiente
+sigla	COESCCI	codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion
+sigla	COESCOP	codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico
+sigla	COFJ	codigo-organico-de-la-funcion-judicial
+sigla	COGEP	codigo-organico-general-de-procesos
+sigla	COIP	codigo-organico-integral-penal
+sigla	COMF	codigo-organico-monetario-y-financiero
+sigla	CONCLAFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+sigla	COOTAD	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+sigla	COPCEI	codigo-organico-de-la-produccion-comercio-e-inversiones
+sigla	COPCI	codigo-organico-de-la-produccion-comercio-e-inversiones
+sigla	COPFP	codigo-organico-de-planificacion-y-finanzas-publicas
+sigla	COPLAFIP	codigo-organico-de-planificacion-y-finanzas-publicas
+sigla	COPYFP	codigo-organico-de-planificacion-y-finanzas-publicas
+sigla	COT	codigo-tributario
+sigla	COTAD	codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion
+sigla	CPCCS	ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+sigla	CRE	constitucion-de-la-republica-del-ecuador
+sigla	CT	codigo-del-trabajo
+sigla	CT	codigo-tributario
+sigla	DINA	ley-constitutiva-de-la-direccion-de-industria-aeronautica-de-la-f
+sigla	FONDVIAL	ley-sustitutiva-a-la-ley-de-creacion-del-fondo-de-vialidad-para-l
+sigla	FOPEDEUPO	ley-que-crea-el-fondo-permanente-de-desarrollo-universitario-y-po
+sigla	INEFAN	ley-de-creacion-del-instituto-ecuatoriano-forestal-y-de-areas-nat
+sigla	INIAP	ley-constitutiva-del-instituto-nacional-de-investigaciones-agrope
+sigla	INOCAR	ley-del-instituto-oceanografico-de-la-armada
+sigla	LALM	ley-de-amparo-laboral-de-la-mujer
+sigla	LAPE	ley-de-los-administradores-profesionales-del-ecuador
+sigla	LBEAEP	ley-de-la-biblioteca-ecuatoriana-aurelio-espinosa-polit
+sigla	LBIEFP	ley-en-beneficio-de-las-instituciones-educativas-fiscales-del-pai
+sigla	LBIESS	ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social
+sigla	LBIP	ley-de-la-bienal-internacional-de-pintura
+sigla	LC	ley-de-companias
+sigla	LC	ley-de-creacion-de-fondos-de-desarrollo-gremial-agropecuario
+sigla	LCACAYAP	ley-de-centros-agricolas-camaras-de-agricultura-y-asociaciones-de-productores
+sigla	LCC	ley-de-camaras-de-comercio
+sigla	LCC	ley-de-creacion-del-canton-el-pan-en-la-provincia-del-azuay
+sigla	LCC Arajuno	ley-de-creacion-del-canton-arajuno
+sigla	LCC Balsas	ley-de-creacion-del-canton-balsas
+sigla	LCC Buen Fe	ley-de-creacion-del-canton-buena-fe
+sigla	LCC Camilo Pon	ley-de-creacion-del-canton-camilo-ponce-enriquez
+sigla	LCC Carl	ley-de-creacion-del-canton-carlos-julio-arosemena-tola
+sigla	LCC Centinela d	ley-de-creacion-del-canton-centinela-del-condor
+sigla	LCC Chaguarpamba	ley-de-creacion-del-canton-chaguarpamba
+sigla	LCC Chordeleg	ley-de-creacion-del-canton-chordeleg
+sigla	LCC Colimes	ley-de-creacion-del-canton-colimes
+sigla	LCC Cuyabeno	ley-de-creacion-del-canton-cuyabeno
+sigla	LCC El Chaco	ley-de-creacion-del-canton-el-chaco
+sigla	LCC El Pangui	ley-de-creacion-del-canton-el-pangui
+sigla	LCC El Tambo	ley-de-creacion-del-canton-el-tambo
+sigla	LCC Gonzalo Pizarro	ley-de-creacion-del-canton-gonzalo-pizarro
+sigla	LCC Guachapala	ley-de-creacion-del-canton-guachapala
+sigla	LCC Isidro Ayora	ley-de-creacion-del-canton-isidro-ayora
+sigla	LCC Joya de lo	ley-de-creacion-del-canton-la-joya-de-los-sachas
+sigla	LCC La Troncal	creacion-del-canton-la-troncal
+sigla	LCC Las Naves	ley-de-creacion-del-canton-las-naves
+sigla	LCC Lomas de Sa	ley-de-creacion-del-canton-lomas-de-sargentillo
+sigla	LCC Loreto	ley-de-creacion-del-canton-loreto
+sigla	LCC Mocha	ley-de-creacion-del-canton-mocha
+sigla	LCC Nangaritza	ley-de-creacion-del-canton-nangaritza
+sigla	LCC Nobol	ley-de-creacion-del-canton-nobol
+sigla	LCC Palanda	ley-de-creacion-del-canton-palanda
+sigla	LCC Pallatanga	ley-de-creacion-del-canton-pallatanga
+sigla	LCC Pedro Vi	ley-de-creacion-del-canton-pedro-vicente-maldonado
+sigla	LCC Pindal	ley-de-creacion-del-canton-pindal
+sigla	LCC Playas	ley-de-creacion-del-canton-playas
+sigla	LCC Pucará	ley-de-creacion-del-canton-pucara-lcc-pucara
+sigla	LCC Puerto Quito	ley-de-creacion-del-canton-puerto-quito
+sigla	LCC Quinsaloma	ley-de-creacion-del-canton-quinsaloma
+sigla	LCC San Fernando	ley-de-creacion-del-canton-san-fernando
+sigla	LCC San Mig	ley-de-creacion-del-canton-san-miguel-de-los-bancos
+sigla	LCC San Vicente	ley-de-creacion-del-canton-san-vicente
+sigla	LCC Santa Clara	ley-de-creacion-del-canton-santa-clara
+sigla	LCC Sevilla de Oro	ley-de-creacion-del-canton-sevilla-de-oro
+sigla	LCC Shushufindi	ley-de-creacion-del-canton-shushufindi-central
+sigla	LCC Sigchos	ley-de-creacion-del-canton-sigchos
+sigla	LCC Simón Bolívar	ley-de-creacion-del-canton-simon-bolivar-lcc-simon-bolivar
+sigla	LCC Suscal	ley-de-creacion-del-canton-suscal
+sigla	LCC Tisaleo	ley-de-creacion-del-canton-tisaleo
+sigla	LCC Valencia	ley-de-creacion-del-canton-valencia
+sigla	LCC Yantzaza	creacion-del-canton-yantzaza
+sigla	LCCAtahualpa	creacion-del-canton-atahualpa
+sigla	LCCCC	ley-de-la-comision-de-control-civico-de-la-corrupcion
+sigla	LCCCatamayo	creacion-del-canton-catamayo
+sigla	LCCElTriunfo	creacion-del-canton-el-triunfo
+sigla	LCCHuaquillas	creacion-del-canton-huaquillas
+sigla	LCCM	ley-de-creacion-de-la-casa-de-montalvo
+sigla	LCCMira	creacion-del-canton-mira
+sigla	LCCMontalvo	creacion-del-canton-montalvo
+sigla	LCCPedroCarbo	creacion-del-canton-pedro-carbo
+sigla	LCCons	ley-de-las-camaras-de-la-construccion
+sigla	LCF	ley-de-creacion-de-fondos-para-el-desarrollo-de-la-infancia
+sigla	LCFOPEDEUPO	ley-que-crea-el-fondo-permanente-de-desarrollo-universitario-y-po
+sigla	LCMBIESS	ley-de-cuentas-de-menores-beneficiarios-del-iess
+sigla	LCME	ley-de-camaras-de-mineria-del-ecuador
+sigla	LCN	ley-de-la-cartografia-nacional
+sigla	LCNA	ley-de-la-camara-nacional-de-acuacultura
+sigla	LCNP	ley-de-la-camara-nacional-de-pesqueria
+sigla	LCP	ley-de-concurso-preventivo
+sigla	LCPO	ley-de-creacion-de-la-provincia-de-orellana
+sigla	LCPS	ley-de-creacion-de-la-provincia-de-sucumbios
+sigla	LCPSE	ley-de-creacion-de-la-provincia-de-santa-elena
+sigla	LCSRI	ley-de-creacion-del-servicio-de-rentas-internas
+sigla	LCTF	ley-de-control-tributario-y-financiero
+sigla	LCUEA	ley-de-creacion-de-la-universidad-estatal-amazonica
+sigla	LDA	ley-de-defensa-del-artesano
+sigla	LDC	ley-de-derechos-consulares
+sigla	LDCI	ley-de-defensa-contra-incendios
+sigla	LDPB	ley-de-desarrollo-de-puerto-bolivar
+sigla	LDPGP	ley-de-defensa-profesional-de-graduados-en-pedagogia
+sigla	LDPM	ley-de-desarrollo-del-puerto-de-manta
+sigla	LDPMV	ley-de-defensa-profesional-de-medicos-veterinarios
+sigla	LDTR	ley-de-division-territorial-de-la-republica
+sigla	LDVS	ley-de-donantes-voluntarios-de-sangre
+sigla	LDYAP	ley-de-derechos-y-amparo-al-paciente
+sigla	LEM	ley-de-escalafon-para-medicos
+sigla	LEPC	ley-de-ejercicio-profesional-de-los-choferes-profesionales
+sigla	LEPIC	ley-de-ejercicio-profesional-de-la-ingenieria-civil
+sigla	LEPM	ley-de-ejercicio-profesional-de-los-medicos-anestesiologos
+sigla	LEPTM	ley-de-ejercicio-profesional-de-los-tecnologos-medicos
+sigla	LEURL	ley-de-empresas-unipersonales-de-responsabilidad-limitada
+sigla	LEYSA	ley-de-escalafon-y-sueldos-de-los-arquitectos-del-ecuador
+sigla	LEYSPP	ley-de-escalafon-y-sueldos-del-periodista-profesional
+sigla	LFAYP	ley-de-fomento-apoyo-y-proteccion-a-la-lactancia-materna
+sigla	LFCS	ley-de-financiamiento-de-las-centrales-sindicales
+sigla	LFENC	ley-de-fomento-de-energias-no-convencionales
+sigla	LFL	ley-de-fomento-del-libro
+sigla	LFP	ley-del-futbolista-profesional
+sigla	LFYR	ley-de-forestacion-y-reforestacion-de-la-provincia-de-loja
+sigla	LG	ley-de-gracia
+sigla	LINAMHI	ley-del-instituto-nacional-de-meteorologia-e-hidrologia
+sigla	LL	ley-del-libro
+sigla	LMGYAI	ley-de-maternidad-gratuita-y-atencion-a-la-infancia
+sigla	LOC	ley-organica-de-comunicacion
+sigla	LOCGE	ley-organica-de-la-contraloria-general-del-estado
+sigla	LOCNI	ley-organica-de-los-consejos-nacionales-para-la-igualdad
+sigla	LOCPCCS	ley-organica-del-consejo-de-participacion-ciudadana-y-control-social
+sigla	LODC	ley-organica-de-defensa-del-consumidor
+sigla	LODESF	ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal
+sigla	LODYTO	ley-organica-de-donacion-y-trasplante-de-organos-tejidos-y-celulas
+sigla	LOEE	ley-organica-de-eficiencia-energetica
+sigla	LOEF	ley-organica-de-educacion-financiera
+sigla	LOEOP	ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador
+sigla	LOEP	ley-organica-de-empresas-publicas
+sigla	LOEPS	ley-organica-de-economia-popular-y-solidaria
+sigla	LOES	ley-organica-de-educacion-superior
+sigla	LOFL	ley-organica-de-la-funcion-legislativa
+sigla	LOFTCS	ley-organica-de-la-funcion-de-transparencia-y-control-social
+sigla	LOGIDAC	ley-organica-de-gestion-de-la-identidad-y-datos-civiles
+sigla	LOGJCC	ley-organica-de-garantias-jurisdiccionales-y-control-constitucional
+sigla	LOI	ley-organica-de-inteligencia
+sigla	LOIPEVCM	ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres
+sigla	LOMH	ley-organica-de-movilidad-humana
+sigla	LOOTUGS	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+sigla	LOPC	ley-organica-de-participacion-ciudadana
+sigla	LOPDP	ley-organica-de-proteccion-de-datos-personales
+sigla	LOPGE	ley-organica-de-la-procuraduria-general-del-estado
+sigla	LORCPM	ley-organica-de-regulacion-y-control-del-poder-de-mercado
+sigla	LORHUAA	ley-organica-de-recursos-hidricos-usos-y-aprovechamiento-del-agua
+sigla	LORIMR	ley-organica-de-remision-de-intereses-multas-y-recargos
+sigla	LORSA	ley-organica-del-regimen-de-la-soberania-alimentaria
+sigla	LORYCT	ley-organica-para-la-regulacion-y-control-del-tabaco
+sigla	LOS	ley-organica-de-salud
+sigla	LOSE	ley-organica-del-servicio-exterior
+sigla	LOSEP	ley-organica-del-servicio-publico
+sigla	LOSNCP	ley-organica-del-sistema-nacional-de-contratacion-publica
+sigla	LOSNS	ley-organica-del-sistema-nacional-de-salud
+sigla	LOSPEE	ley-organica-del-servicio-publico-de-energia-electrica
+sigla	LOT	ley-organica-de-telecomunicaciones
+sigla	LOTAIP	ley-organica-de-transparencia-y-acceso-a-la-informacion-publica
+sigla	LOTDA	ley-organica-para-la-transformacion-digital-y-audiovisual
+sigla	LOTRTA	ley-organica-de-tierras-rurales-y-territorios-ancestrales
+sigla	LOTUGS	ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo
+sigla	LOVIS	ley-organica-de-vivienda-de-interes-social
+sigla	LOYRC	ley-de-organizacion-y-regimen-de-las-comunas
+sigla	LPAVIH	ley-para-la-prevencion-y-asistencia-integral-del-vihsida
+sigla	LPCCI	ley-de-proteccion-y-conservacion-del-camino-del-inca
+sigla	LPCLF	ley-para-la-concesion-de-la-loteria-del-futbol
+sigla	LPICV	ley-de-proteccion-e-inmunidad-de-la-comision-de-la-verdad
+sigla	LPSE	ley-de-pasantias-en-el-sector-empresarial
+sigla	LRDMQ	ley-de-regimen-para-el-distrito-metropolitano-de-quito
+sigla	LRETE	ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete
+sigla	LRHHN	ley-de-reconocimiento-a-los-heroes-y-heroinas-nacionales
+sigla	LRT	ley-de-reforma-tributaria
+sigla	LRTI	ley-de-regimen-tributario-interno
+sigla	LRUC	ley-del-registro-unico-de-contribuyentes
+sigla	LSCPN	ley-del-servicio-de-cesantia-de-la-policia-nacional
+sigla	LSMYA	ley-de-situacion-militar-y-ascenso
+sigla	LSNA	ley-del-sistema-nacional-de-archivos
+sigla	LSS	ley-de-seguridad-social
+sigla	LSSFFAA	ley-de-seguridad-social-de-las-fuerzas-armadas
+sigla	LSSPN	ley-de-seguridad-social-de-la-policia-nacional
+sigla	LT	ley-de-turismo
+sigla	PAI	ley-que-garantiza-el-abastecimiento-permanente-de-vacunas-e-insum
+sigla	PLAFT	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos
+sigla	SERCOP	ley-organica-del-sistema-nacional-de-contratacion-publica
+sigla	SINARDAP	ley-del-sistema-nacional-de-registro-de-datos-publicos
+sigla	SINFIP	codigo-organico-de-planificacion-y-finanzas-publicas
+sigla	SNRDP	ley-del-sistema-nacional-de-registro-de-datos-publicos
+sigla	Trole I	ley-para-la-transformacion-economica-del-ecuador-ley-trole-i
+sigla	UAFE	ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos

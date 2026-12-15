@@ -1,0 +1,118 @@
+sentencia: 94-24-IN/25
+caso: 94-24-IN
+tipo: IN
+fecha: '2025-01-23'
+registro_oficial: Edición Constitucional No. 8, 2025-03-27
+fuente: pdf
+decision_literal: 1. Aceptar la acción pública de inconstitucionalidad 94-24-IN. 2. Declarar la inconstitucionalidad por la forma con efectos retroactivos de la Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos expedida por el presidente de la República mediante Decreto-ley 477, publicado en el Quinto Suplemento del Registro Oficial 700, del 10 de diciembre de 2024. 3. Revocar la medida cautelar dispuesta en el auto de admisión de 20 de diciembre de 2024.
+efectos:
+- slug: null
+  unidad: ''
+  alcance: ley
+  accion: inconstitucional
+  detalle: Se expulsa toda la ley por vicio de procedimiento (art. 140 CRE), insubsanable y originario; la ley se tiene como si nunca hubiera entrado en vigencia.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: toda la ley (Decreto-ley 477)
+  norma_nombre: Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos (Decreto-ley 477, Quinto Suplemento R.O. 700, 10-XII-2024)
+  via: ''
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos
+  en_corpus: false
+  texto_corpus_coincide: no-aplica
+  duda: La sentencia no enumera las leyes que reformó el Decreto-ley; solo menciona su contenido tributario (impuesto a la venta de vehículos usados), deportivo y de comercio electrónico (párr. 15). En el corpus solo hay rastro en la Ley del Deporte (efectos siguientes); no se halló referencia al DL 477 / R.O. 700 en leyes tributarias ni en otras.
+  slug_motivo: El Decreto-ley 477 como cuerpo autónomo no está en normas/_indice.tsv; no confundir con la Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos.
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-15
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Cae la redacción del art. 15 dada por el Decreto-ley (Sociedades Anónimas Deportivas, prohibición de facilitar el lavado de activos); por la retroactividad vuelve el texto previo, que el corpus conserva como art-15-2.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 15 (texto sustituido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 (Ley Orgánica para la Mejora Recaudatoria a través del Combate al Lavado de Activos) sustituyó el art. 15
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: 'La atribución al DL 477 sale de la nota editorial del corpus (auto de admisión de 94-24-IN), no de la sentencia. La vuelta del texto previo (art-15-2: «Las organizaciones que contemple esta Ley son entidades de derecho privado sin fines de lucro con finalidad social y pública…») es consecuencia de la retroactividad, no frase literal de la resolutiva.'
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-16-1
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 16.1 (añadido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 añadió el art. 16.1
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: Atribución tomada de la nota editorial del corpus («el texto antes de la reforma del Decreto Ley 477 no contenía el artículo que antecede»), no de la sentencia.
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-16-2
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 16.2 (añadido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 añadió el art. 16.2
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-16-3
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Artículo añadido por el Decreto-ley; queda expulsado con efecto retroactivo.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 16.3 (añadido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 añadió el art. 16.3
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-16-4
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Artículo añadido por el Decreto-ley (Sociedades Anónimas Deportivas, S.A.D.); queda expulsado con efecto retroactivo.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 16.4 (añadido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 añadió el art. 16.4
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+- slug: ley-del-deporte-educacion-fisica-y-recreacion
+  unidad: art-16-5
+  alcance: artículo
+  accion: inconstitucional
+  detalle: Artículo añadido por el Decreto-ley (liga profesional); queda expulsado con efecto retroactivo.
+  texto_expulsado: ''
+  texto_modulacion: ''
+  efectos_desde: retroactivo al 10 de diciembre de 2024 (párr. 47)
+  unidad_texto: artículo 16.5 (añadido por el Decreto-ley 477)
+  norma_nombre: Ley del Deporte, Educación Física y Recreación
+  via: Decreto-ley 477 añadió el art. 16.5
+  tipo_decision: inconstitucionalidad por la forma, total, con efectos retroactivos (de la ley reformatoria)
+  en_corpus: true
+  texto_corpus_coincide: no-aplica
+  duda: Atribución tomada de la nota editorial del corpus, no de la sentencia.
+efectos_en_el_tiempo: 'Retroactivos: «retrotrayendo cualquier efecto que pudo haber tenido lugar desde la entrada en vigencia del Decreto-ley el 10 de diciembre de 2024» (párr. 47). La suspensión provisional regía desde el 20 de diciembre de 2024; la medida cautelar se revoca porque la sentencia de fondo la sustituye. Consecuencia de la retroactividad: los textos que el Decreto-ley reformó recuperan su redacción previa y lo que añadió desaparece.'
+fecha_registro_oficial: '2025-03-27'
+notas: 'Decreto-ley (rango de ley orgánica, art. 140 CRE): dentro de alcance. En la Ley del Deporte se revisaron las demás menciones a lavado de activos y S.A.D.: todas están en las seis unidades listadas. Puede haber otras leyes reformadas por el DL 477 (tributaria: venta de vehículos usados; comercio electrónico) que el corpus no refleja; no se pudieron identificar desde la sentencia.'
+correcciones_revision: alcance «ley» en el efecto sobre el Decreto-ley (la extracción lo dejó en null). Por la regla 6, se añaden efectos sobre las unidades de la Ley del Deporte, Educación Física y Recreación que el corpus muestra reformadas o añadidas por el Decreto-ley 477 (art. 15 sustituido; arts. 16.1 a 16.5 añadidos), con el Decreto-ley en via. Esas unidades siguen en el corpus con el texto reformado.

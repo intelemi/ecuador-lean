@@ -1,0 +1,1103 @@
+{
+  "fase": "4A_remisiones_420",
+  "huella_corpus": "2f1dd56f5159",
+  "z3_version": "5.5.0",
+  "resumen": {
+    "normas_escaneadas": 420,
+    "unidades_totales": 31380,
+    "unidades_activas": 30105,
+    "citas_lean_citas_total": 13498,
+    "citas_normativas_resueltas_con_unidad": 2950,
+    "citas_relativas_escaneadas": 614,
+    "citas_subunidad_escaneadas": 550,
+    "hallazgos_previos_verificados": 97,
+    "duplicados_contra_97_previos": 0,
+    "total_nuevos_rm": 23,
+    "por_familia": {
+      "INT_INEXISTENTE": 7,
+      "INT_DEROGADO": 4,
+      "INT_SUBUNIDAD_HUECO": 2,
+      "REL_DESFASADA": 6,
+      "EXT_ROTA_O_DEROGADA": 4
+    },
+    "total_acumulado_proyecto": 120,
+    "grupos_descartados_documentados": 19,
+    "descartados_por_categoria": {
+      "artefacto_parser_normalizacion": 5,
+      "desfase_relativo_disputable": 3,
+      "desfase_sin_conflicto_tematico": 1,
+      "duplicado_o_exclusion_bloque_previo": 1,
+      "inconstitucionalidad_o_derogacion_parcial": 1,
+      "posible_artefacto_formato_corpus": 1,
+      "referencia_externa_o_abreviatura_valida": 2,
+      "sin_hueco_por_clausula_general_o_excepcion": 1,
+      "texto_citado_reforma_o_derogatoria": 1,
+      "transitoria_condicion_no_acreditada": 2,
+      "transitoria_historica_agotada": 1
+    }
+  },
+  "barrido_420": {
+    "normas_escaneadas": 420,
+    "unidades_totales": 31380,
+    "unidades_activas": 30105,
+    "citas_lean_citas_total": 13498,
+    "citas_normativas_resueltas_con_unidad": 2950,
+    "citas_relativas_escaneadas": 614,
+    "citas_subunidad_escaneadas": 550,
+    "candidatos_crudos": {
+      "int_inexistente_art": 23,
+      "int_derogado_inconst_nuevos": 40,
+      "int_derogado_inconst_ya_en_97": 29,
+      "int_subunidad_incompatibles": 87,
+      "ext_inexistente_art": 3,
+      "ext_derogado_inconst_nuevos": 9,
+      "ext_derogado_inconst_ya_en_97": 5,
+      "ext_subunidad_incompatibles": 85,
+      "relativas_adyacente_insertado": 10,
+      "relativas_adyacente_inactivo": 11
+    },
+    "trazabilidad_barrido_a_certificados": {
+      "ext_derogado_art": {
+        "candidatos_descubiertos": 9,
+        "certificados_desde_canal": 0
+      },
+      "ext_inexistente": {
+        "candidatos_descubiertos": 3,
+        "certificados_desde_canal": 1
+      },
+      "ext_subunidad": {
+        "candidatos_descubiertos": 85,
+        "certificados_desde_canal": 3
+      },
+      "int_derogado_art": {
+        "candidatos_descubiertos": 40,
+        "certificados_desde_canal": 2
+      },
+      "int_inexistente": {
+        "candidatos_descubiertos": 23,
+        "certificados_desde_canal": 7
+      },
+      "int_subunidad": {
+        "candidatos_descubiertos": 87,
+        "certificados_desde_canal": 4
+      },
+      "rel_insertado": {
+        "candidatos_descubiertos": 10,
+        "certificados_desde_canal": 6
+      }
+    }
+  },
+  "verificacion_no_duplicacion": {
+    "ids_previos_cargados": 97,
+    "ids_previos_con_arista_remision": 48,
+    "aristas_previas_indexadas": 48,
+    "ids_previos_no_remision_indexados_por_par": 49,
+    "colisiones_arista": 0,
+    "coexistencia_mismo_origen_distinto_destino": [
+      {
+        "rm_id": "RM20",
+        "origen": "ley-organica-de-la-funcion-legislativa:art-95-2",
+        "destino_rm": "codigo-organico-monetario-y-financiero:art-13-2",
+        "previos_mismo_origen": [
+          "DD23"
+        ],
+        "justificacion_no_duplicado": "DD23 certifica la remisión al `art-47-3` (derogado) del COMF; RM20 certifica la remisión al `art-13-2` (inexistente) del COMF."
+      }
+    ]
+  },
+  "hallazgos": [
+    {
+      "id": "RM01",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "codigo-de-la-ninez-y-adolescencia",
+      "origen_titulo": "Código de la Niñez y Adolescencia",
+      "origen_id": "art-149",
+      "origen_idx": 177,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-de-la-ninez-y-adolescencia",
+      "destino_titulo": "Código de la Niñez y Adolescencia",
+      "destino_id": "art-129",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "y las demás personas indicadas en el artículo 129.",
+      "explicacion": "El art. 149 (alimentos a la mujer embarazada, vigente) remite operativamente a las personas obligadas del «artículo 129», pero los arts. 126–147 originales fueron sustituidos por la reforma de 2009 (R.O. 643-S) mediante 45 artículos innumerados (`art-125-innum-1`..`art-125-innum-45`); `art-129` no existe en el corpus vigente.",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 507,
+        "unidades_destino_activas": 452,
+        "tamano_inv_base": 507,
+        "tamano_inv_mut_vigente": 508,
+        "tamano_inv_contra_derogado": 508,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM02",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "codigo-de-la-ninez-y-adolescencia",
+      "origen_titulo": "Código de la Niñez y Adolescencia",
+      "origen_id": "art-149",
+      "origen_idx": 177,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-de-la-ninez-y-adolescencia",
+      "destino_titulo": "Código de la Niñez y Adolescencia",
+      "destino_id": "art-131",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "el presunto padre en el caso del artículo 131",
+      "explicacion": "El art. 149 (vigente) remite en dos incisos a la presunción de paternidad y pruebas biológicas del «artículo 131» («las pruebas biológicas a que se refiere el artículo 131, con las consecuencias señaladas en el mismo artículo»), pero `art-131` desapareció al sustituirse el Título V del Libro II por los innumerados del art. 125.",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 507,
+        "unidades_destino_activas": 452,
+        "tamano_inv_base": 507,
+        "tamano_inv_mut_vigente": 508,
+        "tamano_inv_contra_derogado": 508,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM03",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "codigo-de-la-ninez-y-adolescencia",
+      "origen_titulo": "Código de la Niñez y Adolescencia",
+      "origen_id": "art-286",
+      "origen_idx": 326,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-de-la-ninez-y-adolescencia",
+      "destino_titulo": "Código de la Niñez y Adolescencia",
+      "destino_id": "art-131",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "se procederá en la forma prevista en la regla 4 del artículo 131 de este Código.",
+      "explicacion": "El art. 286 (vigente, verificación de parentesco mediante prueba de ADN en adopción) ordena aplicar «la regla 4 del artículo 131 de este Código» ante falta de recursos económicos, pero `art-131` no existe en el Código vigente tras la reforma de 2009.",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 507,
+        "unidades_destino_activas": 452,
+        "tamano_inv_base": 507,
+        "tamano_inv_mut_vigente": 508,
+        "tamano_inv_contra_derogado": 508,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM04",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "codigo-organico-monetario-y-financiero",
+      "origen_titulo": "Código Orgánico Monetario y Financiero",
+      "origen_id": "art-130",
+      "origen_idx": 159,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-14-1",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "las mismas que deberán observar lo dispuesto en el artículo 14.1 número 26 de este Código.",
+      "explicacion": "El art. 130 (vigente, sistema de tasas de interés) exige observar «el artículo 14.1 número 26 de este Código», pero la reestructuración de los arts. 13–24 del COMF eliminó `art-14-1` (hoy `art-14` pasa directamente a `art-15` y regula únicamente requisitos de los miembros de la Junta).",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 1116,
+        "unidades_destino_activas": 1055,
+        "tamano_inv_base": 1116,
+        "tamano_inv_mut_vigente": 1117,
+        "tamano_inv_contra_derogado": 1117,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM05",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-279",
+      "origen_idx": 308,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-215",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "Presentadas las excepciones en el plazo señalado en el artículo 214 o notificada su recepción en los casos previstos en el artículo 215,",
+      "explicacion": "El art. 279 (vigente, remisión del proceso coactivo al Tribunal Distrital) remite operativamente a los supuestos del «artículo 215», pero `art-215` fue derogado por el Art. 104 de la Ley s/n (R.O. 587-3S, 29-XI-2021) y suprimido del articulado vigente (`art-214` pasa directamente a `art-216`).",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 392,
+        "unidades_destino_activas": 305,
+        "tamano_inv_base": 392,
+        "tamano_inv_mut_vigente": 393,
+        "tamano_inv_contra_derogado": 393,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM06",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "origen_titulo": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial",
+      "origen_id": "art-81",
+      "origen_idx": 127,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "destino_titulo": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial",
+      "destino_id": "art-4-1",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "9. Incurrir en la prohibición de difusión de contenidos conforme al artículo 4.1 de la presente Ley;",
+      "explicacion": "El art. 81 num. 9 (vigente, infracción administrativa grave sancionada con multa de 6 RBU) tipifica el incumplimiento del «artículo 4.1 de la presente Ley», pero `art-4-1` no existe en la LOTTTSV: el precepto de contenidos audiovisuales está codificado como `art-4-a` (`Art. 4.a`, ratificado por reformas posteriores), mientras la propia ley distingue numeraciones `-a` y `-1` (p. ej., `art-79-a` y `art-79-1`).",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 525,
+        "unidades_destino_activas": 403,
+        "tamano_inv_base": 525,
+        "tamano_inv_mut_vigente": 526,
+        "tamano_inv_contra_derogado": 526,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM07",
+      "familia": "INT_INEXISTENTE",
+      "subtipo": "articulo_interno_inexistente",
+      "origen_norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "origen_titulo": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+      "origen_id": "art-68",
+      "origen_idx": 68,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "destino_titulo": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+      "destino_id": "art-58-3",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "podrán comparecer como terceros en el proceso judicial de expropiación, de conformidad a lo establecido en el artículo 58.3 de esta Ley.",
+      "explicacion": "El art. 68 (vigente, terceros en expropiación) remite al «artículo 58.3 de esta Ley», pero la reforma y renumeración integral de la LOSNCP eliminó los antiguos `art-58-1`..`art-58-7` (expropiaciones pasó a `art-61`..`art-68` y `art-58` actual regula situaciones de emergencia, seguido directamente por `art-59`).",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 139,
+        "unidades_destino_activas": 139,
+        "tamano_inv_base": 139,
+        "tamano_inv_mut_vigente": 140,
+        "tamano_inv_contra_derogado": 140,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "int_inexistente"
+    },
+    {
+      "id": "RM08",
+      "familia": "INT_DEROGADO",
+      "subtipo": "articulo_interno_derogado",
+      "origen_norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "origen_titulo": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+      "origen_id": "art-64-1",
+      "origen_idx": 66,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "destino_titulo": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+      "destino_id": "art-27",
+      "destino_idx": 26,
+      "destino_estado_real": "derogado",
+      "destino_texto_breve": "(Derogado)",
+      "cita_literal": "Las infracciones administrativas que no se deriven del cometimiento de conductas anticompetitivas descritas en los artículos 9, 11 y 27,",
+      "explicacion": "El art. 64.1 (vigente, delimitación del procedimiento administrativo sancionador bajo el COA) excluye las conductas descritas en los «artículos 9, 11 y 27», pero `art-27` (prácticas desleales) está íntegramente `derogado` (`(Derogado)`). No duplicado en Bloque 1 (`DD03` solo cubrió la cita externa desde COESCCI `art-508`).",
+      "z3": {
+        "modelo": "vigencia_unidad_destino",
+        "estado_real": "derogado",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "contramutacion_inactivo_alterno": "UNSAT"
+      },
+      "canal_descubrimiento": "int_derogado_art"
+    },
+    {
+      "id": "RM09",
+      "familia": "INT_DEROGADO",
+      "subtipo": "articulo_interno_derogado",
+      "origen_norma": "ley-de-seguridad-social",
+      "origen_titulo": "Ley de Seguridad Social",
+      "origen_id": "disposicion-transitoria-decimosegunda",
+      "origen_idx": 370,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-seguridad-social",
+      "destino_titulo": "Ley de Seguridad Social",
+      "destino_id": "art-277",
+      "destino_idx": 318,
+      "destino_estado_real": "derogado",
+      "destino_texto_breve": "Sin texto vigente.",
+      "cita_literal": "En caso de cesantía, la prestación será la señalada en el artículo 277 y el afiliado no podrá invocar dicha contingencia para retirar los fondos depositados en su cuenta de ahorro individual obligatorio.",
+      "explicacion": "La Disposición Transitoria Decimosegunda (vigente, regla permanente para afiliados del sistema mixto en caso de cesantía, sin plazo fijo vencido) fija la prestación de cesantía mediante remisión operativa directa al «artículo 277», pero `art-277` está íntegramente `derogado` (`Sin texto vigente.`).",
+      "z3": {
+        "modelo": "vigencia_unidad_destino",
+        "estado_real": "derogado",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "contramutacion_inactivo_alterno": "UNSAT"
+      },
+      "canal_descubrimiento": "int_derogado_art"
+    },
+    {
+      "id": "RM10",
+      "familia": "INT_DEROGADO",
+      "subtipo": "subunidad_interna_derogada",
+      "origen_norma": "ley-de-creacion-del-fondo-nacional-para-la-nutricion-y-proteccion",
+      "origen_titulo": "Ley de Creación del Fondo Nacional para la Nutrición y Protección de la Población Infantil Ecuatoriana",
+      "origen_id": "art-5",
+      "origen_idx": 4,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-de-creacion-del-fondo-nacional-para-la-nutricion-y-proteccion",
+      "destino_titulo": "Ley de Creación del Fondo Nacional para la Nutrición y Protección de la Población Infantil Ecuatoriana",
+      "destino_id": "art-1",
+      "destino_idx": 0,
+      "destino_estado_real": "literal_derogado",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "literal a)",
+      "subunidades_activas": [
+        "c"
+      ],
+      "subunidades_derogadas": [
+        "a",
+        "b"
+      ],
+      "destino_texto_breve": "a) (Derogado por la Disposición Final Segunda de la Ley 51, R.O. 349, 31-XII-1993);",
+      "cita_literal": "El impuesto adicional al que se refiere el literal a) del artículo 1 de esta Ley lo pagará el exportador y no podrá trasladarse al productor.",
+      "explicacion": "El art. 5 (vigente) prohíbe trasladar al productor y sanciona con retiro del permiso de exportación el incumplimiento respecto del «impuesto adicional al que se refiere el literal a) del artículo 1 de esta Ley»; sin embargo, los literales a) y b) del art. 1 fueron expresamente derogados (solo subsiste el literal c)).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "literal",
+        "solicitados_ord": [
+          1
+        ],
+        "activos_reales_ord": [
+          3
+        ],
+        "derogados_reales_ord": [
+          1,
+          2
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT",
+        "contramutacion_manteniendo_derogada": "UNSAT"
+      },
+      "canal_descubrimiento": "int_subunidad"
+    },
+    {
+      "id": "RM11",
+      "familia": "INT_DEROGADO",
+      "subtipo": "subunidad_interna_derogada",
+      "origen_norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "origen_titulo": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+      "origen_id": "art-64-1",
+      "origen_idx": 66,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "destino_titulo": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+      "destino_id": "art-78",
+      "destino_idx": 80,
+      "destino_estado_real": "literal_derogado",
+      "ambito_subunidad": "numeral 1 (infracciones leves)",
+      "subunidad_solicitada": "numeral 1, literal a)",
+      "subunidades_activas": [
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "subunidades_derogadas": [
+        "a",
+        "b"
+      ],
+      "destino_texto_breve": "1. Son infracciones leves: a. (Derogada).",
+      "cita_literal": "a las tipificadas en el numeral 1, literales a), c), d), f), h); numeral 2, literales f), g), h); numeral 3, literal d) del artículo 78 de la Ley Orgánica de Regulación y Control del Poder de Mercado.",
+      "explicacion": "El art. 64.1 (vigente) clasifica como infracciones administrativas sujetas al COA las tipificadas en el «numeral 1, literales a), c), d), f), h) ... del artículo 78», pero dentro del ámbito jerárquico del numeral 1 («1. Son infracciones leves:») del art. 78 los literales a. y b. constan expresamente como `(Derogada).` (a diferencia del literal a. activo del numeral 2).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "literal",
+        "solicitados_ord": [
+          1
+        ],
+        "activos_reales_ord": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "derogados_reales_ord": [
+          1,
+          2
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT",
+        "contramutacion_manteniendo_derogada": "UNSAT"
+      },
+      "canal_descubrimiento": "int_subunidad"
+    },
+    {
+      "id": "RM12",
+      "familia": "INT_SUBUNIDAD_HUECO",
+      "subtipo": "literal_interno_inexistente",
+      "origen_norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "origen_titulo": "Ley para la Concesión de la Lotería del Fútbol",
+      "origen_id": "disposicion-transitoria-quinta",
+      "origen_idx": 23,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-para-la-concesion-de-la-loteria-del-futbol",
+      "destino_titulo": "Ley para la Concesión de la Lotería del Fútbol",
+      "destino_id": "art-18",
+      "destino_idx": 17,
+      "destino_estado_real": "subunidad_inexistente",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "literal b)",
+      "subunidades_activas": [],
+      "subunidades_derogadas": [],
+      "referente_material_verificado": "art-17: b) El catorce por ciento (14%), en partes iguales, entre todos los clubes que intervengan en el Campeonato Nacional de Fútbol de la Serie B de la Primera Categoría;",
+      "cita_literal": "el porcentaje establecido en el literal b) del artículo 18 de esta Ley se sumará al porcentaje señalado a favor de los clubes de la Serie A de la Primera Categoría.",
+      "explicacion": "La Disposición Transitoria Quinta (regla condicional permanente en caso de supresión de la Serie B) remite al «literal b) del artículo 18 de esta Ley», pero el art. 18 carece de literales (`∅`) y trata sobre el Consejo Nacional de Deportes. El referente material del porcentaje para la Serie B se encuentra literalmente en el art. 17: «b) El catorce por ciento (14%), en partes iguales, entre todos los clubes que intervengan en el Campeonato Nacional de Fútbol de la Serie B de la Primera Categoría;». Distinto de `CI04` (DT Sexta → literal g)).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "literal",
+        "solicitados_ord": [
+          2
+        ],
+        "activos_reales_ord": [],
+        "derogados_reales_ord": [],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT"
+      },
+      "canal_descubrimiento": "int_subunidad"
+    },
+    {
+      "id": "RM13",
+      "familia": "INT_SUBUNIDAD_HUECO",
+      "subtipo": "numeral_interno_inexistente",
+      "origen_norma": "ley-organica-de-las-personas-adultas-mayores",
+      "origen_titulo": "Ley Orgánica de las Personas Adultas Mayores",
+      "origen_id": "art-60",
+      "origen_idx": 59,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-de-las-personas-adultas-mayores",
+      "destino_titulo": "Ley Orgánica de las Personas Adultas Mayores",
+      "destino_id": "art-60",
+      "destino_idx": 59,
+      "destino_estado_real": "subunidad_inexistente",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "numeral 1",
+      "subunidades_activas": [],
+      "subunidades_derogadas": [],
+      "subunidades_alternas_presentes": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "cita_literal": "Los instrumentos de política pública señalados, con excepción de los establecidos en el numeral 1 de este artículo, serán formulados de manera participativa y coordinada entre los distintos niveles de gobierno.",
+      "explicacion": "El art. 60 (vigente) enumera los instrumentos de política pública exclusivamente mediante cinco literales (`a)`–`e)`) sin ningún numeral (`∅`), pero su inciso final exceptúa de la formulación participativa a los instrumentos establecidos en el «numeral 1 de este artículo» (`1 ∉ ∅`).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "numeral",
+        "solicitados_ord": [
+          1
+        ],
+        "activos_reales_ord": [],
+        "derogados_reales_ord": [],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT"
+      },
+      "canal_descubrimiento": "int_subunidad"
+    },
+    {
+      "id": "RM14",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "codigo-del-trabajo",
+      "origen_titulo": "Código del Trabajo",
+      "origen_id": "art-153",
+      "origen_idx": 175,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "codigo-del-trabajo",
+      "destino_titulo": "Código del Trabajo",
+      "destino_id": "art-152-innum-1",
+      "destino_idx": 174,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-152",
+      "referente_historico_idx": 169,
+      "articulos_intercalados": [
+        "art-152-1",
+        "art-152-2",
+        "art-152-3",
+        "art-152-4",
+        "art-152-innum-1"
+      ],
+      "anclas_tematicas_verificadas": [
+        "doce",
+        "maternidad"
+      ],
+      "cita_literal": "el empleador no podrá reemplazarla definitivamente dentro del período de doce semanas que fija el artículo anterior.",
+      "explicacion": "El art. 153 (vigente) remite al «período de doce semanas que fija el artículo anterior» (licencia remunerada de maternidad del `art-152`), pero reformas sucesivas intercalaron cinco artículos (`art-152-1`, `art-152-2`, `art-152-3`, `art-152-4` y `art-152-innum-1`); el inmediato anterior real (`art-152-innum-1`) regula 25 días de licencia por hijas o hijos con enfermedades degenerativas.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 175,
+        "delta": -1,
+        "idx_adyacente_real": 174,
+        "idx_referente_historico": 169,
+        "idx_origen_sin_intercalados": 170,
+        "idx_referente_sin_intercalados": 169,
+        "intercalados_count": 5,
+        "intercalados_ids": [
+          "art-152-1",
+          "art-152-2",
+          "art-152-3",
+          "art-152-4",
+          "art-152-innum-1"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM15",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-95",
+      "origen_idx": 126,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-94-innum-1",
+      "destino_idx": 125,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-94",
+      "referente_historico_idx": 124,
+      "articulos_intercalados": [
+        "art-94-innum-1"
+      ],
+      "anclas_tematicas_verificadas": [
+        "caduca la facultad de la administración"
+      ],
+      "cita_literal": "Si al momento de notificarse con la orden de determinación faltare menos de un año para que opere la caducidad, según lo dispuesto en el artículo precedente,",
+      "explicacion": "El art. 95 (vigente, interrupción de la caducidad) remite en tres incisos al «artículo precedente» para el cómputo de los plazos de caducidad (`art-94`), pero se intercaló `art-94-innum-1` (requerimiento voluntario de determinación por altas autoridades de la Función Ejecutiva y sus familiares), que presupone los plazos de caducidad sin fijar su duración.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 126,
+        "delta": -1,
+        "idx_adyacente_real": 125,
+        "idx_referente_historico": 124,
+        "idx_origen_sin_intercalados": 125,
+        "idx_referente_sin_intercalados": 124,
+        "intercalados_count": 1,
+        "intercalados_ids": [
+          "art-94-innum-1"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM16",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "codigo-tributario",
+      "origen_titulo": "Código Orgánico Tributario",
+      "origen_id": "art-144",
+      "origen_idx": 177,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "codigo-tributario",
+      "destino_titulo": "Código Orgánico Tributario",
+      "destino_id": "art-143-innum-1",
+      "destino_idx": 176,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-143",
+      "referente_historico_idx": 175,
+      "articulos_intercalados": [
+        "art-143-innum-1"
+      ],
+      "anclas_tematicas_verificadas": [
+        "La revisión procederá únicamente en los siguientes casos",
+        "evidente error de hecho o de derecho"
+      ],
+      "cita_literal": "que en la expedición de un acto o resolución se ha incurrido en alguna de las causales del artículo anterior,",
+      "explicacion": "El art. 144 (vigente, tramitación del recurso de revisión) remite a «las causales del artículo anterior» (enumeradas en los numerales 1–6 del `art-143`), pero se intercaló `art-143-innum-1`, que únicamente detalla requisitos formales del escrito de petición y remite él mismo a las causales sin enumerarlas.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 177,
+        "delta": -1,
+        "idx_adyacente_real": 176,
+        "idx_referente_historico": 175,
+        "idx_origen_sin_intercalados": 176,
+        "idx_referente_sin_intercalados": 175,
+        "intercalados_count": 1,
+        "intercalados_ids": [
+          "art-143-innum-1"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM17",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "ley-de-hidrocarburos",
+      "origen_titulo": "Ley de Hidrocarburos",
+      "origen_id": "art-2",
+      "origen_idx": 2,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "ley-de-hidrocarburos",
+      "destino_titulo": "Ley de Hidrocarburos",
+      "destino_id": "art-1-a",
+      "destino_idx": 1,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-1",
+      "referente_historico_idx": 0,
+      "articulos_intercalados": [
+        "art-1-a"
+      ],
+      "anclas_tematicas_verificadas": [
+        "yacimientos de hidrocarburos"
+      ],
+      "cita_literal": "El Estado explorará y explotará los yacimientos señalados en el artículo anterior en forma directa a través de las Empresas Públicas de Hidrocarburos.",
+      "explicacion": "El art. 2 (vigente) remite a «los yacimientos señalados en el artículo anterior» (`art-1`, propiedad estatal de los yacimientos de hidrocarburos), pero se intercaló `art-1-a` (prohibición de prácticas contra la libre competencia y el desabastecimiento), que no menciona ni define yacimiento alguno.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 2,
+        "delta": -1,
+        "idx_adyacente_real": 1,
+        "idx_referente_historico": 0,
+        "idx_origen_sin_intercalados": 1,
+        "idx_referente_sin_intercalados": 0,
+        "intercalados_count": 1,
+        "intercalados_ids": [
+          "art-1-a"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM18",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "ley-de-seguridad-social",
+      "origen_titulo": "Ley de Seguridad Social",
+      "origen_id": "art-221",
+      "origen_idx": 247,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "ley-de-seguridad-social",
+      "destino_titulo": "Ley de Seguridad Social",
+      "destino_id": "art-220-1",
+      "destino_idx": 246,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-220",
+      "referente_historico_idx": 245,
+      "articulos_intercalados": [
+        "art-220-1"
+      ],
+      "anclas_tematicas_verificadas": [
+        "ahorros voluntarios"
+      ],
+      "cita_literal": "Los fondos de ahorro voluntario que se constituyan de conformidad a lo dispuesto en el artículo anterior, deberán ser registrados en el IESS,",
+      "explicacion": "El art. 221 (vigente, registro de fondos de ahorro voluntario) remite a los constituidos conforme «al artículo anterior» (`art-220`, régimen de ahorros voluntarios), pero se intercaló `art-220-1`, que regula únicamente la administración por partícipes de los Fondos Complementarios Previsionales Cerrados.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 247,
+        "delta": -1,
+        "idx_adyacente_real": 246,
+        "idx_referente_historico": 245,
+        "idx_origen_sin_intercalados": 246,
+        "idx_referente_sin_intercalados": 245,
+        "intercalados_count": 1,
+        "intercalados_ids": [
+          "art-220-1"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM19",
+      "familia": "REL_DESFASADA",
+      "subtipo": "relativa_desplazada_por_insercion",
+      "origen_norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "origen_titulo": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial",
+      "origen_id": "art-182",
+      "origen_idx": 254,
+      "origen_estado": "vigente",
+      "delta": -1,
+      "destino_norma": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "destino_titulo": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial",
+      "destino_id": "art-181-1",
+      "destino_idx": 253,
+      "destino_estado_real": "desfasado_por_insercion",
+      "referente_historico_id": "art-181",
+      "referente_historico_idx": 252,
+      "articulos_intercalados": [
+        "art-181-1"
+      ],
+      "anclas_tematicas_verificadas": [
+        "precauciones necesarias"
+      ],
+      "cita_literal": "siempre que esté en condiciones de utilizar el vehículo conforme a la obligación de diligencia, precaución y no distracción establecida en el artículo anterior.",
+      "explicacion": "El art. 182 (vigente, conducción bajo alcohol o sustancias) remite a la obligación de diligencia, precaución y no distracción «establecida en el artículo anterior» (`art-181`, deber de control y precaución de conductores), pero se intercaló `art-181-1`, que prohíbe el ingreso, circulación y estacionamiento de vehículos a motor en playas de mar, arena y dunas.",
+      "z3": {
+        "modelo": "adyacencia_relativa_y_ancla_tematica_aisladas",
+        "idx_origen": 254,
+        "delta": -1,
+        "idx_adyacente_real": 253,
+        "idx_referente_historico": 252,
+        "idx_origen_sin_intercalados": 253,
+        "idx_referente_sin_intercalados": 252,
+        "intercalados_count": 1,
+        "intercalados_ids": [
+          "art-181-1"
+        ],
+        "resultado_base": "UNSAT",
+        "mutacion_eliminar_intercalados": "SAT",
+        "contramutacion_solo_posicion_sin_ancla": "UNSAT",
+        "contramutacion_solo_ancla_sin_adyacencia": "UNSAT"
+      },
+      "canal_descubrimiento": "rel_insertado"
+    },
+    {
+      "id": "RM20",
+      "familia": "EXT_ROTA_O_DEROGADA",
+      "subtipo": "articulo_externo_inexistente",
+      "origen_norma": "ley-organica-de-la-funcion-legislativa",
+      "origen_titulo": "Ley Orgánica de la Función Legislativa",
+      "origen_id": "art-95-2",
+      "origen_idx": 106,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-organico-monetario-y-financiero",
+      "destino_titulo": "Código Orgánico Monetario y Financiero",
+      "destino_id": "art-13-2",
+      "destino_idx": null,
+      "destino_estado_real": "inexistente",
+      "cita_literal": "verificará que cumpla con lo dispuesto en los artículos 13.2 y 47.3 del Código Orgánico Monetario y Financiero, caso contrario la archivará.",
+      "explicacion": "El art. 95.2 de la LOFL (vigente, calificación de solicitudes de remoción por la Comisión de Fiscalización) exige verificar el cumplimiento de los «artículos 13.2 y 47.3 del Código Orgánico Monetario y Financiero»; mientras `art-47-3` consta derogado (`DD23`), `art-13-2` fue completamente suprimido del COMF vigente (`art-13` pasa directamente a `art-14`).",
+      "z3": {
+        "modelo": "existencia_y_vigencia_unidad_en_inventario_corpus",
+        "unidades_destino_totales": 1116,
+        "unidades_destino_activas": 1055,
+        "tamano_inv_base": 1116,
+        "tamano_inv_mut_vigente": 1117,
+        "tamano_inv_contra_derogado": 1117,
+        "resultado_base_existencia": "UNSAT",
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_vigente": "SAT",
+        "verificacion_contramut_derogado_existe": "SAT",
+        "contramutacion_derogado": "UNSAT"
+      },
+      "canal_descubrimiento": "ext_inexistente"
+    },
+    {
+      "id": "RM21",
+      "familia": "EXT_ROTA_O_DEROGADA",
+      "subtipo": "subunidad_externa_inexistente_por_renumeracion",
+      "origen_norma": "ley-de-companias",
+      "origen_titulo": "Ley de Compañías",
+      "origen_id": "art-450",
+      "origen_idx": 694,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-civil",
+      "destino_titulo": "Código Civil",
+      "destino_id": "art-2398",
+      "destino_idx": 2401,
+      "destino_estado_real": "subunidad_inexistente",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "numeral 4o.",
+      "subunidades_activas": [],
+      "subunidades_derogadas": [],
+      "destino_texto_breve": "Salvo las excepciones que establece la Constitución, se gana por prescripción el dominio de los bienes corporales raíces o muebles, que están en el comercio hum",
+      "cita_literal": "juntamente con los créditos del Estado a los que se refiere el numeral 4o. del Artículo 2398 del Código Civil.",
+      "explicacion": "El art. 450 de la Ley de Compañías (vigente) equipara las contribuciones adeudadas a la Superintendencia a los créditos privilegiados del «numeral 4o. del Artículo 2398 del Código Civil»; sin embargo, en la Codificación 2005 del Código Civil vigente el `art-2398` regula la prescripción adquisitiva de dominio y carece de numerales (`∅`), pues los créditos de primera clase fueron renumerados al `art-2374`.",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "numeral",
+        "solicitados_ord": [
+          4
+        ],
+        "activos_reales_ord": [],
+        "derogados_reales_ord": [],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT"
+      },
+      "canal_descubrimiento": "ext_subunidad"
+    },
+    {
+      "id": "RM22",
+      "familia": "EXT_ROTA_O_DEROGADA",
+      "subtipo": "subunidad_externa_inexistente_por_renumeracion",
+      "origen_norma": "ley-organica-del-servicio-exterior",
+      "origen_titulo": "Ley Orgánica del Servicio Exterior",
+      "origen_id": "art-128",
+      "origen_idx": 128,
+      "origen_estado": "vigente",
+      "destino_norma": "ley-organica-del-servicio-publico",
+      "destino_titulo": "Ley Orgánica del Servicio Público",
+      "destino_id": "art-30",
+      "destino_idx": 35,
+      "destino_estado_real": "subunidad_inexistente",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "literal c)",
+      "subunidades_activas": [],
+      "subunidades_derogadas": [],
+      "destino_texto_breve": "Las o los servidores públicos de carrera podrán prestar servicios en otra entidad del Estado, con su aceptación por escrito, previo el dictamen favorable de la ",
+      "cita_literal": "Exceptúase de esta disposición el literal c) del Art. 30 de la Ley Orgánica del Servicio Público.",
+      "explicacion": "El art. 128 de la Ley Orgánica del Servicio Exterior (vigente) exceptúa del régimen común de deberes, derechos y prohibiciones «el literal c) del Art. 30 de la Ley Orgánica del Servicio Público»; pero el `art-30` de la LOSEP vigente regula las comisiones de servicios con remuneración en cinco párrafos sin literales (`∅`) (remanente numérico de la derogada LOSCCA).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "literal",
+        "solicitados_ord": [
+          3
+        ],
+        "activos_reales_ord": [],
+        "derogados_reales_ord": [],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT"
+      },
+      "canal_descubrimiento": "ext_subunidad"
+    },
+    {
+      "id": "RM23",
+      "familia": "EXT_ROTA_O_DEROGADA",
+      "subtipo": "subunidad_externa_inexistente_por_renumeracion",
+      "origen_norma": "ley-de-camaras-de-comercio",
+      "origen_titulo": "Ley de Cámaras de Comercio",
+      "origen_id": "art-8",
+      "origen_idx": 7,
+      "origen_estado": "vigente",
+      "destino_norma": "codigo-de-comercio",
+      "destino_titulo": "Código de Comercio",
+      "destino_id": "art-3",
+      "destino_idx": 2,
+      "destino_estado_real": "subunidad_inexistente",
+      "ambito_subunidad": "raiz",
+      "subunidad_solicitada": "numerales 8 y 16",
+      "subunidades_activas": [],
+      "subunidades_derogadas": [],
+      "destino_texto_breve": "Los principios que rigen esta ley son:\n\na) Libertad de actividad comercial;\n\nb) Transparencia;\n\nc) Buena fe;\n\nd) Licitud de la actividad comercial;\n\ne) Responsa",
+      "cita_literal": "con excepción de los actos puntualizados en los numerales 8 y 16 del Art. 3 del Código de Comercio.",
+      "explicacion": "El art. 8 lit. u) de la Ley de Cámaras de Comercio (vigente) excluye los actos de comercio «puntualizados en los numerales 8 y 16 del Art. 3 del Código de Comercio»; sin embargo, en el Código de Comercio vigente (2019) el `art-3` enumera únicamente principios rectores en literales `a)`–`j)` sin numerales (`∅`), habiéndose trasladado los actos de comercio al `art-8` (en literales `a)`–`s)`).",
+      "z3": {
+        "modelo": "pertenencia_subunidad_activa",
+        "tipo_subunidad": "numeral",
+        "solicitados_ord": [
+          8,
+          16
+        ],
+        "activos_reales_ord": [],
+        "derogados_reales_ord": [],
+        "resultado_base": "UNSAT",
+        "mutacion_restauracion_subunidad": "SAT",
+        "contramutacion_subunidad_ajena": "UNSAT"
+      },
+      "canal_descubrimiento": "ext_subunidad"
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "categoria": "desfase_relativo_disputable",
+      "norma": "codigo-organico-general-de-procesos",
+      "origen_id": "art-371",
+      "destino": "art-370-a («la solicitud prevista en el artículo anterior»)",
+      "motivo": "Retirado tras auditoría independiente (P0-01): el art. 370-A intercalado contempla expresamente una «solicitud de ejecución», por lo que admite una lectura literal compatible con el art. 371 sin requerir la frase «título que no sea la sentencia»."
+    },
+    {
+      "categoria": "desfase_relativo_disputable",
+      "norma": "codigo-organico-integral-penal",
+      "origen_id": "art-559",
+      "destino": "art-558-1 («numerales 2 y 3 del artículo anterior»)",
+      "motivo": "Retirado tras auditoría independiente (P0-02): el art. 558.1 inmediato anterior posee vigentes los numerales 2 y 3 regulando medidas de protección, y el art. 559 no menciona expresamente acercamiento ni persecución; se clasifica como posible desfase interpretativo pendiente de historia legislativa."
+    },
+    {
+      "categoria": "desfase_relativo_disputable",
+      "norma": "codigo-tributario",
+      "origen_id": "art-50",
+      "destino": "art-49-1 («en los casos del artículo anterior»)",
+      "motivo": "Retirado tras auditoría independiente (P0-03): el art. 49.1 regula un supuesto concreto de pago tributario y el art. 50 no restringe literalmente la consignación a pagos parciales con protesta."
+    },
+    {
+      "categoria": "transitoria_condicion_no_acreditada",
+      "norma": "ley-de-los-corredores-de-bienes-raices",
+      "origen_id": "disposicion-transitoria-primera",
+      "destino": "art-9 (derogado)",
+      "motivo": "Retirado tras auditoría independiente (P0-04): aunque `art-9` está inequívocamente derogado, el corpus por sí solo no acredita que el Ministerio de Educación no hubiera cumplido la condición antes de su derogación."
+    },
+    {
+      "categoria": "transitoria_condicion_no_acreditada",
+      "norma": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "origen_id": "disposicion-transitoria-segunda",
+      "destino": "art-57 (ausente; art-56 regula notificaciones electrónicas)",
+      "motivo": "Retirado tras auditoría independiente (P1-01): aunque la ausencia documental de `art-57` es exacta (el articulado concluye en `art-56`), la operatividad actual de la condición «cuando la infraestructura de la Función Judicial lo permita» no queda acreditada únicamente desde el corpus."
+    },
+    {
+      "categoria": "artefacto_parser_normalizacion",
+      "norma": "ley-de-companias",
+      "origen_id": "art-317-innum-75",
+      "destino": "art-17a / art-17b",
+      "motivo": "`lean_citas` normalizó «17A» y «17B» sin guion; ambos existen y están vigentes como `art-17-a` y `art-17-b`."
+    },
+    {
+      "categoria": "artefacto_parser_normalizacion",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "origen_id": "disposicion-transitoria-decima-cuarta",
+      "destino": "codigo-civil:art-1-486",
+      "motivo": "El punto en «Art. 1.486» es separador de miles; `codigo-civil:art-1486` existe y está vigente (obligaciones civiles y meramente naturales)."
+    },
+    {
+      "categoria": "artefacto_parser_normalizacion",
+      "norma": "codigo-organico-monetario-y-financiero",
+      "origen_id": "libro-iii-ley-general-de-seguros-codific--art-58",
+      "destino": "art-56 (literales f, g)",
+      "motivo": "La remisión interna corresponde al `libro-iii-ley-general-de-seguros-codific--art-56` (que sí contiene literales `a)`–`h)`), no al `art-56` del Libro I."
+    },
+    {
+      "categoria": "artefacto_parser_normalizacion",
+      "norma": "codigo-civil / ley-de-situacion-militar-y-ascenso / ley-organica-de-educacion-superior / ley-de-la-comision-de-control-civico-de-la-corrupcion / ley-organica-del-servicio-publico-de-energia-electrica / codigo-organico-de-planificacion-y-finanzas-publicas",
+      "origen_id": "art-534 / art-76 / art-21 y DT29 / art-18 / art-25-1 / art-177-innum-16",
+      "destino": "subunidades con ordinal `7o.-`, `; y, n)`, `A.`/`B.` o `1,Estados`",
+      "motivo": "Todas las subunidades citadas existen efectivamente en el texto literal vigente del artículo destino (confirmadas al leer el texto completo)."
+    },
+    {
+      "categoria": "artefacto_parser_normalizacion",
+      "norma": "ley-organica-de-educacion-superior / ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "origen_id": "disposicion-general-quinta-2 / disposicion-transitoria-sexagesima-novena",
+      "destino": "disposicion-reformatoria-*",
+      "motivo": "Los textos consolidados de estas leyes omiten las disposiciones reformatorias de leyes modificatorias ajenas; no constituye defecto normativo del articulado vigente."
+    },
+    {
+      "categoria": "referencia_externa_o_abreviatura_valida",
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "origen_id": "art-252",
+      "destino": "codigo-organico-de-la-funcion-judicial:art-105-2",
+      "motivo": "«artículo 105.2 del COFJ» corresponde por contexto sancionatorio pecuniario al numeral 2 del `art-105` del COFJ (sanción pecuniaria hasta el 10 % de la remuneración)."
+    },
+    {
+      "categoria": "referencia_externa_o_abreviatura_valida",
+      "norma": "ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+      "origen_id": "art-10",
+      "destino": "art-232 (omisión de la palabra «Constitución»)",
+      "motivo": "«artículo 232 de la República del Ecuador» omite la palabra «Constitución» (refiere al art. 232 CRE sobre conflicto de intereses), no a un artículo inexistente de la LBIESS."
+    },
+    {
+      "categoria": "texto_citado_reforma_o_derogatoria",
+      "norma": "leyes-reformatorias-y-codificaciones (Simplificación Tributaria, Desarrollo Económico, Equilibrio Finanzas, Fomento Productivo, Reactivación, Ciberseguridad, Incentivos, Reforma Tributaria art. 62, LRTI art. 121, COFJ DT Única, etc.)",
+      "origen_id": "artículos reformatorios/derogatorios y textos entrecomillados",
+      "destino": "artículos de la ley reformada citados dentro de comillas o cláusulas «Deróganse/Sustitúyase»",
+      "motivo": "No son remisiones operativas internas de la ley reformatoria sino texto inserto en otro cuerpo legal o cláusulas derogatorias/reformatorias expresas."
+    },
+    {
+      "categoria": "inconstitucionalidad_o_derogacion_parcial",
+      "norma": "codigo-civil / codigo-de-la-ninez-y-adolescencia / ley-organica-de-regulacion-y-control-del-poder-de-mercado / ley-organica-del-servicio-publico / ley-de-las-camaras-de-la-construccion / ley-de-camaras-provinciales-de-turismo / ley-organica-de-la-procuraduria-general-del-estado / ley-de-regimen-tributario-interno / ley-de-seguridad-social / ley-notarial / codigo-organico-integral-penal",
+      "origen_id": "múltiples artículos vigentes",
+      "destino": "CC arts. 479, 480, 484, 485, 518, 577, 2219, 2409; CNA art. 106; LORCPM art. 28; LOSEP art. 24-innum-1; Construcción art. 6; Turismo art. 6; LOPGE art. 3; LRTI art. 36; LSS arts. 2 y 103; Ley Notarial art. 18; COIP art. 150",
+      "motivo": "El corpus marca el estado de la unidad por expulsión/modulación parcial de una frase o inciso (p. ej. Sentencias CCE 10-24-IN/25, 28-15-IN/21, 99-22-IN/26, 002-09-SAN-CC, Res. 0038-2007-TC), pero el contenido sustantivo al que remite el artículo origen sigue vigente y operativo."
+    },
+    {
+      "categoria": "transitoria_historica_agotada",
+      "norma": "codigo-de-la-ninez-y-adolescencia / ley-organica-de-transporte-terrestre-transito-y-seguridad-vial / ley-para-la-transformacion-economica-del-ecuador-ley-trole-i / codigo-organico-monetario-y-financiero / ley-organica-de-simplificacion-y-progresividad-tributaria / ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal / ley-organica-para-el-equilibrio-de-las-finanzas-publicas / ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete",
+      "origen_id": "CNA DT 14.ª (30 días, 2003); LOTTTSV DT 58.ª (180 días, 2021); Trole I DT 12.ª, 17.ª, 2000-10 1.ª/2.ª/4.ª (dolarización 2000); COMF DT 8.ª (90 días, 2014); LOSPT DT 8.ª (ejercicios 2019-2020); LODE DT 13.ª (vigencia 2023); LOEFP DT 1.ª y 9.ª (2016-2019); LRETE DT 15.ª (juicios previos a 1993)",
+      "destino": "artículos históricos o derogados en horizontes ya consumados",
+      "motivo": "Disposiciones transitorias con plazo fijo histórico ya vencido o referencia meramente retrospectiva a regímenes fenecidos."
+    },
+    {
+      "categoria": "posible_artefacto_formato_corpus",
+      "norma": "ley-organica-de-comunicacion",
+      "origen_id": "art-109",
+      "destino": "art-108 (numeral 1)",
+      "motivo": "El `art-108` en el corpus presenta las dos modalidades de adjudicación como párrafos sin numerar tras «bajo las siguientes modalidades:»; al no disponerse del facsímil PDF oficial de la reforma 2019 en `fuentes/` para descartar pérdida de viñetas de lista ordenada en la fuente base, se descarta por estándar de cero falsos positivos."
+    },
+    {
+      "categoria": "desfase_sin_conflicto_tematico",
+      "norma": "ley-de-companias",
+      "origen_id": "art-190",
+      "destino": "art-190-1 («el artículo siguiente»)",
+      "motivo": "El `art-190` remite a la solemnización de la partición de acciones «de acuerdo con el artículo siguiente», y el `art-190-1` regula exactamente dicha solemnización ante Notario Público o Juez de lo Civil."
+    },
+    {
+      "categoria": "sin_hueco_por_clausula_general_o_excepcion",
+      "norma": "codigo-organico-del-ambiente / ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo / ley-organica-para-fomentar-la-produccion-comercializacion-indust / ley-organica-para-la-racionalizacion-reutilizacion-y-reduccion-d",
+      "origen_id": "COA arts. 317-318 -> 320; LOOTUGS art. 109 -> 108; Leche art. 47 -> 35; Plásticos art. 21 -> 19",
+      "destino": "catálogos de sanciones/infracciones",
+      "motivo": "Los supuestos no citados explícitamente están cubiertos por la regla general del encabezado (COA multa económica / LOOTUGS 50–100 SBU) o cláusula residual expresa (Plásticos art. 21 lit. c num. 3); no constituyen huecos sancionatorios reales."
+    },
+    {
+      "categoria": "duplicado_o_exclusion_bloque_previo",
+      "norma": "ley-de-seguridad-social / ley-notarial / ley-del-registro-unico-de-contribuyentes / ley-para-la-transformacion-economica-del-ecuador-ley-trole-i / ley-reformatoria-para-la-equidad-tributaria-en-el-ecuador-lrete / ley-del-banco-del-instituto-ecuatoriano-de-seguridad-social",
+      "origen_id": "exclusiones documentadas de Bloque 1 (LSS arts. 61 y 170; Ley Notarial art. 49-innum-2; RUC art. 21; Trole I art. 102; LRETE art. 162-innum-2; BIESS DT 3.ª) + 97 hallazgos previos",
+      "destino": "ya cubiertos o descartados por causa jurídica en Bloques 1–3F",
+      "motivo": "Excluidos automáticamente para preservar 0 duplicaciones respecto de los 97/97 hallazgos previos y consistencia con exclusiones jurídicas ya dictaminadas."
+    }
+  ]
+}

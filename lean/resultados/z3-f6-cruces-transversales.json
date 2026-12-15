@@ -1,0 +1,1105 @@
+{
+  "bloque": "Fase 6B — Cruces Transversales (420 leyes)",
+  "z3_version": "5.5.0",
+  "corpus": {
+    "total_normas": 420,
+    "total_unidades": 31380,
+    "estados_unidades": {
+      "vigente": 30009,
+      "inconstitucional": 165,
+      "derogado": 1110,
+      "modulado": 96
+    },
+    "huella_normas_jsonl": "2f1dd56f5159",
+    "huella_articulos_420": "513f8e116475"
+  },
+  "telemetria_barrido_420": {
+    "frente1_prescripcion_caducidad": {
+      "articulos_vigentes_barridos": 227,
+      "leyes_con_plazos": 67
+    },
+    "frente2_definiciones": {
+      "articulos_definitorios_vigentes_barridos": 320,
+      "leyes_con_definiciones": 127
+    },
+    "frente3_competencias": {
+      "articulos_competencia_exclusiva_o_sancion_vigentes": 89,
+      "leyes_con_competencias": 48
+    },
+    "frente4_unidades_monetarias": {
+      "articulos_vigentes_sucres": 85,
+      "leyes_sucres": 54,
+      "articulos_vigentes_smv": 57,
+      "leyes_smv": 35,
+      "articulos_vigentes_uvc": 10,
+      "leyes_uvc": 6,
+      "articulos_vigentes_sbu_rbu": 412,
+      "leyes_sbu_rbu": 98
+    }
+  },
+  "resumen": {
+    "errores_previos_acumulados": 170,
+    "nuevos_frente1_prescripcion_caducidad": 2,
+    "nuevos_frente2_definiciones": 2,
+    "nuevos_frente3_competencias": 1,
+    "nuevos_frente4_monetarias": 3,
+    "total_nuevos_fase6b": 8,
+    "total_acumulado_certificado": 178,
+    "descartes_documentados_fase6b": 19,
+    "descartes_historicos_previos": 253,
+    "total_descartes_acumulados": 272
+  },
+  "deduplicacion": {
+    "hallazgos_previos_verificados": 170,
+    "claves_historicas_previas_verificadas": 306,
+    "duplicados_contra_170_previos": 0,
+    "solapes_clave_contra_170_previos": 0,
+    "descartados_historicos_totales": 253,
+    "regresiones_contra_253_descartes": 0,
+    "descartados_historicos_por_origen": {
+      "z3-a2-anomalias.json:candidatos_descartados": 15,
+      "z3-a3-anomalias.json:candidatos_descartados": 14,
+      "z3-a4-anomalias.json:candidatos_descartados": 18,
+      "z3-a5-anomalias.json:candidatos_descartados": 19,
+      "z3-a6-anomalias.json:candidatos_descartados": 20,
+      "z3-f4-remisiones.json:candidatos_descartados": 19,
+      "z3-f4-cruces-interarea.json:descartados": 37,
+      "z3-f4-codigos-profundo.json:descartados": 19,
+      "z3-f4-leyes-restantes.json:candidatos_descartados": 16,
+      "z3-f5-caceria.json": 25,
+      "z3-f5-hibrido.json": 10,
+      "z3-f5-grupo-a.json": 11,
+      "z3-f5-codigos-ampliado.json": 11,
+      "z3-f6-deriva-rebote.json": 19
+    }
+  },
+  "hallazgos": [
+    {
+      "id": "PR6_01",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "subtipo": "caducidad_apelacion_post_coa_vs_exclusividad_coa",
+      "norma": "ley-organica-de-educacion-intercultural",
+      "articulo_id": "art-175",
+      "norma_contraparte": "codigo-organico-administrativo",
+      "articulos_contraparte": [
+        "art-42",
+        "art-224",
+        "art-158"
+      ],
+      "parametros_extraidos": {
+        "dias_loei": 30,
+        "dias_coa": 10,
+        "anio_codificacion_loei": 2024,
+        "anio_coa": 2017,
+        "loei_post_coa": true,
+        "coa_exclusivo": true,
+        "loei_usa_plazo_dias": true,
+        "coa_prohibe_plazo_dias": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "d_hab": 11,
+        "d_cal": 11
+      },
+      "mutacion_negativa": {
+        "escenario": "Alinear LOEI art. 175 al término de 10 días del COA",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "La LOEI art. 175 (proveniente de 2011 y re-promulgada sin depurar en la Codificación de noviembre de 2024 pese a que los arts. 220 y 226 sí armonizaron impugnaciones al COA) fija caducidad de la apelación administrativa de resultados de concurso docente (no disciplinario) en «plazo de 30 días», en choque directo con la exclusividad impugnatoria de COA art. 42 inc. final, el término único de 10 días de COA art. 224 y la prohibición de plazos en días de COA art. 158.",
+      "ancla_primaria": {
+        "norma": "ley-organica-de-educacion-intercultural",
+        "titulo_norma": "Ley Orgánica de Educación Intercultural",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-175",
+        "indice_corpus": 176,
+        "estado": "vigente",
+        "sha256_texto": "f9884119664f",
+        "cita_literal": "…resultados de la prueba en la instancia correspondiente, así como a la posibilidad de validar sus respuestas, según la reglamentación respectiva. El derecho de apelación caducará en el plazo de 30 días después de notificado los resultados a los aspirantes. A petición de parte, los resultados de las pruebas serán entregados a los postulantes."
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "codigo-organico-administrativo",
+          "titulo_norma": "Código Orgánico Administrativo",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-42",
+          "indice_corpus": 41,
+          "estado": "vigente",
+          "sha256_texto": "ffd309795852",
+          "cita_literal": "…este Código. 9. La ejecución coactiva. Para la impugnación de actos administrativos, en vía administrativa y, para el procedimiento coactivo, se aplicarán únicamente las normas previstas en este Código."
+        },
+        {
+          "norma": "codigo-organico-administrativo",
+          "titulo_norma": "Código Orgánico Administrativo",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-224",
+          "indice_corpus": 223,
+          "estado": "vigente",
+          "sha256_texto": "2190329aebe0",
+          "cita_literal": "Oportunidad. El término para la interposición del recurso de apelación es de diez días contados a partir de la notificación del acto administrativo, objeto de la apelación."
+        },
+        {
+          "norma": "codigo-organico-administrativo",
+          "titulo_norma": "Código Orgánico Administrativo",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-158",
+          "indice_corpus": 157,
+          "estado": "vigente",
+          "sha256_texto": "1469b920ef99",
+          "cita_literal": "Reglas básicas. Los términos y plazos determinados en este Código se entienden como máximos y son obligatorios. Los términos solo pueden fijarse en días y los plazos en meses o en años. Se prohíbe la fijación de términos o plazos en horas. Los plazos y los términos en días se computan a partir del…"
+        }
+      ]
+    },
+    {
+      "id": "PR6_02",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "subtipo": "dies_a_quo_caducidad_vs_notificacion_acto",
+      "norma": "ley-organica-del-servicio-publico",
+      "articulo_id": "art-91",
+      "norma_contraparte": "codigo-organico-general-de-procesos",
+      "articulos_contraparte": [
+        "art-90",
+        "art-92",
+        "art-306"
+      ],
+      "parametros_extraidos": {
+        "dias_losep91": 90,
+        "dias_losep90": 90,
+        "dias_losep92": 90,
+        "dias_cogep306": 90,
+        "reloj_91_efectivo": true,
+        "reloj_90_notificacion": true,
+        "reloj_92_notificacion": true,
+        "reloj_cogep306_notificacion": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "t_efectivo": 0,
+        "t_notificacion": 1,
+        "t_demanda": 91
+      },
+      "mutacion_negativa": {
+        "escenario": "Alinear dies a quo de LOSEP art. 91 a la notificación del acto administrativo",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "LOSEP art. 91 declara la caducidad en 90 días término contados «desde la fecha en que pudieron hacerse efectivos» los derechos a demandar (la salvedad «salvo que tuvieren otro término especial» no salva el choque, pues arts. 90, 92 y COGEP art. 306 num. 1 fijan el mismo término general de 90 días), mientras LOSEP arts. 90 y 92 y COGEP art. 306 num. 1 computan los mismos 90 días desde la notificación del acto impugnado, extinguiendo acciones aún oportunas cuando existe cualquier retraso de notificación (t_notif >= 1).",
+      "ancla_primaria": {
+        "norma": "ley-organica-del-servicio-publico",
+        "titulo_norma": "Ley Orgánica del Servicio Público",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-91",
+        "indice_corpus": 126,
+        "estado": "vigente",
+        "sha256_texto": "1ffda93f5f02",
+        "cita_literal": "Los derechos a demandar contemplados en esta Ley a favor de la servidora y servidor público caducarán en el término de noventa días, contados desde la fecha en que pudieron hacerse efectivos, salvo que tuvieren otro término especial para el efecto."
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "titulo_norma": "Ley Orgánica del Servicio Público",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-90",
+          "indice_corpus": 125,
+          "estado": "vigente",
+          "sha256_texto": "8cba4fb89f8a",
+          "cita_literal": "…o servidor público, sea o no de carrera, tendrá derecho a demandar el reconocimiento y reparación de los derechos que consagra esta Ley, en el término de noventa días contados desde la notificación del acto administrativo. Sin perjuicio de las acciones constitucionales que tiene derecho. La demanda se presentará ante la Sala Distrital de lo…"
+        },
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "titulo_norma": "Ley Orgánica del Servicio Público",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-92",
+          "indice_corpus": 127,
+          "estado": "vigente",
+          "sha256_texto": "767734e6475b",
+          "cita_literal": "Las acciones que concede esta Ley que no tuvieren término especial, prescribirán en noventa días, que se contará desde la fecha en que se le hubiere notificado personalmente a la servidora o servidor público con la resolución que considere le…"
+        },
+        {
+          "norma": "codigo-organico-general-de-procesos",
+          "titulo_norma": "Código Orgánico General de Procesos",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-306",
+          "indice_corpus": 309,
+          "estado": "vigente",
+          "sha256_texto": "26a74dabe5db",
+          "cita_literal": "…ejercicio de las acciones contencioso tributarias y contencioso administrativas se observará lo siguiente: 1. En los casos en que se interponga una acción subjetiva o de plena jurisdicción, el término para proponer la demanda será de noventa días, contados a partir del día siguiente a la fecha en que se notificó el acto impugnado. 2.…"
+        }
+      ]
+    },
+    {
+      "id": "DF6_01",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "subtipo": "equivalencia_transversal_smv_sbu_vs_usd4",
+      "norma": "ley-de-companias",
+      "articulo_id": "disposicion-general-decima-primera",
+      "norma_contraparte": "codigo-organico-monetario-y-financiero",
+      "articulos_contraparte": [
+        "disposicion-general-tercera",
+        "codigo-del-trabajo:art-133"
+      ],
+      "parametros_extraidos": {
+        "smv_comf_centavos": 400,
+        "smv_ct_centavos": 400,
+        "lc_alcance_general": true,
+        "lc_equipara_sbu": true,
+        "comf_alcance_general": true,
+        "ct_alcance_general": true,
+        "sbu_referencia_centavos": 46000
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "val_comf_usd": "4.00",
+        "val_lc_dg11_usd": "460.00",
+        "factor_divergencia": 115
+      },
+      "mutacion_negativa": {
+        "escenario": "Suprimir alcance transversal y equiparación a SBU en Ley de Compañías DG 11ª",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "La Disposición General Décima Primera de la Ley de Compañías ordena que en esa Ley «y demás normas» donde diga «salarios mínimos vitales» dirá «salarios básicos unificados», en contradicción directa con la Disposición General Tercera del COMF (rango orgánico) y el art. 133 del Código del Trabajo, que fijan el SMV en USD 4,00 invariables en toda la legislación vigente (divergencia de 115x con SBU = USD 460).",
+      "ancla_primaria": {
+        "norma": "ley-de-companias",
+        "titulo_norma": "Ley de Compañías",
+        "jerarquia_art425": 4,
+        "articulo_id": "disposicion-general-decima-primera",
+        "indice_corpus": 715,
+        "estado": "vigente",
+        "sha256_texto": "359a96864923",
+        "cita_literal": "En todas las disposiciones de la Ley de Compañías y demás normas donde conste la frase \"salarios mínimos vitales\" dirá \"salarios básicos unificados del trabajador en general.\""
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "codigo-organico-monetario-y-financiero",
+          "titulo_norma": "Código Orgánico Monetario y Financiero",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-tercera",
+          "indice_corpus": 581,
+          "estado": "vigente",
+          "sha256_texto": "9aa5993ef4c8",
+          "cita_literal": "…y cada salario mínimo vital general tienen un valor fijo e invariable equivalente a, respectivamente, dos coma seis dos ocho nueve (2,6289) y USD 4,00 (cuatro dólares de los Estados Unidos de América), respectivamente. Los valores pendientes de pago por obligaciones tributarias constantes de…"
+        },
+        {
+          "norma": "codigo-del-trabajo",
+          "titulo_norma": "Código del Trabajo",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-133",
+          "indice_corpus": 149,
+          "estado": "vigente",
+          "sha256_texto": "c991251d4527",
+          "cita_literal": "Mantiénese, exclusivamente para fines referenciales, el salario mínimo vital general de cuatro dólares de los Estados Unidos de América (US $ 4.00), el que se aplica para el cálculo y determinación de sueldos y salarios indexados de los trabajadores públicos y privados mediante leyes especiales…"
+        }
+      ]
+    },
+    {
+      "id": "DF6_02",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "subtipo": "habilitacion_exclusiva_vs_permision_general_prescripcion",
+      "norma": "ley-organica-de-salud-mental",
+      "articulo_id": "art-49",
+      "norma_contraparte": "ley-organica-de-salud",
+      "articulos_contraparte": [
+        "art-45",
+        "art-71",
+        "art-168"
+      ],
+      "parametros_extraidos": {
+        "inc1_solo_especialistas": true,
+        "inc2_habilita_tercer_nivel": true,
+        "art45_solo_psiquiatras": true,
+        "art71_sanciona_art49": true,
+        "los168_faculta_medicos": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "medico_tercer_nivel": true,
+        "especialista_salud_mental": false,
+        "inc1_autoriza": false,
+        "inc2_autoriza": true
+      },
+      "mutacion_negativa": {
+        "escenario": "Suprimir restricción «Únicamente médicos especialistas» en art. 49 inc. 1",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "El art. 49 inc. 1 de la Ley Orgánica de Salud Mental (2024) reserva la prescripción de todos los medicamentos para salud mental («incluyendo» estupefacientes o psicotrópicos) «Únicamente» a médicos especialistas que sean profesionales de la salud mental (psiquiatras, según art. 45 lit. a), tipificando el incumplimiento como falta grave (art. 71 lit. b); sin embargo, el inc. 2 del mismo artículo —en línea con LOS art. 168— habilita sin salvedad a todo médico con título de tercer nivel a prescribir medicamentos para la salud mental.",
+      "ancla_primaria": {
+        "norma": "ley-organica-de-salud-mental",
+        "titulo_norma": "Ley Orgánica de Salud Mental",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-49",
+        "indice_corpus": 51,
+        "estado": "vigente",
+        "sha256_texto": "34b65c37f68c",
+        "cita_literal": "Únicamente los médicos especialistas, que a su vez sean profesionales de la salud mental estarán autorizados para prescribir medicamentos para salud mental, incluyendo los que contienen sustancias estupefacientes o psicotrópicas. Los profesionales que cuenten con títulos de tercer nivel en medicina, podrán prescribir medicamentos para la salud mental, conforme las guías de práctica clínica nacionales o internacionales, y en el caso de los…"
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "ley-organica-de-salud-mental",
+          "titulo_norma": "Ley Orgánica de Salud Mental",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-45",
+          "indice_corpus": 46,
+          "estado": "vigente",
+          "sha256_texto": "e581881d837d",
+          "cita_literal": "…únicamente profesionales de la salud mental a las siguientes profesiones: a) Profesionales con títulos de tercer nivel en medicina, con especialización en psiquiatría; b) Profesionales con títulos de tercer nivel en psicología, siempre que dentro de su nivel de formación realicen las correspondientes prácticas…"
+        },
+        {
+          "norma": "ley-organica-de-salud-mental",
+          "titulo_norma": "Ley Orgánica de Salud Mental",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-71",
+          "indice_corpus": 73,
+          "estado": "vigente",
+          "sha256_texto": "cadcd1f0e97a",
+          "cita_literal": "…información a la persona conforme lo dispuesto en el artículo 10; b) Prescribir medicamentos de salud mental incumpliendo las disposiciones del artículo 49; y, c) Incumplir las obligaciones contemplada en los literales: b) y, e) del artículo 54. d) No ofertar coberturas de salud mental, atención…"
+        },
+        {
+          "norma": "ley-organica-de-salud",
+          "titulo_norma": "Ley Orgánica de Salud",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-168",
+          "indice_corpus": 172,
+          "estado": "vigente",
+          "sha256_texto": "07c09df1d51d",
+          "cita_literal": "Son profesionales de la salud humana facultados para prescribir medicamentos, los médicos, odontólogos y obstetrices."
+        }
+      ]
+    },
+    {
+      "id": "CM6_01",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "subtipo": "control_administrativo_exclusivo_deporte_vs_seps_ossfl",
+      "norma": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+      "articulo_id": "art-34",
+      "norma_contraparte": "ley-organica-de-transparencia-social",
+      "articulos_contraparte": [
+        "art-4",
+        "art-6",
+        "disposicion-general-octava",
+        "disposicion-general-novena",
+        "disposicion-reformatoria-primera",
+        "disposicion-reformatoria-segunda",
+        "art-63",
+        "art-229"
+      ],
+      "parametros_extraidos": {
+        "deporte_facultad_exclusiva": true,
+        "deporte_derecho_privado_sfl": true,
+        "deporte_potestad_intervencion": true,
+        "ts_incluye_todas_privadas_sfl": true,
+        "ts_excluye_organizaciones_deportivas": false,
+        "ts_dg9_exige_competencia_transferida": true,
+        "ts_seps_control_e_intervencion": true,
+        "ts_dr1_control_administrativo_seps": true,
+        "ts_dr2_incluye_clubes_y_fines_deportivos": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "es_club_deportivo_privado_sfl": true,
+        "ejerce_competencia_transferida_gob_central": false,
+        "control_admin_exclusivo_ente_deporte": true,
+        "control_admin_seps_dr1_art6": true
+      },
+      "mutacion_negativa": {
+        "escenario": "Incorporar exclusión expresa de organizaciones deportivas en Transparencia Social art. 4",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "La Ley Orgánica del Deporte (febrero 2026, mismo rango orgánico) define a las organizaciones deportivas como entidades autónomas de derecho privado sin fines de lucro (art. 63) y asigna al ente rector del deporte la «facultad exclusiva» en el control administrativo deportivo (art. 34) e intervención (art. 229) —delimitando la SCVS solo para SAD en art. 173, sin mencionar a la SEPS—; pero la Ley Orgánica de Transparencia Social (agosto 2025, arts. 4 y 6, DR 1ª lit. c y DR 2ª lit. a) somete expresamente a todas las OSSFL (incluidos clubes, federaciones y fines deportivos) al control y supervisión de «actividades administrativas y económicas» e intervención de la SEPS, sin que DG 8ª (culto) ni DG 9ª (entidades con competencias transferidas por el Gobierno Central) excluyan a los clubes deportivos privados sin fines de lucro.",
+      "ancla_primaria": {
+        "norma": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+        "titulo_norma": "Ley Orgánica del Deporte, la Educación Física y la Recreación",
+        "jerarquia_art425": 3,
+        "articulo_id": "art-34",
+        "indice_corpus": 33,
+        "estado": "vigente",
+        "sha256_texto": "3e83e6edc911",
+        "cita_literal": "El ente rector del deporte o quien haga sus veces tendrá la facultad exclusiva en relación con el control administrativo en materia deportiva. En los casos que exista una decisión o resolución emitida por cualquier organización deportiva, que viole actos y normas…"
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-4",
+          "indice_corpus": 3,
+          "estado": "vigente",
+          "sha256_texto": "3e954739e84a",
+          "cita_literal": "Serán consideradas como Organizaciones Sociales Sin Fines de Lucro, todas aquellas personas jurídicas de Derecho Privado, constituidas conforme al ordenamiento jurídico ecuatoriano o autorizadas para operar en el país, que no persigan fines de lucro y cuya actividad se…"
+        },
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-6",
+          "indice_corpus": 5,
+          "estado": "vigente",
+          "sha256_texto": "3874e4206e1c",
+          "cita_literal": "La Superintendencia de Economía Popular y Solidaria ejercerá la vigilancia, auditoría, intervención, control y supervisión de las Organizaciones Sociales Sin Fines de Lucro, que operan en el territorio…"
+        },
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-octava",
+          "indice_corpus": 25,
+          "estado": "vigente",
+          "sha256_texto": "ee7e37c6ed45",
+          "cita_literal": "Se excluye del ámbito de aplicación de esta Ley, a las organizaciones de culto cuyo funcionamiento en el territorio nacional esté amparada por la celebración de un convenio internacional vigente a la fecha publicación de esta…"
+        },
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-novena",
+          "indice_corpus": 26,
+          "estado": "vigente",
+          "sha256_texto": "beaaf42b15fd",
+          "cita_literal": "Las personas jurídicas sin fines de lucro legalmente constituidas, que ejerzan funciones públicas o competencias transferidas por el Gobierno Central, y cuya operación esté sujeta a marcos regulatorios técnicos sectoriales, serán vigiladas y controladas por el ente rector de su especialidad y…"
+        },
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-reformatoria-primera",
+          "indice_corpus": 37,
+          "estado": "vigente",
+          "sha256_texto": "982108c62ff4",
+          "cita_literal": "…que manejen recursos financieros en el territorio nacional.”. c) Sustitúyase el literal a) del artículo 147, por el siguiente: “a) Ejercer el control y la supervisión de las actividades administrativas y económicas de las asociaciones y cooperativas; y de las organizaciones de la sociedad civil, fundaciones, corporaciones o cualquier otra forma de organización…"
+        },
+        {
+          "norma": "ley-organica-de-transparencia-social",
+          "titulo_norma": "Ley Orgánica de Transparencia Social",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-reformatoria-segunda",
+          "indice_corpus": 38,
+          "estado": "vigente",
+          "sha256_texto": "3d4f826d5b33",
+          "cita_literal": "…públicos. Las organizaciones sociales podrán constituirse en las siguientes formas, de manera libre y voluntaria: Corporaciones, que comprenden asociaciones, clubes, comités, colegios profesionales, centros, federaciones, confederaciones, uniones, cámaras u otras entidades similares; Fundaciones, constituidas para fines de interés social, humanitario, educativo…"
+        },
+        {
+          "norma": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+          "titulo_norma": "Ley Orgánica del Deporte, la Educación Física y la Recreación",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-63",
+          "indice_corpus": 62,
+          "estado": "vigente",
+          "sha256_texto": "13d7828915e1",
+          "cita_literal": "Las organizaciones deportivas contempladas en esta ley, son entidades autónomas de derecho privado con presupuesto y patrimonio propios, sin fines de lucro y con finalidad social y pública, constituidas para el cumplimiento de sus fines y…"
+        },
+        {
+          "norma": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+          "titulo_norma": "Ley Orgánica del Deporte, la Educación Física y la Recreación",
+          "jerarquia_art425": 3,
+          "articulo_id": "art-229",
+          "indice_corpus": 229,
+          "estado": "vigente",
+          "sha256_texto": "bc26f3f9801e",
+          "cita_literal": "Se entiende como intervención la acción o facultad que tiene el ente rector del deporte o quien haga sus veces para intervenir a una organización deportiva que reciba recursos públicos dentro del ejercicio fiscal vigente o en uno de los dos últimos años; y/o mantenga remanentes de dichas transferencias,…"
+        }
+      ]
+    },
+    {
+      "id": "MN6_01",
+      "frente": "Frente 4 — Rezagos y contradicciones monetarias",
+      "subtipo": "techo_sucres_subcentavo_insatisfacible",
+      "norma": "ley-de-inquilinato",
+      "articulo_id": "art-11",
+      "norma_contraparte": "codigo-organico-monetario-y-financiero",
+      "articulos_contraparte": [
+        "disposicion-general-tercera"
+      ],
+      "parametros_extraidos": {
+        "tope_sucres": 5,
+        "tasa_sucres_por_usd": 25000,
+        "sucres_por_centavo_usd": 250,
+        "equivalente_usd": "0.0002",
+        "tiene_modalidad_techo": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "centavos_min": 1,
+        "tope_sucres": 5,
+        "minimo_centavo_sucres": 250,
+        "brecha_sucres": 245,
+        "equivalente_usd": "0.0002"
+      },
+      "mutacion_negativa": {
+        "escenario": "Actualizar techo de ley-de-inquilinato:art-11 a moneda dolarizada (>= USD 0,01)",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "La Ley de Inquilinato art. 11 fija un techo de «cinco sucres por cada predio» para las tasas municipales de inscripción y certificados. Convertido a la paridad legal de 25.000 sucres/USD (COMF DG 3ª), equivale a USD 0,0002 (< USD 0,01), haciendo aritméticamente insatisfacible cualquier tasa positiva expresable en centavos de dólar.",
+      "ancla_primaria": {
+        "norma": "ley-de-inquilinato",
+        "titulo_norma": "Ley de Inquilinato",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-11",
+        "indice_corpus": 10,
+        "estado": "vigente",
+        "sha256_texto": "2fe0783e2c60",
+        "cita_literal": "El Concejo Municipal fijará las tasas de inscripción y de otorgamiento de certificados, las mismas que no excederán de cinco sucres por cada predio."
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "codigo-organico-monetario-y-financiero",
+          "titulo_norma": "Código Orgánico Monetario y Financiero",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-tercera",
+          "indice_corpus": 581,
+          "estado": "vigente",
+          "sha256_texto": "9aa5993ef4c8",
+          "cita_literal": "…que los pagos deban hacerse en sucres, se entenderá que deberán realizarse en dólares de los Estados Unidos de América a una tasa de conversión de veinticinco mil (25.000,00) sucres por dólar de los Estados Unidos de América. En toda la legislación vigente y en las obligaciones pendientes de pago en las que se disponga que los pagos…"
+        }
+      ]
+    },
+    {
+      "id": "MN6_02",
+      "frente": "Frente 4 — Rezagos y contradicciones monetarias",
+      "subtipo": "techo_sucres_subcentavo_insatisfacible",
+      "norma": "ley-de-camaras-de-comercio",
+      "articulo_id": "art-23",
+      "norma_contraparte": "codigo-organico-monetario-y-financiero",
+      "articulos_contraparte": [
+        "disposicion-general-tercera"
+      ],
+      "parametros_extraidos": {
+        "tope_sucres": 30,
+        "tasa_sucres_por_usd": 25000,
+        "sucres_por_centavo_usd": 250,
+        "equivalente_usd": "0.0012",
+        "tiene_modalidad_techo": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "centavos_min": 1,
+        "tope_sucres": 30,
+        "minimo_centavo_sucres": 250,
+        "brecha_sucres": 220,
+        "equivalente_usd": "0.0012"
+      },
+      "mutacion_negativa": {
+        "escenario": "Actualizar techo de ley-de-camaras-de-comercio:art-23 a moneda dolarizada (>= USD 0,01)",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "La Ley de Cámaras de Comercio art. 23 exceptúa de portar documentos de procedencia a vendedores ambulantes de artículos cuyo valor por unidad «no exceda de treinta sucres». Convertido a 25.000 sucres/USD (COMF DG 3ª), equivale a USD 0,0012 (< USD 0,01), vaciando matemáticamente la exención para cualquier bien con precio positivo.",
+      "ancla_primaria": {
+        "norma": "ley-de-camaras-de-comercio",
+        "titulo_norma": "Ley de Cámaras de Comercio",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-23",
+        "indice_corpus": 22,
+        "estado": "vigente",
+        "sha256_texto": "4225730b9784",
+        "cita_literal": "…ofrezcan. Exceptúanse los que se dediquen ya sea a la venta de artículos alimenticios u objetos de uso personal cuyo valor por unidad, en este caso, no exceda de treinta sucres."
+      },
+      "anclas_contraparte": [
+        {
+          "norma": "codigo-organico-monetario-y-financiero",
+          "titulo_norma": "Código Orgánico Monetario y Financiero",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-tercera",
+          "indice_corpus": 581,
+          "estado": "vigente",
+          "sha256_texto": "9aa5993ef4c8",
+          "cita_literal": "…que los pagos deban hacerse en sucres, se entenderá que deberán realizarse en dólares de los Estados Unidos de América a una tasa de conversión de veinticinco mil (25.000,00) sucres por dólar de los Estados Unidos de América. En toda la legislación vigente y en las obligaciones pendientes de pago en las que se disponga que los pagos…"
+        }
+      ]
+    },
+    {
+      "id": "MN6_03",
+      "frente": "Frente 4 — Rezagos y contradicciones monetarias",
+      "subtipo": "sueldo_basico_12_smv_bajo_piso_sbu",
+      "norma": "ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc",
+      "articulo_id": "art-8",
+      "leyes_escalafon_consolidadas": [
+        "ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc:art-8",
+        "ley-de-escalafon-y-sueldos-de-los-administradores-profesionales-d:art-8",
+        "ley-de-escalafon-y-sueldos-de-los-arquitectos-del-ecuador:art-14",
+        "ley-de-escalafon-y-sueldos-de-los-ingenieros-civiles-del-ecuador:art-11",
+        "ley-de-escalafon-y-sueldos-de-los-ingenieros-en-geologia-minas-y:art-8",
+        "ley-de-escalafon-y-sueldos-de-los-ingenieros-quimicos-del-ecuador:art-8",
+        "ley-de-escalafon-y-sueldos-del-periodista-profesional:art-7"
+      ],
+      "norma_contraparte": "constitucion-de-la-republica-del-ecuador",
+      "articulos_contraparte": [
+        "art-328",
+        "codigo-del-trabajo:art-81",
+        "codigo-del-trabajo:art-117",
+        "codigo-del-trabajo:art-133",
+        "codigo-organico-monetario-y-financiero:disposicion-general-tercera"
+      ],
+      "parametros_extraidos": {
+        "total_leyes_escalafon_verificadas": 7,
+        "multiplicador_smv": 12,
+        "smv_centavos": 400,
+        "sueldo_cat1_centavos": 4800,
+        "sueldo_cat1_usd": "48.00",
+        "piso_sbu_referencia_centavos": 46000,
+        "cre_salario_basico_obligatorio": true,
+        "ct81_prohibe_inferior_minimo": true,
+        "ct117_sbu": true
+      },
+      "z3_coherencia": "UNSAT",
+      "z3_testigo_conflicto": "SAT",
+      "testigo_modelo": {
+        "sueldo_escalafon_cat1_usd": "48.00",
+        "piso_sbu_usd": "460.00",
+        "deficit_mensual_usd": "412.00"
+      },
+      "mutacion_negativa": {
+        "escenario": "Actualizar la primera categoría escalafonaria de 12 SMV a salarios básicos unificados",
+        "z3_coherencia": "SAT",
+        "z3_testigo_conflicto": "UNSAT",
+        "certificado": false
+      },
+      "certificado": true,
+      "resumen": "Siete leyes vigentes de escalafón profesional (Economistas art. 8, Administradores art. 8, Arquitectos art. 14, Ingenieros Civiles art. 11, Geología/Minas/Petróleos art. 8, Ingenieros Químicos art. 8 y Periodistas art. 7 — consolidadas en 1 hallazgo para no inflar el conteo) fijan exactamente el sueldo básico de primera categoría en 12 SMV (= USD 48,00/mes bajo COMF DG 3ª y CT art. 133), en colisión aritmética directa en el sector privado (descontada la derogatoria pública de LOSEP DD Única; nótese además tensión interna con Ingenieros Civiles art. 3) con el piso salarial básico general y obligatorio >= 1 SBU (Constitución art. 328 y CT arts. 81 y 117).",
+      "ancla_primaria": {
+        "norma": "ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc",
+        "titulo_norma": "Ley de Escalafón y Sueldos de los Economistas y Doctores en Ciencias Económicas del Ecuador",
+        "jerarquia_art425": 4,
+        "articulo_id": "art-8",
+        "indice_corpus": 7,
+        "estado": "vigente",
+        "sha256_texto": "7fa53b1609b9",
+        "cita_literal": "…como sueldo básico profesional de los economistas o doctores en Ciencias Económicas, en la primera categoría del escalafón, el valor equivalente a doce (12) salarios mínimos vitales generales, calculados al primero de enero de cada año. Para cada categoría superior se adicionará el doce por ciento (12%) en relación con la…"
+      },
+      "anclas_escalafon_7": [
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-economistas-y-doctores-en-cienc",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Economistas y Doctores en Ciencias Económicas del Ecuador",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-8",
+          "indice_corpus": 7,
+          "estado": "vigente",
+          "sha256_texto": "7fa53b1609b9",
+          "cita_literal": "…como sueldo básico profesional de los economistas o doctores en Ciencias Económicas, en la primera categoría del escalafón, el valor equivalente a doce (12) salarios mínimos vitales generales, calculados al primero de enero de cada año. Para cada categoría superior se adicionará el doce por ciento (12%) en relación con la…"
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-administradores-profesionales-d",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Administradores Profesionales del Ecuador",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-8",
+          "indice_corpus": 7,
+          "estado": "vigente",
+          "sha256_texto": "ceb28f720239",
+          "cita_literal": "…sueldo básico de los profesionales comprendidos en la presente Ley, que corresponderá a la primera categoría del escalafón, el valor equivalente a doce salarios mínimos vitales generales, calculados al primero de enero de cada año. Para cada categoría superior se adicionará el doce por ciento de la inmediata anterior."
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-arquitectos-del-ecuador",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Arquitectos del Ecuador",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-14",
+          "indice_corpus": 13,
+          "estado": "vigente",
+          "sha256_texto": "79e24275c522",
+          "cita_literal": "El sueldo mínimo profesional de los arquitectos en la primera categoría del escalafón será equivalente a doce (12) salarios mínimos vitales generales vigentes."
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-ingenieros-civiles-del-ecuador",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Ingenieros Civiles del Ecuador",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-11",
+          "indice_corpus": 10,
+          "estado": "vigente",
+          "sha256_texto": "87010799515e",
+          "cita_literal": "El sueldo mínimo profesional del ingeniero civil que corresponderá a la primera categoría escalafonaria, será equivalente a doce salarios mínimos vitales generales calculados al primero de enero de cada año. La diferencia entre una y otra categoría será del doce por ciento (12%)."
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-ingenieros-en-geologia-minas-y",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Ingenieros en Geología, Minas y Petróleos",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-8",
+          "indice_corpus": 7,
+          "estado": "vigente",
+          "sha256_texto": "fd1a64be624e",
+          "cita_literal": "…básico profesional del ingeniero en geología, minas y petróleos, que corresponderá a la primera categoría del escalafón, el valor equivalente a doce salarios mínimos vitales generales calculados al primero de enero de cada año. Para cada categoría superior se adicionará el doce por ciento (12%) de la inmediata anterior."
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-de-los-ingenieros-quimicos-del-ecuador",
+          "titulo_norma": "Ley de Escalafón y Sueldos de los Ingenieros Químicos del Ecuador",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-8",
+          "indice_corpus": 7,
+          "estado": "vigente",
+          "sha256_texto": "6afc8dde249c",
+          "cita_literal": "Establécese como sueldo básico profesional de los ingenieros químicos, que corresponderá a la primera categoría del Escalafón, el valor equivalente a doce (12) salarios mínimos vitales generales vigentes. Para cada categoría se adicionará el doce por ciento (12%) respecto de la inmediata anterior."
+        },
+        {
+          "norma": "ley-de-escalafon-y-sueldos-del-periodista-profesional",
+          "titulo_norma": "Ley de Escalafón y Sueldos del Periodista Profesional",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-7",
+          "indice_corpus": 6,
+          "estado": "vigente",
+          "sha256_texto": "2f788db3742f",
+          "cita_literal": "Establécese como sueldo básico profesional del periodista, que corresponde a la primera categoría del Escalafón, el monto equivalente a doce (12) salarios mínimos vitales generales, calculados al primero de enero de cada año. Para cada categoría superior se adicionará el doce por ciento (12%) en relación a la…"
+        }
+      ],
+      "anclas_contraparte": [
+        {
+          "norma": "constitucion-de-la-republica-del-ecuador",
+          "titulo_norma": "Constitución de la República del Ecuador",
+          "jerarquia_art425": 1,
+          "articulo_id": "art-328",
+          "indice_corpus": 327,
+          "estado": "vigente",
+          "sha256_texto": "c37909d90a1c",
+          "cita_literal": "…así como las de su familia; será inembargable, salvo para el pago de pensiones por alimentos. El Estado fijará y revisará anualmente el salario básico establecido en la ley, de aplicación general y obligatoria. El pago de remuneraciones se dará en los plazos convenidos y no podrá ser disminuido ni descontado, salvo con…"
+        },
+        {
+          "norma": "codigo-del-trabajo",
+          "titulo_norma": "Código del Trabajo",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-81",
+          "indice_corpus": 94,
+          "estado": "vigente",
+          "sha256_texto": "2d3fbaa114f4",
+          "cita_literal": "Los sueldos y salarios se estipularán libremente, pero en ningún caso podrán ser inferiores a los mínimos legales, de conformidad con lo prescrito en el artículo 117 de este Código. Se entiende por Salario Básico la retribución económica…"
+        },
+        {
+          "norma": "codigo-del-trabajo",
+          "titulo_norma": "Código del Trabajo",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-117",
+          "indice_corpus": 133,
+          "estado": "vigente",
+          "sha256_texto": "17d86b1bbca0",
+          "cita_literal": "…para la Transformación Económica del Ecuador. El Estado, a través del Consejo Nacional de Trabajo y Salarios, establecerá anualmente el sueldo o salario básico unificado para los trabajadores privados. La fijación de sueldos y salarios que realice el Consejo Nacional de Trabajo y Salarios, así como las revisiones de…"
+        },
+        {
+          "norma": "codigo-del-trabajo",
+          "titulo_norma": "Código del Trabajo",
+          "jerarquia_art425": 4,
+          "articulo_id": "art-133",
+          "indice_corpus": 149,
+          "estado": "vigente",
+          "sha256_texto": "c991251d4527",
+          "cita_literal": "Mantiénese, exclusivamente para fines referenciales, el salario mínimo vital general de cuatro dólares de los Estados Unidos de América (US $ 4.00), el que se aplica para el cálculo y determinación de sueldos y salarios indexados de los trabajadores públicos y privados mediante leyes especiales…"
+        },
+        {
+          "norma": "codigo-organico-monetario-y-financiero",
+          "titulo_norma": "Código Orgánico Monetario y Financiero",
+          "jerarquia_art425": 3,
+          "articulo_id": "disposicion-general-tercera",
+          "indice_corpus": 581,
+          "estado": "vigente",
+          "sha256_texto": "9aa5993ef4c8",
+          "cita_literal": "…y cada salario mínimo vital general tienen un valor fijo e invariable equivalente a, respectivamente, dos coma seis dos ocho nueve (2,6289) y USD 4,00 (cuatro dólares de los Estados Unidos de América), respectivamente. Los valores pendientes de pago por obligaciones tributarias constantes de…"
+        }
+      ]
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "id": "D6B_01",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "articulo_id": "art-200",
+      "norma_contraparte": "codigo-tributario",
+      "articulo_contraparte": "art-340",
+      "motivo_clase": "lex_specialis_aduanera",
+      "motivo": "COPCI arts. 145 y 200 (5 años para control posterior y contravenciones aduaneras) constituyen lex specialis orgánica del comercio exterior frente al Código Tributario arts. 94 y 340 (4 y 3 años para tributos internos); sin colisión en el mismo ámbito.",
+      "estado_norma": "vigente",
+      "indice_corpus": 254,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 366,
+      "extracto_verbatim": "La facultad para imponer sanciones por contravenciones y faltas reglamentarias prescribe en cinco años, contados desde la fecha en que la infracción fue cometida o desde la realización del último acto idóneo."
+    },
+    {
+      "id": "D6B_02",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-264",
+      "norma_contraparte": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_contraparte": "art-262",
+      "motivo_clase": "sujetos_y_capitulos_distintos",
+      "motivo": "Los arts. 262 (1/2/3 meses) y 264 (5/10/20/30 días) pertenecen a capítulos distintos: Capítulo I (Personal Militar Profesional) y Capítulo II (Personal Militar en Formación).",
+      "estado_norma": "vigente",
+      "indice_corpus": 264,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 262,
+      "extracto_verbatim": "El ejercicio de la potestad sancionadora prescribe en los siguientes plazos: 1. Cinco días para las faltas leves; 2. Diez días para las faltas graves; 3. Veinte días para las faltas muy graves; y, 4. Treinta días para las faltas…"
+    },
+    {
+      "id": "D6B_03",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "codigo-tributario",
+      "articulo_id": "art-305",
+      "norma_contraparte": "codigo-organico-general-de-procesos",
+      "articulo_contraparte": "art-306",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "motivo": "Aunque CT art. 305 cuenta 3 años desde el pago y COGEP art. 306 num. 6 desde el pago o la determinación, el art. 305-innum-1 del propio CT interrumpe la prescripción cuando la Administración reconoce el pago indebido en ejercicio de la facultad determinadora.",
+      "estado_norma": "vigente",
+      "indice_corpus": 329,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 309,
+      "extracto_verbatim": "Tendrá derecho a formular el reclamo o la acción de pago indebido o del pago en exceso la persona natural o jurídica que efectuó el pago o la persona a nombre de quien se lo hizo. Si el pago se refiere a deuda ajena, sin que haya…"
+    },
+    {
+      "id": "D6B_04",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "articulo_id": "art-178",
+      "norma_contraparte": "codigo-organico-administrativo",
+      "articulo_contraparte": "art-224",
+      "motivo_clase": "exclusion_expresa_disciplinaria_y_pre_coa",
+      "motivo": "COESCOP arts. 178 y 305 (apelación en 3 días) regulan procedimientos disciplinarios especiales excluidos expresamente por COA art. 42 num. 8 y fueron promulgados antes del COA (21-06-2017 vs. 07-07-2017).",
+      "estado_norma": "vigente",
+      "indice_corpus": 178,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 223,
+      "extracto_verbatim": "Se podrá interponer recurso de apelación ante la máxima autoridad de la entidad del Servicio. La apelación se interpondrá en el término máximo de tres días contados a partir de la notificación de la sanción. Este recurso tiene efecto…"
+    },
+    {
+      "id": "D6B_05",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "ley-de-companias",
+      "articulo_id": "art-216-7",
+      "norma_contraparte": "ley-de-companias",
+      "articulo_contraparte": "art-215",
+      "motivo_clase": "acciones_distintas_con_articulacion_expresa",
+      "motivo": "El art. 216-7 excluye expresamente la acción de nulidad por ilegalidad o violación estatutaria de los plazos de caducidad del art. 215 (impugnación por lesión al interés social) y la remite al Código Civil.",
+      "estado_norma": "vigente",
+      "indice_corpus": 251,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 242,
+      "extracto_verbatim": "Siempre que dentro del término señalado en el artículo 216.1 de esta Ley no se hubiere presentado la solicitud a la que se refiere la norma de dicho artículo, que dicha solicitud hubiere sido inadmitida por cualquier concepto o, en su…"
+    },
+    {
+      "id": "D6B_06",
+      "frente": "Frente 1 — Prescripción y caducidad",
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "articulo_id": "art-32",
+      "norma_contraparte": "codigo-organico-administrativo",
+      "articulo_contraparte": "art-340",
+      "motivo_clase": "vias_distintas_judicial_vs_administrativa",
+      "motivo": "COFJ art. 32 fija caducidad judicial de 4 años por error judicial y COA art. 340 fija 90 días para el reclamo administrativo facultativo (COA art. 341 permite acudir directamente a vía judicial); las acciones de repetición coinciden en 4 años (LOGJCC 67 y COA 344).",
+      "estado_norma": "vigente",
+      "indice_corpus": 32,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 339,
+      "extracto_verbatim": "(Reformado por el Art. 1 de la Ley s/n, R.O. 038-S, 17-VII-2013; y, sustituido por el Art. 2 de la Ley s/n, R.O. 345-S, 8-XII-2020).- El Estado será responsable por error judicial, retardo injustificado o inadecuada administración de…"
+    },
+    {
+      "id": "D6B_07",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-56",
+      "norma_contraparte": "ley-de-regimen-tributario-interno",
+      "articulo_contraparte": "art-56",
+      "motivo_clase": "definicion_acotada_para_efectos_fiscales",
+      "motivo": "LRTI art. 56 num. 28 delimita expresamente «A estos efectos» (< 90 días) para la tarifa 0 % de IVA en alojamiento turístico; no redefinió el estatus migratorio general de LOMH art. 56 (hasta 90 días).",
+      "estado_norma": "vigente",
+      "indice_corpus": 69,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 117,
+      "extracto_verbatim": "Turista es la persona que se desplaza al Ecuador con el ánimo de realizar actividades turísticas y sin el ánimo de radicarse permanentemente en el país. Están prohibidos de realizar actividades laborales o económicas. La autoridad de…"
+    },
+    {
+      "id": "D6B_08",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "articulo_id": "art-77",
+      "norma_contraparte": "ley-de-defensa-del-artesano",
+      "articulo_contraparte": "art-2",
+      "motivo_clase": "limites_delegados_compatibles_sat",
+      "motivo": "LOEPS art. 77 delega a la SEPS la fijación anual de límites de taller artesanal para el ámbito EPS; es aritméticamente satisfacible (SAT) junto con el tope de 15 operarios y 5 aprendices de LDA art. 2 y CT art. 285.",
+      "estado_norma": "vigente",
+      "indice_corpus": 84,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 1,
+      "extracto_verbatim": "Es artesano el trabajador manual, maestro de taller o artesano autónomo que desarrolla su actividad y trabajo personalmente. En caso de ser propietario de un taller legalmente reconocido, no excederá los límites de operarios, trabajo…"
+    },
+    {
+      "id": "D6B_09",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-emprendimiento-e-innovacion",
+      "articulo_id": "art-3",
+      "norma_contraparte": "ley-de-regimen-tributario-interno",
+      "articulo_contraparte": "art-97-3",
+      "motivo_clase": "definicion_acotada_para_efectos_de_esta_ley",
+      "motivo": "Emprendimiento art. 3 («Para efectos de la presente Ley», proyecto < 5 años) y LRTI art. 97-3 (régimen tributario RIMPE por ingresos brutos) operan en ámbitos acotados sin incompatibilidad operativa.",
+      "estado_norma": "vigente",
+      "indice_corpus": 2,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 193,
+      "extracto_verbatim": "Para efectos de la presente Ley se tendrán en cuenta las siguientes definiciones: 1. Emprendimiento.- Es un proyecto con antigüedad menor a cinco años que requiere recursos para cubrir una necesidad o aprovechar una oportunidad y que…"
+    },
+    {
+      "id": "D6B_10",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-la-primera-infancia",
+      "articulo_id": "art-6",
+      "norma_contraparte": "ley-organica-de-educacion-intercultural",
+      "articulo_contraparte": "art-54",
+      "motivo_clase": "conceptos_distintos",
+      "motivo": "Primera Infancia art. 6 lit. g define la etapa vital integral (concepción a < 6 años), mientras LOEI art. 54 define el nivel escolarizado de educación inicial (3 a 5 años); son conceptos complementarios, no contradictorios.",
+      "estado_norma": "vigente",
+      "indice_corpus": 5,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 54,
+      "extracto_verbatim": "Para efectos de la presente Ley se considerarán las siguientes definiciones: a. Atención integral: Son las acciones orientadas al cumplimiento eficaz, eficiente, oportuno y permanente de los derechos de las niñas y los niños de la primera…"
+    },
+    {
+      "id": "D6B_11",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-competitividad-energetica",
+      "articulo_id": "art-3",
+      "norma_contraparte": "ley-organica-del-servicio-publico-de-energia-electrica",
+      "articulo_contraparte": "art-3",
+      "motivo_clase": "disposicion_reformatoria_historica_sustituida",
+      "motivo": "Los arts. 3 y 11 de la Ley de Competitividad Energética (2024) son cláusulas reformatorias a la LOSPEE, cuya definición de Generación Distribuida para Autoabastecimiento en LOSPEE art. 3 y art. 44-innum-1 fue posteriormente armonizada en marzo de 2026.",
+      "estado_norma": "vigente",
+      "indice_corpus": 2,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 2,
+      "extracto_verbatim": "En el artículo 3, realícese las siguientes reformas: 1. Sustitúyase el numeral 2, por el siguiente: “2. Alumbrado público general: Comprende los sistemas de alumbrado de vías públicas, para tránsito de personas y vehículos, incluye también…"
+    },
+    {
+      "id": "D6B_12",
+      "frente": "Frente 2 — Definiciones contradictorias",
+      "norma": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "articulo_id": "art-16",
+      "norma_contraparte": "ley-de-seguridad-publica-y-del-estado",
+      "articulo_contraparte": "art-19",
+      "motivo_clase": "conciliacion_expresa_en_texto",
+      "motivo": "LOTAIP art. 18 inc. 2 remite expresamente los casos de reserva por seguridad del Estado a las reglas especiales de seguridad del Estado (5/10/15 años en LSPE art. 19 y LOI art. 55).",
+      "estado_norma": "vigente",
+      "indice_corpus": 15,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 24,
+      "extracto_verbatim": "La información clasificada previamente como reservada permanecerá con tal carácter hasta un período de diez años desde su clasificación. El período de reserva podrá ser ampliado, sin superar los quince años, siempre y cuando permanezcan y…"
+    },
+    {
+      "id": "D6B_13",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "norma": "ley-de-comercio-electronico-firmas-electronicas-y-mensajes-de-datos",
+      "articulo_id": "art-37",
+      "norma_contraparte": "ley-organica-de-telecomunicaciones",
+      "articulo_contraparte": "disposicion-final-cuarta",
+      "motivo_clase": "subrogacion_legal_expresa",
+      "motivo": "LOTEL Disposición Final Primera y Cuarta suprimen CONATEL, SENATEL y SUPERTEL y subrogan legalmente todas sus funciones de regulación y control a ARCOTEL.",
+      "estado_norma": "vigente",
+      "indice_corpus": 39,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 172,
+      "extracto_verbatim": "El Consejo Nacional de Telecomunicaciones \"CONATEL\", o la entidad que haga sus veces, será el organismo de autorización, registro y regulación de las entidades de certificación de información acreditadas. En su calidad de organismo de…"
+    },
+    {
+      "id": "D6B_14",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "articulo_id": "art-44",
+      "norma_contraparte": "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+      "articulo_contraparte": "art-105",
+      "motivo_clase": "sujetos_pasivos_disjuntos",
+      "motivo": "LOOTUGS art. 105 atribuye a la SOTUGS la potestad sancionadora sobre el Gobierno Central y los GADs, mientras LOOTUGS art. 111 preserva en los GADs municipales la sanción sobre particulares, en armonía con COPLAFIP art. 44.",
+      "estado_norma": "vigente",
+      "indice_corpus": 48,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 122,
+      "extracto_verbatim": "Sin perjuicio de lo previsto en la Ley y las disposiciones del Consejo Nacional de Competencias, los planes de ordenamiento territorial de los gobiernos autónomos descentralizados observarán los siguientes criterios: a) Los planes de…"
+    },
+    {
+      "id": "D6B_15",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "norma": "ley-de-hidrocarburos",
+      "articulo_id": "art-78-innum-3",
+      "norma_contraparte": "ley-de-hidrocarburos",
+      "articulo_contraparte": "art-11",
+      "motivo_clase": "rezago_nominal_sin_duplicidad_exclusiva",
+      "motivo": "Las menciones a la Dirección Nacional de Hidrocarburos (Ley de Hidrocarburos art. 78-innum-3/5) y a la DIGMER (Ley de Facilitación art. 24) constituyen rezagos nominales por restructuración administrativa (ARCH / DIRNEA-MTOP) sobre materias diferenciadas, no colisión exclusiva vigente.",
+      "estado_norma": "vigente",
+      "indice_corpus": 90,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 11,
+      "extracto_verbatim": "Los sujetos sometidos a control de la Dirección Nacional de Hidrocarburos, que se hallen incursos en las prohibiciones establecidas en el artículo anterior, serán sancionados de la siguiente manera: El infractor será sancionado por el…"
+    },
+    {
+      "id": "D6B_16",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "norma": "ley-de-mineria",
+      "articulo_id": "art-151",
+      "norma_contraparte": "ley-organica-del-servicio-publico",
+      "articulo_contraparte": "art-74",
+      "motivo_clase": "objetos_disjuntos_o_concurrencia_expresa",
+      "motivo": "En Ley de Minería la coactiva del SRI (art. 151) cubre regalías, patentes y tributos, mientras la de ARCOM (art. 57) cubre multas por minería ilegal; y LOSEP art. 74 autoriza expresamente cobro disyuntivo por CGE o Ministerio del Trabajo.",
+      "estado_norma": "vigente",
+      "indice_corpus": 167,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 109,
+      "extracto_verbatim": "El Servicio de Rentas Internas ejerce jurisdicción coactiva para el cobro de regalías, patentes, tributos, e intereses por mora, multas, compensaciones económicas a favor del Estado y otros recargos como costas procesales que se generen en…"
+    },
+    {
+      "id": "D6B_17",
+      "frente": "Frente 4 — Rezagos y contradicciones monetarias",
+      "norma": "ley-de-hidrocarburos",
+      "articulo_id": "art-46",
+      "norma_contraparte": "codigo-organico-monetario-y-financiero",
+      "articulo_contraparte": "disposicion-general-tercera",
+      "motivo_clase": "piso_minimo_satisfacible_sat",
+      "motivo": "Ley de Hidrocarburos arts. 45–48 y 53 fijan pisos mínimos («no menor de 10 a 200 sucres/ha» = USD 0,0004 a USD 0,008/ha); al ser cotas inferiores, todo monto >= USD 0,01/ha es aritméticamente satisfacible (SAT) sin contradicción lógica.",
+      "estado_norma": "vigente",
+      "indice_corpus": 53,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 581,
+      "extracto_verbatim": "Durante el período de exploración, el Estado recibirá un derecho superficiario no menor de diez sucres por hectárea y por año. El pago se hará por todo el año dentro del mes de Enero. En el caso de que el primer pago no corresponda a un…"
+    },
+    {
+      "id": "D6B_18",
+      "frente": "Frente 4 — Rezagos y contradicciones monetarias",
+      "norma": "ley-de-la-cartografia-nacional",
+      "articulo_id": "art-30",
+      "norma_contraparte": "codigo-del-trabajo",
+      "articulo_contraparte": "art-107",
+      "motivo_clase": "rango_no_vacio_en_centavos_sat",
+      "motivo": "Cartografía art. 30 (10 a 50.000 sucres = USD 0,0004–2,00), Inquilinato art. 12 (50 a 500 sucres = USD 0,002–0,02), Odontólogos art. 6 (200 a 1.000 sucres = USD 0,008–0,04) y CT art. 107 (10–20 SMV = USD 40–80 vs. art. 628 hasta USD 200) conservan cotas superiores >= USD 0,01 que producen intervalos no vacíos (SAT); son rezagos sin insatisfacibilidad.",
+      "estado_norma": "vigente",
+      "indice_corpus": 29,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 123,
+      "extracto_verbatim": "Concédese acción popular para denunciar la alteración de marcas, la remoción y la destrucción de hitos y demás señales, construidas o que construyere el Instituto Geográfico Militar. Su alteración, destrucción total o parcial será…"
+    },
+    {
+      "id": "D6B_19",
+      "frente": "Frente 3 — Competencias regulatorias y sancionatorias",
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-68",
+      "norma_contraparte": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "articulo_contraparte": "art-569",
+      "motivo_clase": "principio_no_exclusion_y_coexistencia_acciones",
+      "motivo": "Candidato retirado tras auditoría adversarial: aunque LORCCD art. 68 asigna los casos no agravados de la LORCCD al juez de lo civil (deslindando frente a la SCE en sede administrativa de esa misma ley), LORCCD art. 3 consagra expresamente el Principio de no exclusión («sin perjuicio de la aplicación de las sanciones establecidas en otras leyes. En consecuencia, opera en este caso la concurrencia de figuras y coexistencia de acciones»), preservando el régimen especial de observancia en propiedad intelectual del SENADI (COESCCI art. 569 y COA DG 4ª).",
+      "estado_norma": "vigente",
+      "indice_corpus": 67,
+      "estado_contraparte": "vigente",
+      "indice_contraparte": 574,
+      "extracto_verbatim": "Las acciones previstas en este artículo, podrán ser ejercidas por quienes tuvieren interés legítimo en la causa o por los afectados directos. En los casos de competencia desleal agravada, si la persona afectada optare por instar el…"
+    }
+  ]
+}

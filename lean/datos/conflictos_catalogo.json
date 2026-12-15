@@ -1,0 +1,395 @@
+[
+  {
+    "id": "R01",
+    "clasificacion": "real",
+    "alcance": "entre_normas",
+    "tipo_prueba": "asimetria",
+    "ambito": "familia",
+    "titulo": "Edad mínima del adoptante (Código Civil vs. Código de la Niñez y Adolescencia)",
+    "explicacion": "Para adoptar a un menor, el Código Civil exige que el adoptante sea mayor de 30 años y el Código de la Niñez y Adolescencia mayor de 25; una persona entre 25 y 30 años cumple una norma y no la otra, sin cláusula expresa de coordinación entre ambos códigos.",
+    "regla_a": {
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-159",
+      "clase": "umbral",
+      "contiene": "mayores de veinticinco años"
+    },
+    "regla_b": {
+      "norma": "codigo-civil",
+      "articulo_id": "art-316",
+      "clase": "umbral",
+      "contiene": "mayor de treinta años"
+    }
+  },
+  {
+    "id": "R02",
+    "clasificacion": "real",
+    "alcance": "entre_normas",
+    "tipo_prueba": "asimetria",
+    "ambito": "familia",
+    "titulo": "Edad máxima de la persona adoptable (Código Civil vs. Código de la Niñez y Adolescencia)",
+    "explicacion": "Para la adopción, el Código Civil considera menor al que no cumple 21 años y el Código de la Niñez y Adolescencia restringe la adopción general a menores de 18 años; una persona entre 18 y 20 años fuera de los supuestos tasados es adoptable según una norma y no según la otra.",
+    "regla_a": {
+      "norma": "codigo-civil",
+      "articulo_id": "art-314",
+      "clase": "umbral",
+      "contiene": "no cumple 21 años"
+    },
+    "regla_b": {
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "articulo_id": "art-157",
+      "clase": "umbral",
+      "contiene": "menores de dieciocho años"
+    }
+  },
+  {
+    "id": "R03",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "asimetria",
+    "ambito": "laboral",
+    "titulo": "Duración máxima del contrato de aprendizaje artesanal (Código del Trabajo arts. 157 y 168)",
+    "explicacion": "Dentro del mismo Capítulo VIII del Código del Trabajo, el art. 157 limita el contrato general de aprendizaje a un año (reservando dos años a adolescentes en trabajo artesanal), mientras el art. 168 fija una duración máxima de dos años en trabajo artesanal sin restringir el primer inciso a adolescentes.",
+    "regla_a": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-168",
+      "clase": "plazo",
+      "contiene": "duración máxima de dos años",
+      "unidad": "anios"
+    },
+    "regla_b": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-157",
+      "clase": "plazo",
+      "contiene": "no podrá exceder de un año",
+      "unidad": "anios"
+    }
+  },
+  {
+    "id": "R04",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "asimetria",
+    "ambito": "tributario",
+    "titulo": "Base de posturas en primer señalamiento de remate tributario (Código Tributario arts. 185 y 188)",
+    "explicacion": "En el primer señalamiento del remate coactivo tributario, el art. 185 fija la base de las posturas en el 75 % del avalúo, mientras el art. 188 solo declara inadmisibles las que ofrezcan menos de las dos terceras partes (200/3 %); una postura entre 66,67 % y 75 % queda bajo la base del art. 185 sin ser inadmisible según el art. 188.",
+    "regla_a": {
+      "norma": "codigo-tributario",
+      "articulo_id": "art-188",
+      "clase": "porcentaje_tarifa",
+      "contiene": "menos de las dos terceras partes",
+      "unidad": "pct",
+      "excluye": true
+    },
+    "regla_b": {
+      "norma": "codigo-tributario",
+      "articulo_id": "art-185",
+      "clase": "porcentaje_tarifa",
+      "contiene": "75% del avalúo",
+      "unidad": "pct"
+    }
+  },
+  {
+    "id": "R05",
+    "clasificacion": "real",
+    "alcance": "entre_normas",
+    "tipo_prueba": "asimetria",
+    "ambito": "constitucional",
+    "titulo": "Plazo máximo para conformar regiones autónomas (Constitución vs. COOTAD)",
+    "explicacion": "La Disposición Transitoria Primera de la Constitución (rango 1, Art. 425 CRE) dispone que el plazo para la conformación de regiones autónomas en ningún caso excederá de 8 años, mientras la Disposición Transitoria Tercera del COOTAD (código orgánico, rango 3) lo fija en un máximo de 20 años.",
+    "regla_a": {
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_id": "disposicion-transitoria-tercera",
+      "clase": "plazo",
+      "contiene": "plazo máximo para la conformación de regiones será de veinte años",
+      "unidad": "anios"
+    },
+    "regla_b": {
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "articulo_id": "disposicion-transitoria-primera",
+      "clase": "plazo",
+      "contiene": "en ningún caso excederá de ocho años",
+      "unidad": "anios"
+    }
+  },
+  {
+    "id": "R06",
+    "clasificacion": "real",
+    "alcance": "entre_normas",
+    "tipo_prueba": "asimetria",
+    "ambito": "tributario",
+    "titulo": "Multa por inobservancia de instrucciones de la administración tributaria (Código Tributario vs. LRTI)",
+    "explicacion": "Por la inobservancia de leyes, reglamentos, jurisprudencia obligatoria e instrucciones administrativas, el Código Tributario (código orgánico) establece multa de 30 a 1.500 USD, mientras la LRTI (ley ordinaria, rango inferior) sanciona la misma conducta en el SRI con 23,68 a 473,68 USD.",
+    "regla_a": {
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-111",
+      "clase": "sancion",
+      "contiene": "La inobservancia de las leyes, reglamentos, jurisprudencia obligatoria e instrucciones de la administración",
+      "unidad": "USD"
+    },
+    "regla_b": {
+      "norma": "codigo-tributario",
+      "articulo_id": "art-103",
+      "clase": "sancion",
+      "contiene": "La inobservancia de las leyes, reglamentos, jurisprudencia obligatoria e instrucciones escritas",
+      "unidad": "USD"
+    }
+  },
+  {
+    "id": "R07",
+    "clasificacion": "real",
+    "alcance": "entre_normas",
+    "tipo_prueba": "asimetria",
+    "ambito": "tributario",
+    "titulo": "Multa máxima por no entrega de información financiera (LRTI art. 106 vs. Ley de Reactivación Económica DG 1.ª)",
+    "explicacion": "La Disposición General Primera de la Ley Orgánica para la Reactivación de la Economía remite a la multa máxima del segundo inciso del art. 106 de la LRTI fijándola explícitamente en 250 RBU, mientras el art. 106 reformado establece un rango de 100 hasta 500 RBU sin actualizar la remisión.",
+    "regla_a": {
+      "norma": "ley-de-regimen-tributario-interno",
+      "articulo_id": "art-106",
+      "clase": "sancion",
+      "contiene": "100 hasta 500 remuneraciones básicas unificadas",
+      "unidad": "SBU"
+    },
+    "regla_b": {
+      "norma": "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+      "articulo_id": "disposicion-general-primera",
+      "clase": "sancion",
+      "contiene": "250 remuneraciones básicas unificadas",
+      "unidad": "SBU"
+    }
+  },
+  {
+    "id": "R08",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "asimetria",
+    "ambito": "laboral",
+    "titulo": "Porcentaje máximo de aprendices en empresas industriales (Código del Trabajo arts. 165 y 168)",
+    "explicacion": "En el Capítulo VIII del Código del Trabajo, el art. 165 permite en empresas industriales hasta el 15 % de aprendices sobre el total de trabajadores, mientras el art. 168 fija un tope general del 10 %; entre 10 % y 15 % una disposición lo admite y la otra lo prohíbe.",
+    "regla_a": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-165",
+      "clase": "porcentaje_tarifa",
+      "contiene": "cuando más el quince por ciento",
+      "unidad": "pct",
+      "op_max": "<="
+    },
+    "regla_b": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-168",
+      "clase": "porcentaje_tarifa",
+      "contiene": "No podrán exceder del diez por ciento",
+      "unidad": "pct",
+      "op_max": "<="
+    }
+  },
+  {
+    "id": "R09",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "insatisfacible",
+    "ambito": "laboral",
+    "titulo": "Cuota de trabajadores mayores de 40 años (Código del Trabajo art. 42.3)",
+    "explicacion": "Contradicción interna en el art. 42.3 del Código del Trabajo: ordena mantener exactamente el 1 % de la nómina con trabajadores mayores de 40 años y en la oración inmediata exige que dicha obligación no sea menor del 4 %, haciendo insatisfacible el cumplimiento simultáneo de ambas cotas.",
+    "regla_a": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-42-3",
+      "clase": "porcentaje_tarifa",
+      "contiene": "mantener el 1% del total de su nómina",
+      "unidad": "pct"
+    },
+    "regla_b": {
+      "norma": "codigo-del-trabajo",
+      "articulo_id": "art-42-3",
+      "clase": "porcentaje_tarifa",
+      "contiene": "no podrá ser menor del cuatro por ciento",
+      "unidad": "pct"
+    }
+  },
+  {
+    "id": "R10",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "insatisfacible",
+    "ambito": "seguridad_social",
+    "titulo": "Pensión de viudedad para único derechohabiente (Ley de Seguridad Social de la Policía Nacional arts. 33 y 41)",
+    "explicacion": "Cuando el cónyuge o conviviente sobreviviente es el único beneficiario, el art. 33 fija su pensión en el 60 % de la renta del causante y el art. 41 la fija en el 75 % de la pensión nominal de retiro o invalidez, siendo ambas cuotas simultáneamente incompatibles.",
+    "regla_a": {
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-33",
+      "clase": "porcentaje_tarifa",
+      "contiene": "único o única beneficiaria de la pensión de viudedad, percibirá el 60%",
+      "unidad": "pct"
+    },
+    "regla_b": {
+      "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+      "articulo_id": "art-41",
+      "clase": "porcentaje_tarifa",
+      "contiene": "setenta y cinco por ciento (75%)",
+      "unidad": "pct"
+    }
+  },
+  {
+    "id": "R11",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "plazo_vs_termino",
+    "ambito": "penal",
+    "titulo": "Término vs. plazo de dos días para audiencia de medidas cautelares (Ley Orgánica de Extinción de Dominio arts. 23 y 35)",
+    "explicacion": "Para la convocatoria judicial a audiencia sobre medidas cautelares en investigación patrimonial, el art. 23 establece un término de 2 días hábiles y el art. 35 un plazo de 2 días calendario; ante un inicio en jueves, el plazo vence en sábado y el término en lunes.",
+    "regla_a": {
+      "norma": "ley-organica-de-extincion-de-dominio",
+      "articulo_id": "art-23",
+      "clase": "plazo",
+      "contiene": "término de dos días",
+      "unidad": "dias_habiles"
+    },
+    "regla_b": {
+      "norma": "ley-organica-de-extincion-de-dominio",
+      "articulo_id": "art-35",
+      "clase": "plazo",
+      "contiene": "plazo de dos (2) días",
+      "unidad": "dias"
+    }
+  },
+  {
+    "id": "R12",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "asimetria",
+    "ambito": "electoral",
+    "titulo": "Término del CNE para admitir o negar solicitud de revocatoria (LOPC arts. 25 innumerado 1 y 27)",
+    "explicacion": "En la Ley Orgánica de Participación Ciudadana, el art. 25 innumerado 1 otorga al CNE un término de 7 días hábiles para admitir o negar la solicitud de revocatoria, mientras el art. 27 otorga un término de hasta 15 días hábiles para resolver su admisión a trámite.",
+    "regla_a": {
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-27",
+      "clase": "plazo",
+      "contiene": "resolverá la admisión a trámite",
+      "unidad": "dias_habiles"
+    },
+    "regla_b": {
+      "norma": "ley-organica-de-participacion-ciudadana",
+      "articulo_id": "art-25-innum-1",
+      "clase": "plazo",
+      "contiene": "El CNE tendrá un término de siete días",
+      "unidad": "dias_habiles"
+    }
+  },
+  {
+    "id": "R13",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "solape_mutuo",
+    "ambito": "militar_policial",
+    "titulo": "Solapamiento falta leve vs. falta grave por pérdida de material (Ley de Personal y Disciplina FFAA arts. 194 y 195)",
+    "explicacion": "La pérdida injustificada de material o equipo en dotación se tipifica como falta leve si el valor no excede de 1 SBU (art. 194) y como falta grave si excede el 15 % de 1 SBU (art. 195); todo valor en el intervalo (0,15, 1] SBU satisface simultáneamente ambos tipos disciplinarios excluyentes.",
+    "regla_a": {
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-194",
+      "clase": "umbral",
+      "contiene": "siempre que el valor no exceda de un salario básico unificado",
+      "unidad": "SBU"
+    },
+    "regla_b": {
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "articulo_id": "art-195",
+      "clase": "umbral",
+      "contiene": "siempre que el valor exceda el 15% de un salario básico unificado",
+      "unidad": "SBU"
+    }
+  },
+  {
+    "id": "R14",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "insatisfacible",
+    "ambito": "societario",
+    "titulo": "Prescripción de acciones civiles por competencia desleal (Ley contra la Competencia Desleal arts. 41 y 73)",
+    "explicacion": "La Ley Orgánica de Regulación contra la Competencia Desleal fija en el art. 41 una prescripción de 4 años desde el acto para iniciar acciones civiles por competencia desleal, pero el art. 73 las declara prescritas en cualquier caso a los 3 años desde la conducta.",
+    "regla_a": {
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-41",
+      "clase": "plazo",
+      "contiene": "plazo de cuatro (4) años",
+      "unidad": "anios"
+    },
+    "regla_b": {
+      "norma": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "articulo_id": "art-73",
+      "clase": "plazo",
+      "contiene": "transcurso de tres años",
+      "unidad": "anios"
+    }
+  },
+  {
+    "id": "R15",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "insatisfacible",
+    "ambito": "electoral",
+    "titulo": "Plazo del CNE para remitir expediente de apelación de candidaturas al TCE (Código de la Democracia arts. 103 y 269)",
+    "explicacion": "Ante la apelación de candidaturas, el art. 103 del Código de la Democracia otorga al CNE 3 días para enviar el expediente al TCE, mientras el art. 269 (que incluye expresamente la inscripción de candidatos en su numeral 2) impone un plazo máximo de 2 días.",
+    "regla_a": {
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-103",
+      "clase": "plazo",
+      "contiene": "en el plazo de tres días lo enviará",
+      "unidad": "dias",
+      "op_min": "="
+    },
+    "regla_b": {
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_id": "art-269",
+      "clase": "plazo",
+      "contiene": "dentro del plazo máximo de dos días",
+      "unidad": "dias"
+    }
+  },
+  {
+    "id": "R16",
+    "clasificacion": "real",
+    "alcance": "misma_norma",
+    "tipo_prueba": "inversion_unidades",
+    "ambito": "laboral",
+    "titulo": "Inversión de unidades en escala progresiva de sanciones (Ley Orgánica Amazónica art. 41.3)",
+    "explicacion": "En la tabla progresiva de sanciones para personas naturales del art. 41.3, el tramo intermedio (200.001 a 400.000 USD) impone 3 SBU, pero el tramo superior (400.001 USD en adelante) fija 6 USD; para todo SBU > 2 USD el tramo superior sanciona estrictamente menos que el inferior.",
+    "regla_a": {
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-41-3",
+      "clase": "sancion",
+      "contiene": "De 200.001 a 400.000 USD. 3 SBU",
+      "unidad": "SBU"
+    },
+    "regla_b": {
+      "norma": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "articulo_id": "art-41-3",
+      "clase": "umbral",
+      "contiene": "De 400.001 USD en adelante, 6 USD",
+      "unidad": "USD",
+      "op_min": "=",
+      "op_max": "="
+    }
+  },
+  {
+    "id": "A01",
+    "clasificacion": "abierto_frontera",
+    "alcance": "misma_norma",
+    "tipo_prueba": "frontera_abierta",
+    "ambito": "transito",
+    "titulo": "Permanencia mínima en el exterior para persona retornada (Ley Orgánica de Movilidad Humana arts. 25 y 38)",
+    "explicacion": "El art. 25 exige haber permanecido más de 2 años en el exterior (> 2) y el art. 38 exige al menos 2 años (>= 2); ambas reglas coinciden en todo valor distinto de 2 años y discrepan exclusivamente en el punto frontera exacto v = 2.",
+    "regla_a": {
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-25",
+      "clase": "plazo",
+      "contiene": "más de dos años en el exterior",
+      "unidad": "anios"
+    },
+    "regla_b": {
+      "norma": "ley-organica-de-movilidad-humana",
+      "articulo_id": "art-38",
+      "clase": "plazo",
+      "contiene": "al menos dos (2) años",
+      "unidad": "anios"
+    }
+  }
+]

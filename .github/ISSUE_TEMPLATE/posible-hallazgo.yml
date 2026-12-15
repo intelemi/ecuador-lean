@@ -1,0 +1,38 @@
+name: Posible hallazgo normativo
+description: Reportar una posible contradicción, remisión rota, exceso reglamentario o error técnico en leyes o reglamentos vigentes.
+title: "[Propuesta] "
+labels: ["contradiccion"]
+body:
+  - type: input
+    id: normas
+    attributes:
+      label: Norma(s) y artículo(s) implicados
+      placeholder: "p. ej. codigo-civil:art-316 vs. codigo-de-la-ninez-y-adolescencia:art-159"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Categoría del hallazgo
+      options:
+        - Contradicción normativa o aritmética
+        - Remisión rota (derogada / inexistente / subunidad)
+        - Deriva semántica
+        - Rebote de sentencia Corte Constitucional
+        - Exceso reglamentario (ultra vires)
+        - Desfase reglamentario post-reforma
+        - Rezago monetario o error técnico
+    validations:
+      required: true
+  - type: textarea
+    id: analisis
+    attributes:
+      label: Descripción técnica y citas literales
+      description: Cite los textos vigentes exactos del corpus y explique por qué la inconsistencia es demostrable.
+    validations:
+      required: true
+  - type: input
+    id: fuente_oficial
+    attributes:
+      label: Referencia oficial del Registro Oficial (opcional)
+      placeholder: "https://www.registroficial.gob.ec/..."

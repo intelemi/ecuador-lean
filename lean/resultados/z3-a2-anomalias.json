@@ -1,0 +1,432 @@
+{
+  "bloque": "3B",
+  "area": "A2_laboral_seguridad_social",
+  "huella_corpus": "2f1dd56f5159",
+  "z3_version": "5.5.0",
+  "total_normas_a2": 49,
+  "total_unidades_a2": 2772,
+  "hallazgos_confirmados": 3,
+  "mutaciones_z3_verificadas": 3,
+  "escalas_limpias_verificadas": 5,
+  "candidatos_descartados_total": 15,
+  "candidatos_descartados_por_metodo": {
+    "comprobacion_z3_sat": 3,
+    "hipotesis_interpretativa_descartada": 2,
+    "revision_juridica_textual": 10
+  },
+  "contramodelos_z3_retirados": {
+    "ea05_concurrencia_dt20_dt23_dia_120": "SAT"
+  },
+  "anomalias": [
+    {
+      "id": "EA02",
+      "familia": "discordancia_textual_finalidad_misma_norma",
+      "alcance": "misma_norma",
+      "normas": [
+        "ley-organica-del-servicio-publico"
+      ],
+      "articulos": [
+        "art-43-innum-1",
+        "disposicion-general-decima-primera",
+        "codigo-civil:art-37",
+        "codigo-civil:art-38"
+      ],
+      "rango_jerarquico": 3,
+      "calificacion": "discordancia_textual_finalidad_con_posible_derogacion_tacita",
+      "titulo": "Discordancia textual sobre la finalidad de las multas disciplinarias en la LOSEP (art. 43 innumerado 1: 50 % capacitación / 50 % gastos de organización vs. DG 11.ª: 100 % exclusivo capacitación)",
+      "resumen": "El circuito financiero (depósito en la cuenta única institucional de la DG 11.ª y posterior transferencia del 100 % al comité del art. 43 innumerado 1) es secuencialmente compatible (SAT). Subsiste una discordancia textual directa de finalidad cuando existe comité institucional: el art. 43 innumerado 1 (incorporado mediante reforma en R.O.S. 1008 de 19-V-2017) destina el 50 % a gastos de la organización del comité, mientras la DG 11.ª (vigente sin derogatoria expresa en el corpus) exige destinar los fondos exclusivamente (100 %) a formación y capacitación. Esta tensión es susceptible de resolución temporal por derogación tácita parcial conforme a los arts. 37 y 38 del Código Civil.",
+      "supuestos_juridicos": [
+        "Ámbito condicionado: institución pública del art. 3 LOSEP con comité de servidoras y servidores públicos constituido, ante una multa disciplinaria M > 0.",
+        "Separación explícita entre circuito financiero (depositar -> transferir: SAT, sin contradicción) y finalidad económica (50 %/50 % vs. 100 %/0 %: UNSAT en lectura conjunta literal).",
+        "Susceptible de resolución por derogación tácita parcial (Código Civil arts. 37 y 38) dado que el art. 43 innumerado 1 fue incorporado con posterioridad a la DG 11.ª original de 2010."
+      ],
+      "citas": [
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "articulo_id": "art-43-innum-1",
+          "estado": "vigente",
+          "sha256_texto": "56777539543a",
+          "cita": "El cien por ciento de la sanción pecuniaria administrativa o multa que se imponga a una o un servidor público de una institución será transferido al correspondiente comité de servidoras y servidores públicos, monto del cual el cincuenta por ciento será destinado para fines de capacitación de los mismos. El otro cincuenta por ciento cubrirá los gastos de la organización."
+        },
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "articulo_id": "disposicion-general-decima-primera",
+          "estado": "vigente",
+          "sha256_texto": "9f7977eb1a1f",
+          "cita": "Los fondos provenientes de las multas y sanciones pecuniarias, impuestas a las servidoras o servidores públicos por infracciones disciplinarias, se depositarán en la cuenta única de la institución, organismo o entidad a la que pertenece la o el servidor; fondos que serán destinados exclusivamente a la formación y capacitación de las y los servidores de la Institución."
+        },
+        {
+          "norma": "codigo-civil",
+          "articulo_id": "art-37",
+          "estado": "vigente",
+          "sha256_texto": "a93f238b597a",
+          "cita": "Es tácita cuando la nueva ley contiene disposiciones que no pueden conciliarse con las de la ley anterior."
+        },
+        {
+          "norma": "codigo-civil",
+          "articulo_id": "art-38",
+          "estado": "vigente",
+          "sha256_texto": "f9e21880174b",
+          "cita": "La derogación tácita deja vigente en las leyes anteriores, aunque versen sobre la misma materia, todo aquello que no pugna con las disposiciones de la nueva ley."
+        }
+      ],
+      "z3": {
+        "circuito_financiero_secuencial": "SAT",
+        "eje_finalidad": "UNSAT",
+        "unsat_core_finalidad": [
+          "regla_art43_innum1",
+          "regla_dg11"
+        ],
+        "mutacion_parametrizada_finalidad": "SAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "pct_capacitacion_art43i1": 50,
+        "pct_gastos_org_art43i1": 50,
+        "pct_capacitacion_dg11": 100,
+        "pct_gastos_org_dg11": 0
+      }
+    },
+    {
+      "id": "EA03",
+      "familia": "inconsistencia_tecnica_legislativa_mismo_acto",
+      "alcance": "entre_normas_mismo_acto",
+      "normas": [
+        "ley-organica-del-derecho-al-cuidado-humano",
+        "ley-organica-del-servicio-publico"
+      ],
+      "articulos": [
+        "ley-organica-del-derecho-al-cuidado-humano:art-2",
+        "ley-organica-del-derecho-al-cuidado-humano:art-14",
+        "ley-organica-del-derecho-al-cuidado-humano:art-21",
+        "ley-organica-del-derecho-al-cuidado-humano:disposicion-reformatoria-servicio-publico-cuarta",
+        "ley-organica-del-derecho-al-cuidado-humano:disposicion-general-novena",
+        "ley-organica-del-derecho-al-cuidado-humano:disposicion-general-decima",
+        "ley-organica-del-derecho-al-cuidado-humano:disposicion-derogatoria-unica",
+        "ley-organica-del-servicio-publico:art-28"
+      ],
+      "rango_jerarquico": 3,
+      "calificacion": "inconsistencia_tecnica_con_regla_expresa_favorabilidad",
+      "titulo": "Inconsistencia de técnica legislativa en la LOCH (2023) respecto de LOSEP art. 28 lit. f (15 meses adicionales vs. 12 meses adicionales dentro de los 15 meses de vida, con regla expresa de favorabilidad en DG 9.ª y 10.ª)",
+      "resumen": "En el mismo acto legislativo orgánico (R.O. 309-S, 12-V-2023), aplicable expresamente al sector público (LOCH art. 2), los arts. 14.4 y 21 reconocen hasta 15 meses de licencia sin remuneración desde el fin de la licencia remunerada (igual que CT art. 152.1), pero la propia DR-LOSEP 4.ª elevó LOSEP art. 28 lit. f solo de 9 a 12 meses adicionales dentro de los primeros 15 meses de vida. Aunque se descarta lex posterior por simultaneidad, la propia LOCH contiene criterios expresos de resolución favorable (DG 9.ª —normas especiales de igual jerarquía solo aplican si son más favorables—, DG 10.ª y Disposición Derogatoria Única), por lo que constituye una inconsistencia de técnica legislativa resoluble en favor del tope de 15 meses.",
+      "supuestos_juridicos": [
+        "Promulgación simultánea en un único acto orgánico (R.O. 309-S, 12-V-2023), lo que descarta lex posterior.",
+        "Criterio expreso de resolución incorporado en la propia LOCH: DG 9.ª (normas especiales solo aplican si son más favorables; se conserva el texto literal 'que ir de'), DG 10.ª (favorabilidad al trabajador) y Disposición Derogatoria Única.",
+        "Se modela la duración remunerada en días reales (84 d maternidad simple, 94 d múltiple, 15 d paternidad normal) sin equiparar artificialmente 12 semanas a 3 meses calendario exactos, e incorporando las excepciones del art. 21."
+      ],
+      "citas": [
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "art-2",
+          "estado": "vigente",
+          "sha256_texto": "c68ba9e00efd",
+          "cita": "La presente Ley tiene aplicación nacional para todos los empleadores, del sector público y privado, las personas trabajadoras y servidores públicos."
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "art-14",
+          "estado": "vigente",
+          "sha256_texto": "f5b778763967",
+          "cita": "4. A tener un período de hasta quince (15) meses para ejercer la licencia de maternidad no remunerada;"
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "art-21",
+          "estado": "vigente",
+          "sha256_texto": "c581b3c26793",
+          "cita": "En cualquier caso, la licencia o permiso no remunerado de maternidad podrá solicitarse, por una sola vez por cada alumbramiento, hasta por quince (15) meses desde la fecha de terminación de la licencia remunerada de maternidad"
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "disposicion-reformatoria-servicio-publico-cuarta",
+          "estado": "vigente",
+          "sha256_texto": "f1a12251a743",
+          "cita": "En el literal f) del artículo 28 de la Ley Orgánica de Servicio Público sustitúyase las palabras: “nueve (9) meses” por las siguientes: “doce (12) meses”."
+        },
+        {
+          "norma": "ley-organica-del-servicio-publico",
+          "articulo_id": "art-28",
+          "estado": "vigente",
+          "sha256_texto": "006d92778d0a",
+          "cita": "f) Concluida la licencia o permiso por maternidad o paternidad, tendrán derecho a una licencia opcional y voluntaria sin remuneración, hasta por doce (12) meses adicionales, para atender al cuidado de los hijos, dentro de los primeros quince (15) meses de vida del niño o niña."
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "disposicion-general-novena",
+          "estado": "vigente",
+          "sha256_texto": "563b10ff49cc",
+          "cita": "El contenido de la presente Ley será aplicable para todas las funciones del Estado. Las normas de igual jerarquía, en caso de ser especiales o específicas en una materia serán aplicables solamente si tuvieren un sentido más favorable que ir de la presente Ley."
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "disposicion-general-decima",
+          "estado": "vigente",
+          "sha256_texto": "85454a8c6c6e",
+          "cita": "En caso de duda en la aplicación la presente norma se estará a la interpretación que mejor favorezca a los derechos del trabajador."
+        },
+        {
+          "norma": "ley-organica-del-derecho-al-cuidado-humano",
+          "articulo_id": "disposicion-derogatoria-unica",
+          "estado": "vigente",
+          "sha256_texto": "ecfa5b0e7463",
+          "cita": "Quedan derogadas todas las disposiciones generales y especiales, incluidas los reglamentos, resoluciones, acuerdos o cualquier tipo de norma de igual o inferior rango o jerarquía que se opongan a lo dispuesto en la presente Ley."
+        }
+      ],
+      "z3": {
+        "asimetria_parto_simple_84d": "SAT",
+        "meses_en_conflicto_simple": [
+          13,
+          14,
+          15
+        ],
+        "asimetria_parto_multiple_94d": "SAT",
+        "meses_en_conflicto_multiple": [
+          13,
+          14,
+          15
+        ],
+        "asimetria_paternidad_15d": "SAT",
+        "meses_en_conflicto_paternidad": [
+          13,
+          14,
+          15
+        ],
+        "mutacion_parcial_solo_techo_nominal": "SAT",
+        "mutacion_completa_15m_y_18m_vida": "UNSAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "meses_adicionales": 13,
+        "dias_maternidad_simple": 84,
+        "dias_maternidad_multiple": 94,
+        "tope_loch_meses": 15,
+        "tope_losep_meses": 12
+      }
+    },
+    {
+      "id": "EA04",
+      "familia": "discontinuidad_literal_frontera_cuantia",
+      "alcance": "misma_norma_replicado_en_dos_leyes",
+      "normas": [
+        "ley-de-seguridad-social-de-las-fuerzas-armadas",
+        "ley-de-seguridad-social-de-la-policia-nacional"
+      ],
+      "articulos": [
+        "ley-de-seguridad-social-de-las-fuerzas-armadas:art-30",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas:art-37",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas:art-38",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas:art-21",
+        "ley-de-seguridad-social-de-las-fuerzas-armadas:disposicion-transitoria-decima-cuarta",
+        "ley-de-seguridad-social-de-la-policia-nacional:art-32",
+        "ley-de-seguridad-social-de-la-policia-nacional:art-38",
+        "ley-de-seguridad-social-de-la-policia-nacional:art-39",
+        "ley-de-seguridad-social-de-la-policia-nacional:art-24",
+        "ley-de-seguridad-social-de-la-policia-nacional:disposicion-transitoria-decima-sexta"
+      ],
+      "rango_jerarquico": 4,
+      "calificacion": "discontinuidad_literal_regla_cuantia_montepio",
+      "titulo": "Discontinuidad literal en la regla particular de cuantía del montepío en el punto exacto de 5 años (0 días adicionales) en ISSFA (arts. 37–38) e ISSPOL (arts. 38–39)",
+      "resumen": "En el régimen permanente del Seguro de Muerte (distinto de la cohorte pre-2016 sujeta a ISSFA DT 14.ª e ISSPOL DT 16.ª), la regla de exclusión fija 'sin completar cinco años' (t < 5), la regla especial de cálculo sobre base de invalidez exige 'más de cinco y menos de veinte años' (5 < t < 20) y el retiro forzoso rige desde t >= 20. En duración exacta (años, días), 5 años y 10 días sí satisface t > 5, pero el punto exacto (5 años, 0 días) queda fuera de las tres reglas particulares de cálculo. No implica un vacío absoluto del derecho porque ISSFA art. 30 e ISSPOL art. 32 reconocen la prestación general y los arts. 26–29 de invalidez usan el umbral inclusivo 'un mínimo de cinco años', permitiendo integración sistemática; sin embargo, la discontinuidad literal en los arts. 37–38 (ISSFA) y 38–39 (ISSPOL) subsiste.",
+      "supuestos_juridicos": [
+        "Ámbito acotado al régimen permanente (excluye cohortes pre-2016 remitidas por ISSFA DT 14.ª e ISSPOL DT 16.ª a textos anteriores) y sujeto a los derechohabientes calificados bajo ISSFA art. 31 / ISSPOL art. 33 (estado modulado).",
+        "Separación explícita entre reconocimiento general del derecho (ISSFA art. 30, ISSPOL art. 32) y discontinuidad literal de la regla particular de cuantía en el punto exacto (5 años, 0 días adicionales).",
+        "Discretización exacta en (años, días) con 0 <= días < 365: 5 años y 1 día sí queda cubierto por 'más de cinco años'; únicamente (5, 0) cae en la discontinuidad."
+      ],
+      "citas": [
+        {
+          "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+          "articulo_id": "art-30",
+          "estado": "vigente",
+          "sha256_texto": "f6b689f3d428",
+          "cita": "El Seguro de Muerte consiste en el pago de una pensión vitalicia a los derechohabientes del asegurado que fallece en servicio activo fuera de actos de servicio"
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+          "articulo_id": "art-37",
+          "estado": "vigente",
+          "sha256_texto": "a9165a8e8401",
+          "cita": "sin completar cinco años de servicio en la Institución, no causará derecho a pensión de montepío."
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+          "articulo_id": "art-38",
+          "estado": "vigente",
+          "sha256_texto": "d8837072d83d",
+          "cita": "acredite más de cinco y menos de veinte años de servicio, causará derecho a pensión de montepío cuya cuantía será establecida en base a la pensión nominal de invalidez"
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-las-fuerzas-armadas",
+          "articulo_id": "disposicion-transitoria-decima-cuarta",
+          "estado": "vigente",
+          "sha256_texto": "e7f7fa020dd8",
+          "cita": "vigentes con antelación a la expedición de la presente Ley reformatoria."
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+          "articulo_id": "art-32",
+          "estado": "vigente",
+          "sha256_texto": "365163638b62",
+          "cita": "El seguro de muerte es la prestación vitalicia en dinero, a la que se hacen acreedores los derechohabientes del asegurado en servicio activo que fallece fuera de actos de servicio"
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+          "articulo_id": "art-38",
+          "estado": "vigente",
+          "sha256_texto": "cc77dcb26771",
+          "cita": "sin completar cinco (5) años de servicio activo y efectivo en la Institución."
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+          "articulo_id": "art-39",
+          "estado": "vigente",
+          "sha256_texto": "608ed3972ac1",
+          "cita": "acredite más de cinco (5) y menos de veinte (20) años de servicio, causará derecho a pensión de montepío, cuya cuantía será establecida tomando como base la pensión de invalidez"
+        },
+        {
+          "norma": "ley-de-seguridad-social-de-la-policia-nacional",
+          "articulo_id": "disposicion-transitoria-decima-sexta",
+          "estado": "vigente",
+          "sha256_texto": "34bac38927ff",
+          "cita": "vigentes con antelación a la expedición de la presente Ley reformatoria."
+        }
+      ],
+      "z3": {
+        "discontinuidad_cuantia": "SAT",
+        "testigo_anios_dias": {
+          "anios": 5,
+          "dias_adicionales": 0
+        },
+        "cinco_anios_diez_dias_cubierto": "SAT",
+        "unicidad_en_anios_dias": "UNICO_EN_ANIOS_DIAS",
+        "mutacion_parametrizada_inclusiva": "UNSAT",
+        "mutacion_verificada": true
+      },
+      "testigo": {
+        "anios_servicio": 5,
+        "dias_adicionales": 0
+      }
+    }
+  ],
+  "escalas_limpias": [
+    {
+      "escala": "IESS art-234 pensiones mínimas (años enteros >= 0)",
+      "tramos_parseados_corpus": 6,
+      "propiedades_z3": [
+        "cobertura_UNSAT",
+        "sin_solapes_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    },
+    {
+      "escala": "Ley de Escalafón para Médicos art-14 (puntaje académico 1..30)",
+      "tramos_parseados_corpus": 5,
+      "propiedades_z3": [
+        "cobertura_UNSAT",
+        "sin_solapes_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    },
+    {
+      "escala": "Ley de Servicio de Cesantía PN art-48 (1..240 imposiciones)",
+      "tramos_parseados_corpus": 4,
+      "propiedades_z3": [
+        "cobertura_UNSAT",
+        "sin_solapes_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    },
+    {
+      "escala": "ISSFA art-22 / ISSPOL art-25 pensión de retiro (años >= 20 y meses 0..11)",
+      "tramos_parseados_corpus": 1,
+      "propiedades_z3": [
+        "cotas_70_100_con_meses_UNSAT",
+        "monotonicidad_mensual_UNSAT"
+      ]
+    },
+    {
+      "escala": "Código del Trabajo art-188 despido intempestivo (mínimo legal sin mejora contractual)",
+      "tramos_parseados_corpus": 2,
+      "propiedades_z3": [
+        "cotas_3_25_UNSAT",
+        "monotonicidad_UNSAT"
+      ]
+    }
+  ],
+  "candidatos_descartados": [
+    {
+      "candidato": "Ley Orgánica de Apoyo Humanitario DT 20.ª (hasta 90 días) vs. DT 23.ª (180 días todos los procesos coactivos) [ex-EA05 retirado]",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT de fundamentos concurrentes de suspensión: la suspensión puede agotar una causal (DT 20.ª, <= 90 d) y mantenerse vigente por otra causa legal concurrente (DT 23.ª, 180 d) sin contradicción normativa; además ambas disposiciones se vinculan al estado de excepción COVID-19 (Decreto 1017)."
+    },
+    {
+      "candidato": "Licencia de paternidad post-LOCH 2023 en CT art-152 y LOSEP art-27 (15+5+8=28 d vs. 25 d enfermedad severa) [ex-EA06 retirado]",
+      "metodo_descarte": "hipotesis_interpretativa_descartada",
+      "razon_descarte": "Observación de política legislativa condicionada: la ley no impone una escala clínica estrictamente creciente ni establece que los 25 días extingan las prórrogas ya causadas (+5/+8); el motor Lean se abstiene en concurrencia de enfermedad severa con cesárea/múltiple o prematuro."
+    },
+    {
+      "candidato": "LOSEP art-43-innum-1 vs. DG 11.ª — eje de titularidad financiera (depositar vs. transferir) [retirado de EA02]",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Contramodelo Z3 SAT: depositar el 100 % en la cuenta única institucional y transferirlo luego al comité son operaciones financieras secuenciales plenamente compatibles (saldo institucional final = 0)."
+    },
+    {
+      "candidato": "ISSPOL art-24 (25 años retiro) vs. art-25 (70 % desde 20 años) / ISSFA art-21 vs. art-22",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Lectura armónica literal: el inciso segundo de ISSPOL art. 24 e ISSFA art. 21 habilita el retiro forzoso desde los 20 años (vacante orgánica, desaparecimiento, invalidez, fallecimiento) y las DT 12.ª/14.ª mantienen 20 años para personal activo pre-2016."
+    },
+    {
+      "candidato": "ISSPOL arts. 15 y 43 (cesantía 2 años cuenta individual) vs. Ley del Servicio de Cesantía PN art-46 (240 imposiciones / 20 años)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Coordinación transitoria expresa: la DT 21.ª de la Ley ISSPOL (reforma 2016) mantiene la Ley 79 (SCPN) para el personal en servicio activo previo a octubre de 2016 y aplica cuentas individuales ISSPOL a los nuevos ingresos."
+    },
+    {
+      "candidato": "ISSPOL art-117 (prescripción 3 años de créditos del ISSPOL) vs. art-118 (imprescriptibilidad de obligaciones a favor del ISSPOL)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Lectura armónica distinguible: art. 117 regula créditos contractuales/préstamos otorgados por el ISSPOL y art. 118 las obligaciones legales contributivas (aportes y transferencias)."
+    },
+    {
+      "candidato": "Ley Orgánica de Apoyo Humanitario art-20 (reducción jornada hasta 50 %, piso 55 %, 1+1 año) vs. Código del Trabajo art-47-1 (hasta 30 h semanales, 6+6 meses)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Lex specialis y lex posterior: Apoyo Humanitario art. 20 (Ley Orgánica 2020) crea una reducción emergente por fuerza mayor/caso fortuito distinta a la reducción consensual ordinaria del CT art. 47.1; además, el piso del 55 % opera armónicamente como max(proporcional, 55 %)."
+    },
+    {
+      "candidato": "Ley de Seguridad Social art-201 (50 % base) vs. art-229 (75 % cinco mejores años)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Regímenes separados dentro de la misma Ley: Libro II (Régimen Mixto de Solidaridad Intergeneracional) frente a Libro III (Régimen de Transición)."
+    },
+    {
+      "candidato": "Ley de Seguridad Social art-52 lit. c (3 % gastos administrativos IESS) vs. arts. 120, 139, 162 y 168 (4 % cada Administradora de seguro)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Ámbitos presupuestarios diferenciables entre el presupuesto administrativo del Instituto central (3 % sobre recaudaciones) y el techo administrativo de cada Administradora especializada sobre su Fondo Presupuestario (4 %)."
+    },
+    {
+      "candidato": "Ley de Extensión del Seguro Social Campesino arts. 3–4 (75 % SMV agrícola, 1981) vs. Ley de Seguridad Social art-134 (75 % salario mínimo de aportación y piso USD 100 indexado, 2001/2015)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Lex posterior: la Ley de Seguridad Social (2001 y reformas 2015) sustituyó el cálculo operativo del Seguro Social Campesino respecto de la ley de 1981."
+    },
+    {
+      "candidato": "Código del Trabajo art-69 ('menores de 16' / 'mayores de 16 y menores de 18') y Ley de Seguridad Social art-170 ('menores de 40' / 'mayores de 40')",
+      "metodo_descarte": "hipotesis_interpretativa_descartada",
+      "razon_descarte": "Uso idiomático legislativo ecuatoriano: 'mayor de N años' suele interpretarse como haber cumplido N años (edad >= N), salvando interpretativamente los puntos 16 y 40."
+    },
+    {
+      "candidato": "Ley de Pasantías art-5 ('hasta su incorporación o graduación en los términos señalados en esta Ley') vs. art-7 ('no podrá prolongarse sin generar relación de dependencia por más de seis meses')",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Armonización expresa por remisión: 'en los términos señalados en esta Ley' subordina el art. 5 al tope de 6 meses del art. 7."
+    },
+    {
+      "candidato": "Código del Trabajo art-369 (muerte por accidente: > 180 días sin cota superior y frontera de 2 años)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Sustitución normativa expresa: el propio art. 367 del Código del Trabajo declara que las normas de cálculo de los arts. 369 a 373 se sustituyen por las disposiciones vigentes del IESS."
+    },
+    {
+      "candidato": "Ley de Escalafón del Periodista Profesional DT 1.ª/3.ª/4.ª (90 días reglamento + 10 días comisión vs. 30 días primera calificación)",
+      "metodo_descarte": "comprobacion_z3_sat",
+      "razon_descarte": "Satisfacible (SAT): no hay imposibilidad lógica si el Ejecutivo expide el reglamento dentro de los primeros 20 días (t_reg <= 20, t_com <= t_reg + 10 <= 30)."
+    },
+    {
+      "candidato": "Ley de Seguridad Social arts. 219-innum-6/7/10 (pensiones mínimas hogar USD 70–221) vs. art-234 (pensiones mínimas 50 %–100 % SBU) y CT art-216 (piso USD 30/20 vs. techo RBU)",
+      "metodo_descarte": "revision_juridica_textual",
+      "razon_descarte": "Lex specialis para el Régimen de Trabajo No Remunerado del Hogar (creados contiguamente por arts. 68 y 69 de Justicia Laboral) e intervalo siempre no vacío en jubilación patronal bajo SBU vigente."
+    }
+  ]
+}

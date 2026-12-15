@@ -1,0 +1,639 @@
+[
+  {
+    "id": "aguas",
+    "nombre": "Ley de Aguas",
+    "variantes": [
+      "^ley de aguas$"
+    ],
+    "sucesora": "Ley Orgánica de Recursos Hídricos, Usos y Aprovechamiento del Agua",
+    "acto": {
+      "norma": "ley-organica-de-recursos-hidricos-usos-y-aprovechamiento-del-agua",
+      "unidad": "disposicion-derogatoria-novena",
+      "cita": "La Codificación de la Ley de Aguas"
+    }
+  },
+  {
+    "id": "carrera-docente",
+    "nombre": "Ley de Carrera Docente y Escalafón del Magisterio",
+    "variantes": [
+      "^ley de carrera docente y escalafon del magisterio( nacional)?$"
+    ],
+    "sucesora": "Ley Orgánica de Educación Intercultural",
+    "acto": {
+      "norma": "ley-organica-de-educacion-intercultural",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Derógase la Ley de Carrera Docente y Escalafón del Magisterio"
+    }
+  },
+  {
+    "id": "casacion",
+    "nombre": "Ley de Casación",
+    "variantes": [
+      "^ley de casacion$"
+    ],
+    "sucesora": "Código Orgánico General de Procesos",
+    "acto": {
+      "norma": "codigo-organico-general-de-procesos",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Deróguese la Ley de Casación"
+    }
+  },
+  {
+    "id": "cep",
+    "nombre": "Código de Ejecución de Penas",
+    "variantes": [
+      "^codigo de ejecucion de penas( y rehabilitacion social)?$"
+    ],
+    "sucesora": "Código Orgánico Integral Penal",
+    "acto": {
+      "norma": "codigo-organico-integral-penal",
+      "unidad": "disposicion-derogatoria-tercera",
+      "cita": "Deróguese el Código de Ejecución de Penas"
+    },
+    "vigencia_supresion": "2014-08-10"
+  },
+  {
+    "id": "cine",
+    "nombre": "Ley de Fomento del Cine Nacional",
+    "variantes": [
+      "^ley de fomento del cine nacional$"
+    ],
+    "sucesora": "Ley Orgánica de Cultura",
+    "acto": {
+      "norma": "ley-organica-de-cultura",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley de Fomento del Cine Nacional"
+    }
+  },
+  {
+    "id": "consultoria",
+    "nombre": "Ley de Consultoría",
+    "variantes": [
+      "^ley de consultoria$"
+    ],
+    "sucesora": "Ley Orgánica del Sistema Nacional de Contratación Pública (2008)",
+    "acto": null
+  },
+  {
+    "id": "contratacion-publica",
+    "nombre": "Ley (Orgánica) de Contratación Pública",
+    "variantes": [
+      "^ley (organica )?de contratacion publica$"
+    ],
+    "sucesora": "Ley Orgánica del Sistema Nacional de Contratación Pública (2008)",
+    "acto": null
+  },
+  {
+    "id": "control-constitucional",
+    "nombre": "Ley del Control Constitucional",
+    "variantes": [
+      "^ley (del|de) control constitucional$"
+    ],
+    "sucesora": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+    "acto": {
+      "norma": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Ley del Control Constitucional"
+    }
+  },
+  {
+    "id": "cooperativas",
+    "nombre": "Ley de Cooperativas",
+    "variantes": [
+      "^ley de cooperativas$"
+    ],
+    "sucesora": "Ley Orgánica de Economía Popular y Solidaria",
+    "acto": {
+      "norma": "ley-organica-de-economia-popular-y-solidaria",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "La Ley de Cooperativas"
+    }
+  },
+  {
+    "id": "cp",
+    "nombre": "Código Penal",
+    "variantes": [
+      "^codigo penal$"
+    ],
+    "sucesora": "Código Orgánico Integral Penal",
+    "acto": {
+      "norma": "codigo-organico-integral-penal",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Deróguese el Código Penal"
+    },
+    "vigencia_supresion": "2014-08-10"
+  },
+  {
+    "id": "cpc",
+    "nombre": "Código de Procedimiento Civil",
+    "variantes": [
+      "^(codificacion del )?codigo de procedimiento civil$"
+    ],
+    "sucesora": "Código Orgánico General de Procesos",
+    "acto": {
+      "norma": "codigo-organico-general-de-procesos",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Deróguese el Código de Procedimiento Civil"
+    },
+    "vigencia_supresion": "2016-05-22"
+  },
+  {
+    "id": "cpe-1998",
+    "nombre": "Constitución Política de la República (1998)",
+    "variantes": [
+      "^constitucion politica( de la republica| del estado| del ecuador)?( del ecuador)?( y (de )?(la ley|las leyes.*))?$",
+      "^constitucion de 1998$"
+    ],
+    "sucesora": "Constitución de la República (R.O. 449, 20-10-2008)",
+    "acto": {
+      "norma": "constitucion-de-la-republica-del-ecuador",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Se deroga la Constitución Política de la República del Ecuador"
+    }
+  },
+  {
+    "id": "cpp",
+    "nombre": "Código de Procedimiento Penal",
+    "variantes": [
+      "^codigo de procedimiento penal$"
+    ],
+    "sucesora": "Código Orgánico Integral Penal",
+    "acto": {
+      "norma": "codigo-organico-integral-penal",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Deróguese el Código de Procedimiento Penal"
+    },
+    "vigencia_supresion": "2014-08-10"
+  },
+  {
+    "id": "desarrollo-agrario",
+    "nombre": "Ley de Desarrollo Agrario",
+    "variantes": [
+      "^(codificacion de la )?ley de desarrollo agrario$"
+    ],
+    "sucesora": "Ley Orgánica de Tierras Rurales y Territorios Ancestrales",
+    "acto": {
+      "norma": "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Derógase la Ley de Desarrollo Agrario"
+    }
+  },
+  {
+    "id": "descentralizacion",
+    "nombre": "Ley de Descentralización del Estado y Participación Social",
+    "variantes": [
+      "^ley de descentralizacion del estado y (de )?participacion social$"
+    ],
+    "sucesora": "COOTAD",
+    "acto": {
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidad": "disposicion-transitoria-primera-3",
+      "cita": "La Ley de Descentralización del Estado y Participación Social"
+    }
+  },
+  {
+    "id": "discapacidades-1992",
+    "nombre": "Ley sobre Discapacidades / Ley de Discapacidades",
+    "variantes": [
+      "^ley (sobre|de) discapacidades$"
+    ],
+    "sucesora": "Ley Orgánica de Discapacidades (2012), a su vez derogada en 2025",
+    "acto": null
+  },
+  {
+    "id": "distribucion-15",
+    "nombre": "Ley de Distribución del 15% del Presupuesto a los Gobiernos Seccionales",
+    "variantes": [
+      "^ley (especial )?de distribucion del 15 del presupuesto del gobierno central para los gobiernos seccionales.*$"
+    ],
+    "sucesora": "COOTAD",
+    "acto": {
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidad": "disposicion-transitoria-primera-3",
+      "cita": "La Ley de Distribución del 15% del Presupuesto del Gobierno Central"
+    }
+  },
+  {
+    "id": "educacion",
+    "nombre": "Ley (Orgánica) de Educación",
+    "variantes": [
+      "^ley (organica )?de educacion$"
+    ],
+    "sucesora": "Ley Orgánica de Educación Intercultural",
+    "acto": {
+      "norma": "ley-organica-de-educacion-intercultural",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Derógase la Ley Orgánica de Educación o Ley 127"
+    }
+  },
+  {
+    "id": "elecciones",
+    "nombre": "Ley de Elecciones",
+    "variantes": [
+      "^ley (organica )?de elecciones$",
+      "^ley electoral$"
+    ],
+    "sucesora": "Código de la Democracia (Ley Orgánica Electoral)",
+    "acto": {
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Codificación de la Ley Orgánica de Elecciones"
+    }
+  },
+  {
+    "id": "estupefacientes",
+    "nombre": "Ley de Sustancias Estupefacientes y Psicotrópicas",
+    "variantes": [
+      "^ley de sustancias estupefacientes y psicotropicas$"
+    ],
+    "sucesora": "Ley Orgánica de Prevención Integral del Fenómeno Socio Económico de las Drogas",
+    "acto": {
+      "norma": "ley-organica-de-prevencion-integral-del-fenomeno-socio-economico",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Derógase la Codificación de la Ley de Sustancias Estupefacientes y Psicotrópicas"
+    }
+  },
+  {
+    "id": "fomento-industrial",
+    "nombre": "Ley de Fomento Industrial",
+    "variantes": [
+      "^ley de fomento industrial$"
+    ],
+    "sucesora": "Código Orgánico de la Producción, Comercio e Inversiones",
+    "acto": {
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "La Codificación No. 2006-004 a la Ley de Fomento Industrial"
+    }
+  },
+  {
+    "id": "forestal",
+    "nombre": "Ley Forestal y de Conservación de Áreas Naturales y Vida Silvestre",
+    "variantes": [
+      "^ley forestal( y de conservacion de areas naturales y vida silvestre| al ministro.*)?$"
+    ],
+    "sucesora": "Código Orgánico del Ambiente",
+    "acto": {
+      "norma": "codigo-organico-del-ambiente",
+      "unidad": "disposicion-derogatoria-sexta",
+      "cita": "Deróguese la Codificación de la Ley Forestal"
+    }
+  },
+  {
+    "id": "gasto-electoral",
+    "nombre": "Ley Orgánica de Control del Gasto Electoral",
+    "variantes": [
+      "^ley organica del? control del gasto electoral y( de la)? propaganda electoral$"
+    ],
+    "sucesora": "Código de la Democracia",
+    "acto": {
+      "norma": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Ley Orgánica de Control de Gasto Electoral y Propaganda Electoral"
+    }
+  },
+  {
+    "id": "gestion-ambiental",
+    "nombre": "Ley de Gestión Ambiental",
+    "variantes": [
+      "^ley de gestion ambiental$"
+    ],
+    "sucesora": "Código Orgánico del Ambiente",
+    "acto": {
+      "norma": "codigo-organico-del-ambiente",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Deróguese la Codificación de la Ley de Gestión Ambiental"
+    }
+  },
+  {
+    "id": "lgisf",
+    "nombre": "Ley General de Instituciones del Sistema Financiero",
+    "variantes": [
+      "^ley general de instituciones del sistema financiero$",
+      "^ley genera1 de bancos$"
+    ],
+    "sucesora": "Código Orgánico Monetario y Financiero",
+    "acto": {
+      "norma": "codigo-organico-monetario-y-financiero",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley General de Instituciones del Sistema Financiero"
+    }
+  },
+  {
+    "id": "licitaciones",
+    "nombre": "Ley de Licitaciones y Concurso de Ofertas",
+    "variantes": [
+      "^ley de licitaciones( y concursos? de ofertas)?$"
+    ],
+    "sucesora": "Ley de Contratación Pública (1990) y luego LOSNCP",
+    "acto": null
+  },
+  {
+    "id": "ljca",
+    "nombre": "Ley de la Jurisdicción Contencioso Administrativa",
+    "variantes": [
+      "^ley de la jurisdiccion contencioso( |-)?administrativa$"
+    ],
+    "sucesora": "Código Orgánico General de Procesos",
+    "acto": {
+      "norma": "codigo-organico-general-de-procesos",
+      "unidad": "disposicion-derogatoria-tercera",
+      "cita": "Deróguese la Ley de la Jurisdicción Contencioso Administrativa"
+    }
+  },
+  {
+    "id": "loa",
+    "nombre": "Ley Orgánica de Aduanas",
+    "variantes": [
+      "^ley organica de aduanas?$"
+    ],
+    "sucesora": "Código Orgánico de la Producción, Comercio e Inversiones",
+    "acto": {
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "La Ley Orgánica de Aduanas"
+    }
+  },
+  {
+    "id": "loafyc",
+    "nombre": "Ley Orgánica de Administración Financiera y Control",
+    "variantes": [
+      "^ley organica de administracion financiera y control$"
+    ],
+    "sucesora": "Código Orgánico de Planificación y Finanzas Públicas",
+    "acto": {
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley Orgánica de Administración Financiera y Control"
+    }
+  },
+  {
+    "id": "lofj",
+    "nombre": "Ley Orgánica de la Función Judicial",
+    "variantes": [
+      "^ley organica de la funcion judicial$"
+    ],
+    "sucesora": "Código Orgánico de la Función Judicial",
+    "acto": {
+      "norma": "codigo-organico-de-la-funcion-judicial",
+      "unidad": "disposicion-transitoria-unica",
+      "cita": "La Ley Orgánica de la Función Judicial, promulgada en el Registro Oficial 636"
+    }
+  },
+  {
+    "id": "loreytf",
+    "nombre": "Ley Orgánica de Responsabilidad, Estabilización y Transparencia Fiscal",
+    "variantes": [
+      "^(codificacion de la )?ley (organica )?de responsabilidad( estabilizacion y transparencia fiscal)?$"
+    ],
+    "sucesora": "Código Orgánico de Planificación y Finanzas Públicas",
+    "acto": {
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley Orgánica de Responsabilidad, Estabilización y Transparencia Fiscal"
+    }
+  },
+  {
+    "id": "loscca",
+    "nombre": "Ley Orgánica de Servicio Civil y Carrera Administrativa",
+    "variantes": [
+      "^(codificacion de la )?ley (organica )?de servicio civil y carrera administrativa.*$"
+    ],
+    "sucesora": "Ley Orgánica del Servicio Público",
+    "acto": {
+      "norma": "ley-organica-del-servicio-publico",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Se deroga la Ley Orgánica de Servicio Civil y Carrera Administrativa"
+    }
+  },
+  {
+    "id": "lpi",
+    "nombre": "Ley de Propiedad Intelectual",
+    "variantes": [
+      "^ley de propiedad intelectual$"
+    ],
+    "sucesora": "Código Orgánico de la Economía Social de los Conocimientos, Creatividad e Innovación",
+    "acto": {
+      "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Deróguese la Ley de Propiedad Intelectual"
+    }
+  },
+  {
+    "id": "lrmbe",
+    "nombre": "Ley de Régimen Monetario y Banco del Estado",
+    "variantes": [
+      "^ley (organica )?de regimen monetario( y banco del estado)?$"
+    ],
+    "sucesora": "Código Orgánico Monetario y Financiero",
+    "acto": {
+      "norma": "codigo-organico-monetario-y-financiero",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley Orgánica de Régimen Monetario y Banco del Estado"
+    }
+  },
+  {
+    "id": "menores",
+    "nombre": "Código de Menores",
+    "variantes": [
+      "^codigo de menores$"
+    ],
+    "sucesora": "Código de la Niñez y Adolescencia",
+    "acto": {
+      "norma": "codigo-de-la-ninez-y-adolescencia",
+      "unidad": "art-426",
+      "cita": "El Código de Menores"
+    }
+  },
+  {
+    "id": "modernizacion",
+    "nombre": "Ley de Modernización del Estado",
+    "variantes": [
+      "^ley de modernizacion del estado.*$"
+    ],
+    "sucesora": "Código Orgánico Administrativo",
+    "acto": {
+      "norma": "codigo-organico-administrativo",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Derógase la Ley de Modernización del Estado"
+    }
+  },
+  {
+    "id": "patrimonio-cultural",
+    "nombre": "Ley de Patrimonio Cultural",
+    "variantes": [
+      "^ley de patrimonio (cultural|artistico nacional)$"
+    ],
+    "sucesora": "Ley Orgánica de Cultura",
+    "acto": {
+      "norma": "ley-organica-de-cultura",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Codificación de la Ley de Patrimonio Cultural"
+    }
+  },
+  {
+    "id": "personal-ffaa",
+    "nombre": "Ley de Personal de Fuerzas Armadas",
+    "variantes": [
+      "^ley de personal de (las )?fuerzas armadas$"
+    ],
+    "sucesora": "Ley Orgánica de Personal y Disciplina de las Fuerzas Armadas",
+    "acto": {
+      "norma": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Se deroga la Ley de Personal de Fuerzas Armadas"
+    }
+  },
+  {
+    "id": "policia",
+    "nombre": "Ley de Personal de la Policía Nacional / Ley Orgánica de la Policía Nacional",
+    "variantes": [
+      "^ley (de personal de la|organica de la) policia nacional$"
+    ],
+    "sucesora": "COESCOP",
+    "acto": {
+      "norma": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "unidad": "disposicion-derogatoria-tercera",
+      "cita": "Ley de Personal de la Policía Nacional"
+    }
+  },
+  {
+    "id": "presupuestos",
+    "nombre": "Ley de Presupuestos del Sector Público",
+    "variantes": [
+      "^ley de presupuestos? del sector publico$"
+    ],
+    "sucesora": "Código Orgánico de Planificación y Finanzas Públicas",
+    "acto": {
+      "norma": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley de Presupuestos del Sector Público"
+    }
+  },
+  {
+    "id": "radiodifusion",
+    "nombre": "Ley de Radiodifusión y Televisión",
+    "variantes": [
+      "^ley (organica )?de radiodifusion y television.*$"
+    ],
+    "sucesora": "Ley Orgánica de Telecomunicaciones y Ley Orgánica de Comunicación",
+    "acto": {
+      "norma": "ley-organica-de-telecomunicaciones",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "la Ley de Radiodifusión y Televisión"
+    }
+  },
+  {
+    "id": "regimen-municipal",
+    "nombre": "Ley Orgánica de Régimen Municipal",
+    "variantes": [
+      "^ley (organica )?de regimen municipal$"
+    ],
+    "sucesora": "COOTAD",
+    "acto": {
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidad": "disposicion-transitoria-primera-3",
+      "cita": "La Ley Orgánica de Régimen Municipal"
+    }
+  },
+  {
+    "id": "regimen-provincial",
+    "nombre": "Ley Orgánica de Régimen Provincial",
+    "variantes": [
+      "^(codificacion de la )?ley (organica )?de regimen provincial$"
+    ],
+    "sucesora": "COOTAD",
+    "acto": {
+      "norma": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidad": "disposicion-transitoria-primera-3",
+      "cita": "La Ley Orgánica de Régimen Provincial"
+    }
+  },
+  {
+    "id": "salud-codigo",
+    "nombre": "Código de la Salud",
+    "variantes": [
+      "^codigo de( la)? salud$"
+    ],
+    "sucesora": "Ley Orgánica de Salud",
+    "acto": {
+      "norma": "ley-organica-de-salud",
+      "unidad": "disposicion-general-tercera",
+      "cita": "El Código de la Salud, expedido mediante Decreto Ejecutivo No. 188"
+    }
+  },
+  {
+    "id": "seguridad-nacional",
+    "nombre": "Ley de Seguridad Nacional",
+    "variantes": [
+      "^ley de seguridad nacional$"
+    ],
+    "sucesora": "Ley de Seguridad Pública y del Estado",
+    "acto": {
+      "norma": "ley-de-seguridad-publica-y-del-estado",
+      "unidad": "disposicion-final-unica",
+      "cita": "La Ley de Seguridad Nacional"
+    }
+  },
+  {
+    "id": "telecom",
+    "nombre": "Ley Especial de Telecomunicaciones",
+    "variantes": [
+      "^ley especial de telecomunicaciones$"
+    ],
+    "sucesora": "Ley Orgánica de Telecomunicaciones",
+    "acto": {
+      "norma": "ley-organica-de-telecomunicaciones",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Se deroga la Ley Especial de Telecomunicaciones"
+    }
+  },
+  {
+    "id": "tierras-baldias",
+    "nombre": "Ley de Tierras Baldías y Colonización",
+    "variantes": [
+      "^ley de tierras baldias y colonizacion$"
+    ],
+    "sucesora": "Ley Orgánica de Tierras Rurales y Territorios Ancestrales",
+    "acto": {
+      "norma": "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+      "unidad": "disposicion-derogatoria-segunda",
+      "cita": "Derógase la Ley de Tierras Baldías y Colonización"
+    }
+  },
+  {
+    "id": "universidades",
+    "nombre": "Ley de Universidades y Escuelas Politécnicas",
+    "variantes": [
+      "^ley de universidades y escuelas politecnicas( del ecuador)?$"
+    ],
+    "sucesora": "Ley Orgánica de Educación Superior",
+    "acto": null
+  },
+  {
+    "id": "violencia-mujer",
+    "nombre": "Ley contra la Violencia a la Mujer y la Familia",
+    "variantes": [
+      "^ley contra la violencia a la mujer y la familia$"
+    ],
+    "sucesora": "Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres",
+    "acto": {
+      "norma": "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+      "unidad": "disposicion-derogatoria-primera",
+      "cita": "Derógase la Ley Contra la Violencia a la Mujer y la Familia"
+    }
+  },
+  {
+    "id": "zonas-francas",
+    "nombre": "Ley de Zonas Francas",
+    "variantes": [
+      "^ley de zonas francas$"
+    ],
+    "sucesora": "Código Orgánico de la Producción, Comercio e Inversiones",
+    "acto": {
+      "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidad": "disposicion-derogatoria-unica",
+      "cita": "Ley de Zonas Francas"
+    }
+  }
+]

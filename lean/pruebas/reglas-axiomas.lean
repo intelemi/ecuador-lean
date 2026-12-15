@@ -1,0 +1,55 @@
+-- Generado por scripts/generar_lean_reglas.py desde reglas/ (sha256 corpus: 2f1dd56f5159, reglas: 40a518956582). No editar a mano.
+
+import LeyesEc.Reglas
+open LeyesEc.Reglas LeyesEc.Reglas.Conflictos
+
+#print axioms Cota.cumpleBaseB_iff
+#print axioms Cota.cumpleB_iff
+#print axioms choca_sound
+#print axioms reglas_cobertura_420
+#print axioms reglas_slugs_identicos_al_corpus
+#print axioms reglas_indice_resumen_exacto
+#print axioms reglas_distribucion_clases_total
+#print axioms reglas_frontera_resumen_total
+#print axioms reglas_frontera_todas_ok
+#print axioms reglas_frontera_iguala_cuantitativas
+#print axioms conf_R01
+#print axioms conf_R02
+#print axioms conf_R03
+#print axioms conf_R04
+#print axioms conf_R05
+#print axioms conf_R06
+#print axioms conf_R07
+#print axioms conf_R08
+#print axioms conf_R09
+#print axioms conf_R10
+#print axioms conf_R11
+#print axioms conf_R12
+#print axioms conf_R13
+#print axioms conf_R14
+#print axioms conf_R15
+#print axioms conf_R16
+#print axioms abierto_A01_difiere_en_frontera
+#print axioms abierto_A01_coincide_fuera
+#print axioms disc_D01
+#print axioms disc_D02
+#print axioms tabla_T01_sin_huecos
+#print axioms tabla_T01_sin_solapes
+#print axioms tabla_T02_sin_huecos
+#print axioms tabla_T02_sin_solapes
+#print axioms tabla_T03_sin_huecos
+#print axioms tabla_T03_sin_solapes
+#print axioms tabla_T04_sin_huecos
+#print axioms tabla_T04_sin_solapes
+#print axioms tabla_T05_sin_huecos
+#print axioms tabla_T05_sin_solapes
+#print axioms tabla_T06_sin_huecos
+#print axioms tabla_T06_sin_solapes
+#print axioms tabla_T06_discontinuidad_1
+#print axioms tabla_T07_sin_huecos
+#print axioms tabla_T07_sin_solapes
+#print axioms tabla_T08_sin_huecos
+#print axioms tabla_T08_sin_solapes
+#print axioms tabla_T09_sin_huecos
+#print axioms tabla_T09_sin_solapes
+#print axioms conflictos_balance_reales
