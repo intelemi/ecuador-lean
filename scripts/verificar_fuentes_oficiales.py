@@ -14,6 +14,7 @@ Comprobaciones aplicadas a cada PDF:
      el texto normativo exacto en `corpus/` (420 leyes) y `reglamentos/` (16 reglamentos).
 
 Uso:
+  python3 -O scripts/verificar_fuentes_oficiales.py --hallazgo R03
   python3 -O scripts/verificar_fuentes_oficiales.py --fuente oficial --hallazgo R03
   python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://fuentes.intelemi.com/leyes-ec --hallazgo R03
   python3 -O scripts/verificar_fuentes_oficiales.py --cache-dir ./cache-pdfs --hallazgo R03
@@ -45,6 +46,7 @@ _FALLBACK_PAT_B64 = "KGZpZWx3ZWJ8ZmlkZWx3ZWJ8bGV4aXN8ZWN1YXBlZGlhfHZsZXh8ZGVyZWN
 
 SHINGLE_LEN = 6
 DEFAULT_UMBRAL = 0.70
+DEFAULT_MIRROR_URL = "https://fuentes.intelemi.com/leyes-ec"
 
 
 def check_req(cond: bool, msg: str) -> None:
@@ -243,7 +245,7 @@ def verificar_pdf_contra_hallazgo_local(
 
 def verificar_hallazgo_desde_fuente(
     hallazgo_id: str,
-    fuente: str = "oficial",
+    fuente: str = "mirror",
     mirror_url: str = "",
     cache_dir: pathlib.Path | None = None,
     umbral: float = DEFAULT_UMBRAL,
@@ -251,6 +253,7 @@ def verificar_hallazgo_desde_fuente(
 ) -> dict:
     h = obtener_hallazgo(hallazgo_id, root)
     pat_com = cargar_patron_comercial(root)
+    effective_mirror = mirror_url if mirror_url else (DEFAULT_MIRROR_URL if fuente == "mirror" else "")
     resultados_art = []
     errores: list[str] = []
 
@@ -279,7 +282,7 @@ def verificar_hallazgo_desde_fuente(
                 origen_usado = f"cache:{pdf_local.name}"
 
         if pdf_local is None:
-            target_url = construir_url_mirror(mirror_url, sha_esp) if mirror_url else url_oficial
+            target_url = construir_url_mirror(effective_mirror, sha_esp) if effective_mirror else url_oficial
             origen_usado = target_url
             dst_dir = cache_dir if cache_dir is not None else (root / "tmp" / "verificador-cache")
             dst_pdf = dst_dir / "sha256" / f"{sha_esp}.pdf"
@@ -334,7 +337,7 @@ def verificar_hallazgo_desde_fuente(
 
     todos_ok = bool(resultados_art) and all(r.get("verificado_ok", False) for r in resultados_art) and not errores
     return {
-        "modo": "mirror" if mirror_url else fuente,
+        "modo": "mirror" if effective_mirror else fuente,
         "hallazgo": hallazgo_id,
         "categoria_certificada": h["categoria_contraste"],
         "articulos": resultados_art,
@@ -349,14 +352,20 @@ def main() -> int:
     )
     ap.add_argument(
         "--fuente",
-        choices=("oficial", "mirror"),
-        default="oficial",
-        help="Origen de descarga: URLs oficiales del manifiesto o mirror por SHA-256.",
+        choices=("mirror", "oficial"),
+        default="mirror",
+        help=(
+            "Origen de descarga: espejo público inmutable R2 por SHA-256 "
+            f"(por defecto: {DEFAULT_MIRROR_URL}) o URLs directas `.gob.ec` (`--fuente oficial`)."
+        ),
     )
     ap.add_argument(
         "--mirror-url",
         default="",
-        help="URL base de un mirror por SHA-256 (p. ej. https://fuentes.intelemi.com/leyes-ec -> <URL_BASE>/sha256/<sha256>.pdf).",
+        help=(
+            "URL base alternativa de un mirror por SHA-256 (<URL_BASE>/sha256/<sha256>.pdf). "
+            f"Si se omite con `--fuente mirror`, usa {DEFAULT_MIRROR_URL}."
+        ),
     )
     ap.add_argument(
         "--cache-dir",
@@ -382,9 +391,7 @@ def main() -> int:
     ap.add_argument("--json", action="store_true", help="Emite el resultado en formato JSON.")
     args = ap.parse_args()
 
-    if args.fuente == "mirror" and not args.mirror_url:
-        print("ERROR: --fuente mirror requiere especificar --mirror-url <URL_BASE>", file=sys.stderr)
-        return 2
+    effective_mirror = args.mirror_url if args.mirror_url else (DEFAULT_MIRROR_URL if args.fuente == "mirror" else "")
 
     if args.pdf_local:
         if not args.hallazgo:
@@ -426,7 +433,7 @@ def main() -> int:
         r = verificar_hallazgo_desde_fuente(
             hid,
             fuente=args.fuente,
-            mirror_url=args.mirror_url,
+            mirror_url=effective_mirror,
             cache_dir=cache_path,
             umbral=args.umbral,
             root=ROOT,

@@ -66,13 +66,16 @@ bash scripts/validar.sh --completo
 
 ### 3. Verificar hallazgos contra PDFs oficiales del Registro Oficial
 
-`scripts/verificar_fuentes_oficiales.py` descarga los PDFs oficiales directamente desde sus URLs institucionales (`.gob.ec`/`.fin.ec`), verifica su huella SHA-256 exacta, comprueba `0` marcas comerciales y re-ejecuta el contraste verbatim (`>= 70 %` en *shingles* de 6 palabras) contra `corpus/` y `reglamentos/`:
+`scripts/verificar_fuentes_oficiales.py` descarga por defecto los PDFs oficiales 100 % limpios desde el espejo público inmutable por SHA-256 en Cloudflare R2 (`https://fuentes.intelemi.com/leyes-ec/sha256/<sha256>.pdf`) — o directamente desde las URLs institucionales del Ecuador (`.gob.ec`/`.fin.ec`) mediante `--fuente oficial` —, verifica su huella SHA-256 exacta, comprueba `0` marcas comerciales y re-ejecuta el contraste verbatim (`>= 70 %` en *shingles* de 6 palabras) contra `corpus/` y `reglamentos/`:
 
 ```bash
-# Verificar un hallazgo concreto descargando desde fuentes oficiales del Ecuador
+# Verificar un hallazgo usando el espejo público inmutable R2 por defecto (https://fuentes.intelemi.com/leyes-ec)
+python3 -O scripts/verificar_fuentes_oficiales.py --hallazgo R03 --cache-dir .cache-pdfs
+
+# Verificar descargando directamente desde portales oficiales del Ecuador (.gob.ec/.fin.ec)
 python3 -O scripts/verificar_fuentes_oficiales.py --fuente oficial --hallazgo R03 --cache-dir .cache-pdfs
 
-# Verificar usando el mirror por SHA-256 en Cloudflare R2 (<URL_BASE>/sha256/<sha256>.pdf)
+# Usar un mirror alternativo compatible por SHA-256 (<URL_BASE>/sha256/<sha256>.pdf)
 python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://fuentes.intelemi.com/leyes-ec --hallazgo R03
 
 # Contrastar localmente un facsímil del Registro Oficial para cualquiera de los 123 issues pendientes
