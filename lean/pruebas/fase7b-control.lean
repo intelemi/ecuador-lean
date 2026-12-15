@@ -1,0 +1,17 @@
+import LeyesEc.Fase7B.Peldano2.Inventario2A
+import LeyesEc.Fase7B.Peldano2.DdhhBloque2B
+import LeyesEc.Fase7B.Peldano2.ComunidadAndina2C
+import LeyesEc.Fase7B.Peldano2.TratadosSectoriales2D
+import LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E
+import LeyesEc.Fase7B.CcModuladas
+import LeyesEc.Fase7B.AuditoriaL4
+import LeyesEc.Fase7B.Hallazgos7B
+
+#check LeyesEc.Fase7B.Peldano2.Inventario2A.thm_catalogo_2A_conteos_exactos
+#check LeyesEc.Fase7B.Peldano2.DdhhBloque2B.thm_pro_homine_art424_inc2_prevalece_si_mas_favorable
+#check LeyesEc.Fase7B.Peldano2.ComunidadAndina2C.thm_decision578_evita_doble_tributacion_intra_can
+#check LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E.thm_capa_2E_separada_de_tratados_y_enlazada_a_2A
+#check LeyesEc.Fase7B.CcModuladas.thm_61_21_IN_23_expulsion_universal_post_plazo
+#check LeyesEc.Fase7B.CcModuladas.thm_10_18_y_11_18_CN_19_eficacia_directa_desde_RO_20190708
+#check LeyesEc.Fase7B.AuditoriaL4.thm_auditoria_2148_l4_particion_exacta
+#check LeyesEc.Fase7B.Hallazgos7B.thm_p7b_conteo_acumulado_192

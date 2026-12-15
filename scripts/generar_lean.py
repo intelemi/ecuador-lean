@@ -1851,6 +1851,8 @@ def main() -> None:
         root_lean += "import LeyesEc.Instituciones\n"
     if (root / "lean" / "LeyesEc" / "Fase7.lean").exists():
         root_lean += "import LeyesEc.Fase7\n"
+    if (root / "lean" / "LeyesEc" / "Fase7B.lean").exists():
+        root_lean += "import LeyesEc.Fase7B\n"
     for pilar_mod in ("Normativa", "Estado", "Finanzas", "Operacion"):
         if (root / "lean" / "LeyesEc" / f"{pilar_mod}.lean").exists():
             root_lean += f"import LeyesEc.{pilar_mod}\n"

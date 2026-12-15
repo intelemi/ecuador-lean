@@ -1,0 +1,259 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "fuente_base": "lean/resultados/fase5b-motor-hibrido.json",
+  "resumen_antes_fase7b": {
+    "articulos_solo_l4_total": 2148,
+    "reglas_irreductibles_l4_total": 5121,
+    "por_categoria_articulos": {
+      "indeterminacion_juridica_genuina": 32,
+      "hechos_externos_no_codificables": 191,
+      "deuda_tecnica_recuperable": 1925
+    },
+    "por_categoria_reglas": {
+      "hechos_externos_no_codificables": 383,
+      "deuda_tecnica_recuperable": 4645,
+      "indeterminacion_juridica_genuina": 93
+    },
+    "por_causa_en_articulos_solo_l4": {
+      "alcanceCuantitativoAmbiguo": 2170,
+      "clausulaTransitoriaOHistoricaFija": 31,
+      "conceptoJuridicoIndeterminado": 36,
+      "discrepanciaTextoCifraODeonticaAbierta": 39,
+      "facultadDiscrecionalPura": 19,
+      "negacionOExcepcionCompleja": 631,
+      "remisionReglamentoONormaTecnica": 155,
+      "unidadNoCanonicaOMonedaObsoleta": 100,
+      "ventanaRetrospectivaOInhabilidad": 78
+    }
+  },
+  "desglose_por_peldano_art425": {
+    "peldano_1": {
+      "deuda_tecnica_recuperable": 38,
+      "indeterminacion_juridica_genuina": 1
+    },
+    "peldano_3": {
+      "deuda_tecnica_recuperable": 1188,
+      "hechos_externos_no_codificables": 105,
+      "indeterminacion_juridica_genuina": 15
+    },
+    "peldano_4": {
+      "deuda_tecnica_recuperable": 699,
+      "hechos_externos_no_codificables": 86,
+      "indeterminacion_juridica_genuina": 16
+    }
+  },
+  "resumen_despues_fase7b": {
+    "deuda_tecnica_antes": 1925,
+    "deuda_tecnica_resuelta_peldano1_cre": 38,
+    "deuda_tecnica_resuelta_peldano3_nivel_a_artesanal": 29,
+    "deuda_tecnica_resuelta_peldano3_nivel_b_hydrogen": 713,
+    "deuda_tecnica_resuelta_peldano3_organicas": 742,
+    "deuda_tecnica_resuelta_total_7a_7b": 780,
+    "deuda_tecnica_pendiente_peldano3_nivel_a_granular": 446,
+    "deuda_tecnica_pendiente_peldano4_fase7d": 699,
+    "deuda_tecnica_restante_en_peldano1_y_nivel_b": 0,
+    "abstenciones_legitimas_preservadas": 223,
+    "articulos_solo_l4_despues_7b": 1368
+  },
+  "ejemplos_auditados": {
+    "indeterminacion_juridica_genuina": [
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1326",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1334",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1348",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-2302",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-318",
+        "peldano_art425": 4,
+        "causas": [
+          "conceptoJuridicoIndeterminado"
+        ]
+      },
+      {
+        "norma": "codigo-de-la-ninez-y-adolescencia",
+        "articulo_id": "art-239",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-de-la-ninez-y-adolescencia",
+        "articulo_id": "art-382",
+        "peldano_art425": 4,
+        "causas": [
+          "facultadDiscrecionalPura"
+        ]
+      },
+      {
+        "norma": "codigo-del-trabajo",
+        "articulo_id": "art-190",
+        "peldano_art425": 4,
+        "causas": [
+          "conceptoJuridicoIndeterminado"
+        ]
+      }
+    ],
+    "hechos_externos_no_codificables": [
+      {
+        "norma": "codigo-del-trabajo",
+        "articulo_id": "art-42-2",
+        "peldano_art425": 4,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-del-trabajo",
+        "articulo_id": "art-434",
+        "peldano_art425": 4,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-del-trabajo",
+        "articulo_id": "art-64",
+        "peldano_art425": 4,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+        "articulo_id": "art-569",
+        "peldano_art425": 3,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+        "articulo_id": "art-581",
+        "peldano_art425": 3,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-organico-de-la-funcion-judicial",
+        "articulo_id": "disposicion-transitoria-decima",
+        "peldano_art425": 3,
+        "causas": [
+          "remisionReglamentoONormaTecnica"
+        ]
+      },
+      {
+        "norma": "codigo-organico-de-la-funcion-judicial",
+        "articulo_id": "disposicion-transitoria-duodecima-2",
+        "peldano_art425": 3,
+        "causas": [
+          "clausulaTransitoriaOHistoricaFija"
+        ]
+      },
+      {
+        "norma": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+        "articulo_id": "art-221",
+        "peldano_art425": 3,
+        "causas": [
+          "unidadNoCanonicaOMonedaObsoleta"
+        ]
+      }
+    ],
+    "deuda_tecnica_recuperable": [
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1005",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1007",
+        "peldano_art425": 4,
+        "causas": [
+          "ventanaRetrospectivaOInhabilidad"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1017",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1019",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1032",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1074",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1081",
+        "peldano_art425": 4,
+        "causas": [
+          "alcanceCuantitativoAmbiguo"
+        ]
+      },
+      {
+        "norma": "codigo-civil",
+        "articulo_id": "art-1102",
+        "peldano_art425": 4,
+        "causas": [
+          "negacionOExcepcionCompleja"
+        ]
+      }
+    ]
+  }
+}

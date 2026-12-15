@@ -1,0 +1,2378 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "peldano3_esperadas": 145,
+  "peldano3_formalizadas": 145,
+  "peldano3_pendientes": 0,
+  "slugs_pendientes": [],
+  "desglose_por_tier": {
+    "artesanal-neon": {
+      "leyes": 20,
+      "unidades_clasificadas": 7890,
+      "categorias": {
+        "definicion": 32,
+        "regla_determinista": 77,
+        "regla_derrotable": 25,
+        "regla_mixta": 0,
+        "estandar_abierto": 181,
+        "no_operativa": 582,
+        "pendiente_granular": 6993
+      },
+      "teoremas": 101,
+      "lineas_lean": 10520
+    },
+    "autoformalizado-hydrogen-auditado": {
+      "leyes": 125,
+      "unidades_clasificadas": 11324,
+      "categorias": {
+        "definicion": 700,
+        "regla_determinista": 7052,
+        "regla_derrotable": 957,
+        "regla_mixta": 663,
+        "estandar_abierto": 159,
+        "no_operativa": 1793,
+        "pendiente_granular": 0
+      },
+      "teoremas": 1192,
+      "lineas_lean": 133441
+    },
+    "FormalisationBoundary_total_peldano3": 340,
+    "pendiente_granular_unidades_nivel_a": 6993,
+    "pendiente": 0
+  },
+  "peldano2_y_nucleo_artesanal_neon": {
+    "modulos": 9,
+    "teoremas": 39,
+    "lineas_lean": 1263
+  },
+  "totales_fase7b": {
+    "modulos_lean": 154,
+    "teoremas_publicos": 1332,
+    "pruebas_sembradas_negativas": 12,
+    "lineas_lean_totales": 145224
+  },
+  "modulos_nivel_a": [
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COA",
+      "slug": "codigo-organico-administrativo",
+      "unidades_clasificadas": 379,
+      "num_teoremas": 5,
+      "lineas": 507,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 3,
+        "regla_derrotable": 2,
+        "regla_mixta": 0,
+        "estandar_abierto": 22,
+        "no_operativa": 20,
+        "pendiente_granular": 332
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CODA",
+      "slug": "codigo-organico-del-ambiente",
+      "unidades_clasificadas": 402,
+      "num_teoremas": 4,
+      "lineas": 543,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 5,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 8,
+        "no_operativa": 22,
+        "pendiente_granular": 366
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 710,
+      "num_teoremas": 4,
+      "lineas": 816,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 3,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 28,
+        "no_operativa": 20,
+        "pendiente_granular": 651
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESCOP",
+      "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "unidades_clasificadas": 337,
+      "num_teoremas": 4,
+      "lineas": 458,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 3,
+        "regla_derrotable": 2,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 18,
+        "pendiente_granular": 312
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COFJ",
+      "slug": "codigo-organico-de-la-funcion-judicial",
+      "unidades_clasificadas": 407,
+      "num_teoremas": 5,
+      "lineas": 520,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 0,
+        "regla_derrotable": 3,
+        "regla_mixta": 0,
+        "estandar_abierto": 4,
+        "no_operativa": 27,
+        "pendiente_granular": 373
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COGEP",
+      "slug": "codigo-organico-general-de-procesos",
+      "unidades_clasificadas": 488,
+      "num_teoremas": 5,
+      "lineas": 624,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 5,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 5,
+        "no_operativa": 38,
+        "pendiente_granular": 438
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 898,
+      "num_teoremas": 6,
+      "lineas": 1076,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 5,
+        "regla_derrotable": 0,
+        "regla_mixta": 0,
+        "estandar_abierto": 10,
+        "no_operativa": 65,
+        "pendiente_granular": 813
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 1116,
+      "num_teoremas": 5,
+      "lineas": 1225,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 3,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 11,
+        "no_operativa": 101,
+        "pendiente_granular": 995
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 637,
+      "num_teoremas": 5,
+      "lineas": 766,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 5,
+        "regla_derrotable": 0,
+        "regla_mixta": 0,
+        "estandar_abierto": 43,
+        "no_operativa": 31,
+        "pendiente_granular": 558
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPCI",
+      "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidades_clasificadas": 355,
+      "num_teoremas": 4,
+      "lineas": 479,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 2,
+        "regla_derrotable": 2,
+        "regla_mixta": 0,
+        "estandar_abierto": 5,
+        "no_operativa": 39,
+        "pendiente_granular": 306
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPLAFIP",
+      "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidades_clasificadas": 301,
+      "num_teoremas": 5,
+      "lineas": 415,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 2,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 3,
+        "no_operativa": 7,
+        "pendiente_granular": 285
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia",
+      "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidades_clasificadas": 456,
+      "num_teoremas": 7,
+      "lineas": 665,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 5,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 10,
+        "no_operativa": 36,
+        "pendiente_granular": 404
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoTributario",
+      "slug": "codigo-tributario",
+      "unidades_clasificadas": 392,
+      "num_teoremas": 5,
+      "lineas": 505,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 1,
+        "regla_derrotable": 3,
+        "regla_mixta": 0,
+        "estandar_abierto": 4,
+        "no_operativa": 88,
+        "pendiente_granular": 295
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOC",
+      "slug": "ley-organica-de-comunicacion",
+      "unidades_clasificadas": 184,
+      "num_teoremas": 5,
+      "lineas": 315,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 4,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 7,
+        "no_operativa": 25,
+        "pendiente_granular": 144
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOEP",
+      "slug": "ley-organica-de-empresas-publicas",
+      "unidades_clasificadas": 85,
+      "num_teoremas": 5,
+      "lineas": 209,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 3,
+        "regla_derrotable": 0,
+        "regla_mixta": 0,
+        "estandar_abierto": 1,
+        "no_operativa": 4,
+        "pendiente_granular": 77
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOGJCC",
+      "slug": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "unidades_clasificadas": 225,
+      "num_teoremas": 5,
+      "lineas": 353,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 8,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 6,
+        "pendiente_granular": 210
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOPDP",
+      "slug": "ley-organica-de-proteccion-de-datos-personales",
+      "unidades_clasificadas": 99,
+      "num_teoremas": 5,
+      "lineas": 237,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 8,
+        "regla_derrotable": 2,
+        "regla_mixta": 0,
+        "estandar_abierto": 4,
+        "no_operativa": 10,
+        "pendiente_granular": 73
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSEP",
+      "slug": "ley-organica-del-servicio-publico",
+      "unidades_clasificadas": 215,
+      "num_teoremas": 6,
+      "lineas": 358,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 3,
+        "regla_derrotable": 2,
+        "regla_mixta": 0,
+        "estandar_abierto": 5,
+        "no_operativa": 13,
+        "pendiente_granular": 190
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSNCP",
+      "slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "unidades_clasificadas": 139,
+      "num_teoremas": 6,
+      "lineas": 279,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 5,
+        "regla_derrotable": 0,
+        "regla_mixta": 0,
+        "estandar_abierto": 7,
+        "no_operativa": 1,
+        "pendiente_granular": 125
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOTAIP",
+      "slug": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "unidades_clasificadas": 65,
+      "num_teoremas": 5,
+      "lineas": 170,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 4,
+        "regla_derrotable": 1,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 11,
+        "pendiente_granular": 46
+      }
+    }
+  ],
+  "modulos_nivel_b": [
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ALasCompaniasQueFinancienServicios",
+      "slug": "ley-organica-que-regula-a-las-companias-que-financien-servicios-d",
+      "unidades_clasificadas": 81,
+      "num_teoremas": 12,
+      "lineas": 1554,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 47,
+        "regla_derrotable": 13,
+        "regla_mixta": 7,
+        "estandar_abierto": 2,
+        "no_operativa": 10,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AccionVoluntaria",
+      "slug": "ley-organica-para-la-accion-voluntaria",
+      "unidades_clasificadas": 37,
+      "num_teoremas": 8,
+      "lineas": 719,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 24,
+        "regla_derrotable": 4,
+        "regla_mixta": 6,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AcompanamientoYReparacionTransformadoraEIntegral",
+      "slug": "ley-organica-de-acompanamiento-y-reparacion-transformadora-e-integral-a-familiares-de-victimas-de-femicidio-y-otras-muertes-violentas-por-razones-de-genero",
+      "unidades_clasificadas": 43,
+      "num_teoremas": 14,
+      "lineas": 1136,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 28,
+        "regla_derrotable": 5,
+        "regla_mixta": 7,
+        "estandar_abierto": 2,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ActuacionEnCasosDePersonasDesaparecidas",
+      "slug": "ley-organica-de-actuacion-en-casos-de-personas-desaparecidas-y-ex",
+      "unidades_clasificadas": 81,
+      "num_teoremas": 8,
+      "lineas": 713,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 72,
+        "regla_derrotable": 3,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AgrobiodiversidadSemillasYFomentoDeLa",
+      "slug": "ley-organica-de-agrobiodiversidad-semillas-y-fomento-de-la-agricultura-sustentable",
+      "unidades_clasificadas": 78,
+      "num_teoremas": 12,
+      "lineas": 1384,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 46,
+        "regla_derrotable": 4,
+        "regla_mixta": 8,
+        "estandar_abierto": 1,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AhorroYLaMonetizacionDeRecursos",
+      "slug": "ley-organica-para-el-ahorro-y-la-monetizacion-de-recursos-economi",
+      "unidades_clasificadas": 17,
+      "num_teoremas": 8,
+      "lineas": 564,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 9,
+        "regla_derrotable": 2,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AlimentacionEscolar",
+      "slug": "ley-organica-de-alimentacion-escolar",
+      "unidades_clasificadas": 39,
+      "num_teoremas": 13,
+      "lineas": 1003,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 17,
+        "regla_derrotable": 1,
+        "regla_mixta": 16,
+        "estandar_abierto": 0,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AlivioFinancieroYElFortalecimientoEconomico",
+      "slug": "ley-organica-para-el-alivio-financiero-y-el-fortalecimiento-economico-de-las-generaciones-en-el-ecuador",
+      "unidades_clasificadas": 39,
+      "num_teoremas": 8,
+      "lineas": 930,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 22,
+        "regla_derrotable": 12,
+        "regla_mixta": 3,
+        "estandar_abierto": 1,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AplicacionDeLaConsultaPopularEfectuada",
+      "slug": "ley-organica-para-la-aplicacion-de-la-consulta-popular-efectuada",
+      "unidades_clasificadas": 24,
+      "num_teoremas": 7,
+      "lineas": 563,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 19,
+        "regla_derrotable": 2,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ApoyoComplementarioYSubsidiarioDeLas",
+      "slug": "ley-organica-que-regula-el-apoyo-complementario-y-subsidiario-de-las-fuerzas-armadas-a-la-policia-nacional",
+      "unidades_clasificadas": 29,
+      "num_teoremas": 12,
+      "lineas": 927,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 17,
+        "regla_derrotable": 4,
+        "regla_mixta": 5,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ApoyoHumanitarioParaCombatirLaCrisis",
+      "slug": "ley-organica-de-apoyo-humanitario-para-combatir-la-crisis-sanitar",
+      "unidades_clasificadas": 72,
+      "num_teoremas": 8,
+      "lineas": 1056,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 33,
+        "regla_derrotable": 12,
+        "regla_mixta": 2,
+        "estandar_abierto": 2,
+        "no_operativa": 23,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AtencionIntegralDelCancer",
+      "slug": "ley-organica-para-la-atencion-integral-del-cancer",
+      "unidades_clasificadas": 78,
+      "num_teoremas": 13,
+      "lineas": 1673,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 45,
+        "regla_derrotable": 13,
+        "regla_mixta": 8,
+        "estandar_abierto": 10,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_AviacionCivil",
+      "slug": "ley-organica-de-aviacion-civil",
+      "unidades_clasificadas": 235,
+      "num_teoremas": 11,
+      "lineas": 1314,
+      "categorias": {
+        "definicion": 27,
+        "regla_determinista": 163,
+        "regla_derrotable": 23,
+        "regla_mixta": 2,
+        "estandar_abierto": 8,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_CarreraSanitaria",
+      "slug": "ley-organica-de-carrera-sanitaria",
+      "unidades_clasificadas": 63,
+      "num_teoremas": 8,
+      "lineas": 857,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 55,
+        "regla_derrotable": 4,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_CierreDeLaCrisisBancariaDe",
+      "slug": "ley-organica-para-el-cierre-de-la-crisis-bancaria-de-1999",
+      "unidades_clasificadas": 54,
+      "num_teoremas": 10,
+      "lineas": 1360,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 35,
+        "regla_derrotable": 5,
+        "regla_mixta": 13,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_CompetitividadEnergetica",
+      "slug": "ley-organica-de-competitividad-energetica",
+      "unidades_clasificadas": 42,
+      "num_teoremas": 11,
+      "lineas": 1230,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 25,
+        "regla_derrotable": 5,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ConsejoDeParticipacionCiudadanaYControl",
+      "slug": "ley-organica-del-consejo-de-participacion-ciudadana-y-control-social",
+      "unidades_clasificadas": 85,
+      "num_teoremas": 8,
+      "lineas": 944,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 65,
+        "regla_derrotable": 5,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 11,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ConsejosNacionalesParaLaIgualdad",
+      "slug": "ley-organica-de-los-consejos-nacionales-para-la-igualdad",
+      "unidades_clasificadas": 39,
+      "num_teoremas": 8,
+      "lineas": 760,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 26,
+        "regla_derrotable": 1,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ContraLaTrataDePersonasY",
+      "slug": "ley-organica-contra-la-trata-de-personas-y-el-trafico-ilicito-de-migrantes",
+      "unidades_clasificadas": 64,
+      "num_teoremas": 8,
+      "lineas": 892,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 44,
+        "regla_derrotable": 3,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ContraloriaGeneralDelEstado",
+      "slug": "ley-organica-de-la-contraloria-general-del-estado",
+      "unidades_clasificadas": 117,
+      "num_teoremas": 15,
+      "lineas": 1888,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 60,
+        "regla_derrotable": 15,
+        "regla_mixta": 7,
+        "estandar_abierto": 15,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ControlDelEspacioAereoNacional",
+      "slug": "ley-organica-para-control-del-espacio-aereo-nacional",
+      "unidades_clasificadas": 44,
+      "num_teoremas": 14,
+      "lineas": 910,
+      "categorias": {
+        "definicion": 10,
+        "regla_determinista": 21,
+        "regla_derrotable": 2,
+        "regla_mixta": 5,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_CooperacionEntreElEstadoEcuatorianoY",
+      "slug": "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional",
+      "unidades_clasificadas": 39,
+      "num_teoremas": 11,
+      "lineas": 962,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 24,
+        "regla_derrotable": 4,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_CuidadosPaliativos",
+      "slug": "ley-organica-de-cuidados-paliativos",
+      "unidades_clasificadas": 30,
+      "num_teoremas": 12,
+      "lineas": 947,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 19,
+        "regla_derrotable": 2,
+        "regla_mixta": 8,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Cultura",
+      "slug": "ley-organica-de-cultura",
+      "unidades_clasificadas": 217,
+      "num_teoremas": 9,
+      "lineas": 1786,
+      "categorias": {
+        "definicion": 33,
+        "regla_determinista": 93,
+        "regla_derrotable": 11,
+        "regla_mixta": 6,
+        "estandar_abierto": 16,
+        "no_operativa": 58,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DefensaDelConsumidor",
+      "slug": "ley-organica-de-defensa-del-consumidor",
+      "unidades_clasificadas": 112,
+      "num_teoremas": 12,
+      "lineas": 1781,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 74,
+        "regla_derrotable": 9,
+        "regla_mixta": 3,
+        "estandar_abierto": 2,
+        "no_operativa": 21,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DefensaNacional",
+      "slug": "ley-organica-de-la-defensa-nacional",
+      "unidades_clasificadas": 80,
+      "num_teoremas": 13,
+      "lineas": 1666,
+      "categorias": {
+        "definicion": 22,
+        "regla_determinista": 39,
+        "regla_derrotable": 6,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DefensaYDesarrolloDeLaEconomia",
+      "slug": "ley-organica-para-la-defensa-y-desarrollo-de-la-economia-familiar",
+      "unidades_clasificadas": 34,
+      "num_teoremas": 12,
+      "lineas": 868,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 13,
+        "regla_derrotable": 0,
+        "regla_mixta": 8,
+        "estandar_abierto": 0,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DefensoriaDelPueblo",
+      "slug": "ley-organica-de-la-defensoria-del-pueblo",
+      "unidades_clasificadas": 64,
+      "num_teoremas": 8,
+      "lineas": 886,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 52,
+        "regla_derrotable": 7,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DefensoriaPublica",
+      "slug": "ley-organica-de-la-defensoria-publica",
+      "unidades_clasificadas": 38,
+      "num_teoremas": 8,
+      "lineas": 744,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 18,
+        "regla_derrotable": 8,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DelSistemaNacionalDeRegistroDe",
+      "slug": "ley-del-sistema-nacional-de-registro-de-datos-publicos",
+      "unidades_clasificadas": 57,
+      "num_teoremas": 9,
+      "lineas": 757,
+      "categorias": {
+        "definicion": 10,
+        "regla_determinista": 33,
+        "regla_derrotable": 9,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DeporteLaEducacionFisicaYLa",
+      "slug": "ley-organica-del-deporte-la-educacion-fisica-y-la-recreacion",
+      "unidades_clasificadas": 321,
+      "num_teoremas": 11,
+      "lineas": 2571,
+      "categorias": {
+        "definicion": 39,
+        "regla_determinista": 235,
+        "regla_derrotable": 33,
+        "regla_mixta": 5,
+        "estandar_abierto": 1,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DerechoAlCuidadoHumano",
+      "slug": "ley-organica-del-derecho-al-cuidado-humano",
+      "unidades_clasificadas": 68,
+      "num_teoremas": 8,
+      "lineas": 766,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 34,
+        "regla_derrotable": 7,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 24,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DesarrolloDeLaAcuiculturaYPesca",
+      "slug": "ley-organica-para-el-desarrollo-de-la-acuicultura-y-pesca",
+      "unidades_clasificadas": 255,
+      "num_teoremas": 11,
+      "lineas": 2119,
+      "categorias": {
+        "definicion": 12,
+        "regla_determinista": 193,
+        "regla_derrotable": 23,
+        "regla_mixta": 7,
+        "estandar_abierto": 3,
+        "no_operativa": 17,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DesarrolloEconomicoYSostenibilidadFiscal",
+      "slug": "ley-organica-para-el-desarrollo-economico-y-sostenibilidad-fiscal",
+      "unidades_clasificadas": 233,
+      "num_teoremas": 8,
+      "lineas": 1433,
+      "categorias": {
+        "definicion": 11,
+        "regla_determinista": 125,
+        "regla_derrotable": 45,
+        "regla_mixta": 8,
+        "estandar_abierto": 3,
+        "no_operativa": 41,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DesarrolloFronterizo",
+      "slug": "ley-organica-de-desarrollo-fronterizo",
+      "unidades_clasificadas": 56,
+      "num_teoremas": 10,
+      "lineas": 1025,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 12,
+        "regla_derrotable": 3,
+        "regla_mixta": 29,
+        "estandar_abierto": 8,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DesarrolloRegulacionYControlDeLos",
+      "slug": "ley-organica-para-el-desarrollo-regulacion-y-control-de-los-servicios-financieros-tecnologicos-ley-fintech",
+      "unidades_clasificadas": 24,
+      "num_teoremas": 7,
+      "lineas": 468,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 16,
+        "regla_derrotable": 0,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_DonacionYTrasplanteDeOrganosTejidos",
+      "slug": "ley-organica-de-donacion-y-trasplante-de-organos-tejidos-y-celulas",
+      "unidades_clasificadas": 101,
+      "num_teoremas": 8,
+      "lineas": 1007,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 74,
+        "regla_derrotable": 9,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EconomiaCircularInclusiva",
+      "slug": "ley-organica-de-economia-circular-inclusiva",
+      "unidades_clasificadas": 63,
+      "num_teoremas": 8,
+      "lineas": 945,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 56,
+        "regla_derrotable": 2,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EconomiaPopularYSolidaria",
+      "slug": "ley-organica-de-economia-popular-y-solidaria",
+      "unidades_clasificadas": 232,
+      "num_teoremas": 11,
+      "lineas": 1017,
+      "categorias": {
+        "definicion": 24,
+        "regla_determinista": 143,
+        "regla_derrotable": 7,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 53,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EducacionFinanciera",
+      "slug": "ley-organica-de-educacion-financiera",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 7,
+      "lineas": 397,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 14,
+        "regla_derrotable": 0,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EducacionIntercultural",
+      "slug": "ley-organica-de-educacion-intercultural",
+      "unidades_clasificadas": 378,
+      "num_teoremas": 13,
+      "lineas": 1518,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 141,
+        "regla_derrotable": 5,
+        "regla_mixta": 2,
+        "estandar_abierto": 3,
+        "no_operativa": 223,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EducacionSuperior",
+      "slug": "ley-organica-de-educacion-superior",
+      "unidades_clasificadas": 326,
+      "num_teoremas": 11,
+      "lineas": 1341,
+      "categorias": {
+        "definicion": 23,
+        "regla_determinista": 210,
+        "regla_derrotable": 34,
+        "regla_mixta": 14,
+        "estandar_abierto": 0,
+        "no_operativa": 45,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EficienciaEconomicaYGeneracionDeEmpleo",
+      "slug": "ley-organica-de-eficiencia-economica-y-generacion-de-empleo",
+      "unidades_clasificadas": 185,
+      "num_teoremas": 9,
+      "lineas": 1807,
+      "categorias": {
+        "definicion": 9,
+        "regla_determinista": 147,
+        "regla_derrotable": 15,
+        "regla_mixta": 1,
+        "estandar_abierto": 3,
+        "no_operativa": 10,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EficienciaEnergetica",
+      "slug": "ley-organica-de-eficiencia-energetica",
+      "unidades_clasificadas": 33,
+      "num_teoremas": 8,
+      "lineas": 843,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 19,
+        "regla_derrotable": 1,
+        "regla_mixta": 10,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EmprendimientoEInnovacion",
+      "slug": "ley-organica-de-emprendimiento-e-innovacion",
+      "unidades_clasificadas": 89,
+      "num_teoremas": 13,
+      "lineas": 1615,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 51,
+        "regla_derrotable": 8,
+        "regla_mixta": 9,
+        "estandar_abierto": 3,
+        "no_operativa": 13,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EnfrentarElConflictoArmadoInternoLa",
+      "slug": "ley-organica-para-enfrentar-el-conflicto-armado-interno-la-crisi",
+      "unidades_clasificadas": 22,
+      "num_teoremas": 8,
+      "lineas": 529,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 17,
+        "regla_derrotable": 1,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_EquilibrioDeLasFinanzasPublicas",
+      "slug": "ley-organica-para-el-equilibrio-de-las-finanzas-publicas",
+      "unidades_clasificadas": 23,
+      "num_teoremas": 8,
+      "lineas": 668,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 18,
+        "regla_derrotable": 3,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ExtincionDeDominio",
+      "slug": "ley-organica-de-extincion-de-dominio",
+      "unidades_clasificadas": 111,
+      "num_teoremas": 10,
+      "lineas": 1273,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 86,
+        "regla_derrotable": 7,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 14,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ExtincionDeUniversidadesYEscuelasPolitecnica",
+      "slug": "ley-organica-de-extincion-de-universidades-y-escuelas-politecnica",
+      "unidades_clasificadas": 33,
+      "num_teoremas": 15,
+      "lineas": 1031,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 26,
+        "regla_derrotable": 4,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Extradicion",
+      "slug": "ley-organica-de-extradicion",
+      "unidades_clasificadas": 49,
+      "num_teoremas": 10,
+      "lineas": 1073,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 31,
+        "regla_derrotable": 3,
+        "regla_mixta": 8,
+        "estandar_abierto": 1,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FomentarLaProduccionComercializacionIndust",
+      "slug": "ley-organica-para-fomentar-la-produccion-comercializacion-indust",
+      "unidades_clasificadas": 61,
+      "num_teoremas": 10,
+      "lineas": 999,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 47,
+        "regla_derrotable": 1,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FomentoProductivoAtraccionDeInversiones",
+      "slug": "ley-organica-para-el-fomento-productivo-atraccion-de-inversiones",
+      "unidades_clasificadas": 105,
+      "num_teoremas": 8,
+      "lineas": 1173,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 79,
+        "regla_derrotable": 9,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 15,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FortalecimientoDeLaCiberseguridad",
+      "slug": "ley-organica-para-el-fortalecimiento-de-la-ciberseguridad",
+      "unidades_clasificadas": 26,
+      "num_teoremas": 8,
+      "lineas": 588,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 13,
+        "regla_derrotable": 3,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FortalecimientoDeLasActividadesTuristica",
+      "slug": "ley-organica-para-el-fortalecimiento-de-las-actividades-turistica",
+      "unidades_clasificadas": 59,
+      "num_teoremas": 9,
+      "lineas": 1134,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 45,
+        "regla_derrotable": 7,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FortalecimientoDeLasAreasProtegidas",
+      "slug": "ley-organica-para-el-fortalecimiento-de-las-areas-protegidas",
+      "unidades_clasificadas": 24,
+      "num_teoremas": 7,
+      "lineas": 573,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 16,
+        "regla_derrotable": 3,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FortalecimientoDeLosSectoresEstrategicosDe",
+      "slug": "ley-organica-para-el-fortalecimiento-de-los-sectores-estrategicos-de-mineria-y-energia",
+      "unidades_clasificadas": 33,
+      "num_teoremas": 14,
+      "lineas": 1301,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 14,
+        "regla_derrotable": 4,
+        "regla_mixta": 10,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FuncionDeTransparenciaYControlSocial",
+      "slug": "ley-organica-de-la-funcion-de-transparencia-y-control-social",
+      "unidades_clasificadas": 29,
+      "num_teoremas": 13,
+      "lineas": 832,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 13,
+        "regla_derrotable": 2,
+        "regla_mixta": 8,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_FuncionLegislativa",
+      "slug": "ley-organica-de-la-funcion-legislativa",
+      "unidades_clasificadas": 251,
+      "num_teoremas": 14,
+      "lineas": 2527,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 129,
+        "regla_derrotable": 5,
+        "regla_mixta": 9,
+        "estandar_abierto": 1,
+        "no_operativa": 99,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_GestionDeLaIdentidadYDatos",
+      "slug": "ley-organica-de-gestion-de-la-identidad-y-datos-civiles",
+      "unidades_clasificadas": 130,
+      "num_teoremas": 10,
+      "lineas": 1194,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 102,
+        "regla_derrotable": 10,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_GestionDelRiesgoDeDesastres",
+      "slug": "ley-organica-para-la-gestion-del-riesgo-de-desastres",
+      "unidades_clasificadas": 112,
+      "num_teoremas": 9,
+      "lineas": 1345,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 87,
+        "regla_derrotable": 6,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 13,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_GobernanzaDelEspacioMarinoCostero",
+      "slug": "ley-organica-de-gobernanza-del-espacio-marino-costero",
+      "unidades_clasificadas": 28,
+      "num_teoremas": 8,
+      "lineas": 595,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 16,
+        "regla_derrotable": 2,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_IgualdadSalarialEntreMujeresYHombres",
+      "slug": "ley-organica-para-la-igualdad-salarial-entre-mujeres-y-hombres",
+      "unidades_clasificadas": 21,
+      "num_teoremas": 7,
+      "lineas": 421,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 16,
+        "regla_derrotable": 0,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ImpulsarLaEconomiaDeLasMujeres",
+      "slug": "ley-organica-para-impulsar-la-economia-de-las-mujeres-emprendedoras-del-ecuador",
+      "unidades_clasificadas": 42,
+      "num_teoremas": 12,
+      "lineas": 1069,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 17,
+        "regla_derrotable": 0,
+        "regla_mixta": 20,
+        "estandar_abierto": 1,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ImpulsarLaEconomiaVioleta",
+      "slug": "ley-organica-para-impulsar-la-economia-violeta",
+      "unidades_clasificadas": 31,
+      "num_teoremas": 8,
+      "lineas": 728,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 20,
+        "regla_derrotable": 2,
+        "regla_mixta": 3,
+        "estandar_abierto": 1,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ImpulsarLaIniciativaPrivadaEnLa",
+      "slug": "ley-organica-para-impulsar-la-iniciativa-privada-en-la-generacion",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 7,
+      "lineas": 485,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 14,
+        "regla_derrotable": 0,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_IncentivosALaProduccionYPrevencion",
+      "slug": "ley-organica-de-incentivos-a-la-produccion-y-prevencion-del-fraud",
+      "unidades_clasificadas": 58,
+      "num_teoremas": 13,
+      "lineas": 1122,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 22,
+        "regla_derrotable": 17,
+        "regla_mixta": 8,
+        "estandar_abierto": 1,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_IncentivosParaAsociacionesPublicoPrivadasY",
+      "slug": "ley-organica-de-incentivos-para-asociaciones-publico-privadas-y-la-inversion-extranjera",
+      "unidades_clasificadas": 47,
+      "num_teoremas": 11,
+      "lineas": 1193,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 15,
+        "regla_derrotable": 4,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 21,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_InstitucionalizacionDelFestivalInternacio",
+      "slug": "ley-organica-para-la-institucionalizacion-del-festival-internacio",
+      "unidades_clasificadas": 12,
+      "num_teoremas": 7,
+      "lineas": 420,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 9,
+        "regla_derrotable": 0,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_IntegralParaPrevenirYErradicarLa",
+      "slug": "ley-organica-integral-para-prevenir-y-erradicar-la-violencia-contra-las-mujeres",
+      "unidades_clasificadas": 99,
+      "num_teoremas": 9,
+      "lineas": 1130,
+      "categorias": {
+        "definicion": 9,
+        "regla_determinista": 81,
+        "regla_derrotable": 3,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Inteligencia",
+      "slug": "ley-organica-de-inteligencia",
+      "unidades_clasificadas": 69,
+      "num_teoremas": 8,
+      "lineas": 788,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 36,
+        "regla_derrotable": 5,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 23,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_InterrupcionVoluntariaDelEmbarazoP",
+      "slug": "ley-organica-que-regula-la-interrupcion-voluntaria-del-embarazo-p",
+      "unidades_clasificadas": 77,
+      "num_teoremas": 9,
+      "lineas": 1101,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 42,
+        "regla_derrotable": 11,
+        "regla_mixta": 12,
+        "estandar_abierto": 1,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_JusticiaLaboralYReconocimientoDelTrabaj",
+      "slug": "ley-organica-para-la-justicia-laboral-y-reconocimiento-del-trabaj",
+      "unidades_clasificadas": 76,
+      "num_teoremas": 9,
+      "lineas": 1189,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 34,
+        "regla_derrotable": 10,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 29,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Juventudes",
+      "slug": "ley-organica-de-juventudes",
+      "unidades_clasificadas": 48,
+      "num_teoremas": 9,
+      "lineas": 818,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 39,
+        "regla_derrotable": 1,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_MovilidadHumana",
+      "slug": "ley-organica-de-movilidad-humana",
+      "unidades_clasificadas": 230,
+      "num_teoremas": 9,
+      "lineas": 1122,
+      "categorias": {
+        "definicion": 16,
+        "regla_determinista": 138,
+        "regla_derrotable": 21,
+        "regla_mixta": 6,
+        "estandar_abierto": 0,
+        "no_operativa": 49,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_NavegacionGestionDeLaSeguridadY",
+      "slug": "ley-organica-de-navegacion-gestion-de-la-seguridad-y-proteccion-maritima-y-fluvial-en-los-espacios-acuaticos",
+      "unidades_clasificadas": 157,
+      "num_teoremas": 9,
+      "lineas": 853,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 122,
+        "regla_derrotable": 8,
+        "regla_mixta": 5,
+        "estandar_abierto": 4,
+        "no_operativa": 11,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_OptimizacionYEficienciaDeTramitesAdmini",
+      "slug": "ley-organica-para-la-optimizacion-y-eficiencia-de-tramites-admini",
+      "unidades_clasificadas": 66,
+      "num_teoremas": 10,
+      "lineas": 1165,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 51,
+        "regla_derrotable": 9,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_OrdenamientoTerritorialUsoYGestionDe",
+      "slug": "ley-organica-de-ordenamiento-territorial-uso-y-gestion-de-suelo",
+      "unidades_clasificadas": 160,
+      "num_teoremas": 9,
+      "lineas": 1334,
+      "categorias": {
+        "definicion": 28,
+        "regla_determinista": 85,
+        "regla_derrotable": 10,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 33,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ParticipacionCiudadana",
+      "slug": "ley-organica-de-participacion-ciudadana",
+      "unidades_clasificadas": 114,
+      "num_teoremas": 12,
+      "lineas": 1646,
+      "categorias": {
+        "definicion": 9,
+        "regla_determinista": 63,
+        "regla_derrotable": 22,
+        "regla_mixta": 12,
+        "estandar_abierto": 0,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PersonalYDisciplinaDeLasFuerzas",
+      "slug": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
+      "unidades_clasificadas": 293,
+      "num_teoremas": 13,
+      "lineas": 2564,
+      "categorias": {
+        "definicion": 34,
+        "regla_determinista": 208,
+        "regla_derrotable": 20,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 28,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PersonasAdultasMayores",
+      "slug": "ley-organica-de-las-personas-adultas-mayores",
+      "unidades_clasificadas": 111,
+      "num_teoremas": 9,
+      "lineas": 1109,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 92,
+        "regla_derrotable": 3,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 13,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PersonasConDiscapacidad",
+      "slug": "ley-organica-de-las-personas-con-discapacidad",
+      "unidades_clasificadas": 158,
+      "num_teoremas": 11,
+      "lineas": 1191,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 121,
+        "regla_derrotable": 8,
+        "regla_mixta": 10,
+        "estandar_abierto": 0,
+        "no_operativa": 11,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PlanificacionYDesarrolloIntegralDeLa",
+      "slug": "ley-organica-para-la-planificacion-y-desarrollo-integral-de-la-circunscripcion-territorial-especial-amazonica",
+      "unidades_clasificadas": 120,
+      "num_teoremas": 11,
+      "lineas": 2429,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 84,
+        "regla_derrotable": 4,
+        "regla_mixta": 20,
+        "estandar_abierto": 2,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PresentacionYControlDeLasDeclaraciones",
+      "slug": "ley-para-la-presentacion-y-control-de-las-declaraciones-patrimoniales-juradas",
+      "unidades_clasificadas": 22,
+      "num_teoremas": 8,
+      "lineas": 525,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 17,
+        "regla_derrotable": 2,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PrevencionDeteccionYCombateDelDelito",
+      "slug": "ley-organica-de-prevencion-deteccion-y-combate-del-delito-de-lavado-de-activos-y-de-la-financiacion-de-otros-delitos",
+      "unidades_clasificadas": 118,
+      "num_teoremas": 13,
+      "lineas": 1943,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 78,
+        "regla_derrotable": 16,
+        "regla_mixta": 9,
+        "estandar_abierto": 0,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PrevencionIntegralDelFenomenoSocioEconomico",
+      "slug": "ley-organica-de-prevencion-integral-del-fenomeno-socio-economico",
+      "unidades_clasificadas": 83,
+      "num_teoremas": 8,
+      "lineas": 825,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 68,
+        "regla_derrotable": 3,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PrevencionYSancionDeLaViolencia",
+      "slug": "ley-organica-de-prevencion-y-sancion-de-la-violencia-en-el-deport",
+      "unidades_clasificadas": 38,
+      "num_teoremas": 7,
+      "lineas": 770,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 21,
+        "regla_derrotable": 4,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PrevenirYErradicarLaMalnutricionEn",
+      "slug": "ley-organica-para-prevenir-y-erradicar-la-malnutricion-en-el-ecuador",
+      "unidades_clasificadas": 39,
+      "num_teoremas": 7,
+      "lineas": 732,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 17,
+        "regla_derrotable": 1,
+        "regla_mixta": 10,
+        "estandar_abierto": 4,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PrimeraInfancia",
+      "slug": "ley-organica-de-la-primera-infancia",
+      "unidades_clasificadas": 35,
+      "num_teoremas": 7,
+      "lineas": 668,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 24,
+        "regla_derrotable": 2,
+        "regla_mixta": 5,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ProcuraduriaGeneralDelEstado",
+      "slug": "ley-organica-de-la-procuraduria-general-del-estado",
+      "unidades_clasificadas": 25,
+      "num_teoremas": 7,
+      "lineas": 523,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 17,
+        "regla_derrotable": 2,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_PromocionPrevencionYAtencionPsicosocialPara",
+      "slug": "ley-organica-de-promocion-prevencion-y-atencion-psicosocial-para-ninas-ninos-y-adolescentes",
+      "unidades_clasificadas": 17,
+      "num_teoremas": 7,
+      "lineas": 395,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 11,
+        "regla_derrotable": 2,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RacionalizacionReutilizacionYReduccionD",
+      "slug": "ley-organica-para-la-racionalizacion-reutilizacion-y-reduccion-d",
+      "unidades_clasificadas": 35,
+      "num_teoremas": 7,
+      "lineas": 671,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 22,
+        "regla_derrotable": 5,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReactivacionDeLaEconomiaFortalecimiento",
+      "slug": "ley-organica-para-la-reactivacion-de-la-economia-fortalecimiento",
+      "unidades_clasificadas": 47,
+      "num_teoremas": 9,
+      "lineas": 1167,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 35,
+        "regla_derrotable": 3,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReactivacionEconomicaDeLasProvinciasDe",
+      "slug": "ley-organica-para-la-reactivacion-economica-de-las-provincias-de",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 7,
+      "lineas": 470,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 11,
+        "regla_derrotable": 2,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReactivacionEconomicaVinculacionSectorProductivoEducacion",
+      "slug": "ley-organica-para-la-reactivacion-economica-vinculacion-sector-productivo-educacion",
+      "unidades_clasificadas": 38,
+      "num_teoremas": 7,
+      "lineas": 673,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 19,
+        "regla_derrotable": 6,
+        "regla_mixta": 9,
+        "estandar_abierto": 2,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReconocimientoPublicoDelEstadoEnLas",
+      "slug": "ley-de-reconocimiento-publico-del-estado-en-las-areas-cultural-c",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 7,
+      "lineas": 385,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 13,
+        "regla_derrotable": 1,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RecursosHidricosUsosYAprovechamientoDel",
+      "slug": "ley-organica-de-recursos-hidricos-usos-y-aprovechamiento-del-agua",
+      "unidades_clasificadas": 191,
+      "num_teoremas": 9,
+      "lineas": 965,
+      "categorias": {
+        "definicion": 20,
+        "regla_determinista": 122,
+        "regla_derrotable": 14,
+        "regla_mixta": 4,
+        "estandar_abierto": 4,
+        "no_operativa": 27,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RedistribucionDeLosIngresosParaEl",
+      "slug": "ley-organica-de-redistribucion-de-los-ingresos-para-el-gasto-soci",
+      "unidades_clasificadas": 11,
+      "num_teoremas": 7,
+      "lineas": 376,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 6,
+        "regla_derrotable": 0,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReestructuracionDeLasDeudasDeLa",
+      "slug": "ley-organica-para-la-reestructuracion-de-las-deudas-de-la-banca-p",
+      "unidades_clasificadas": 37,
+      "num_teoremas": 8,
+      "lineas": 851,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 32,
+        "regla_derrotable": 1,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ReformatoriaDiscriminacionPorEdadSistemaLaboral",
+      "slug": "ley-organica-reformatoria-discriminacion-por-edad-sistema-laboral",
+      "unidades_clasificadas": 19,
+      "num_teoremas": 8,
+      "lineas": 527,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 10,
+        "regla_derrotable": 2,
+        "regla_mixta": 6,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegimenDeLaSoberaniaAlimentaria",
+      "slug": "ley-organica-del-regimen-de-la-soberania-alimentaria",
+      "unidades_clasificadas": 49,
+      "num_teoremas": 9,
+      "lineas": 884,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 25,
+        "regla_derrotable": 5,
+        "regla_mixta": 10,
+        "estandar_abierto": 1,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegimenEspecialDeLaProvinciaDe",
+      "slug": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
+      "unidades_clasificadas": 144,
+      "num_teoremas": 13,
+      "lineas": 1588,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 87,
+        "regla_derrotable": 9,
+        "regla_mixta": 7,
+        "estandar_abierto": 4,
+        "no_operativa": 29,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegimenParaElDistritoMetropolitanoDe",
+      "slug": "ley-de-regimen-para-el-distrito-metropolitano-de-quito",
+      "unidades_clasificadas": 35,
+      "num_teoremas": 8,
+      "lineas": 598,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 26,
+        "regla_derrotable": 4,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegulacionContraLaCompetenciaDesleal",
+      "slug": "ley-organica-de-regulacion-contra-la-competencia-desleal",
+      "unidades_clasificadas": 81,
+      "num_teoremas": 16,
+      "lineas": 1560,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 59,
+        "regla_derrotable": 5,
+        "regla_mixta": 7,
+        "estandar_abierto": 3,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegulacionDeLosCreditosParaVivienda",
+      "slug": "ley-organica-para-la-regulacion-de-los-creditos-para-vivienda-y-vehiculos",
+      "unidades_clasificadas": 15,
+      "num_teoremas": 7,
+      "lineas": 349,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 6,
+        "regla_derrotable": 5,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegulacionYControlDelPoderDe",
+      "slug": "ley-organica-de-regulacion-y-control-del-poder-de-mercado",
+      "unidades_clasificadas": 131,
+      "num_teoremas": 9,
+      "lineas": 1432,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 82,
+        "regla_derrotable": 13,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 25,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RegulacionYControlDelTabaco",
+      "slug": "ley-organica-para-la-regulacion-y-control-del-tabaco",
+      "unidades_clasificadas": 59,
+      "num_teoremas": 7,
+      "lineas": 922,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 50,
+        "regla_derrotable": 6,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_RemisionDeInteresesMultasYRecargos",
+      "slug": "ley-organica-de-remision-de-intereses-multas-y-recargos",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 8,
+      "lineas": 589,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 7,
+        "regla_derrotable": 2,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Salud",
+      "slug": "ley-organica-de-salud",
+      "unidades_clasificadas": 275,
+      "num_teoremas": 9,
+      "lineas": 1816,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 177,
+        "regla_derrotable": 18,
+        "regla_mixta": 6,
+        "estandar_abierto": 0,
+        "no_operativa": 66,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_SaludMental",
+      "slug": "ley-organica-de-salud-mental",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 8,
+      "lineas": 989,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 83,
+        "regla_derrotable": 5,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_SanidadAgropecuaria",
+      "slug": "ley-organica-de-sanidad-agropecuaria",
+      "unidades_clasificadas": 106,
+      "num_teoremas": 8,
+      "lineas": 1035,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 83,
+        "regla_derrotable": 9,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ServicioExterior",
+      "slug": "ley-organica-del-servicio-exterior",
+      "unidades_clasificadas": 213,
+      "num_teoremas": 9,
+      "lineas": 1560,
+      "categorias": {
+        "definicion": 18,
+        "regla_determinista": 47,
+        "regla_derrotable": 17,
+        "regla_mixta": 1,
+        "estandar_abierto": 3,
+        "no_operativa": 127,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ServicioPublicoDeEnergiaElectrica",
+      "slug": "ley-organica-del-servicio-publico-de-energia-electrica",
+      "unidades_clasificadas": 128,
+      "num_teoremas": 8,
+      "lineas": 999,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 98,
+        "regla_derrotable": 14,
+        "regla_mixta": 5,
+        "estandar_abierto": 0,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_SimplificacionYProgresividadTributaria",
+      "slug": "ley-organica-de-simplificacion-y-progresividad-tributaria",
+      "unidades_clasificadas": 88,
+      "num_teoremas": 9,
+      "lineas": 1557,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 72,
+        "regla_derrotable": 8,
+        "regla_mixta": 3,
+        "estandar_abierto": 1,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_SistemaNacionalDeInfraestructuraVialDel",
+      "slug": "ley-organica-del-sistema-nacional-de-infraestructura-vial-del-tra",
+      "unidades_clasificadas": 68,
+      "num_teoremas": 8,
+      "lineas": 793,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 30,
+        "regla_derrotable": 7,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 25,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_SistemaNacionalDeSalud",
+      "slug": "ley-organica-del-sistema-nacional-de-salud",
+      "unidades_clasificadas": 36,
+      "num_teoremas": 7,
+      "lineas": 654,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 24,
+        "regla_derrotable": 1,
+        "regla_mixta": 5,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_Telecomunicaciones",
+      "slug": "ley-organica-de-telecomunicaciones",
+      "unidades_clasificadas": 174,
+      "num_teoremas": 8,
+      "lineas": 1266,
+      "categorias": {
+        "definicion": 15,
+        "regla_determinista": 112,
+        "regla_derrotable": 27,
+        "regla_mixta": 11,
+        "estandar_abierto": 3,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_TierrasRuralesYTerritoriosAncestrales",
+      "slug": "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
+      "unidades_clasificadas": 182,
+      "num_teoremas": 12,
+      "lineas": 1418,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 76,
+        "regla_derrotable": 8,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 91,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_TransformacionDigitalYAudiovisual",
+      "slug": "ley-organica-para-la-transformacion-digital-y-audiovisual",
+      "unidades_clasificadas": 129,
+      "num_teoremas": 9,
+      "lineas": 1172,
+      "categorias": {
+        "definicion": 13,
+        "regla_determinista": 84,
+        "regla_derrotable": 10,
+        "regla_mixta": 7,
+        "estandar_abierto": 1,
+        "no_operativa": 14,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_TransparenciaSocial",
+      "slug": "ley-organica-de-transparencia-social",
+      "unidades_clasificadas": 48,
+      "num_teoremas": 12,
+      "lineas": 1242,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 26,
+        "regla_derrotable": 3,
+        "regla_mixta": 10,
+        "estandar_abierto": 5,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_TransporteTerrestreTransitoYSeguridadVial",
+      "slug": "ley-organica-de-transporte-terrestre-transito-y-seguridad-vial",
+      "unidades_clasificadas": 525,
+      "num_teoremas": 14,
+      "lineas": 2181,
+      "categorias": {
+        "definicion": 32,
+        "regla_determinista": 246,
+        "regla_derrotable": 53,
+        "regla_mixta": 11,
+        "estandar_abierto": 2,
+        "no_operativa": 181,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_UsoLegitimoDeLaFuerza",
+      "slug": "ley-organica-que-regula-el-uso-legitimo-de-la-fuerza",
+      "unidades_clasificadas": 125,
+      "num_teoremas": 7,
+      "lineas": 764,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 95,
+        "regla_derrotable": 18,
+        "regla_mixta": 3,
+        "estandar_abierto": 1,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_VigilanciaYSeguridadPrivada",
+      "slug": "ley-organica-de-vigilancia-y-seguridad-privada",
+      "unidades_clasificadas": 125,
+      "num_teoremas": 7,
+      "lineas": 841,
+      "categorias": {
+        "definicion": 13,
+        "regla_determinista": 99,
+        "regla_derrotable": 5,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.LO_ViviendaDeInteresSocial",
+      "slug": "ley-organica-de-vivienda-de-interes-social",
+      "unidades_clasificadas": 84,
+      "num_teoremas": 8,
+      "lineas": 802,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 61,
+        "regla_derrotable": 5,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.PagosPlazosJustosMypes",
+      "slug": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "unidades_clasificadas": 18,
+      "num_teoremas": 14,
+      "lineas": 640,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 6,
+        "regla_derrotable": 3,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelB.SolidaridadTerremoto2016",
+      "slug": "ley-organica-de-solidaridad-por-el-terremoto-de-16-de-abril-de-2",
+      "unidades_clasificadas": 57,
+      "num_teoremas": 9,
+      "lineas": 966,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 12,
+        "regla_derrotable": 17,
+        "regla_mixta": 14,
+        "estandar_abierto": 9,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    }
+  ]
+}

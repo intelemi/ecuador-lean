@@ -14,6 +14,7 @@ import LeyesEc.Fase6
 import LeyesEc.Jerarquia
 import LeyesEc.Instituciones
 import LeyesEc.Fase7
+import LeyesEc.Fase7B
 import LeyesEc.Normativa
 import LeyesEc.Estado
 import LeyesEc.Finanzas

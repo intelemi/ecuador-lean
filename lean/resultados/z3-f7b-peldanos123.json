@@ -1,0 +1,113 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "bloque": "7B",
+  "z3_version": "5.5.0",
+  "previos_acumulados_7a": 189,
+  "total_nuevos_7b": 3,
+  "total_acumulado_7b": 192,
+  "duplicados_contra_previos": 0,
+  "falsos_positivos": 0,
+  "hallazgos_nuevos": [
+    {
+      "id": "P7B_01",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 1 (CRE Art. 118) <-> Peldano 3 (Codigo Democracia Art. 150 num. 2)",
+      "norma_a": "constitucion-de-la-republica-del-ecuador",
+      "articulo_a": "art-118",
+      "norma_b": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "articulo_b": "art-150",
+      "titulo": "Divergencia constitucional de +2 escaños legislativos (128/149 vs. 130/151) por desdoblamiento DMQ en Art. 150 CD frente a Art. 118 CRE",
+      "resultado_z3": "SAT",
+      "testigo_z3": {
+        "pichincha_total": 3089473,
+        "dmq_quito": 2679722,
+        "resto_pichincha": 409751,
+        "pichincha_cre118": 17,
+        "pichincha_cd150_dmq": 19,
+        "provinciales_cre118": 128,
+        "provinciales_cd150_dmq": 130,
+        "total_asamblea_cre118": 149,
+        "total_asamblea_cd150_dmq": 151,
+        "delta_escanos": 2
+      },
+      "nivel_verificacion": "fuente_primaria_ro_y_censo_inec_2022",
+      "cita_a": "La Función Legislativa se ejerce por la Asamblea Nacional, que se integrará por asambleístas elegidos para un periodo de cuatro años.  La Asamblea Nacional es unicameral y tendrá su sede en Quito. Excepcionalmente podrá reunirse en cualquier parte del territor",
+      "cita_b": "La Asamblea Nacional se integrará por Asambleístas electos de la siguiente manera:  1. Quince asambleístas elegidos en circunscripción nacional;  2. Dos asambleístas elegidos por cada provincia o distrito metropolitano, y uno más por cada doscientos mil habita"
+    },
+    {
+      "id": "P7B_02",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 3 interno (Ley Organica Pagos en Plazos Justos MYPES Arts. 4-5 vs. Art. 8)",
+      "norma_a": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "articulo_a": "art-4",
+      "norma_b": "ley-organica-de-pagos-en-plazos-justos-primero-las-mypes",
+      "articulo_b": "art-8",
+      "titulo": "Contradicción interna sobre inicio de intereses moratorios MYPES: Art. 4/5 exige vencimiento del plazo (30/45d) mientras Art. 8 los devenga desde emisión de factura (>=30 días antes de existir mora)",
+      "resultado_z3": "SAT (testigo) + UNSAT (universal brecha >= 30d)",
+      "testigo_z3": {
+        "anio": 2,
+        "dia_factura": 0,
+        "inicio_intereses_art8": 0,
+        "vencimiento_art4": 30,
+        "brecha_dias_intereses_pre_mora": 30
+      },
+      "nivel_verificacion": "fuente_primaria_ro_194_4s",
+      "cita_a": "El plazo para pagar a las micro y pequeñas empresas y a las organizaciones que integran la economía popular y solidaria y de la agricultura  | Sin perjuicio de lo dispuesto en las normas generales, cuando el contratante incurra en mora por el vencimiento del plaz",
+      "cita_b": "El proceso judicial para el cobro de la indemnización se ajustará a las disposiciones establecidas en el Código Orgánico General de Procesos, el Código Civil y Código de Comercio. En todos los casos se cargarán los costos por judicializar la deuda en beneficio"
+    },
+    {
+      "id": "P7B_03",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 2 (Decision 578 CAN Art. 3) <-> Regimen interno renta mundial (LRTI Art. 2 / Leyes tributarias)",
+      "norma_a": "can-decision-578-doble-tributacion",
+      "articulo_a": "art-3",
+      "norma_b": "ley-de-regimen-tributario-interno",
+      "articulo_b": "art-2",
+      "titulo": "Desplazamiento supranacional Decisión 578 CAN Art. 3 (exención por fuente exclusiva) frente a LRTI Art. 2 (renta mundial) y Art. 49 (método de crédito tributario con cláusula general 'Sin perjuicio de convenios')",
+      "resultado_z3": "SAT",
+      "testigo_z3": {
+        "pais_fuente_can": "Colombia",
+        "pais_domicilio": "Ecuador",
+        "renta_usd": 1,
+        "gravable_norma_interna_literal": true,
+        "gravable_decision_578_can": false,
+        "resolucion_art425_y_tjcan": "Desplazamiento supranacional sin derogacion (exoneracion Art. 3 D578 sustituye gravamen Art. 2 y credito tributario Art. 49 LRTI)"
+      },
+      "nivel_verificacion": "fuente_supranacional_goac_1063_y_ro",
+      "cita_a": "Decisión 578 CAN Art. 3: las rentas de cualquier naturaleza solo serán gravables en el País Miembro en el que tales rentas tengan su fuente productora.",
+      "cita_b": "Para efectos de este impuesto se considera renta: 1.- Los ingresos de fuente ecuatoriana obtenidos a título gratuito o a título oneroso provenientes del trabajo, del capital o de ambas fuentes, consistentes en dinero, es | Art. 49 LRTI: Sin perjuicio de lo establecido en convenios internacionales, las personas naturales residentes en el país y las sociedades nacionales que perciban ingresos en "
+    }
+  ],
+  "verificacion_cc_moduladas": [
+    {
+      "sentencia": "61-21-IN/23",
+      "propiedad": "post_20240601_sin_ordenanza_invalido",
+      "resultado_z3": "UNSAT"
+    },
+    {
+      "sentencia": "61-21-IN/23",
+      "propiedad": "ventana_diferida_6m_eficacia_provisional",
+      "resultado_z3": "SAT"
+    },
+    {
+      "sentencia": "10-18-CN/19 + 11-18-CN/19",
+      "propiedad": "exigible_desde_20190708_sin_reforma_previa",
+      "resultado_z3": "UNSAT"
+    }
+  ],
+  "propiedades_limpias_inter_peldano": [
+    {
+      "propiedad": "COESC Art. 291 == Decisión 486 CAN Art. 50 == ADPIC Art. 33 (20 años)",
+      "resultado_z3": "UNSAT"
+    },
+    {
+      "propiedad": "COIP Art. 529 == CRE Art. 77 == CADH Art. 7.5 (24h control judicial)",
+      "resultado_z3": "UNSAT"
+    }
+  ],
+  "estado": "VERDE"
+}
