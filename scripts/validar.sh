@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Validación global autocontenida del monorepo `intelemi/leyes-ecuador`.
+# Validación global autocontenida del monorepo `intelemi/leyes-ec`.
 # Verifica integridad SHA-256 del corpus (420 leyes + 16 reglamentos), higiene estricta,
 # manifiesto oficial, reglas, auditoría Z3 187/187 en vivo, pruebas Python (-O) y Lean 4.36.0.
 #

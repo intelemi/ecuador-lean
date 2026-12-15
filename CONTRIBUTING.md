@@ -1,4 +1,4 @@
-# Cómo contribuir a `intelemi/leyes-ecuador`
+# Cómo contribuir a `intelemi/leyes-ec`
 
 ¡Las contribuciones de juristas, investigadores y desarrolladores son bienvenidas!
 

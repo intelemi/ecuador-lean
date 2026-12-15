@@ -62,8 +62,8 @@ class TestManifiestoYVerificadorOficial(unittest.TestCase):
 
         sha = "a" * 64
         self.assertEqual(
-            vfo.construir_url_mirror("https://r2.intelemi.com/leyes-ecuador/", sha),
-            f"https://r2.intelemi.com/leyes-ecuador/sha256/{sha}.pdf",
+            vfo.construir_url_mirror("https://fuentes.intelemi.com/leyes-ec/", sha),
+            f"https://fuentes.intelemi.com/leyes-ec/sha256/{sha}.pdf",
         )
 
     def test_pdf_local_y_rechazo_marca_comercial(self):

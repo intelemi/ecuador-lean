@@ -15,7 +15,7 @@ Comprobaciones aplicadas a cada PDF:
 
 Uso:
   python3 -O scripts/verificar_fuentes_oficiales.py --fuente oficial --hallazgo R03
-  python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://mirror.ejemplo.org --hallazgo R03
+  python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://fuentes.intelemi.com/leyes-ec --hallazgo R03
   python3 -O scripts/verificar_fuentes_oficiales.py --cache-dir ./cache-pdfs --hallazgo R03
   python3 -O scripts/verificar_fuentes_oficiales.py --pdf-local ./ro-facsimil.pdf --hallazgo R01
 """
@@ -176,7 +176,7 @@ def descargar_pdf(url: str, destino: pathlib.Path, timeout: int = 45) -> pathlib
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "intelemi-leyes-ecuador-verificador/1.0 (+https://github.com/intelemi/leyes-ecuador)",
+            "User-Agent": "intelemi-leyes-ec-verificador/1.0 (+https://github.com/intelemi/leyes-ec)",
             "Accept": "application/pdf,*/*;q=0.8",
         },
     )
@@ -356,7 +356,7 @@ def main() -> int:
     ap.add_argument(
         "--mirror-url",
         default="",
-        help="URL base de un mirror por SHA-256 (p. ej. Cloudflare R2: <URL_BASE>/sha256/<sha256>.pdf).",
+        help="URL base de un mirror por SHA-256 (p. ej. https://fuentes.intelemi.com/leyes-ec -> <URL_BASE>/sha256/<sha256>.pdf).",
     )
     ap.add_argument(
         "--cache-dir",

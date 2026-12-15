@@ -72,8 +72,8 @@ bash scripts/validar.sh --completo
 # Verificar un hallazgo concreto descargando desde fuentes oficiales del Ecuador
 python3 -O scripts/verificar_fuentes_oficiales.py --fuente oficial --hallazgo R03 --cache-dir .cache-pdfs
 
-# Verificar usando un mirror compatible por SHA-256 (<URL_BASE>/sha256/<sha256>.pdf, p. ej. Cloudflare R2)
-python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://mirror.ejemplo.org --hallazgo R03
+# Verificar usando el mirror por SHA-256 en Cloudflare R2 (<URL_BASE>/sha256/<sha256>.pdf)
+python3 -O scripts/verificar_fuentes_oficiales.py --mirror-url https://fuentes.intelemi.com/leyes-ec --hallazgo R03
 
 # Contrastar localmente un facsímil del Registro Oficial para cualquiera de los 123 issues pendientes
 python3 -O scripts/verificar_fuentes_oficiales.py --pdf-local ./ro-facsimil.pdf --hallazgo R01

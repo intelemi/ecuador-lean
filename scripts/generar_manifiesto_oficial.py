@@ -266,6 +266,7 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
             "La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial. "
             "Este manifiesto consolida exclusivamente URLs oficiales verificadas y huellas SHA-256."
         ),
+        "mirror_url_default": "https://fuentes.intelemi.com/leyes-ec",
         "mirror_layout": "{mirror_url}/sha256/{sha256}.pdf",
         "resumen": {
             "fuentes_auditoria_ro_total": len(fuentes_auditoria),
