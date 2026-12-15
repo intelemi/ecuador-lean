@@ -1,4 +1,6 @@
 import LeyesEc.Instituciones
+import LeyesEc.Estado.GrafoEstatal
+import LeyesEc.Estado.PilotoSantoDomingo
 
 /-!
 # LeyesEc.Estado — Pilar 2 de Gobierno Completo (`Estado/`)

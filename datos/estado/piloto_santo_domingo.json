@@ -1,0 +1,1802 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.estado.piloto_santo_domingo.v1",
+    "provincia_dpa": "23",
+    "provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+    "tiempo_validez": {
+      "desde": "2026-08-31",
+      "hasta": null
+    },
+    "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+    "fuentes_oficiales": [
+      "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip",
+      "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx",
+      "https://www.gob.ec/api/v1/instituciones"
+    ],
+    "resumen_conteos": {
+      "total_entidades_activas_territorio": 52,
+      "gad_provincial": 1,
+      "gads_municipales_y_adscritas": 8,
+      "gads_parroquiales_y_conagopare": 11,
+      "empresas_publicas_gad": 8,
+      "desconcentraciones_nacionales_y_ies_iess": 24,
+      "cantones_inec": 2,
+      "parroquias_codigos_inec": 12,
+      "parroquias_rurales_inec": 10,
+      "parroquias_urbanas_inec": 7
+    }
+  },
+  "dpa_territorial": {
+    "provincia": [
+      {
+        "dpa_provincia": "23",
+        "nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "es_zona_en_estudio": false,
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      }
+    ],
+    "cantones": [
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "nombre": "SANTO DOMINGO",
+        "es_zona_en_estudio": false,
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2302",
+        "nombre": "LA CONCORDIA",
+        "es_zona_en_estudio": false,
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      }
+    ],
+    "parroquias": [
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230150",
+        "nombre": "SANTO DOMINGO DE LOS COLORADOS",
+        "tipo": "CABECERA_CANTONAL_URBANA",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230151",
+        "nombre": "ALLURIQUÍN",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230152",
+        "nombre": "PUERTO LIMÓN",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230153",
+        "nombre": "LUZ DE AMÉRICA",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230154",
+        "nombre": "SAN JACINTO DEL BÚA",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230155",
+        "nombre": "VALLE HERMOSO",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230156",
+        "nombre": "EL ESFUERZO",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2301",
+        "canton": "SANTO DOMINGO",
+        "dpa_parroquia": "230157",
+        "nombre": "SANTA MARÍA DEL TOACHI",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2302",
+        "canton": "LA CONCORDIA",
+        "dpa_parroquia": "230250",
+        "nombre": "LA CONCORDIA",
+        "tipo": "CABECERA_CANTONAL_URBANA",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2302",
+        "canton": "LA CONCORDIA",
+        "dpa_parroquia": "230251",
+        "nombre": "MONTERREY",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2302",
+        "canton": "LA CONCORDIA",
+        "dpa_parroquia": "230252",
+        "nombre": "LA VILLEGAS",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+        "dpa_canton": "2302",
+        "canton": "LA CONCORDIA",
+        "dpa_parroquia": "230253",
+        "nombre": "PLAN PILOTO",
+        "tipo": "RURAL",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      }
+    ],
+    "parroquias_urbanas": [
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230101",
+        "nombre": "ABRAHAM CALAZACÓN",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230102",
+        "nombre": "BOMBOLÍ",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230103",
+        "nombre": "CHIGUILPE",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230104",
+        "nombre": "RÍO TOACHI",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230105",
+        "nombre": "RÍO VERDE",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230106",
+        "nombre": "SANTO DOMINGO DE LOS COLORADOS",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      },
+      {
+        "dpa_provincia": "23",
+        "dpa_canton": "2301",
+        "dpa_parroquia": "230150",
+        "dpa_parroquia_urbana": "230107",
+        "nombre": "ZARACAY",
+        "tiempo_validez": {
+          "desde": "2026-01-01",
+          "hasta": null
+        },
+        "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+        "fuente_oficial": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Cartografia/Clasificador_Geografico/CLASIFICADOR_GEOGRAFICO_2026.zip"
+      }
+    ]
+  },
+  "portales_oficiales": [
+    {
+      "entidad": "GAD Municipal de Santo Domingo",
+      "url": "https://www.santodomingo.gob.ec/",
+      "nota_conectividad": "ConnectTimeout desde red exterior fuera de Ecuador (probable geo-bloqueo exterior Ecuador)"
+    },
+    {
+      "entidad": "GAD Provincial de Santo Domingo de los Tsáchilas",
+      "url": "https://gptsachila.gob.ec/",
+      "transparencia": "https://gptsachila.gob.ec/ley-de-transparencia/",
+      "http_status": 200
+    },
+    {
+      "entidad": "EPMAPA-SD",
+      "url": "https://epmapasd.gob.ec/",
+      "transparencia": "https://epmapasd.gob.ec/?page_id=944",
+      "pnt_dpe_id": 1220,
+      "http_status": 200
+    },
+    {
+      "entidad": "EPMT-SD",
+      "url": "https://www.epmtsd.gob.ec/",
+      "transparencia": "https://www.epmtsd.gob.ec/lotaip/",
+      "pnt_dpe_id": 1390,
+      "http_status": 200
+    },
+    {
+      "entidad": "EP-CONST",
+      "url": "https://epconst.gob.ec/",
+      "transparencia": "https://epconst.gob.ec/transparencia-ano-2026/",
+      "pnt_dpe_id": 1577,
+      "http_status": 200
+    }
+  ],
+  "matriz_competencias_territoriales": {
+    "uso_y_gestion_suelo": {
+      "titular_exclusivo": "GAD Municipal de Santo Domingo (2301) y GAD Municipal de La Concordia (2302)",
+      "base_legal": "CRE Art. 264 núm. 1 y 2; COOTAD Art. 55 lit. a) y b); LOOTUGS",
+      "entidades_operativas": [
+        "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOMINGO",
+        "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON LA CONCORDIA",
+        "EMPRESA PUBLICA MUNICIPAL REGISTRO DE LA PROPIEDAD DEL CANTON SANTO DOMINGO"
+      ]
+    },
+    "vialidad": {
+      "red_vial_estatal": "Ministerio de Infraestructura y Tecnología (MIT, ex MTOP) — Dirección Distrital 23D01 Santo Domingo",
+      "vialidad_provincial_rural": "GAD Provincial de Santo Domingo de los Tsáchilas + EP Santo Domingo Construye",
+      "vialidad_urbana": "GAD Municipal de Santo Domingo + EP-CONST + GAD Municipal de La Concordia",
+      "base_legal": "CRE Art. 261 núm. 10, Art. 263 núm. 2, Art. 264 núm. 3; COOTAD Arts. 42, 55, 129"
+    },
+    "servicios_publicos_agua_saneamiento_movilidad": {
+      "agua_potable_y_alcantarillado": "EPMAPA-SD (RUC 2360001250001) — competencia exclusiva municipal CRE Art. 264 núm. 4",
+      "transito_transporte_y_terminales": "EPMT-SD (RUC 2360005400001) — competencia exclusiva municipal CRE Art. 264 núm. 6",
+      "obra_publica_y_aseo": "EP-CONST (RUC 2360007880001)",
+      "mancomunidad_residuos_o_servicios": "EP Trópico Húmedo (Santo Domingo, La Concordia y El Carmen — RUC 2360007610001)",
+      "rastro_y_plazas_ganado": "EPM Rastro y Plazas de Ganado de Santo Domingo (RUC 2360003970001)",
+      "salud_y_educacion_desconcentrada": "MSP (Dirección Provincial + Hospital Dr. Gustavo Domínguez + Hospital General SD), IESS (Hospital del Día + Hospital General SD), MINEDUC (Distritos 23D01, 23D02, 23D03)"
+    }
+  },
+  "anomalias_registrales_santo_domingo": [
+    {
+      "entidad_id_mef": "122-795-0",
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON LA CONCORDIA",
+      "ruc": "0860040700001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    },
+    {
+      "entidad_id_mef": "122-795-1",
+      "nombre": "CONCEJO CANTONAL PARA LA PROTECCION DE DERECHOS DE LA CONCORDIA",
+      "ruc": "2360002810001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    },
+    {
+      "entidad_id_mef": "122-795-33",
+      "nombre": "CUERPO DE BOMBEROS DE LA CONCORDIA",
+      "ruc": "1768112930001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    },
+    {
+      "entidad_id_mef": "123-998-977",
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL DE LA VILLEGAS",
+      "ruc": "2360006800001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    },
+    {
+      "entidad_id_mef": "123-998-978",
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL PLAN PILOTO",
+      "ruc": "2360007020001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    },
+    {
+      "entidad_id_mef": "123-998-979",
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL DE MONTERREY",
+      "ruc": "2360006990001",
+      "codigo_mef": {
+        "provincia": "08",
+        "canton": "0808"
+      },
+      "codigo_inec_vigente": {
+        "provincia": "23",
+        "canton": "2302"
+      },
+      "detalle": "MEF eSIGEF (agosto 2026) mantiene a La Concordia y sus parroquias con código 08/0808 (Esmeraldas), pese a su pertenencia legal a Santo Domingo de los Tsáchilas (INEC 23/2302) desde Ley Reformatoria 2013."
+    }
+  ],
+  "gad_provincial": [
+    {
+      "id_mef": "121-0981-0000",
+      "sector_codigo": 121,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PROVINCIALES",
+      "udaf_codigo": 981,
+      "eod_codigo": 0,
+      "es_entidad_padre_udaf": true,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PROVINCIAL DE SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768139620001",
+      "funcion_o_nivel": "GAD_PROVINCIAL",
+      "subtipo": "GAD_PROVINCIAL_PREFECTURA",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": null,
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": null,
+      "dpa_canton_nombre": null,
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    }
+  ],
+  "gads_municipales_y_adscritas": [
+    {
+      "id_mef": "122-0795-0000",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 795,
+      "eod_codigo": 0,
+      "es_entidad_padre_udaf": true,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON LA CONCORDIA",
+      "ruc": "0860040700001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "GAD_MUNICIPAL",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0795-0001",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 795,
+      "eod_codigo": 1,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CONCEJO CANTONAL PARA LA PROTECCION DE DERECHOS DE LA CONCORDIA",
+      "ruc": "2360002810001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "CONSEJO_PROTECCION_DERECHOS",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0795-0033",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 795,
+      "eod_codigo": 33,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CUERPO DE BOMBEROS DE LA CONCORDIA",
+      "ruc": "1768112930001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "CUERPO_DE_BOMBEROS",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0931-0000",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 931,
+      "eod_codigo": 0,
+      "es_entidad_padre_udaf": true,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOMINGO",
+      "ruc": "1760004060001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "GAD_MUNICIPAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0931-0002",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 931,
+      "eod_codigo": 2,
+      "es_entidad_padre_udaf": false,
+      "nombre": "PATRONATO MUNICIPAL DE INCLUSION SOCIAL DEL GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOM",
+      "ruc": "1768116840001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "ENTIDAD_ADSCRITA_GAD_MUNICIPAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0931-0003",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 931,
+      "eod_codigo": 3,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CONSEJO CANTONAL PARA LA PROTECCION DE DERECHOS DE SANTO DOMINGO",
+      "ruc": "2360006640001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "CONSEJO_PROTECCION_DERECHOS",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0931-0006",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 931,
+      "eod_codigo": 6,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CUERPO DE BOMBEROS DEL GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOMINGO",
+      "ruc": "2360003540001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "CUERPO_DE_BOMBEROS",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "122-0931-0007",
+      "sector_codigo": 122,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS MUNICIPALES",
+      "udaf_codigo": 931,
+      "eod_codigo": 7,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CONSEJO DE SEGURIDAD CIUDADANA MUNICIPAL",
+      "ruc": "1790819469001",
+      "funcion_o_nivel": "GAD_MUNICIPAL",
+      "subtipo": "ENTIDAD_ADSCRITA_GAD_MUNICIPAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    }
+  ],
+  "gads_parroquiales": [
+    {
+      "id_mef": "123-0988-0025",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 988,
+      "eod_codigo": 25,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CONAGOPARE - SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "2360003700001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "CONAGOPARE",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": "Otras Entidades de los Gobiernos Autónomos Descentralizados",
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0798",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 798,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL ALLURIQUIN",
+      "ruc": "1768117060001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0799",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 799,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL DE PUERTO LIMON",
+      "ruc": "1768048310001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0800",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 800,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL LUZ DE AMERICA",
+      "ruc": "1768125750001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0801",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 801,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL SAN JACINTO DEL BUA",
+      "ruc": "1768125670001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0802",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 802,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL VALLE HERMOSO",
+      "ruc": "1768120600001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0803",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 803,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL EL ESFUERZO",
+      "ruc": "1768113820001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0958",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 958,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL DE SANTA MARIA DEL TOACHI",
+      "ruc": "1768114040001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0977",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 977,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL DE LA VILLEGAS",
+      "ruc": "2360006800001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0978",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 978,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL PLAN PILOTO",
+      "ruc": "2360007020001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "123-0998-0979",
+      "sector_codigo": 123,
+      "sector_descripcion": "GOBIERNOS AUTONOMOS DESCENTRALIZADOS PARROQUIALES",
+      "udaf_codigo": 998,
+      "eod_codigo": 979,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBIERNO AUTONOMO DESCENTRALIZADO PARROQUIAL RURAL DE MONTERREY",
+      "ruc": "2360006990001",
+      "funcion_o_nivel": "GAD_PARROQUIAL_RURAL",
+      "subtipo": "GAD_PARROQUIAL_RURAL",
+      "dpa_provincia_mef": "08",
+      "dpa_canton_mef": "0808",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2302",
+      "dpa_canton_nombre": "LA CONCORDIA",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    }
+  ],
+  "empresas_publicas_gad": [
+    {
+      "id_mef": "212-0993-0228",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 228,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA MUNICIPAL REGISTRO DE LA PROPIEDAD DEL CANTON SANTO DOMINGO",
+      "ruc": "2360007530001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0268",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 268,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA MUNICIPAL DE TRANSPORTE TERRESTRE TRANSITO SEGURIDAD VIAL Y TERMINALES TERRESTRES DE SANTO DOMINGO EPMT SD",
+      "ruc": "2360005400001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0317",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 317,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA MUNICIPAL DE RASTRO Y PLAZAS DE GANADO DE SANTO DOMINGO",
+      "ruc": "2360003970001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0574",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 574,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO DE SANTO DOMINGO EP",
+      "ruc": "2360001250001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0579",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 579,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA DE SERVICIOS INTEGRALES EPSILACO EP",
+      "ruc": "2390008001001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0742",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 742,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA MANCOMUNADA DE LOS GADs MUNICIPALES SANTO DOMINGO LA CONCORDIA Y EL CARMEN EP TROPICO HUMEDO",
+      "ruc": "2360007610001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0768",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 768,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA PROVINCIAL SANTO DOMINGO CONSTRUYE EP",
+      "ruc": "2360004350001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": null,
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": null,
+      "dpa_canton_nombre": null,
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "212-0993-0963",
+      "sector_codigo": 212,
+      "sector_descripcion": "EMPRESAS PUBLICAS DE LOS GOBIERNOS AUTONOMOS DESCENTRALIZADOS",
+      "udaf_codigo": 993,
+      "eod_codigo": 963,
+      "es_entidad_padre_udaf": false,
+      "nombre": "EMPRESA PUBLICA DE OBRAS PUBLICAS VIALIDAD VIVIENDA SEGURIDAD CIUDADANA Y DE ASEO DE SANTO DOMINGO EP-CONST",
+      "ruc": "2360007880001",
+      "funcion_o_nivel": "EMPRESA_PUBLICA_GAD_LOEP",
+      "subtipo": "EMPRESA_PUBLICA_GAD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    }
+  ],
+  "desconcentraciones_nacionales": [
+    {
+      "id_mef": "111-0010-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 10,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION PROVINCIAL DEL CONSEJO DE LA JUDICATURA DE SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "2360001680001",
+      "funcion_o_nivel": "FUNCION_JUDICIAL",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0050-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 50,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "GOBERNACION DE SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768138490001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": null,
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": null,
+      "dpa_canton_nombre": null,
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0052-0011",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 52,
+      "eod_codigo": 11,
+      "es_entidad_padre_udaf": false,
+      "nombre": "COMANDO PROVINCIAL SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768063620001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0070-1049",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 70,
+      "eod_codigo": 1049,
+      "es_entidad_padre_udaf": false,
+      "nombre": "BATALLON DE INGENIEROS No. 67 MONTUFAR",
+      "ruc": "1768021110001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0130-0027",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 130,
+      "eod_codigo": 27,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D01 - PARROQUIAS URBANAS RIO VERDE A CHIGUILPE Y PARROQUIAS RURALES ALLURIQUIN A PERIFERIA- MDEP",
+      "ruc": "1768148020001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0140-6678",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 140,
+      "eod_codigo": 6678,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D01 PARROQUIAS URBANAS RIO VERDE A CHIGUILPE Y PARROQUIAS RURALES ALLURIQUIN A PERIFERIA - EDUCACION",
+      "ruc": "1360078150001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0140-6679",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 140,
+      "eod_codigo": 6679,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D02 PARROQUIAS URBANAS ABRAHAM CALAZACON BOMBOLI Y PARROQUIAS RURALES SAN JACINTO DEL BUA A PERIFERIA 2 - EDUCACION",
+      "ruc": "1360077180001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0140-6680",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 140,
+      "eod_codigo": 6680,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D03 LA CONCORDIA - EDUCACION",
+      "ruc": "1360078740001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0250-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 250,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CASA DE LA CULTURA ECUATORIANA NUCLEO PROVINCIAL DE SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768080120001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0280-4410",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 280,
+      "eod_codigo": 4410,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL-23D01-PARROQUIAS URBANAS(RIO VERDE a CHIGUILPE) Y PARROQUIAS RURALES (ALLURIQUIN a PERIFERIA)-MIES",
+      "ruc": "2360002570001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0315-0046",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 315,
+      "eod_codigo": 46,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION PROVINCIAL DE SANTO DOMINGO - MINISTERIO DE TRABAJO Y DESARROLLO HUMANO",
+      "ruc": "2360002570001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0320-1428",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 320,
+      "eod_codigo": 1428,
+      "es_entidad_padre_udaf": false,
+      "nombre": "HOSPITAL DR. GUSTAVO DOMINGUEZ Z.",
+      "ruc": "1768034870001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0320-1447",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 320,
+      "eod_codigo": 1447,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION PROVINCIAL DE SALUD DE SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768042890001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0320-1605",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 320,
+      "eod_codigo": 1605,
+      "es_entidad_padre_udaf": false,
+      "nombre": "HOSPITAL GENERAL SANTO DOMINGO",
+      "ruc": "2360005160001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0360-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 360,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D01 - PARROQUIAS URBANAS RIO VERDE A CHIGUILPE Y PARROQUIAS RURALES ALLURIQUIN A PERIFERIA- MAG",
+      "ruc": "1768148020001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0390-0003",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 390,
+      "eod_codigo": 3,
+      "es_entidad_padre_udaf": false,
+      "nombre": "ESTACION EXPERIMENTAL SANTO DOMINGO",
+      "ruc": "1768043000001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0511-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 511,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "REGISTRO MERCANTIL DEL CANTON SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "2360002300001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0520-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 520,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "DIRECCION DISTRITAL 23D01_PARROQUIAS URBANAS RIO VERDE A CHIGUILPE Y PARROQUIAS RURALES ALLURIQUIN A PERIFERIA_SANTO DOMINGO DE LOS TSACHILAS_MIT",
+      "ruc": "2360000790001",
+      "funcion_o_nivel": "FUNCION_EJECUTIVA",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0580-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 580,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "CONSEJO NACIONAL ELECTORAL DELEGACION PROVINCIAL DE SANTO DOMINIGO DE LOS TSACHILAS",
+      "ruc": "1768138300001",
+      "funcion_o_nivel": "FUNCION_ELECTORAL",
+      "subtipo": "DESCONCENTRADA_ADSCRITA",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "111-0598-0023",
+      "sector_codigo": 111,
+      "sector_descripcion": "ADMINISTRACION DEL ESTADO",
+      "udaf_codigo": 598,
+      "eod_codigo": 23,
+      "es_entidad_padre_udaf": false,
+      "nombre": "FISCALIA DE SANTO DOMINGO TSACHILLAS",
+      "ruc": "1768140980001",
+      "funcion_o_nivel": "FUNCION_JUDICIAL",
+      "subtipo": "ENTIDAD_OPERATIVA_DESCONCENTRADA_EOD",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "112-0189-0002",
+      "sector_codigo": 112,
+      "sector_descripcion": "ENTIDADES DE EDUCACION SUPERIOR",
+      "udaf_codigo": 189,
+      "eod_codigo": 2,
+      "es_entidad_padre_udaf": false,
+      "nombre": "UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE EXTENSION SANTO DOMINGO DE LOS TSACHILAS",
+      "ruc": "1768129660001",
+      "funcion_o_nivel": "EDUCACION_SUPERIOR_PUBLICA",
+      "subtipo": "UNIVERSIDAD_O_ESCUELA_POLITECNICA",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "112-0362-9999",
+      "sector_codigo": 112,
+      "sector_descripcion": "ENTIDADES DE EDUCACION SUPERIOR",
+      "udaf_codigo": 362,
+      "eod_codigo": 9999,
+      "es_entidad_padre_udaf": false,
+      "nombre": "UNIVERSIDAD PUBLICA DE SANTO DOMINGO DE LOS TSACHILAS - PLANTA CENTRAL",
+      "ruc": "2390008311001",
+      "funcion_o_nivel": "EDUCACION_SUPERIOR_PUBLICA",
+      "subtipo": "UNIVERSIDAD_O_ESCUELA_POLITECNICA",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "113-0506-0000",
+      "sector_codigo": 113,
+      "sector_descripcion": "ENTIDADES DE SEGURIDAD SOCIAL",
+      "udaf_codigo": 506,
+      "eod_codigo": 0,
+      "es_entidad_padre_udaf": true,
+      "nombre": "CENTRO CLINICO QUIRURGICO AMBULATORIO HOSPITAL DEL DIA SANTO DOMINGO",
+      "ruc": "1768113660001",
+      "funcion_o_nivel": "SEGURIDAD_SOCIAL",
+      "subtipo": "SEGURIDAD_SOCIAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    },
+    {
+      "id_mef": "113-0507-0000",
+      "sector_codigo": 113,
+      "sector_descripcion": "ENTIDADES DE SEGURIDAD SOCIAL",
+      "udaf_codigo": 507,
+      "eod_codigo": 0,
+      "es_entidad_padre_udaf": true,
+      "nombre": "HOSPITAL GENERAL - SANTO DOMINGO",
+      "ruc": "2360006130001",
+      "funcion_o_nivel": "SEGURIDAD_SOCIAL",
+      "subtipo": "SEGURIDAD_SOCIAL",
+      "dpa_provincia_mef": "23",
+      "dpa_canton_mef": "2301",
+      "dpa_provincia_inec": "23",
+      "dpa_provincia_nombre": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "dpa_canton_inec": "2301",
+      "dpa_canton_nombre": "SANTO DOMINGO",
+      "observaciones_mef": null,
+      "tiempo_validez": {
+        "desde": "2026-08-31",
+        "hasta": null
+      },
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "fuente_oficial": "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/10/Catalogo_instituciones_al_31_de_agosto_2026_publicar.xlsx"
+    }
+  ]
+}

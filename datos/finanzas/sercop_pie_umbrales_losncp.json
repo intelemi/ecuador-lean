@@ -1,0 +1,82 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.finanzas.sercop_pie_umbrales_losncp.v1",
+    "entidad_fuente": "MEF (Proforma PGE 2026 CAIF) + SERCOP / LOSNCP",
+    "url_oficial_pie_2026": "https://www.economicoproductivo.gob.ec/wp-content/uploads/2025/10/CUENTA-AHORRO-INVERSION-FINANCIAMIENTO.pdf",
+    "tiempo_validez": {
+      "desde": "2026-01-01",
+      "hasta": "2026-12-31"
+    },
+    "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+    "base_legal": "LOSNCP Arts. 47, 48, 50, 101 y Disposición General Tercera (reforma integral R.O. 140 4S, 07-10-2025: ínfima cuantía fija USD 10.000) y régimen histórico por coeficientes PIE (ex-Arts. 47, 48, 50, 51, 52.1, 87)",
+    "nota_reforma_2025_2026": "El PIE 2026 de USD 46.255.572.824,33 está verificado directamente en la Cuenta Ahorro-Inversión-Financiamiento de la Proforma PGE 2026 del MEF. Con la reforma integral 2025-2026 a la LOSNCP (R.O. 140 4S, 07-10-2025), la ínfima cuantía pasó a techo fijo USD 10.000 (Art. 50) y parte de Menor Cuantía y Cotización migró hacia SIE/Licitación (confirmado empíricamente en el bulk OCDS 2026: Licitación=9.532 vs Cotización=113)."
+  },
+  "ejercicios": {
+    "2025": {
+      "pie_usd": 36063017083.08,
+      "bienes_y_servicios_normalizados": {
+        "infima_cuantia_coef_0_0000002": 7212.6,
+        "infima_cuantia_techo_reforma_rlosncp_usd": 10000.0,
+        "subasta_inversa_electronica_desde_coef": 7212.6,
+        "catalogo_electronico": "Sin límite de monto (obligatorio si consta en catálogo)"
+      },
+      "bienes_y_servicios_no_normalizados": {
+        "menor_cuantia_hasta_coef_0_000002": 72126.03,
+        "cotizacion_desde": 72126.03,
+        "cotizacion_hasta_coef_0_000015": 540945.26,
+        "licitacion_mayor_a_coef_0_000015": 540945.26
+      },
+      "obras": {
+        "menor_cuantia_hasta_coef_0_000007": 252441.12,
+        "cotizacion_desde": 252441.12,
+        "cotizacion_hasta_coef_0_00003": 1081890.51,
+        "licitacion_mayor_a_coef_0_00003": 1081890.51,
+        "contratacion_integral_precio_fijo_mayor_a_coef_0_000007": 252441.12
+      },
+      "consultoria": {
+        "contratacion_directa_hasta_coef_0_000002": 72126.03,
+        "lista_corta_hasta_coef_0_000015": 540945.26,
+        "concurso_publico_mayor_o_igual_coef_0_000015": 540945.26
+      },
+      "contratos_complementarios_techos_losncp_art_87": {
+        "servicios_y_obras_ordinario_pct": 8.0,
+        "causas_imprevistas_o_tecnicas_pct": 15.0,
+        "excepcion_previo_informe_cge_obras_historica_pct": 35.0,
+        "consultoria_hasta_pct": 15.0
+      }
+    },
+    "2026": {
+      "pie_usd": 46255572824.33,
+      "bienes_y_servicios_normalizados": {
+        "infima_cuantia_coef_0_0000002": 9251.11,
+        "infima_cuantia_techo_reforma_rlosncp_usd": 10000.0,
+        "subasta_inversa_electronica_desde_coef": 9251.11,
+        "catalogo_electronico": "Sin límite de monto (obligatorio si consta en catálogo)"
+      },
+      "bienes_y_servicios_no_normalizados": {
+        "menor_cuantia_hasta_coef_0_000002": 92511.15,
+        "cotizacion_desde": 92511.15,
+        "cotizacion_hasta_coef_0_000015": 693833.59,
+        "licitacion_mayor_a_coef_0_000015": 693833.59
+      },
+      "obras": {
+        "menor_cuantia_hasta_coef_0_000007": 323789.01,
+        "cotizacion_desde": 323789.01,
+        "cotizacion_hasta_coef_0_00003": 1387667.18,
+        "licitacion_mayor_a_coef_0_00003": 1387667.18,
+        "contratacion_integral_precio_fijo_mayor_a_coef_0_000007": 323789.01
+      },
+      "consultoria": {
+        "contratacion_directa_hasta_coef_0_000002": 92511.15,
+        "lista_corta_hasta_coef_0_000015": 693833.59,
+        "concurso_publico_mayor_o_igual_coef_0_000015": 693833.59
+      },
+      "contratos_complementarios_techos_losncp_art_87": {
+        "servicios_y_obras_ordinario_pct": 8.0,
+        "causas_imprevistas_o_tecnicas_pct": 15.0,
+        "excepcion_previo_informe_cge_obras_historica_pct": 35.0,
+        "consultoria_hasta_pct": 15.0
+      }
+    }
+  }
+}

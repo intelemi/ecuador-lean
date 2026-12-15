@@ -1,0 +1,1273 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.operacion.lotaip_santo_domingo.v1",
+    "territorio": "Provincia 23 — Santo Domingo de los Tsáchilas",
+    "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+    "politica_pii": "0 PII: únicamente puestos, regímenes, grados, escalas/RMU agregadas y estructura orgánica/presupuestaria."
+  },
+  "entidades_ingestas_completas": [
+    {
+      "codigo": "EP_CONST_SD",
+      "nombre": "Empresa Pública de Obras Públicas, Vialidad, Vivienda, Seguridad Ciudadana y de Aseo de Santo Domingo (EP-CONST)",
+      "ruc": "2360007880001",
+      "periodo_matrices_directas": "2024-04",
+      "pnt_dpe_url_2024_2026": "https://transparencia.dpe.gob.ec/entidades/1577",
+      "matrices": {
+        "organigrama_1_1": {
+          "url_oficial": "https://epconst.gob.ec/transparencia/2024/4. Abril/1.1 Estructura orgánica/1_1-estructura-organica_conjunto.csv",
+          "sha256_fuente_original": "ab0ad28f91ed2287dd909da20f7c8c2fdaa10612f43e7f95ee2b4ddb2d97d637",
+          "bytes_fuente_original": 28274,
+          "total_unidades": 28,
+          "por_nivel_proceso": {
+            "Procesos Adjetivos habilitantes de apoyo": 3,
+            "Procesos Sustantivos agregadores de valor": 2,
+            "Procesos Sustantivos agragadores de valor": 1
+          },
+          "unidades": [
+            {
+              "nivel_superior": "Dirección de Aseo",
+              "unidad_administrativa": "Medio Ambiente",
+              "nivel_proceso": "Procesos Sustantivos agregadores de valor"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Cuencas Hidráulicas",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Gestión Integral de Residuos",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Residuos Reciclables",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": "Dirección de Vivienda",
+              "unidad_administrativa": "Estudios de Vivienda",
+              "nivel_proceso": "Procesos Sustantivos agragadores de valor"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Comercialización de Vivienda",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": "Dirección de Gestión Estratégica de Calidad y Procesos",
+              "unidad_administrativa": "Gestión de Calidad y Antisoborno",
+              "nivel_proceso": "Procesos Adjetivos habilitantes de apoyo"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Seguridad y Salud Ocupacional",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Comunicación Estratégica",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Cooperación Pública y Privada",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": "Dirección Administrativa",
+              "unidad_administrativa": "Administración del Talento Humano",
+              "nivel_proceso": "Procesos Adjetivos habilitantes de apoyo"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Contratación Pública",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Informática y Redes",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Servicios Administrativos y control de bienes",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": "Dirección Financiera",
+              "unidad_administrativa": "Tesorería",
+              "nivel_proceso": "Procesos Adjetivos habilitantes de apoyo"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Contabilidad",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Presupuesto",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Control Previo",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": "Dirección de Construcciones",
+              "unidad_administrativa": "Ejecución de Obras",
+              "nivel_proceso": "Procesos Sustantivos agregadores de valor"
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Obra Civil",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Gestión de Minas y material pétreo",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Control de sistemas hidráulicos y mecánicos",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Estudios y proyectos",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Topografía",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Fiscalización",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Gestión de Fiscalización",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Gestión de Fiscalización  y control ambiental",
+              "nivel_proceso": null
+            },
+            {
+              "nivel_superior": null,
+              "unidad_administrativa": "Laboratorio de materiales",
+              "nivel_proceso": null
+            }
+          ]
+        },
+        "remuneraciones_3_anonimizadas": {
+          "url_oficial": "https://epconst.gob.ec/transparencia/2024/4. Abril/3. Remuneraciones ingresos adicionales/3-remuneraciones-ingresos-adicionales_conjunto.csv",
+          "sha256_fuente_original": "f7068930d7d07de39116d3ae2e031d7b176d68d6d2ac92207b73d42a7e037a84",
+          "bytes_fuente_original": 39499,
+          "periodo": "2024-04",
+          "resumen": {
+            "total_plazas_procesadas": 128,
+            "puestos_distintos_anonimizados": 107,
+            "masa_salarial_mensual_usd": 167233.0,
+            "rmu_minima_usd": 527.0,
+            "rmu_maxima_usd": 3418.0,
+            "cumple_techo_presidencial_5072_usd": true,
+            "plazas_que_exceden_techo_presidencial": 0,
+            "desviaciones_escala_njs_mdt_2024_039": [
+              {
+                "puesto": "Director de Construcciones y Vivienda",
+                "grado_declarado": "NJS3",
+                "rmu_pagada_usd": 2368.0,
+                "rmu_escala_mdt_2024_039_usd": 2418.0,
+                "diferencia_usd": -50.0
+              },
+              {
+                "puesto": "Gerente General",
+                "grado_declarado": "NJS5",
+                "rmu_pagada_usd": 3418.0,
+                "rmu_escala_mdt_2024_039_usd": 3247.0,
+                "diferencia_usd": 171.0
+              }
+            ],
+            "regimenes_laborales": {
+              "LOEP": 109,
+              "CODIGO DE TRABAJO": 19
+            }
+          },
+          "distributivo_anonimizado_por_puesto": [
+            {
+              "puesto_institucional": "Gerente General",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS5",
+              "remuneracion_mensual_unificada_usd": 3418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Procuradora Sindica",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS4",
+              "remuneracion_mensual_unificada_usd": 2597.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asesor Tècnico Senior",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS4",
+              "remuneracion_mensual_unificada_usd": 2597.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Director de Energia",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS4",
+              "remuneracion_mensual_unificada_usd": 2597.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Director de Aseo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Directora Financiera",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Director Administrativo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Director de Negocios y Tecnologia Urbana",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asesor Tecnico Middle",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2418.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Director de Construcciones y Vivienda",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS3",
+              "remuneracion_mensual_unificada_usd": 2368.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jefe de Tesoreria",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS1",
+              "remuneracion_mensual_unificada_usd": 2115.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Secretaria General",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS1",
+              "remuneracion_mensual_unificada_usd": 2115.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jefe de Ejecucion de Obras",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS1",
+              "remuneracion_mensual_unificada_usd": 2115.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jefe de Fiscalización",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS1",
+              "remuneracion_mensual_unificada_usd": 2115.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jefe De Administración Del Talento Humano",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "NJS1",
+              "remuneracion_mensual_unificada_usd": 2115.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Especialista Financiero",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP8",
+              "remuneracion_mensual_unificada_usd": 1760.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Fiscalizacion",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 4
+            },
+            {
+              "puesto_institucional": "Analista de Obra Civil",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 2
+            },
+            {
+              "puesto_institucional": "Contadora",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Lider de Medio Ambiente",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Líder de Gestión Integral de Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Gestion de Calidad",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Fiscalización Y Control Ambiental",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Gestiòn De Calidad",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Tecnico de Gerencia",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Gestion Cartografica",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Lider de Sindicatura",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Planificación Institucional",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP8",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Obra Civil",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Fiscalización En Control Ambiental",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Médico Ocupacional",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Minas",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Talento Humano",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Adquisiciones Y Contratación Publica 1",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Lider de Control de Sistemas Hidraulicos y Mecanicos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Seguridad y Salud Ocupacional",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Presupuesto",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Líder de Gestión Inmobiliaria",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1676.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Sindicatura",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 2
+            },
+            {
+              "puesto_institucional": "Analista de Control Previo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Tecnología",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Costos y Presupuestos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Medio Ambiente",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Control de Sistemas Hidráulicos y Mecánicos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Topografia",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Reclutamiento y Selección",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Control De Sistema Hidraulicos Y Mécanicos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Gestion Energetica",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Estrategia Comunicacional",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Programador",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Abogada de Coactivas",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Medio Ambiente",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Relaciones Públicas Y Cooperación",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Adquisiciones Y Contratación Pública 2",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Administrativo De Fiscalización",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1412.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Cuencas Hidrográficas",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 2
+            },
+            {
+              "puesto_institucional": "Analista Administrativo de fiscalizacion",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Gestion Territorial",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de laboratorio de Materiales",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Administrativo de Construcciones",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Servicios Administrativos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Administrativo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Costos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Comunicación Audiovisual",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Gerencia",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP6",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Enfermera",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Taller y Mantenimiento",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Bienes",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Gestion Inmobilaria",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Administrativo De Aseo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Control De Gestion Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP5",
+              "remuneracion_mensual_unificada_usd": 1212.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Control de Gestión Integral de Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 5
+            },
+            {
+              "puesto_institucional": "Analista De Control De Gestion Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 2
+            },
+            {
+              "puesto_institucional": "Analista de Control De Gestión Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Recaudacion",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP7",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Control De Gestion Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista Administrativo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Control De Gestión Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Guardalmacén",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 1086.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista De Control De Gestion Integral De Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP3",
+              "remuneracion_mensual_unificada_usd": 986.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Analista de Archivo General",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP1",
+              "remuneracion_mensual_unificada_usd": 817.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente de Laboratorio de materiales",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP1",
+              "remuneracion_mensual_unificada_usd": 817.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente de Gestión Integral de Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP1",
+              "remuneracion_mensual_unificada_usd": 817.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente de Gestión integral de Residuos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP1",
+              "remuneracion_mensual_unificada_usd": 817.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente de Servicios Administrativos",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP1",
+              "remuneracion_mensual_unificada_usd": 817.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Conductor Institucional",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 750.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente Administrativo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SPA4",
+              "remuneracion_mensual_unificada_usd": 733.0,
+              "plazas": 4
+            },
+            {
+              "puesto_institucional": "Asistente De Ventas",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SPA4",
+              "remuneracion_mensual_unificada_usd": 733.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Bodegero",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SPA4",
+              "remuneracion_mensual_unificada_usd": 733.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente De Gerencia General",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SPA4",
+              "remuneracion_mensual_unificada_usd": 733.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Topografo",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SP4",
+              "remuneracion_mensual_unificada_usd": 733.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Operador De Maquinaria",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 730.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Operador de Maquinaria",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 730.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Chofer De Vehiculos Pesados",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 680.0,
+              "plazas": 3
+            },
+            {
+              "puesto_institucional": "Jornlero",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 680.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Bodegero",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 680.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jornalero",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 650.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Inspector de obra",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 650.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Conductor",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 585.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Jornalero",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 561.0,
+              "plazas": 3
+            },
+            {
+              "puesto_institucional": "Jornalero",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 561.0,
+              "plazas": 2
+            },
+            {
+              "puesto_institucional": "Ayudante de cuadrilla",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 561.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Ayudante de maquinaria",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 550.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Maestro Mayor",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 530.0,
+              "plazas": 3
+            },
+            {
+              "puesto_institucional": "Auxiliar de Servicios",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 527.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Asistente de Ventas",
+              "regimen_laboral": "LOEP",
+              "grado_ocupacional_o_escala": "SPA4",
+              "remuneracion_mensual_unificada_usd": 527.0,
+              "plazas": 1
+            },
+            {
+              "puesto_institucional": "Auxiliar De Limpieza",
+              "regimen_laboral": "CODIGO DE TRABAJO",
+              "grado_ocupacional_o_escala": "Código de Trabajo",
+              "remuneracion_mensual_unificada_usd": 527.0,
+              "plazas": 1
+            }
+          ]
+        },
+        "presupuesto_6": {
+          "url_oficial": "https://epconst.gob.ec/transparencia/2024/4. Abril/6. Presupuesto de la institución/6-Presupuesto-de-la-institucion_conjunto.csv",
+          "sha256_fuente_original": "7e7ceac5c69433ff9ed6d10171881c0276ee83615b866bb7dafc99c20d42a4e6",
+          "bytes_fuente_original": 18641,
+          "total_filas_presupuestarias": 116,
+          "suma_filas_asignado_usd": 76415300.04,
+          "suma_filas_codificado_usd": 76339230.0,
+          "suma_filas_devengado_usd": 15079055.88,
+          "suma_filas_pagado_usd": 11599118.75,
+          "pct_devengado_sobre_codificado": 19.75,
+          "partidas_principales": [
+            {
+              "cuenta": "750107",
+              "categoria": "OBRAS PUBLICAS",
+              "descripcion": "CONSTRUCCIONES Y EDIFICACIONES",
+              "asignado_usd": 17086351.8,
+              "codificado_usd": 20388272.82,
+              "devengado_usd": 2570130.6,
+              "pagado_usd": 1591466.19
+            },
+            {
+              "cuenta": "730209",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "SERVICIOS DE ASEO LAVADO DE VESTIMENTA DE TRABAJO FUMIGACION DESI",
+              "asignado_usd": 14829258.19,
+              "codificado_usd": 14797128.19,
+              "devengado_usd": 5055349.17,
+              "pagado_usd": 4424997.56
+            },
+            {
+              "cuenta": "750105",
+              "categoria": "OBRAS PUBLICAS",
+              "descripcion": "TRANSPORTE Y VIAS",
+              "asignado_usd": 14006064.56,
+              "codificado_usd": 10623481.11,
+              "devengado_usd": 94137.62,
+              "pagado_usd": 94137.62
+            },
+            {
+              "cuenta": "750199",
+              "categoria": "OBRAS PUBLICAS",
+              "descripcion": "OTRAS OBRAS DE INFRAESTRUCTURA",
+              "asignado_usd": 7482950.65,
+              "codificado_usd": 6638777.09,
+              "devengado_usd": 1798146.0,
+              "pagado_usd": 1614195.95
+            },
+            {
+              "cuenta": "970101",
+              "categoria": "PASIVO CIRCULANTE",
+              "descripcion": "DE CUENTAS POR PAGAR",
+              "asignado_usd": 3800000.0,
+              "codificado_usd": 3800000.0,
+              "devengado_usd": 1675411.75,
+              "pagado_usd": 1661850.98
+            },
+            {
+              "cuenta": "960201",
+              "categoria": "AMORTIZACIÓN DE LA DEUDA PÚBLICA",
+              "descripcion": "AL SECTOR PUBLICO FINANCIERO",
+              "asignado_usd": 3200000.0,
+              "codificado_usd": 3200000.0,
+              "devengado_usd": 1369340.01,
+              "pagado_usd": 400368.21
+            },
+            {
+              "cuenta": "840104",
+              "categoria": "BIENES DE LARGA DURACIÓN (PROPIEDADES PLANTA Y EQUIPO)",
+              "descripcion": "MAQUINARIAS Y EQUIPOS",
+              "asignado_usd": 1658650.0,
+              "codificado_usd": 2196257.76,
+              "devengado_usd": 0.0,
+              "pagado_usd": 0.0
+            },
+            {
+              "cuenta": "750104",
+              "categoria": "OBRAS PUBLICAS",
+              "descripcion": "URBANIZACION Y EMBELLECIMIENTO",
+              "asignado_usd": 1036262.18,
+              "codificado_usd": 1707428.74,
+              "devengado_usd": 136934.87,
+              "pagado_usd": 66030.99
+            },
+            {
+              "cuenta": "730601",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "CONSULTORIA ASESORIA E INVESTIGACION ESPECIALIZADA",
+              "asignado_usd": 1391735.82,
+              "codificado_usd": 1640866.82,
+              "devengado_usd": 768332.86,
+              "pagado_usd": 263219.2
+            },
+            {
+              "cuenta": "710105",
+              "categoria": "EGRESOS EN PERSONAL PARA INVERSIÓN",
+              "descripcion": "REMUNERACIONES UNIFICADAS",
+              "asignado_usd": 1150668.0,
+              "codificado_usd": 1150668.0,
+              "devengado_usd": 341115.37,
+              "pagado_usd": 294516.25
+            },
+            {
+              "cuenta": "710510",
+              "categoria": "EGRESOS EN PERSONAL PARA INVERSIÓN",
+              "descripcion": "SERVICIOS PERSONALES POR CONTRATO",
+              "asignado_usd": 1033096.81,
+              "codificado_usd": 1033096.81,
+              "devengado_usd": 28192.37,
+              "pagado_usd": 28192.37
+            },
+            {
+              "cuenta": "730607",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "Servicios Técnicos Especializados",
+              "asignado_usd": 0.0,
+              "codificado_usd": 964383.9,
+              "devengado_usd": 85841.5,
+              "pagado_usd": 85841.5
+            },
+            {
+              "cuenta": "510105",
+              "categoria": "EGRESOS EN PERSONAL",
+              "descripcion": "REMUNERACIONES UNIFICADAS",
+              "asignado_usd": 952696.0,
+              "codificado_usd": 952696.0,
+              "devengado_usd": 265528.2,
+              "pagado_usd": 241356.86
+            },
+            {
+              "cuenta": "730249",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "EVENTOS PÚBLICOS PROMOCIONALES",
+              "asignado_usd": 804000.0,
+              "codificado_usd": 702295.0,
+              "devengado_usd": 0.0,
+              "pagado_usd": 0.0
+            },
+            {
+              "cuenta": "730606",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "HONORARIOS POR CONTRATOS CIVILES DE SERVICIOS",
+              "asignado_usd": 624782.0,
+              "codificado_usd": 620352.0,
+              "devengado_usd": 16558.53,
+              "pagado_usd": 12345.53
+            },
+            {
+              "cuenta": "730417",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "INFRAESTRUCTURA",
+              "asignado_usd": 500000.0,
+              "codificado_usd": 500000.0,
+              "devengado_usd": 0.0,
+              "pagado_usd": 0.0
+            },
+            {
+              "cuenta": "770199",
+              "categoria": "OTROS EGRESOS DE INVERSIÓN",
+              "descripcion": "OTROS IMPUESTOS, TASAS Y CONTRIBUCIONES",
+              "asignado_usd": 500000.0,
+              "codificado_usd": 500000.0,
+              "devengado_usd": 157073.1,
+              "pagado_usd": 157073.1
+            },
+            {
+              "cuenta": "730811",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "INSUMOS MATERIALES Y SUMINISTROS PARA CONSTRUCCION ELECTRICIDAD P",
+              "asignado_usd": 324371.0,
+              "codificado_usd": 425885.92,
+              "devengado_usd": 40376.14,
+              "pagado_usd": 27457.97
+            },
+            {
+              "cuenta": "530208",
+              "categoria": "BIENES Y SERVICIOS DE CONSUMO",
+              "descripcion": "SERVICIO DE SEGURIDAD Y VIGILANCIA",
+              "asignado_usd": 362773.2,
+              "codificado_usd": 362773.2,
+              "devengado_usd": 14500.0,
+              "pagado_usd": 14500.0
+            },
+            {
+              "cuenta": "730504",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "MAQUINARIAS Y EQUIPOS (ARRENDAMIENTO)",
+              "asignado_usd": 184285.71,
+              "codificado_usd": 282983.81,
+              "devengado_usd": 99393.0,
+              "pagado_usd": 99034.32
+            },
+            {
+              "cuenta": "730404",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "MAQUINARIAS Y EQUIPOS (INSTALACION MANTENIMIENTO Y REPARACION)",
+              "asignado_usd": 178629.96,
+              "codificado_usd": 270855.08,
+              "devengado_usd": 342.58,
+              "pagado_usd": 342.58
+            },
+            {
+              "cuenta": "730207",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "DIFUSIÓN, INFORMACIÓN Y PUBLICIDAD",
+              "asignado_usd": 214300.0,
+              "codificado_usd": 220800.0,
+              "devengado_usd": 30014.04,
+              "pagado_usd": 30014.04
+            },
+            {
+              "cuenta": "710106",
+              "categoria": "EGRESOS EN PERSONAL PARA INVERSIÓN",
+              "descripcion": "SALARIOS UNIFICADOS",
+              "asignado_usd": 196704.0,
+              "codificado_usd": 196704.0,
+              "devengado_usd": 43987.5,
+              "pagado_usd": 34894.92
+            },
+            {
+              "cuenta": "580101",
+              "categoria": "TRANSFERENCIAS O DONACIONES CORRIENTES",
+              "descripcion": "A ENTIDADES DEL PRESUPUESTO GENERAL DEL ESTADO",
+              "asignado_usd": 200000.0,
+              "codificado_usd": 170000.0,
+              "devengado_usd": 48624.32,
+              "pagado_usd": 48624.32
+            },
+            {
+              "cuenta": "730605",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "ESTUDIO Y DISEÑO DE PROYECTOS",
+              "asignado_usd": 771440.35,
+              "codificado_usd": 168000.0,
+              "devengado_usd": 0.0,
+              "pagado_usd": 0.0
+            },
+            {
+              "cuenta": "710601",
+              "categoria": "EGRESOS EN PERSONAL PARA INVERSIÓN",
+              "descripcion": "APORTE PATRONAL",
+              "asignado_usd": 137326.73,
+              "codificado_usd": 137326.73,
+              "devengado_usd": 38496.69,
+              "pagado_usd": 38496.69
+            },
+            {
+              "cuenta": "730303",
+              "categoria": "BIENES Y SERVICIOS PARA INVERSIÓN",
+              "descripcion": "VIATICOS Y SUBSISTENCIAS EN EL INTERIOR",
+              "asignado_usd": 136393.88,
+              "codificado_usd": 136393.88,
+              "devengado_usd": 1675.97,
+              "pagado_usd": 1675.97
+            },
+            {
+              "cuenta": "530204",
+              "categoria": "BIENES Y SERVICIOS DE CONSUMO",
+              "descripcion": "EDICION IMPRESION REPRODUCCION PUBLICACIONES SUSCRIPCIONES FOTOCO",
+              "asignado_usd": 124000.0,
+              "codificado_usd": 124000.0,
+              "devengado_usd": 10339.8,
+              "pagado_usd": 10339.8
+            },
+            {
+              "cuenta": "710203",
+              "categoria": "EGRESOS EN PERSONAL PARA INVERSIÓN",
+              "descripcion": "DECIMO TERCER SUELDO",
+              "asignado_usd": 118165.0,
+              "codificado_usd": 118165.0,
+              "devengado_usd": 32534.42,
+              "pagado_usd": 31041.91
+            },
+            {
+              "cuenta": "530502",
+              "categoria": "BIENES Y SERVICIOS DE CONSUMO",
+              "descripcion": "EDIFICIOS LOCALES Y RESIDENCIAS PARQUEADEROS CASI (ARRENDAMIENTO)",
+              "asignado_usd": 117000.0,
+              "codificado_usd": 117000.0,
+              "devengado_usd": 14000.0,
+              "pagado_usd": 13650.0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "diagnostico_transparencia_otras_entidades_piloto": [
+    {
+      "entidad": "EPMAPA-SD (Agua Potable y Alcantarillado de Santo Domingo)",
+      "ruc": "2360001250001",
+      "portal_lotaip": "https://epmapasd.gob.ec/?page_id=944",
+      "http_status_portal": 200,
+      "pnt_dpe_url": "https://transparencia.dpe.gob.ec/entidades/1220",
+      "estado_matrices": "Portal 2025-2026 delega exclusivamente a PNT (transparencia.dpe.gob.ec/entidades/1220 -> ConnectTimeout desde red exterior fuera de Ecuador). Adicionalmente, los 420+ enlaces locales publicados en ?page_id=73 (2024) y ?page_id=152 (2023) a /documentos/lotaip/... retornan HTTP 404 (hallazgo de enlaces rotos LOTAIP)."
+    },
+    {
+      "entidad": "EPMT-SD (Transporte Terrestre, Tránsito y Seguridad Vial de Santo Domingo)",
+      "ruc": "2360005400001",
+      "portal_lotaip": "https://www.epmtsd.gob.ec/lotaip/",
+      "http_status_portal": 200,
+      "pnt_dpe_url": "https://transparencia.dpe.gob.ec/entidades/1390",
+      "estado_matrices": "Portal institucional responde HTTP 200 y redirige matrices 2024-2026 al PNT (transparencia.dpe.gob.ec/entidades/1390 -> ConnectTimeout desde red exterior fuera de Ecuador)."
+    },
+    {
+      "entidad": "GAD Provincial de Santo Domingo de los Tsáchilas",
+      "ruc": "1768139620001",
+      "portal_lotaip": "https://gptsachila.gob.ec/ley-de-transparencia/",
+      "http_status_portal": 200,
+      "estado_matrices": "Portal responde HTTP 200 con árbol WP File Download (cat 503=2026 con link-portal-nacional-16.pdf, cat 472=2025 con 11 carpetas mensuales, cat 471=2024). Subsecuentes consultas devolvieron HTTP 429 (Rate limit exceeded) y en 2026 delega al PNT."
+    },
+    {
+      "entidad": "GAD Municipal de Santo Domingo",
+      "ruc": "1760004060001",
+      "portal_lotaip": "https://www.santodomingo.gob.ec/",
+      "http_status_portal": "ConnectTimeout",
+      "estado_matrices": "Timeout TCP desde red exterior fuera de Ecuador; probable geo-bloqueo exterior Ecuador. Documentado para replicación desde IP ecuatoriana."
+    }
+  ]
+}

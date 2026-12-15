@@ -1496,6 +1496,11 @@ def generar_pruebas(root: Path, num_res: dict, jer_res: dict, cab: str, n_normas
             "contradicciones-", "sembrada-contradicciones-",
             "ejecutable-", "sembrada-ejec-",
             "fase4-", "sembrada-fase4-",
+            "fase5-", "sembrada-fase5",
+            "fase6-", "sembrada-fase6",
+            "fase7a-", "sembrada-fase7a",
+            "fase7b-", "sembrada-fase7b",
+            "fase7c-", "sembrada-fase7c",
         )):
             f.unlink()
 
@@ -1856,6 +1861,8 @@ def main() -> None:
     for pilar_mod in ("Normativa", "Estado", "Finanzas", "Operacion"):
         if (root / "lean" / "LeyesEc" / f"{pilar_mod}.lean").exists():
             root_lean += f"import LeyesEc.{pilar_mod}\n"
+    if (root / "lean" / "LeyesEc" / "Fase7C.lean").exists():
+        root_lean += "import LeyesEc.Fase7C\n"
     (root / "lean" / "LeyesEc.lean").write_text(root_lean, encoding="utf-8")
 
     generar_pruebas(root, num_res, jer_res, cab, n_normas=corpus_res["normas"])

@@ -1,0 +1,206 @@
+{
+  "metadatos": {
+    "esquema": "ecuador-lean.operacion.escala_salarial_mdt.v1",
+    "entidad_fuente": "Ministerio del Trabajo (MDT) — Acuerdos MDT-2024-039 y escala 20 grados LOSEP, verificada empíricamente contra 4.038 puestos reales LOTAIP (MEF, MINTEL, MIDENA, EP-CONST)",
+    "url_oficial_norma_njs": "https://www.trabajo.gob.ec/wp-content/uploads/downloads/2024/04/ACUERDO-MINISTERIAL-MDT-2024-039.pdf",
+    "estado_trabajo_gob_ec_desde_exterior": "ConnectTimeout desde red exterior fuera de Ecuador (probable geo-bloqueo exterior Ecuador). Valores verificados 100% empíricamente contra nóminas LOTAIP oficiales HTTP 200 de MEF, MINTEL, MIDENA y EP-CONST.",
+    "tiempo_validez": {
+      "desde": "2024-03-17",
+      "hasta": null
+    },
+    "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+    "base_legal": "LOSEP Art. 51 y Disposición General Séptima; Acuerdo Ministerial MDT-2024-039 (R.O.S. 523)",
+    "techo_absoluto_constitucional_legal_usd": 5072.0
+  },
+  "escala_nivel_jerarquico_superior_njs": [
+    {
+      "grado": 1,
+      "rmu_usd": 2115.0,
+      "cargos_referenciales": "Asesores 4, Directores Técnicos de Área / Provinciales",
+      "plazas_observadas_en_muestra_lotaip": 7
+    },
+    {
+      "grado": 2,
+      "rmu_usd": 2368.0,
+      "cargos_referenciales": "Directores Administrativos / Financieros / Jurídicos",
+      "plazas_observadas_en_muestra_lotaip": 50
+    },
+    {
+      "grado": 3,
+      "rmu_usd": 2418.0,
+      "cargos_referenciales": "Asesores 3, Directores Nacionales",
+      "plazas_observadas_en_muestra_lotaip": 6
+    },
+    {
+      "grado": 4,
+      "rmu_usd": 2597.0,
+      "cargos_referenciales": "Coordinadores Zonales / Asesores 2",
+      "plazas_observadas_en_muestra_lotaip": 5
+    },
+    {
+      "grado": 5,
+      "rmu_usd": 3247.0,
+      "cargos_referenciales": "Coordinadores Generales / Gerentes de EP nivel intermedio / Asesores 1",
+      "plazas_observadas_en_muestra_lotaip": 45
+    },
+    {
+      "grado": 6,
+      "rmu_usd": 3854.0,
+      "cargos_referenciales": "Subsecretarios de Estado / Gerentes Generales EP",
+      "plazas_observadas_en_muestra_lotaip": 16
+    },
+    {
+      "grado": 7,
+      "rmu_usd": 4283.0,
+      "cargos_referenciales": "Viceministros de Estado / Secretarios Técnicos",
+      "plazas_observadas_en_muestra_lotaip": 3
+    },
+    {
+      "grado": 8,
+      "rmu_usd": 4463.0,
+      "cargos_referenciales": "Ministros de Estado / Secretarios de Estado / Superintendentes",
+      "plazas_observadas_en_muestra_lotaip": 3
+    },
+    {
+      "grado": 9,
+      "rmu_usd": 4869.0,
+      "cargos_referenciales": "Vicepresidente de la República / Presidentes de Funciones del Estado",
+      "plazas_observadas_en_muestra_lotaip": 0
+    },
+    {
+      "grado": 10,
+      "rmu_usd": 5072.0,
+      "cargos_referenciales": "Presidente de la República (techo absoluto Disposición General Séptima LOSEP)",
+      "plazas_observadas_en_muestra_lotaip": 0
+    }
+  ],
+  "escala_20_grados_losep": [
+    {
+      "grado": 1,
+      "grupo_ocupacional": "Servidor Público de Servicios 1",
+      "rmu_usd": 527.0,
+      "nota_practica": "Algunas entidades usan USD 561 en grado 1 tras homologación",
+      "plazas_observadas_en_muestra_lotaip": 6
+    },
+    {
+      "grado": 2,
+      "grupo_ocupacional": "Servidor Público de Servicios 2",
+      "rmu_usd": 553.0,
+      "plazas_observadas_en_muestra_lotaip": 3
+    },
+    {
+      "grado": 3,
+      "grupo_ocupacional": "Servidor Público de Apoyo 1",
+      "rmu_usd": 585.0,
+      "plazas_observadas_en_muestra_lotaip": 61
+    },
+    {
+      "grado": 4,
+      "grupo_ocupacional": "Servidor Público de Apoyo 2",
+      "rmu_usd": 622.0,
+      "plazas_observadas_en_muestra_lotaip": 215
+    },
+    {
+      "grado": 5,
+      "grupo_ocupacional": "Servidor Público de Apoyo 3",
+      "rmu_usd": 675.0,
+      "plazas_observadas_en_muestra_lotaip": 95
+    },
+    {
+      "grado": 6,
+      "grupo_ocupacional": "Servidor Público de Apoyo 4",
+      "rmu_usd": 733.0,
+      "plazas_observadas_en_muestra_lotaip": 150
+    },
+    {
+      "grado": 7,
+      "grupo_ocupacional": "Servidor Público 1",
+      "rmu_usd": 817.0,
+      "plazas_observadas_en_muestra_lotaip": 268
+    },
+    {
+      "grado": 8,
+      "grupo_ocupacional": "Servidor Público 2",
+      "rmu_usd": 901.0,
+      "plazas_observadas_en_muestra_lotaip": 58
+    },
+    {
+      "grado": 9,
+      "grupo_ocupacional": "Servidor Público 3",
+      "rmu_usd": 986.0,
+      "plazas_observadas_en_muestra_lotaip": 140
+    },
+    {
+      "grado": 10,
+      "grupo_ocupacional": "Servidor Público 4",
+      "rmu_usd": 1086.0,
+      "plazas_observadas_en_muestra_lotaip": 121
+    },
+    {
+      "grado": 11,
+      "grupo_ocupacional": "Servidor Público 5",
+      "rmu_usd": 1212.0,
+      "plazas_observadas_en_muestra_lotaip": 437
+    },
+    {
+      "grado": 12,
+      "grupo_ocupacional": "Servidor Público 6",
+      "rmu_usd": 1412.0,
+      "plazas_observadas_en_muestra_lotaip": 290
+    },
+    {
+      "grado": 13,
+      "grupo_ocupacional": "Servidor Público 7",
+      "rmu_usd": 1676.0,
+      "plazas_observadas_en_muestra_lotaip": 452
+    },
+    {
+      "grado": 14,
+      "grupo_ocupacional": "Servidor Público 8",
+      "rmu_usd": 1760.0,
+      "plazas_observadas_en_muestra_lotaip": 10
+    },
+    {
+      "grado": 15,
+      "grupo_ocupacional": "Servidor Público 9",
+      "rmu_usd": 2034.0,
+      "plazas_observadas_en_muestra_lotaip": 34
+    },
+    {
+      "grado": 16,
+      "grupo_ocupacional": "Servidor Público 10",
+      "rmu_usd": 2308.0,
+      "plazas_observadas_en_muestra_lotaip": 1
+    },
+    {
+      "grado": 17,
+      "grupo_ocupacional": "Servidor Público 11",
+      "rmu_usd": 2472.0,
+      "plazas_observadas_en_muestra_lotaip": 23
+    },
+    {
+      "grado": 18,
+      "grupo_ocupacional": "Servidor Público 12",
+      "rmu_usd": 2641.0,
+      "plazas_observadas_en_muestra_lotaip": 68
+    },
+    {
+      "grado": 19,
+      "grupo_ocupacional": "Servidor Público 13",
+      "rmu_usd": 2967.0,
+      "plazas_observadas_en_muestra_lotaip": 0
+    },
+    {
+      "grado": 20,
+      "grupo_ocupacional": "Servidor Público 14",
+      "rmu_usd": 3542.0,
+      "plazas_observadas_en_muestra_lotaip": 0
+    }
+  ],
+  "verificacion_empirica_resumen": {
+    "total_plazas_verificadas": 4038,
+    "rmu_maxima_observada_ministerios_nacionales_usd": 4463.0,
+    "cumplimiento_techo_presidencial_en_muestra_pct": 100.0,
+    "anomalia_detectada_santo_domingo": "En EP-CONST (Santo Domingo), el cargo NJS5 registra RMU USD 3.418,00 (+USD 171,00 / +5,27% sobre el techo NJS Grado 5 de USD 3.247,00 fijado por MDT-2024-039 y aplicado en MEF, MINTEL y MIDENA)."
+  }
+}

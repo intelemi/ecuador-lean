@@ -1,0 +1,268 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "bloque": "7C",
+  "z3_version": "5.5.0",
+  "previos_acumulados_normativa_7b": 192,
+  "nuevos_hallazgos_gobierno_7c": 7,
+  "total_acumulado_gobierno_completo": 199,
+  "duplicados_contra_previos": 0,
+  "falsos_positivos": 0,
+  "pii_detectado": 0,
+  "pilares": {
+    "estado": {
+      "provincias_constitucionales_inec": 24,
+      "cantones_constitucionales_inec": 223,
+      "parroquias_codigos_inec": 1051,
+      "entidades_mef_esigef": 3140,
+      "entidades_padre_udaf": 528,
+      "entidades_desconcentradas_eod": 2612,
+      "gads_provinciales_eod0": 25,
+      "gads_municipales_eod0": 228,
+      "gads_parroquiales_rurales": 843,
+      "empresas_publicas_nacionales_loep": 55,
+      "empresas_publicas_gads_loep": 276,
+      "instituciones_gob_ec_api": 557,
+      "piloto_santo_domingo_entidades_activas": 52,
+      "piloto_santo_domingo_eps_gad": 8,
+      "anomalias_dpa_la_concordia": 6,
+      "entidades_la_concordia_con_ruc_23_en_mef_08": [
+        "122-795-1",
+        "123-998-977",
+        "123-998-978",
+        "123-998-979"
+      ],
+      "z3_ep_sin_exclusividad_originaria": "UNSAT",
+      "z3_desfase_la_concordia": "SAT"
+    },
+    "finanzas": {
+      "pge_2026_deficit_permanente_usd": 1802292397.2,
+      "pge_2027_deficit_permanente_usd": 1033174039.04,
+      "z3_regla_oro_art286_2026": "UNSAT",
+      "z3_regla_oro_art286_2027": "UNSAT",
+      "deuda_jul2026_pct_pib": 49.852,
+      "z3_deuda_cumple_40pct": "UNSAT",
+      "z3_deuda_dentro_57pct_transitorio": "SAT",
+      "salud_2026_pct_pib": 4.044,
+      "z3_salud_cumple_dt22": "SAT",
+      "educacion_2026_pct_pib": 5.271,
+      "z3_educacion_cumple_dt18": "UNSAT",
+      "cootad_met_oct2026_millones_usd": 3857.34,
+      "z3_cootad_domina_art271": "UNSAT",
+      "pie_2026_usd": 46255572824.33,
+      "umbral_infima_2026_usd": 9251.11,
+      "sercop_nacional_2026_procesos": 124584,
+      "sercop_nacional_2026_adjudicado_usd": 5023612291.33,
+      "sercop_nacional_infimas_en_ocds": 0,
+      "sercop_nacional_amendments_poblados": 0,
+      "sercop_nacional_menciones_complementario": 244,
+      "sercop_nacional_sie_oferente_unico": 2246,
+      "sercop_nacional_sie_con_oferentes": 13952,
+      "sercop_santo_domingo_procesos": 1694,
+      "sercop_santo_domingo_entidades": 48,
+      "sercop_santo_domingo_adjudicado_usd": 40033898.08,
+      "sercop_santo_domingo_sie_oferente_unico": 19,
+      "sercop_santo_domingo_sie_con_oferentes": 175,
+      "sercop_santo_domingo_top_sie_oferente_unico": [
+        {
+          "ocid": "ocds-5wno2w-SIE-EPMT-SD-2026-03-479584",
+          "entidad": "EMPRESA PUBLICA MUNICIPAL DE TRANSPORTE TERRESTRE, TRANSITO, SEGURIDAD VIAL Y TERMINALES TERRESTRES DE SANTO DOMINGO EPMT-SD",
+          "monto_adjudicado_usd": 75467.7,
+          "presupuesto_referencial_usd": null
+        },
+        {
+          "ocid": "ocds-5wno2w-SIE-GADPSDT-2025-003-20900",
+          "entidad": "GOBIERNO AUTONOMO DESCENTRALIZADO PROVINCIAL DE SANTO DOMINGO DE LOS TSACHILAS",
+          "monto_adjudicado_usd": 62962.5,
+          "presupuesto_referencial_usd": null
+        },
+        {
+          "ocid": "ocds-5wno2w-SIE-GADMSD-2026-010-19455",
+          "entidad": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOMINGO",
+          "monto_adjudicado_usd": 53002.71,
+          "presupuesto_referencial_usd": null
+        },
+        {
+          "ocid": "ocds-5wno2w-SIE-GADMSD-2025-031-19455",
+          "entidad": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DE SANTO DOMINGO",
+          "monto_adjudicado_usd": 40938.81,
+          "presupuesto_referencial_usd": null
+        },
+        {
+          "ocid": "ocds-5wno2w-SIE-HGSD-2025-010-512934",
+          "entidad": "HOSPITAL GENERAL SANTO DOMINGO",
+          "monto_adjudicado_usd": 36560.51,
+          "presupuesto_referencial_usd": null
+        }
+      ],
+      "sercop_santo_domingo_alertas_agrupacion_bajo_umbral": [],
+      "sercop_nota_auditoria_subdivision_ocds": "0 alertas falsas en Santo Domingo tras filtrar por ejercicio fiscal y excluir procedimientos competitivos superiores (SIE/Licitación/Catálogo); la auditoría empírica de fraccionamiento en ínfima cuantía permanece ciega en OCDS porque SERCOP exporta 0 ínfimas cuantías al bulk 2026."
+    },
+    "operacion": {
+      "plazas_lotaip_anonimizadas_verificadas": 4038,
+      "plazas_sobre_techo_presidencial_5072": 0,
+      "techo_presidencial_usd": 5072.0,
+      "ep_const_desviacion_njs5_usd": 171.0,
+      "ep_const_desviacion_njs3_usd": -50.0,
+      "z3_desviacion_njs5_epconst": "SAT",
+      "lotaip_entidades_piloto_santo_domingo_auditadas": 5,
+      "lotaip_entidades_nacionales_auditadas": 4,
+      "epmapasd_enlaces_404_minimo": 420,
+      "sri_tramos_ir_2026": 10,
+      "iess_coeficientes_verificados_5_40": 36,
+      "cne_escanos_2025_verificados": 151,
+      "z3_discrepancia_porcentual_asamblea": "SAT"
+    }
+  },
+  "hallazgos_nuevos": [
+    {
+      "id": "G7C_01",
+      "severidad": "P1-alto",
+      "pilar": "pilar:estado",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Desfase registral MEF eSIGEF vs. INEC DPA en 6 entidades de La Concordia (codificadas en 08/0808 Esmeraldas pese a pertenecer a 23/2302 Santo Domingo desde 2013)",
+      "resultado_z3": "SAT",
+      "fuentes_oficiales": [
+        "datos/estado/catalogo_sector_publico.json",
+        "datos/estado/dpa_inec.json",
+        "datos/estado/piloto_santo_domingo.json"
+      ],
+      "evidencia": {
+        "total_entidades_afectadas": 6,
+        "entidades_id_mef": [
+          "122-795-0",
+          "122-795-1",
+          "122-795-33",
+          "123-998-977",
+          "123-998-978",
+          "123-998-979"
+        ],
+        "con_ruc_prefijo_23_en_provincia_mef_08": [
+          "122-795-1",
+          "123-998-977",
+          "123-998-978",
+          "123-998-979"
+        ]
+      }
+    },
+    {
+      "id": "G7C_02",
+      "severidad": "P0-critico",
+      "pilar": "pilar:finanzas",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Incumplimiento de la Regla Fiscal Permanente (Art. 286 CRE / COPLAFIP Art. 177-innum-2) en Proformas PGE 2026 (-USD 1.802,29 M) y 2027 (-USD 1.033,17 M)",
+      "resultado_z3": "UNSAT (2026=UNSAT, 2027=UNSAT)",
+      "fuentes_oficiales": [
+        "datos/finanzas/pge_mef_snapshot.json"
+      ],
+      "evidencia": {
+        "deficit_permanente_2026_usd": 1802292397.2,
+        "deficit_permanente_2027_usd": 1033174039.04
+      }
+    },
+    {
+      "id": "G7C_03",
+      "severidad": "P1-alto",
+      "pilar": "pilar:finanzas",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Deuda Pública SPNF+SS julio 2026 (49,852 % PIB) excede techo permanente COPLAFIP Art. 177-innum-3 (40 %) y meta 2030 DT 26.ª (45 %), y Educación 2026 (5,271 % PIB) incumple DT 18 CRE (6 % PIB)",
+      "resultado_z3": "UNSAT techo 40% (UNSAT) / UNSAT DT18 (UNSAT) / SAT DT22 (SAT)",
+      "fuentes_oficiales": [
+        "datos/finanzas/pge_mef_snapshot.json"
+      ],
+      "evidencia": {
+        "deuda_pct_pib_jul2026": 49.852,
+        "brecha_techo_40pct_pp": 9.852,
+        "nota_dt26_coplafip": "El techo transitorio del 57 % PIB rigió hasta 2025; en 2026 rige convergencia hacia 45 % (2030) y 40 % (2032).",
+        "educacion_pct_pib_2026": 5.271,
+        "salud_pct_pib_2026": 4.044
+      }
+    },
+    {
+      "id": "G7C_04",
+      "severidad": "P1-alto",
+      "pilar": "pilar:finanzas",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Vacío estructural de trazabilidad en SERCOP OCDS 2026 (0 ínfimas cuantías, 0 contracts[].amendments pese a 244 menciones de complementarios Art. 101 LOSNCP) y 16,10 % de SIE nacionales (10,86 % Santo Domingo) con oferente único",
+      "resultado_z3": "SAT (evidencia empírica verificada sobre 124.584 procesos nacionales y 1.694 de Santo Domingo)",
+      "fuentes_oficiales": [
+        "datos/finanzas/sercop_ocds_muestra_nacional.json",
+        "datos/finanzas/sercop_ocds_santo_domingo.json",
+        "datos/finanzas/sercop_pie_umbrales_losncp.json"
+      ],
+      "evidencia": {
+        "infimas_en_ocds_2026": 0,
+        "amendments_poblados_2026": 0,
+        "menciones_complementario_2026": 244,
+        "sie_oferente_unico_nacional": "2246/13952 (16.10%)",
+        "sie_oferente_unico_santo_domingo": "19/175 (10.86%)",
+        "ocids_muestra_santo_domingo": [
+          "ocds-5wno2w-SIE-EPMT-SD-2026-03-479584",
+          "ocds-5wno2w-SIE-GADPSDT-2025-003-20900",
+          "ocds-5wno2w-SIE-GADMSD-2026-010-19455"
+        ]
+      }
+    },
+    {
+      "id": "G7C_05",
+      "severidad": "P1-alto",
+      "pilar": "pilar:operacion",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Desviación salarial NJS en Piloto Santo Domingo (EP-CONST): cargo Gerente General NJS5 paga USD 3.418,00 (+USD 171,00 / +5,27 % sobre techo MDT-2024-039 de USD 3.247,00)",
+      "resultado_z3": "SAT",
+      "fuentes_oficiales": [
+        "datos/operacion/lotaip_santo_domingo.json",
+        "datos/operacion/escala_salarial_mdt.json"
+      ],
+      "evidencia": {
+        "entidad": "EP-CONST Santo Domingo (RUC 2360007880001)",
+        "grado": "NJS5",
+        "rmu_pagada_usd": 3418.0,
+        "rmu_techo_mdt_2024_039_usd": 3247.0,
+        "diferencia_usd": 171.0,
+        "cumplimiento_techo_presidencial_4038_plazas_pct": 100.0
+      }
+    },
+    {
+      "id": "G7C_06",
+      "severidad": "P1-alto",
+      "pilar": "pilar:operacion",
+      "nivel_verificacion": "verificado-estatal",
+      "titulo": "Ruptura sistémica de trazabilidad LOTAIP 2024–2026: 420+ enlaces HTTP 404 en EPMAPA-SD y pérdida de publicación abierta local tras migración al PNT (inaccesible)",
+      "resultado_z3": "SAT (verificado en matrices HTTP de piloto Santo Domingo y entidades nacionales)",
+      "fuentes_oficiales": [
+        "datos/operacion/lotaip_santo_domingo.json",
+        "datos/operacion/lotaip_entidades_nacionales.json"
+      ],
+      "evidencia": {
+        "enlaces_rotos_404_epmapasd": "420+",
+        "entidades_afectadas_piloto_sd": [
+          "EPMAPA-SD",
+          "EPMT-SD",
+          "GAD Provincial Santo Domingo de los Tsáchilas",
+          "GAD Municipal Santo Domingo"
+        ],
+        "portal_pnt_dpe": "https://transparencia.dpe.gob.ec/ (ConnectTimeout)"
+      }
+    },
+    {
+      "id": "G7C_07",
+      "severidad": "P2-medio",
+      "pilar": "pilar:operacion",
+      "nivel_verificacion": "verificado-ro",
+      "titulo": "Discrepancia aritmética en el portal oficial de la Asamblea Nacional (151 escaños): reporta 68 mujeres como 43,71 % y 83 hombres como 56,29 %, siendo exacto 45,03 % y 54,97 %",
+      "resultado_z3": "SAT",
+      "fuentes_oficiales": [
+        "datos/operacion/parametros_ciudadania.json"
+      ],
+      "evidencia": {
+        "url_oficial": "https://www.asambleanacional.gob.ec/es/pleno-asambleistas",
+        "mujeres_publicado": 68,
+        "hombres_publicado": 83,
+        "porcentaje_mujeres_publicado": 43.71,
+        "porcentaje_mujeres_exacto": 45.03
+      }
+    }
+  ],
+  "estado": "VERDE"
+}

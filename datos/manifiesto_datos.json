@@ -1,0 +1,208 @@
+{
+  "schema_version": "0.1.0-dev",
+  "corte": "2026-12-15",
+  "politica_higiene": {
+    "pii_permitido": false,
+    "cedulas_modulo10_total": 0,
+    "rucs_persona_natural_total": 0,
+    "correos_personales_total": 0,
+    "rastros_comerciales_total": 0,
+    "rutas_internas_total": 0
+  },
+  "total_archivos": 12,
+  "total_bytes": 8058963,
+  "artefactos": [
+    {
+      "archivo": "estado/catalogo_sector_publico.json",
+      "pilar": "estado",
+      "esquema": "ecuador-lean.estado.catalogo_sector_publico.v1",
+      "bytes": 3375276,
+      "sha256": "d59bf569f51e40473f2bdb0270c15fb88b38a30f621c271eb1beaa3f19af2b37",
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "estado/dpa_inec.json",
+      "pilar": "estado",
+      "esquema": "ecuador-lean.estado.dpa_inec.v1",
+      "bytes": 779052,
+      "sha256": "da4e14c0fdfe512121590c1aca3b3f05ef92f3b0aa6e3b148b76172e91212748",
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "estado/piloto_santo_domingo.json",
+      "pilar": "estado",
+      "esquema": "ecuador-lean.estado.piloto_santo_domingo.v1",
+      "bytes": 73184,
+      "sha256": "972cce4e722dcfd0109027fe846ef454bc19b3a0d0930132c8d9d75aacf87262",
+      "tiempo_conocimiento": "2026-12-15T08:14:05Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "finanzas/cootad_met_snapshot.json",
+      "pilar": "finanzas",
+      "esquema": "ecuador-lean.finanzas.cootad_met_snapshot.v1",
+      "bytes": 4845,
+      "sha256": "d8c401f9554404e2112f06785744d75e4d92b6b77d3be44452db9646692d6274",
+      "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "finanzas/pge_mef_snapshot.json",
+      "pilar": "finanzas",
+      "esquema": "ecuador-lean.finanzas.pge_mef_snapshot.v1",
+      "bytes": 5829,
+      "sha256": "e6cb89742f1ac837a58f1942739576a2e01d71a89e079cf702ea6e920ea90069",
+      "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "finanzas/sercop_ocds_muestra_nacional.json",
+      "pilar": "finanzas",
+      "esquema": "ecuador-lean.finanzas.sercop_ocds_muestra_nacional.v1",
+      "bytes": 511072,
+      "sha256": "6bf58c453ea18e393f0cd1b1e2a731932e236aa76cfb8fd8f28176bdb2c7f615",
+      "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "finanzas/sercop_ocds_santo_domingo.json",
+      "pilar": "finanzas",
+      "esquema": "ecuador-lean.finanzas.sercop_ocds_santo_domingo.v1",
+      "bytes": 2788884,
+      "sha256": "fb3c1debcfa1a4ede01ee5e8a3a5278487c2cdc7c5f9057854f4871d958ae2e7",
+      "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "finanzas/sercop_pie_umbrales_losncp.json",
+      "pilar": "finanzas",
+      "esquema": "ecuador-lean.finanzas.sercop_pie_umbrales_losncp.v1",
+      "bytes": 3994,
+      "sha256": "02ab16e011591e1b6ae033d64170570d88e67249662d4bd03e9b4d0fbbedddc3",
+      "tiempo_conocimiento": "2026-12-15T08:33:11Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "operacion/escala_salarial_mdt.json",
+      "pilar": "operacion",
+      "esquema": "ecuador-lean.operacion.escala_salarial_mdt.v1",
+      "bytes": 6663,
+      "sha256": "0856953e7e56115b528a78f1518c8343f4ffea60c8a2abf4f268df2fcbb1fc43",
+      "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "operacion/lotaip_entidades_nacionales.json",
+      "pilar": "operacion",
+      "esquema": "ecuador-lean.operacion.lotaip_entidades_nacionales.v1",
+      "bytes": 441887,
+      "sha256": "53d8288558b553e30513719fcf1d0f1bcd8898b7ab469a8269c817177dfc340b",
+      "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "operacion/lotaip_santo_domingo.json",
+      "pilar": "operacion",
+      "esquema": "ecuador-lean.operacion.lotaip_santo_domingo.v1",
+      "bytes": 51550,
+      "sha256": "d9a309670da5c66ee1fab3d8389b19c32a2c367edd19836918a1e98732bdfde8",
+      "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    },
+    {
+      "archivo": "operacion/parametros_ciudadania.json",
+      "pilar": "operacion",
+      "esquema": "ecuador-lean.operacion.parametros_ciudadania.v1",
+      "bytes": 16727,
+      "sha256": "80c1bfedd842a26b744cd36b6d01686c10fa06f94b68410311b7d2f9c5063ac3",
+      "tiempo_conocimiento": "2026-12-15T08:33:22Z",
+      "higiene": {
+        "cedulas_modulo10": 0,
+        "rucs_persona_natural": 0,
+        "correos_personales": 0,
+        "claves_pii": 0,
+        "rastros_comerciales": 0,
+        "rutas_internas": 0
+      }
+    }
+  ]
+}
