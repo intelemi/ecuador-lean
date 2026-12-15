@@ -7,6 +7,7 @@ import LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E
 import LeyesEc.Fase7B.CcModuladas
 import LeyesEc.Fase7B.AuditoriaL4
 import LeyesEc.Fase7B.Hallazgos7B
+import LeyesEc.Fase7B.Hallazgos7BBis
 import LeyesEc.Fase7B.NivelA.COA
 import LeyesEc.Fase7B.NivelA.CODA
 import LeyesEc.Fase7B.NivelA.COESC

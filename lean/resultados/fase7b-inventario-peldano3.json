@@ -8,7 +8,8 @@
   "desglose_por_tier": {
     "artesanal-neon": {
       "leyes": 20,
-      "unidades_clasificadas": 7890,
+      "unidades_clasificadas_nucleo_artesanal": 897,
+      "unidades_clasificadas": 897,
       "categorias": {
         "definicion": 32,
         "regla_determinista": 77,
@@ -16,360 +17,1552 @@
         "regla_mixta": 0,
         "estandar_abierto": 181,
         "no_operativa": 582,
-        "pendiente_granular": 6993
+        "pendiente_granular": 0
       },
-      "teoremas": 101,
-      "lineas_lean": 10520
+      "teoremas": 141,
+      "lineas_lean": 10832
+    },
+    "autoformalizado-hydrogen-auditado-nivel-a-granular": {
+      "leyes_cubiertas": 20,
+      "bloques_submodulos": 70,
+      "unidades_clasificadas": 6993,
+      "categorias": {
+        "definicion": 550,
+        "regla_determinista": 4320,
+        "regla_derrotable": 1190,
+        "regla_mixta": 206,
+        "estandar_abierto": 106,
+        "no_operativa": 621,
+        "pendiente_granular": 0
+      },
+      "teoremas": 642,
+      "lineas_lean": 81213
     },
     "autoformalizado-hydrogen-auditado": {
       "leyes": 125,
-      "unidades_clasificadas": 11324,
-      "categorias": {
+      "bloques_nivel_a": 70,
+      "unidades_clasificadas_nivel_b": 11317,
+      "unidades_clasificadas": 18310,
+      "categorias_nivel_b": {
         "definicion": 700,
         "regla_determinista": 7052,
         "regla_derrotable": 957,
         "regla_mixta": 663,
-        "estandar_abierto": 159,
+        "estandar_abierto": 152,
         "no_operativa": 1793,
         "pendiente_granular": 0
       },
-      "teoremas": 1192,
-      "lineas_lean": 133441
+      "categorias": {
+        "definicion": 1250,
+        "regla_determinista": 11372,
+        "regla_derrotable": 2147,
+        "regla_mixta": 869,
+        "estandar_abierto": 258,
+        "no_operativa": 2414,
+        "pendiente_granular": 0
+      },
+      "teoremas_nivel_b": 1192,
+      "teoremas": 1834,
+      "lineas_lean_nivel_b": 133441,
+      "lineas_lean": 214654
     },
-    "FormalisationBoundary_total_peldano3": 340,
-    "pendiente_granular_unidades_nivel_a": 6993,
+    "FormalisationBoundary_total_peldano3": 439,
+    "pendiente_granular_unidades_nivel_a": 0,
     "pendiente": 0
   },
   "peldano2_y_nucleo_artesanal_neon": {
-    "modulos": 9,
-    "teoremas": 39,
-    "lineas_lean": 1263
+    "modulos": 10,
+    "teoremas": 42,
+    "lineas_lean": 1328
   },
   "totales_fase7b": {
-    "modulos_lean": 154,
-    "teoremas_publicos": 1332,
-    "pruebas_sembradas_negativas": 12,
-    "lineas_lean_totales": 145224
+    "modulos_lean": 225,
+    "bloques_granulares_nivel_a": 70,
+    "teoremas_publicos": 2017,
+    "pruebas_sembradas_negativas": 14,
+    "lineas_lean_totales": 226814
   },
   "modulos_nivel_a": [
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COA",
       "slug": "codigo-organico-administrativo",
       "unidades_clasificadas": 379,
-      "num_teoremas": 5,
-      "lineas": 507,
+      "unidades_artesanal_neon": 47,
+      "unidades_hydrogen_granular": 332,
+      "num_teoremas": 7,
+      "lineas": 521,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 3,
-        "regla_derrotable": 2,
-        "regla_mixta": 0,
-        "estandar_abierto": 22,
-        "no_operativa": 20,
-        "pendiente_granular": 332
+        "definicion": 24,
+        "regla_determinista": 232,
+        "regla_derrotable": 66,
+        "regla_mixta": 3,
+        "estandar_abierto": 26,
+        "no_operativa": 28,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.CODA",
       "slug": "codigo-organico-del-ambiente",
       "unidades_clasificadas": 402,
-      "num_teoremas": 4,
-      "lineas": 543,
+      "unidades_artesanal_neon": 36,
+      "unidades_hydrogen_granular": 366,
+      "num_teoremas": 6,
+      "lineas": 559,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 5,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 8,
-        "no_operativa": 22,
-        "pendiente_granular": 366
+        "definicion": 31,
+        "regla_determinista": 221,
+        "regla_derrotable": 58,
+        "regla_mixta": 6,
+        "estandar_abierto": 18,
+        "no_operativa": 68,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COESC",
       "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
       "unidades_clasificadas": 710,
-      "num_teoremas": 4,
-      "lineas": 816,
+      "unidades_artesanal_neon": 59,
+      "unidades_hydrogen_granular": 651,
+      "num_teoremas": 6,
+      "lineas": 836,
       "categorias": {
-        "definicion": 7,
-        "regla_determinista": 3,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 28,
-        "no_operativa": 20,
-        "pendiente_granular": 651
+        "definicion": 56,
+        "regla_determinista": 337,
+        "regla_derrotable": 176,
+        "regla_mixta": 10,
+        "estandar_abierto": 37,
+        "no_operativa": 94,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COESCOP",
       "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
       "unidades_clasificadas": 337,
-      "num_teoremas": 4,
-      "lineas": 458,
+      "unidades_artesanal_neon": 25,
+      "unidades_hydrogen_granular": 312,
+      "num_teoremas": 6,
+      "lineas": 472,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 3,
-        "regla_derrotable": 2,
-        "regla_mixta": 0,
-        "estandar_abierto": 2,
-        "no_operativa": 18,
-        "pendiente_granular": 312
+        "definicion": 51,
+        "regla_determinista": 193,
+        "regla_derrotable": 27,
+        "regla_mixta": 7,
+        "estandar_abierto": 7,
+        "no_operativa": 52,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COFJ",
       "slug": "codigo-organico-de-la-funcion-judicial",
       "unidades_clasificadas": 407,
-      "num_teoremas": 5,
-      "lineas": 520,
+      "unidades_artesanal_neon": 34,
+      "unidades_hydrogen_granular": 373,
+      "num_teoremas": 7,
+      "lineas": 536,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 0,
-        "regla_derrotable": 3,
-        "regla_mixta": 0,
-        "estandar_abierto": 4,
-        "no_operativa": 27,
-        "pendiente_granular": 373
+        "definicion": 14,
+        "regla_determinista": 237,
+        "regla_derrotable": 81,
+        "regla_mixta": 8,
+        "estandar_abierto": 8,
+        "no_operativa": 59,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COGEP",
       "slug": "codigo-organico-general-de-procesos",
       "unidades_clasificadas": 488,
-      "num_teoremas": 5,
-      "lineas": 624,
+      "unidades_artesanal_neon": 50,
+      "unidades_hydrogen_granular": 438,
+      "num_teoremas": 7,
+      "lineas": 640,
       "categorias": {
-        "definicion": 1,
-        "regla_determinista": 5,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 5,
-        "no_operativa": 38,
-        "pendiente_granular": 438
+        "definicion": 25,
+        "regla_determinista": 291,
+        "regla_derrotable": 96,
+        "regla_mixta": 14,
+        "estandar_abierto": 10,
+        "no_operativa": 52,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COIP",
       "slug": "codigo-organico-integral-penal",
       "unidades_clasificadas": 898,
-      "num_teoremas": 6,
-      "lineas": 1076,
+      "unidades_artesanal_neon": 85,
+      "unidades_hydrogen_granular": 813,
+      "num_teoremas": 8,
+      "lineas": 1100,
       "categorias": {
-        "definicion": 5,
-        "regla_determinista": 5,
-        "regla_derrotable": 0,
-        "regla_mixta": 0,
-        "estandar_abierto": 10,
-        "no_operativa": 65,
-        "pendiente_granular": 813
+        "definicion": 72,
+        "regla_determinista": 550,
+        "regla_derrotable": 135,
+        "regla_mixta": 23,
+        "estandar_abierto": 15,
+        "no_operativa": 103,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COMF",
       "slug": "codigo-organico-monetario-y-financiero",
       "unidades_clasificadas": 1116,
-      "num_teoremas": 5,
-      "lineas": 1225,
+      "unidades_artesanal_neon": 121,
+      "unidades_hydrogen_granular": 995,
+      "num_teoremas": 7,
+      "lineas": 1251,
       "categorias": {
-        "definicion": 5,
-        "regla_determinista": 3,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 11,
-        "no_operativa": 101,
-        "pendiente_granular": 995
+        "definicion": 68,
+        "regla_determinista": 643,
+        "regla_derrotable": 123,
+        "regla_mixta": 52,
+        "estandar_abierto": 25,
+        "no_operativa": 205,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COOTAD",
       "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
       "unidades_clasificadas": 637,
-      "num_teoremas": 5,
-      "lineas": 766,
+      "unidades_artesanal_neon": 79,
+      "unidades_hydrogen_granular": 558,
+      "num_teoremas": 7,
+      "lineas": 784,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 5,
-        "regla_derrotable": 0,
-        "regla_mixta": 0,
-        "estandar_abierto": 43,
-        "no_operativa": 31,
-        "pendiente_granular": 558
+        "definicion": 75,
+        "regla_determinista": 318,
+        "regla_derrotable": 92,
+        "regla_mixta": 3,
+        "estandar_abierto": 48,
+        "no_operativa": 101,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COPCI",
       "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
       "unidades_clasificadas": 355,
-      "num_teoremas": 4,
-      "lineas": 479,
+      "unidades_artesanal_neon": 49,
+      "unidades_hydrogen_granular": 306,
+      "num_teoremas": 6,
+      "lineas": 493,
       "categorias": {
-        "definicion": 1,
-        "regla_determinista": 2,
-        "regla_derrotable": 2,
-        "regla_mixta": 0,
-        "estandar_abierto": 5,
-        "no_operativa": 39,
-        "pendiente_granular": 306
+        "definicion": 38,
+        "regla_determinista": 175,
+        "regla_derrotable": 34,
+        "regla_mixta": 21,
+        "estandar_abierto": 15,
+        "no_operativa": 72,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.COPLAFIP",
       "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
       "unidades_clasificadas": 301,
-      "num_teoremas": 5,
-      "lineas": 415,
+      "unidades_artesanal_neon": 16,
+      "unidades_hydrogen_granular": 285,
+      "num_teoremas": 7,
+      "lineas": 429,
       "categorias": {
-        "definicion": 3,
-        "regla_determinista": 2,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 3,
-        "no_operativa": 7,
-        "pendiente_granular": 285
+        "definicion": 24,
+        "regla_determinista": 173,
+        "regla_derrotable": 52,
+        "regla_mixta": 6,
+        "estandar_abierto": 12,
+        "no_operativa": 34,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia",
       "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
       "unidades_clasificadas": 456,
-      "num_teoremas": 7,
-      "lineas": 665,
+      "unidades_artesanal_neon": 52,
+      "unidades_hydrogen_granular": 404,
+      "num_teoremas": 9,
+      "lineas": 681,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 5,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 10,
-        "no_operativa": 36,
-        "pendiente_granular": 404
+        "definicion": 19,
+        "regla_determinista": 274,
+        "regla_derrotable": 61,
+        "regla_mixta": 15,
+        "estandar_abierto": 14,
+        "no_operativa": 73,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.CodigoTributario",
       "slug": "codigo-tributario",
       "unidades_clasificadas": 392,
-      "num_teoremas": 5,
-      "lineas": 505,
+      "unidades_artesanal_neon": 97,
+      "unidades_hydrogen_granular": 295,
+      "num_teoremas": 7,
+      "lineas": 519,
       "categorias": {
-        "definicion": 1,
-        "regla_determinista": 1,
-        "regla_derrotable": 3,
-        "regla_mixta": 0,
-        "estandar_abierto": 4,
-        "no_operativa": 88,
-        "pendiente_granular": 295
+        "definicion": 30,
+        "regla_determinista": 193,
+        "regla_derrotable": 60,
+        "regla_mixta": 3,
+        "estandar_abierto": 6,
+        "no_operativa": 100,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOC",
       "slug": "ley-organica-de-comunicacion",
       "unidades_clasificadas": 184,
-      "num_teoremas": 5,
-      "lineas": 315,
+      "unidades_artesanal_neon": 40,
+      "unidades_hydrogen_granular": 144,
+      "num_teoremas": 7,
+      "lineas": 329,
       "categorias": {
-        "definicion": 3,
-        "regla_determinista": 4,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 7,
-        "no_operativa": 25,
-        "pendiente_granular": 144
+        "definicion": 15,
+        "regla_determinista": 78,
+        "regla_derrotable": 20,
+        "regla_mixta": 8,
+        "estandar_abierto": 11,
+        "no_operativa": 52,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOEP",
       "slug": "ley-organica-de-empresas-publicas",
       "unidades_clasificadas": 85,
-      "num_teoremas": 5,
-      "lineas": 209,
+      "unidades_artesanal_neon": 8,
+      "unidades_hydrogen_granular": 77,
+      "num_teoremas": 7,
+      "lineas": 221,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 3,
-        "regla_derrotable": 0,
+        "definicion": 4,
+        "regla_determinista": 54,
+        "regla_derrotable": 4,
         "regla_mixta": 0,
-        "estandar_abierto": 1,
-        "no_operativa": 4,
-        "pendiente_granular": 77
+        "estandar_abierto": 3,
+        "no_operativa": 20,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOGJCC",
       "slug": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
       "unidades_clasificadas": 225,
-      "num_teoremas": 5,
-      "lineas": 353,
+      "unidades_artesanal_neon": 15,
+      "unidades_hydrogen_granular": 210,
+      "num_teoremas": 7,
+      "lineas": 365,
       "categorias": {
-        "definicion": 0,
-        "regla_determinista": 8,
-        "regla_derrotable": 1,
-        "regla_mixta": 0,
-        "estandar_abierto": 0,
-        "no_operativa": 6,
-        "pendiente_granular": 210
+        "definicion": 11,
+        "regla_determinista": 142,
+        "regla_derrotable": 32,
+        "regla_mixta": 6,
+        "estandar_abierto": 7,
+        "no_operativa": 27,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOPDP",
       "slug": "ley-organica-de-proteccion-de-datos-personales",
       "unidades_clasificadas": 99,
-      "num_teoremas": 5,
-      "lineas": 237,
+      "unidades_artesanal_neon": 26,
+      "unidades_hydrogen_granular": 73,
+      "num_teoremas": 7,
+      "lineas": 249,
       "categorias": {
-        "definicion": 2,
-        "regla_determinista": 8,
-        "regla_derrotable": 2,
-        "regla_mixta": 0,
-        "estandar_abierto": 4,
-        "no_operativa": 10,
-        "pendiente_granular": 73
+        "definicion": 4,
+        "regla_determinista": 58,
+        "regla_derrotable": 10,
+        "regla_mixta": 4,
+        "estandar_abierto": 7,
+        "no_operativa": 16,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOSEP",
       "slug": "ley-organica-del-servicio-publico",
       "unidades_clasificadas": 215,
-      "num_teoremas": 6,
-      "lineas": 358,
+      "unidades_artesanal_neon": 25,
+      "unidades_hydrogen_granular": 190,
+      "num_teoremas": 8,
+      "lineas": 372,
       "categorias": {
-        "definicion": 2,
-        "regla_determinista": 3,
-        "regla_derrotable": 2,
-        "regla_mixta": 0,
-        "estandar_abierto": 5,
-        "no_operativa": 13,
-        "pendiente_granular": 190
+        "definicion": 17,
+        "regla_determinista": 117,
+        "regla_derrotable": 40,
+        "regla_mixta": 8,
+        "estandar_abierto": 7,
+        "no_operativa": 26,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOSNCP",
       "slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
       "unidades_clasificadas": 139,
-      "num_teoremas": 6,
-      "lineas": 279,
+      "unidades_artesanal_neon": 14,
+      "unidades_hydrogen_granular": 125,
+      "num_teoremas": 8,
+      "lineas": 293,
       "categorias": {
-        "definicion": 1,
-        "regla_determinista": 5,
-        "regla_derrotable": 0,
-        "regla_mixta": 0,
-        "estandar_abierto": 7,
-        "no_operativa": 1,
-        "pendiente_granular": 125
+        "definicion": 3,
+        "regla_determinista": 68,
+        "regla_derrotable": 46,
+        "regla_mixta": 7,
+        "estandar_abierto": 8,
+        "no_operativa": 7,
+        "pendiente_granular": 0
       }
     },
     {
       "modulo": "LeyesEc.Fase7B.NivelA.LOTAIP",
       "slug": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
       "unidades_clasificadas": 65,
-      "num_teoremas": 5,
-      "lineas": 170,
+      "unidades_artesanal_neon": 19,
+      "unidades_hydrogen_granular": 46,
+      "num_teoremas": 7,
+      "lineas": 182,
       "categorias": {
         "definicion": 1,
-        "regla_determinista": 4,
-        "regla_derrotable": 1,
+        "regla_determinista": 43,
+        "regla_derrotable": 2,
+        "regla_mixta": 2,
+        "estandar_abierto": 3,
+        "no_operativa": 14,
+        "pendiente_granular": 0
+      }
+    }
+  ],
+  "bloques_nivel_a_granular": [
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COA.Bloque01",
+      "slug": "codigo-organico-administrativo",
+      "unidades_clasificadas": 121,
+      "num_teoremas": 9,
+      "lineas": 1176,
+      "categorias": {
+        "definicion": 15,
+        "regla_determinista": 71,
+        "regla_derrotable": 23,
+        "regla_mixta": 3,
+        "estandar_abierto": 4,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COA.Bloque02",
+      "slug": "codigo-organico-administrativo",
+      "unidades_clasificadas": 109,
+      "num_teoremas": 9,
+      "lineas": 1197,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 84,
+        "regla_derrotable": 18,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COA.Bloque03",
+      "slug": "codigo-organico-administrativo",
+      "unidades_clasificadas": 102,
+      "num_teoremas": 10,
+      "lineas": 1279,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 74,
+        "regla_derrotable": 23,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CODA.Bloque01",
+      "slug": "codigo-organico-del-ambiente",
+      "unidades_clasificadas": 85,
+      "num_teoremas": 10,
+      "lineas": 888,
+      "categorias": {
+        "definicion": 15,
+        "regla_determinista": 41,
+        "regla_derrotable": 17,
+        "regla_mixta": 0,
+        "estandar_abierto": 4,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CODA.Bloque02",
+      "slug": "codigo-organico-del-ambiente",
+      "unidades_clasificadas": 97,
+      "num_teoremas": 9,
+      "lineas": 1020,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 57,
+        "regla_derrotable": 14,
+        "regla_mixta": 1,
+        "estandar_abierto": 3,
+        "no_operativa": 16,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CODA.Bloque03",
+      "slug": "codigo-organico-del-ambiente",
+      "unidades_clasificadas": 94,
+      "num_teoremas": 10,
+      "lineas": 1082,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 61,
+        "regla_derrotable": 17,
+        "regla_mixta": 1,
+        "estandar_abierto": 2,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CODA.Bloque04",
+      "slug": "codigo-organico-del-ambiente",
+      "unidades_clasificadas": 90,
+      "num_teoremas": 9,
+      "lineas": 959,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 57,
+        "regla_derrotable": 9,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 13,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque01",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 89,
+      "num_teoremas": 11,
+      "lineas": 1134,
+      "categorias": {
+        "definicion": 21,
+        "regla_determinista": 40,
+        "regla_derrotable": 18,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque02",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 109,
+      "num_teoremas": 11,
+      "lineas": 1334,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 47,
+        "regla_derrotable": 48,
+        "regla_mixta": 3,
+        "estandar_abierto": 2,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque03",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 104,
+      "num_teoremas": 9,
+      "lineas": 1447,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 59,
+        "regla_derrotable": 34,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque04",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 125,
+      "num_teoremas": 9,
+      "lineas": 1254,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 69,
+        "regla_derrotable": 26,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 21,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque05",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 113,
+      "num_teoremas": 11,
+      "lineas": 1161,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 60,
+        "regla_derrotable": 27,
+        "regla_mixta": 0,
+        "estandar_abierto": 3,
+        "no_operativa": 15,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESC.Bloque06",
+      "slug": "codigo-organico-de-la-economia-social-de-los-conocimientos-creatividad-e-innovacion",
+      "unidades_clasificadas": 111,
+      "num_teoremas": 11,
+      "lineas": 1066,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 59,
+        "regla_derrotable": 22,
         "regla_mixta": 0,
         "estandar_abierto": 2,
+        "no_operativa": 25,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESCOP.Bloque01",
+      "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "unidades_clasificadas": 111,
+      "num_teoremas": 9,
+      "lineas": 896,
+      "categorias": {
+        "definicion": 25,
+        "regla_determinista": 57,
+        "regla_derrotable": 9,
+        "regla_mixta": 7,
+        "estandar_abierto": 4,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESCOP.Bloque02",
+      "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 9,
+      "lineas": 1110,
+      "categorias": {
+        "definicion": 14,
+        "regla_determinista": 71,
+        "regla_derrotable": 8,
+        "regla_mixta": 0,
+        "estandar_abierto": 1,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COESCOP.Bloque03",
+      "slug": "codigo-organico-de-las-entidades-de-seguridad-ciudadana-y-orden-publico",
+      "unidades_clasificadas": 98,
+      "num_teoremas": 8,
+      "lineas": 965,
+      "categorias": {
+        "definicion": 12,
+        "regla_determinista": 62,
+        "regla_derrotable": 8,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 16,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COFJ.Bloque01",
+      "slug": "codigo-organico-de-la-funcion-judicial",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 9,
+      "lineas": 1181,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 59,
+        "regla_derrotable": 22,
+        "regla_mixta": 3,
+        "estandar_abierto": 3,
         "no_operativa": 11,
-        "pendiente_granular": 46
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COFJ.Bloque02",
+      "slug": "codigo-organico-de-la-funcion-judicial",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 11,
+      "lineas": 1544,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 65,
+        "regla_derrotable": 24,
+        "regla_mixta": 4,
+        "estandar_abierto": 1,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COFJ.Bloque03",
+      "slug": "codigo-organico-de-la-funcion-judicial",
+      "unidades_clasificadas": 94,
+      "num_teoremas": 9,
+      "lineas": 1177,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 63,
+        "regla_derrotable": 19,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COFJ.Bloque04",
+      "slug": "codigo-organico-de-la-funcion-judicial",
+      "unidades_clasificadas": 73,
+      "num_teoremas": 9,
+      "lineas": 970,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 50,
+        "regla_derrotable": 13,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COGEP.Bloque01",
+      "slug": "codigo-organico-general-de-procesos",
+      "unidades_clasificadas": 114,
+      "num_teoremas": 9,
+      "lineas": 1232,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 75,
+        "regla_derrotable": 30,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COGEP.Bloque02",
+      "slug": "codigo-organico-general-de-procesos",
+      "unidades_clasificadas": 113,
+      "num_teoremas": 9,
+      "lineas": 1033,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 56,
+        "regla_derrotable": 36,
+        "regla_mixta": 5,
+        "estandar_abierto": 5,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COGEP.Bloque03",
+      "slug": "codigo-organico-general-de-procesos",
+      "unidades_clasificadas": 107,
+      "num_teoremas": 9,
+      "lineas": 1073,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 76,
+        "regla_derrotable": 17,
+        "regla_mixta": 4,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COGEP.Bloque04",
+      "slug": "codigo-organico-general-de-procesos",
+      "unidades_clasificadas": 104,
+      "num_teoremas": 8,
+      "lineas": 1083,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 79,
+        "regla_derrotable": 12,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque01",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 106,
+      "num_teoremas": 8,
+      "lineas": 1422,
+      "categorias": {
+        "definicion": 21,
+        "regla_determinista": 66,
+        "regla_derrotable": 10,
+        "regla_mixta": 3,
+        "estandar_abierto": 3,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque02",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 114,
+      "num_teoremas": 8,
+      "lineas": 1399,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 102,
+        "regla_derrotable": 7,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 0,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque03",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 99,
+      "num_teoremas": 8,
+      "lineas": 1462,
+      "categorias": {
+        "definicion": 1,
+        "regla_determinista": 76,
+        "regla_derrotable": 17,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque04",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 102,
+      "num_teoremas": 9,
+      "lineas": 1340,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 82,
+        "regla_derrotable": 15,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque05",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 94,
+      "num_teoremas": 9,
+      "lineas": 1218,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 49,
+        "regla_derrotable": 32,
+        "regla_mixta": 2,
+        "estandar_abierto": 2,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque06",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 99,
+      "num_teoremas": 9,
+      "lineas": 1025,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 57,
+        "regla_derrotable": 23,
+        "regla_mixta": 10,
+        "estandar_abierto": 0,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque07",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 97,
+      "num_teoremas": 9,
+      "lineas": 1274,
+      "categorias": {
+        "definicion": 10,
+        "regla_determinista": 61,
+        "regla_derrotable": 22,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COIP.Bloque08",
+      "slug": "codigo-organico-integral-penal",
+      "unidades_clasificadas": 102,
+      "num_teoremas": 9,
+      "lineas": 960,
+      "categorias": {
+        "definicion": 17,
+        "regla_determinista": 52,
+        "regla_derrotable": 9,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 24,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque01",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 99,
+      "num_teoremas": 10,
+      "lineas": 1274,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 68,
+        "regla_derrotable": 8,
+        "regla_mixta": 9,
+        "estandar_abierto": 2,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque02",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 120,
+      "num_teoremas": 10,
+      "lineas": 1159,
+      "categorias": {
+        "definicion": 18,
+        "regla_determinista": 88,
+        "regla_derrotable": 6,
+        "regla_mixta": 4,
+        "estandar_abierto": 2,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque03",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 109,
+      "num_teoremas": 9,
+      "lineas": 1371,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 58,
+        "regla_derrotable": 17,
+        "regla_mixta": 8,
+        "estandar_abierto": 1,
+        "no_operativa": 18,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque04",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 127,
+      "num_teoremas": 8,
+      "lineas": 1187,
+      "categorias": {
+        "definicion": 9,
+        "regla_determinista": 77,
+        "regla_derrotable": 12,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 26,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque05",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 131,
+      "num_teoremas": 9,
+      "lineas": 1328,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 81,
+        "regla_derrotable": 21,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 22,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque06",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 96,
+      "num_teoremas": 8,
+      "lineas": 1117,
+      "categorias": {
+        "definicion": 3,
+        "regla_determinista": 66,
+        "regla_derrotable": 20,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque07",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 104,
+      "num_teoremas": 12,
+      "lineas": 1356,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 66,
+        "regla_derrotable": 19,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque08",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 106,
+      "num_teoremas": 9,
+      "lineas": 1366,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 77,
+        "regla_derrotable": 7,
+        "regla_mixta": 6,
+        "estandar_abierto": 3,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COMF.Bloque09",
+      "slug": "codigo-organico-monetario-y-financiero",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 12,
+      "lineas": 1431,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 59,
+        "regla_derrotable": 12,
+        "regla_mixta": 14,
+        "estandar_abierto": 2,
+        "no_operativa": 11,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD.Bloque01",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 86,
+      "num_teoremas": 8,
+      "lineas": 837,
+      "categorias": {
+        "definicion": 23,
+        "regla_determinista": 43,
+        "regla_derrotable": 15,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD.Bloque02",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 111,
+      "num_teoremas": 9,
+      "lineas": 1163,
+      "categorias": {
+        "definicion": 20,
+        "regla_determinista": 69,
+        "regla_derrotable": 13,
+        "regla_mixta": 1,
+        "estandar_abierto": 2,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD.Bloque03",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 123,
+      "num_teoremas": 9,
+      "lineas": 1315,
+      "categorias": {
+        "definicion": 15,
+        "regla_determinista": 81,
+        "regla_derrotable": 13,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 14,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD.Bloque04",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 118,
+      "num_teoremas": 9,
+      "lineas": 1479,
+      "categorias": {
+        "definicion": 11,
+        "regla_determinista": 56,
+        "regla_derrotable": 33,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 16,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COOTAD.Bloque05",
+      "slug": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "unidades_clasificadas": 120,
+      "num_teoremas": 9,
+      "lineas": 1238,
+      "categorias": {
+        "definicion": 6,
+        "regla_determinista": 64,
+        "regla_derrotable": 18,
+        "regla_mixta": 0,
+        "estandar_abierto": 1,
+        "no_operativa": 31,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPCI.Bloque01",
+      "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidades_clasificadas": 105,
+      "num_teoremas": 9,
+      "lineas": 1006,
+      "categorias": {
+        "definicion": 11,
+        "regla_determinista": 58,
+        "regla_derrotable": 10,
+        "regla_mixta": 2,
+        "estandar_abierto": 3,
+        "no_operativa": 21,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPCI.Bloque02",
+      "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidades_clasificadas": 106,
+      "num_teoremas": 9,
+      "lineas": 1014,
+      "categorias": {
+        "definicion": 19,
+        "regla_determinista": 60,
+        "regla_derrotable": 16,
+        "regla_mixta": 2,
+        "estandar_abierto": 2,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPCI.Bloque03",
+      "slug": "codigo-organico-de-la-produccion-comercio-e-inversiones",
+      "unidades_clasificadas": 95,
+      "num_teoremas": 9,
+      "lineas": 1122,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 55,
+        "regla_derrotable": 6,
+        "regla_mixta": 17,
+        "estandar_abierto": 5,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPLAFIP.Bloque01",
+      "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidades_clasificadas": 91,
+      "num_teoremas": 9,
+      "lineas": 883,
+      "categorias": {
+        "definicion": 11,
+        "regla_determinista": 53,
+        "regla_derrotable": 7,
+        "regla_mixta": 4,
+        "estandar_abierto": 7,
+        "no_operativa": 9,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPLAFIP.Bloque02",
+      "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidades_clasificadas": 98,
+      "num_teoremas": 8,
+      "lineas": 990,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 56,
+        "regla_derrotable": 32,
+        "regla_mixta": 1,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.COPLAFIP.Bloque03",
+      "slug": "codigo-organico-de-planificacion-y-finanzas-publicas",
+      "unidades_clasificadas": 96,
+      "num_teoremas": 10,
+      "lineas": 1213,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 62,
+        "regla_derrotable": 12,
+        "regla_mixta": 1,
+        "estandar_abierto": 2,
+        "no_operativa": 17,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia.Bloque01",
+      "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidades_clasificadas": 98,
+      "num_teoremas": 9,
+      "lineas": 1387,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 61,
+        "regla_derrotable": 20,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 11,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia.Bloque02",
+      "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidades_clasificadas": 109,
+      "num_teoremas": 9,
+      "lineas": 1384,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 72,
+        "regla_derrotable": 19,
+        "regla_mixta": 4,
+        "estandar_abierto": 2,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia.Bloque03",
+      "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidades_clasificadas": 93,
+      "num_teoremas": 9,
+      "lineas": 1038,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 55,
+        "regla_derrotable": 14,
+        "regla_mixta": 3,
+        "estandar_abierto": 1,
+        "no_operativa": 15,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoDemocracia.Bloque04",
+      "slug": "ley-organica-electoral-y-de-organizaciones-politicas-de-la-republica-del-ecuador",
+      "unidades_clasificadas": 104,
+      "num_teoremas": 9,
+      "lineas": 1424,
+      "categorias": {
+        "definicion": 5,
+        "regla_determinista": 81,
+        "regla_derrotable": 7,
+        "regla_mixta": 7,
+        "estandar_abierto": 0,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoTributario.Bloque01",
+      "slug": "codigo-tributario",
+      "unidades_clasificadas": 103,
+      "num_teoremas": 9,
+      "lineas": 934,
+      "categorias": {
+        "definicion": 13,
+        "regla_determinista": 56,
+        "regla_derrotable": 25,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 7,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoTributario.Bloque02",
+      "slug": "codigo-tributario",
+      "unidades_clasificadas": 90,
+      "num_teoremas": 8,
+      "lineas": 1158,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 59,
+        "regla_derrotable": 20,
+        "regla_mixta": 3,
+        "estandar_abierto": 0,
+        "no_operativa": 1,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.CodigoTributario.Bloque03",
+      "slug": "codigo-tributario",
+      "unidades_clasificadas": 102,
+      "num_teoremas": 8,
+      "lineas": 1149,
+      "categorias": {
+        "definicion": 9,
+        "regla_determinista": 77,
+        "regla_derrotable": 12,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOC.Bloque01",
+      "slug": "ley-organica-de-comunicacion",
+      "unidades_clasificadas": 70,
+      "num_teoremas": 9,
+      "lineas": 788,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 24,
+        "regla_derrotable": 13,
+        "regla_mixta": 6,
+        "estandar_abierto": 4,
+        "no_operativa": 15,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOC.Bloque02",
+      "slug": "ley-organica-de-comunicacion",
+      "unidades_clasificadas": 74,
+      "num_teoremas": 8,
+      "lineas": 888,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 50,
+        "regla_derrotable": 6,
+        "regla_mixta": 2,
+        "estandar_abierto": 0,
+        "no_operativa": 12,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOEP.Bloque01",
+      "slug": "ley-organica-de-empresas-publicas",
+      "unidades_clasificadas": 77,
+      "num_teoremas": 9,
+      "lineas": 824,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 51,
+        "regla_derrotable": 4,
+        "regla_mixta": 0,
+        "estandar_abierto": 2,
+        "no_operativa": 16,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOGJCC.Bloque01",
+      "slug": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "unidades_clasificadas": 94,
+      "num_teoremas": 9,
+      "lineas": 1207,
+      "categorias": {
+        "definicion": 4,
+        "regla_determinista": 62,
+        "regla_derrotable": 14,
+        "regla_mixta": 5,
+        "estandar_abierto": 6,
+        "no_operativa": 3,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOGJCC.Bloque02",
+      "slug": "ley-organica-de-garantias-jurisdiccionales-y-control-constitucional",
+      "unidades_clasificadas": 116,
+      "num_teoremas": 9,
+      "lineas": 1302,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 72,
+        "regla_derrotable": 17,
+        "regla_mixta": 1,
+        "estandar_abierto": 1,
+        "no_operativa": 18,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOPDP.Bloque01",
+      "slug": "ley-organica-de-proteccion-de-datos-personales",
+      "unidades_clasificadas": 73,
+      "num_teoremas": 9,
+      "lineas": 906,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 50,
+        "regla_derrotable": 8,
+        "regla_mixta": 4,
+        "estandar_abierto": 3,
+        "no_operativa": 6,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSEP.Bloque01",
+      "slug": "ley-organica-del-servicio-publico",
+      "unidades_clasificadas": 85,
+      "num_teoremas": 10,
+      "lineas": 1648,
+      "categorias": {
+        "definicion": 8,
+        "regla_determinista": 50,
+        "regla_derrotable": 15,
+        "regla_mixta": 6,
+        "estandar_abierto": 1,
+        "no_operativa": 5,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSEP.Bloque02",
+      "slug": "ley-organica-del-servicio-publico",
+      "unidades_clasificadas": 105,
+      "num_teoremas": 10,
+      "lineas": 1489,
+      "categorias": {
+        "definicion": 7,
+        "regla_determinista": 64,
+        "regla_derrotable": 23,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 8,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSNCP.Bloque01",
+      "slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "unidades_clasificadas": 60,
+      "num_teoremas": 9,
+      "lineas": 896,
+      "categorias": {
+        "definicion": 2,
+        "regla_determinista": 27,
+        "regla_derrotable": 21,
+        "regla_mixta": 7,
+        "estandar_abierto": 1,
+        "no_operativa": 2,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOSNCP.Bloque02",
+      "slug": "ley-organica-del-sistema-nacional-de-contratacion-publica",
+      "unidades_clasificadas": 65,
+      "num_teoremas": 9,
+      "lineas": 933,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 36,
+        "regla_derrotable": 25,
+        "regla_mixta": 0,
+        "estandar_abierto": 0,
+        "no_operativa": 4,
+        "pendiente_granular": 0
+      }
+    },
+    {
+      "modulo": "LeyesEc.Fase7B.NivelA.LOTAIP.Bloque01",
+      "slug": "ley-organica-de-transparencia-y-acceso-a-la-informacion-publica",
+      "unidades_clasificadas": 46,
+      "num_teoremas": 9,
+      "lineas": 648,
+      "categorias": {
+        "definicion": 0,
+        "regla_determinista": 39,
+        "regla_derrotable": 1,
+        "regla_mixta": 2,
+        "estandar_abierto": 1,
+        "no_operativa": 3,
+        "pendiente_granular": 0
       }
     }
   ],
@@ -1289,7 +2482,7 @@
     {
       "modulo": "LeyesEc.Fase7B.NivelB.LO_FuncionLegislativa",
       "slug": "ley-organica-de-la-funcion-legislativa",
-      "unidades_clasificadas": 251,
+      "unidades_clasificadas": 250,
       "num_teoremas": 14,
       "lineas": 2527,
       "categorias": {
@@ -1297,7 +2490,7 @@
         "regla_determinista": 129,
         "regla_derrotable": 5,
         "regla_mixta": 9,
-        "estandar_abierto": 1,
+        "estandar_abierto": 0,
         "no_operativa": 99,
         "pendiente_granular": 0
       }
@@ -1625,7 +2818,7 @@
     {
       "modulo": "LeyesEc.Fase7B.NivelB.LO_PersonalYDisciplinaDeLasFuerzas",
       "slug": "ley-organica-de-personal-y-disciplina-de-las-fuerzas-armadas",
-      "unidades_clasificadas": 293,
+      "unidades_clasificadas": 292,
       "num_teoremas": 13,
       "lineas": 2564,
       "categorias": {
@@ -1633,7 +2826,7 @@
         "regla_determinista": 208,
         "regla_derrotable": 20,
         "regla_mixta": 2,
-        "estandar_abierto": 1,
+        "estandar_abierto": 0,
         "no_operativa": 28,
         "pendiente_granular": 0
       }
@@ -1977,7 +3170,7 @@
     {
       "modulo": "LeyesEc.Fase7B.NivelB.LO_RegimenEspecialDeLaProvinciaDe",
       "slug": "ley-organica-de-regimen-especial-de-la-provincia-de-galapagos",
-      "unidades_clasificadas": 144,
+      "unidades_clasificadas": 140,
       "num_teoremas": 13,
       "lineas": 1588,
       "categorias": {
@@ -1985,7 +3178,7 @@
         "regla_determinista": 87,
         "regla_derrotable": 9,
         "regla_mixta": 7,
-        "estandar_abierto": 4,
+        "estandar_abierto": 0,
         "no_operativa": 29,
         "pendiente_granular": 0
       }
@@ -2233,7 +3426,7 @@
     {
       "modulo": "LeyesEc.Fase7B.NivelB.LO_TierrasRuralesYTerritoriosAncestrales",
       "slug": "ley-organica-de-tierras-rurales-y-territorios-ancestrales",
-      "unidades_clasificadas": 182,
+      "unidades_clasificadas": 181,
       "num_teoremas": 12,
       "lineas": 1418,
       "categorias": {
@@ -2241,7 +3434,7 @@
         "regla_determinista": 76,
         "regla_derrotable": 8,
         "regla_mixta": 2,
-        "estandar_abierto": 1,
+        "estandar_abierto": 0,
         "no_operativa": 91,
         "pendiente_granular": 0
       }

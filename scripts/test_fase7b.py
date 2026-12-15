@@ -47,6 +47,7 @@ class TestFase7B(unittest.TestCase):
             "scripts/generar_benchmark_semantica.py",
             "scripts/evaluar_benchmark_semantica.py",
             "scripts/auditar_fase7b_z3.py",
+            "scripts/auditar_fase7bbis_z3.py",
             "scripts/generar_pruebas_fase7b.py",
             "scripts/test_fase7b.py",
         ]
@@ -83,8 +84,18 @@ class TestFase7B(unittest.TestCase):
         self.assertEqual(inv["peldano3_pendientes"], 0)
         tiers = inv["desglose_por_tier"]
         self.assertEqual(tiers["artesanal-neon"]["leyes"], 20)
+        self.assertEqual(tiers["artesanal-neon"]["unidades_clasificadas"], 897)
+        self.assertEqual(tiers["autoformalizado-hydrogen-auditado-nivel-a-granular"]["bloques_submodulos"], 70)
+        self.assertEqual(tiers["autoformalizado-hydrogen-auditado-nivel-a-granular"]["unidades_clasificadas"], 6993)
         self.assertEqual(tiers["autoformalizado-hydrogen-auditado"]["leyes"], 125)
+        self.assertEqual(tiers["pendiente_granular_unidades_nivel_a"], 0)
         self.assertEqual(tiers["pendiente"], 0)
+        na_bloques = sorted((ROOT / "lean" / "LeyesEc" / "Fase7B" / "NivelA").glob("*/Bloque*.lean"))
+        self.assertEqual(len(na_bloques), 70)
+        ax_txt = (ROOT / "lean" / "pruebas" / "fase7b-axiomas.lean").read_text(encoding="utf-8")
+        for bp in na_bloques:
+            mod_prefix = f"LeyesEc.Fase7B.NivelA.{bp.parent.name}.{bp.stem}."
+            self.assertIn(f"#print axioms {mod_prefix}cobertura_bloque_100", ax_txt)
 
     def test_peldano2_tratados_y_capa2e_separados(self):
         p2 = json.loads((ROOT / "fuentes" / "peldano2_tratados.json").read_text(encoding="utf-8"))
@@ -106,6 +117,10 @@ class TestFase7B(unittest.TestCase):
         )
         desp = aud["resumen_despues_fase7b"]
         self.assertEqual(desp["deuda_tecnica_restante_en_peldano1_y_nivel_b"], 0)
+        self.assertEqual(desp["deuda_tecnica_pendiente_peldano3_nivel_a_granular"], 0)
+        self.assertEqual(desp["deuda_tecnica_restante_en_peldanos_1_2_3"], 0)
+        self.assertEqual(desp["deuda_tecnica_resuelta_peldano3_nivel_a_artesanal"], 29)
+        self.assertEqual(desp["deuda_tecnica_resuelta_peldano3_nivel_a_hydrogen_granular"], 446)
         self.assertEqual(
             desp["deuda_tecnica_resuelta_total_7a_7b"]
             + desp["deuda_tecnica_pendiente_peldano3_nivel_a_granular"]
@@ -132,6 +147,12 @@ class TestFase7B(unittest.TestCase):
         self.assertEqual(z3r["falsos_positivos"], 0)
         self.assertEqual(z3r["total_nuevos_7b"], 3)
         self.assertEqual(z3r["total_acumulado_7b"], 192)
+        z3bis = json.loads((ROOT / "lean" / "resultados" / "z3-f7bbis-nivel-a-granular.json").read_text(encoding="utf-8"))
+        self.assertEqual(z3bis["estado"], "VERDE")
+        self.assertEqual(z3bis["duplicados_contra_previos"], 0)
+        self.assertEqual(z3bis["falsos_positivos"], 0)
+        self.assertEqual(z3bis["total_nuevos_7bbis"], 2)
+        self.assertEqual(z3bis["total_acumulado_monorepo"], 201)
 
 
 if __name__ == "__main__":
