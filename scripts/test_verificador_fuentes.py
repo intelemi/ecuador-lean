@@ -61,8 +61,9 @@ class TestManifiestoYVerificadorOficial(unittest.TestCase):
         self.assertLess(vfo.calcular_score_verbatim(txt, "Texto completamente distinto sin coincidencia alguna."), 0.2)
 
         sha = "a" * 64
+        self.assertEqual(vfo.DEFAULT_MIRROR_URL, "https://fuentes.intelemi.com/leyes-ec")
         self.assertEqual(
-            vfo.construir_url_mirror("https://fuentes.intelemi.com/leyes-ec/", sha),
+            vfo.construir_url_mirror(vfo.DEFAULT_MIRROR_URL + "/", sha),
             f"https://fuentes.intelemi.com/leyes-ec/sha256/{sha}.pdf",
         )
 
