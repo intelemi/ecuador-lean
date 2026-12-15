@@ -103,22 +103,43 @@ if [ "$SIN_BUILD" -eq 0 ]; then
     cd "$ROOT/lean"
     LAKE_PAR=(lake)
     LAKE_SEQ=(lake)
-    if [ "${GITHUB_ACTIONS:-}" = "true" ] && command -v taskset >/dev/null 2>&1; then
-      LAKE_PAR=(taskset -c 0,1 lake)
-      LAKE_SEQ=(taskset -c 0 lake)
+    if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
+      if command -v taskset >/dev/null 2>&1; then
+        LAKE_PAR=(taskset -c 0,1 lake)
+        LAKE_SEQ=(taskset -c 0 lake)
+      fi
+      # Garantizar >= 16 GB de swap en runners CI para módulos Lean pesados (Ejecutable ~9.5 GB, HibridoA5 ~12.5 GB)
+      SWAP_MB="$(free -m | awk '/^Swap:/{print $2}')"
+      if [ "${SWAP_MB:-0}" -lt 12000 ] && command -v sudo >/dev/null 2>&1; then
+        SWAP_TARGET=""
+        for d in /mnt /; do
+          AVAIL_GB="$(df -BG "$d" | awk 'NR==2{gsub(/G/,"",$4); print $4}')"
+          if [ "${AVAIL_GB:-0}" -ge 18 ]; then
+            SWAP_TARGET="${d%/}/ci-lean-swapfile"
+            break
+          fi
+        done
+        if [ -n "$SWAP_TARGET" ] && [ ! -f "$SWAP_TARGET" ]; then
+          sudo fallocate -l 16G "$SWAP_TARGET" && sudo chmod 600 "$SWAP_TARGET" && sudo mkswap "$SWAP_TARGET" >/dev/null && sudo swapon "$SWAP_TARGET"
+        fi
+      fi
+      free -h || true
     fi
     if [ "$MODO_COMPLETO" -eq 1 ]; then
       "${LAKE_PAR[@]}" build
     else
       # Compilación por etapas (:olean, verificación completa en kernel sin codegen C innecesario)
-      # para compilar TODOS los motores profundos + raíz LeyesEc sin picos OOM en runners CI de 16 GB.
-      for mod in         LeyesEc.Basic         LeyesEc.Corpus         LeyesEc.Citas         LeyesEc.Integridad         LeyesEc.Reglas         LeyesEc.Tecnica         LeyesEc.Contradicciones         LeyesEc.Ejecutable.A1         LeyesEc.Ejecutable.A2         LeyesEc.Ejecutable.A3         LeyesEc.Ejecutable.A4         LeyesEc.Ejecutable.A5         LeyesEc.Ejecutable.A6         LeyesEc.Ejecutable         LeyesEc.Fase4         LeyesEc.Fase5.CaceriaAltoRetorno; do
+      # para compilar TODOS los motores profundos + raíz LeyesEc sin picos OOM en runners CI.
+      for mod in         LeyesEc.Basic         LeyesEc.Corpus         LeyesEc.Citas         LeyesEc.Integridad         LeyesEc.Reglas         LeyesEc.Tecnica         LeyesEc.Contradicciones         LeyesEc.Ejecutable.A1         LeyesEc.Ejecutable.A2         LeyesEc.Ejecutable.A3         LeyesEc.Ejecutable.A4         LeyesEc.Ejecutable.A5         LeyesEc.Ejecutable.A6; do
+        echo "  [Lean] +${mod}:olean"
         "${LAKE_PAR[@]}" build "+${mod}:olean"
       done
-      for mod in         LeyesEc.Fase5.MotorHibrido.HibridoA1         LeyesEc.Fase5.MotorHibrido.HibridoA2         LeyesEc.Fase5.MotorHibrido.HibridoA3         LeyesEc.Fase5.MotorHibrido.HibridoA4         LeyesEc.Fase5.MotorHibrido.HibridoA5         LeyesEc.Fase5.MotorHibrido.HibridoA6         LeyesEc.Fase5.MotorHibrido.MotorHibrido; do
+      for mod in         LeyesEc.Ejecutable         LeyesEc.Fase4         LeyesEc.Fase5.CaceriaAltoRetorno         LeyesEc.Fase5.MotorHibrido.HibridoA1         LeyesEc.Fase5.MotorHibrido.HibridoA2         LeyesEc.Fase5.MotorHibrido.HibridoA3         LeyesEc.Fase5.MotorHibrido.HibridoA4         LeyesEc.Fase5.MotorHibrido.HibridoA5         LeyesEc.Fase5.MotorHibrido.HibridoA6         LeyesEc.Fase5.MotorHibrido.MotorHibrido; do
+        echo "  [Lean] +${mod}:olean (secuencial)"
         "${LAKE_SEQ[@]}" build "+${mod}:olean"
       done
       for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc; do
+        echo "  [Lean] +${mod}:olean"
         "${LAKE_PAR[@]}" build "+${mod}:olean"
       done
     fi
