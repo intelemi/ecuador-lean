@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verificador independiente de fuentes oficiales para `leyes-ecuador`.
+"""Verificador independiente de fuentes oficiales para `intelemi/ecuador-lean`.
 
 Permite contrastar cualquier hallazgo certificado (o todo el conjunto verificado)
 contra PDFs oficiales descargados directamente desde dominios estatales del Ecuador
@@ -178,7 +178,7 @@ def descargar_pdf(url: str, destino: pathlib.Path, timeout: int = 45) -> pathlib
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "intelemi-leyes-ec-verificador/1.0 (+https://github.com/intelemi/leyes-ec)",
+            "User-Agent": "intelemi-ecuador-lean-verificador/0.1.0-dev (+https://github.com/intelemi/ecuador-lean)",
             "Accept": "application/pdf,*/*;q=0.8",
         },
     )

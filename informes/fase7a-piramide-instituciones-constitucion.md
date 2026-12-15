@@ -1,4 +1,4 @@
-# Fase 7A — Pirámide de Kelsen (Art. 425 CRE), Instituciones del Estado (Art. 225 CRE), Constitución al 100 % y Registro Canónico de Fuentes Oficiales
+# Fase 7A — Pirámide de Kelsen (Art. 425 CRE), Grafo Estatal de 7 Relaciones (Art. 225 CRE), Constitución al 100 %, Modelo Bitemporal y 4 Pilares de Gobierno Completo
 
 > **Aviso legal:** La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial (https://www.registroficial.gob.ec/).
 
@@ -6,12 +6,13 @@
 
 | Componente Fase 7A | Métrica certificada | Verificación |
 | --- | --- | --- |
-| `LeyesEc.Jerarquia` (Art. 425 CRE) | `9` peldaños exactos, `21` tipos de cuerpos normativos (incl. Códigos Orgánicos/Ordinarios, `normaRegional`, DDHH, CAN, CC), `30` teoremas | Kernel Lean 4.36.0 (`0 sorry`, `0 axiom`, `0 native_decide`) |
-| `LeyesEc.Instituciones` (Art. 225 CRE) | `197` instituciones (`98` activas + `99` extintas/subrogadas), `188` relaciones orgánicas, `16` teoremas | Kernel Lean 4 + Z3 `5.5.0` (aciclicidad y límites EP/Agencias/PGE/Vicepresidencia) |
+| `LeyesEc.Jerarquia` (Art. 425 CRE + Bitemporal) | `9` peldaños exactos, `21` tipos de cuerpos normativos (Códigos Orgánicos/Ordinarios, `normaRegional`, DDHH, CAN, CC), `IntervaloBitemporal` (`tiempo_validez`, `tiempo_conocimiento`), `34` teoremas | Kernel Lean 4.36.0 (`0 sorry`, `0 axiom`, `0 native_decide`) |
+| `LeyesEc.Instituciones` + `LeyesEc.Estado` (Grafo 7 Relaciones) | `197` instituciones (`98` activas + `99` extintas/subrogadas), `203` aristas bitemporales en las **7 relaciones** (`adscripcion`, `competencia`, `delegacion`, `control`, `coordinacion`, `jurisdiccion`, `sucesion`), `22` teoremas | Kernel Lean 4 + Z3 `5.5.0` (DAG `adscripcion`/`delegacion`/`sucesion`, 100 % bitemporal y límites EP/Agencias/PGE/Vicepresidencia) |
 | `LeyesEc.Fase7.Constitucion100` | `507/507` unidades (**100 %**): `444` artículos + `63` disposiciones (`443` motor profundo + `64` principio rector Art. 11) | Biyección exacta contra `LeyesEc.Corpus.C05`, `0` unidades sin clasificar |
-| Cacería Z3 institucional y constitucional | `2` nuevos hallazgos certificados (`IN7_01`, `CN7_01`) → acumulado **`189`** (`0` falsos positivos, `0` duplicados, `4` descartes `D7A_01`–`D7A_04`) | Z3 `5.5.0` + Kernel Lean 4 (`LeyesEc.Fase7.Hallazgos7A`) |
-| Registro Canónico de Fuentes (`fuentes/registro_fuentes.json`) | `28` orígenes oficiales enlazados a `fuentes/instituciones_estado.json`, Peldaños `1`–`8`, `0` marcas comerciales | Sondeo HTTP real (`19` disponibles al corte) + prefijo R2 `https://fuentes.intelemi.com/leyes-ec/` |
-| Cobertura de verificación Lean 4 Fase 7A | `69` teoremas nuevos (`#print axioms` 100 %, `0` defs huérfanas) + `13` pruebas sembradas negativas | Acumulado repo: `4.546` teoremas, `401` pruebas sembradas negativas |
+| 4 Pilares de Gobierno Completo (`Normativa/`, `Estado/`, `Finanzas/`, `Operacion/`) | Namespaces Lean 4 base (`LeyesEc.Normativa`, `LeyesEc.Estado`, `LeyesEc.Finanzas`, `LeyesEc.Operacion`) + contratos `Estado/esquema_grafo_7_relaciones.json` y `datos/README.md` (datos operativos fuera de `.lean`) | Kernel Lean 4.36.0 (`12` teoremas base + `3` pruebas sembradas negativas adicionales) |
+| Cacería Z3 institucional y constitucional | `2` nuevos hallazgos demostrados en modelo formal (`IN7_01`, `CN7_01`) → acumulado **`189`** (`187` línea base: `21` primarios R.O./Asamblea/CC + `43` estatales limpios + `123` pendientes de cotejo primario; `+2` Fase 7A; `4` descartes `D7A_01`–`D7A_04`) | Z3 `5.5.0` + Kernel Lean 4 (`LeyesEc.Fase7.Hallazgos7A`) |
+| Registros Canónicos Bitemporales (`fuentes/`) | `28` orígenes oficiales Peldaños `1`–`8` (incl. Santo Domingo cantonal y provincial) + `436` cuerpos en `registro_normas_bitemporal.json`, `0` marcas comerciales | Sondeo HTTP real (`19` disponibles al corte) + prefijo R2 inmutable `https://fuentes.intelemi.com/leyes-ec/` |
+| Cobertura de verificación Lean 4 Fase 7A | `88` teoremas nuevos (`#print axioms` 100 %, `0` defs huérfanas) + `16` pruebas sembradas negativas | Acumulado repo: `4565` teoremas, `404` pruebas sembradas negativas |
 
 ## 2. Pirámide de Kelsen (`LeyesEc.Jerarquia`)
 

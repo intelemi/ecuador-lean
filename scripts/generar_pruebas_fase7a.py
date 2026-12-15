@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generador determinista de pruebas de axiomas, control, 12 pruebas sembradas negativas
+"""Generador determinista de pruebas de axiomas, control, 16 pruebas sembradas negativas
 e informe técnico de Fase 7A (`informes/fase7a-piramide-instituciones-constitucion.md`).
 
 Uso:
@@ -21,6 +21,10 @@ MODULOS_FASE7A = (
     ("lean/LeyesEc/Fase7/ConstitucionMotores.lean", "LeyesEc.Fase7.Constitucion"),
     ("lean/LeyesEc/Fase7/Constitucion100.lean", "LeyesEc.Fase7.Constitucion"),
     ("lean/LeyesEc/Fase7/Hallazgos7A.lean", "LeyesEc.Fase7.Hallazgos"),
+    ("lean/LeyesEc/Normativa.lean", "LeyesEc.Normativa"),
+    ("lean/LeyesEc/Estado.lean", "LeyesEc.Estado"),
+    ("lean/LeyesEc/Finanzas.lean", "LeyesEc.Finanzas"),
+    ("lean/LeyesEc/Operacion.lean", "LeyesEc.Operacion"),
 )
 
 SEMBRADAS_FASE7A: dict[str, str] = {
@@ -85,7 +89,7 @@ theorem falso_ministerio_invade_gad :
 open LeyesEc.Instituciones
 
 theorem falso_ciclo_subordinacion_aciclico :
-    cadenaSubordinacionAciclica [("a", "b"), ("b", "a")] 16 [] "a" = true := by
+    cadenaSubgrafoAciclica [("a", "b"), ("b", "a")] 16 [] "a" = true := by
   decide +kernel
 """,
     "sembrada-fase7a-cre-total-506.lean": """import LeyesEc.Fase7.Constitucion100
@@ -137,6 +141,44 @@ theorem falso_pge_emite_sentencia_cc :
     (match buscarInstitucion "procuraduria-general-estado" with
       | some pge => emisionInstitucionalValida pge .sentenciaCC .controlConstitucional .ninguna true
       | none => false) = true := by
+  decide +kernel
+""",
+    "sembrada-fase7a-bitemporal-invertido.lean": """import LeyesEc.Jerarquia
+
+open LeyesEc.Jerarquia
+
+theorem falso_bitemporal_invertido_valido :
+    intervaloBitemporalValido {
+      validezDesde := 20250101,
+      validezHasta := some 20200101,
+      conocidoDesde := 20261215,
+      conocidoHasta := none,
+      fuenteConocimiento := "registro-oficial"
+    } = true := by
+  decide +kernel
+""",
+    "sembrada-fase7a-finanzas-art286-deficit.lean": """import LeyesEc.Finanzas
+
+open LeyesEc.Finanzas
+
+theorem falso_deficit_permanente_art286_valido :
+    cumpleReglaFiscalArt286 1000 1200 false = true := by
+  decide +kernel
+""",
+    "sembrada-fase7a-lotaip-con-pii.lean": """import LeyesEc.Operacion
+
+open LeyesEc.Operacion
+
+theorem falso_lotaip_con_pii_valido :
+    cumpleTransparenciaLOTAIP {
+      institucionId := "gad-municipal-santo-domingo",
+      tieneOrganigrama := true,
+      tieneBaseLegal := true,
+      tienePresupuesto := true,
+      tieneContratacion := true,
+      tieneEscalaSinPII := true,
+      contienePII := true
+    } = true := by
   decide +kernel
 """,
 }
@@ -196,7 +238,9 @@ def render_informe(root: pathlib.Path, teos: list[str]) -> str:
     rr = reg["resumen"]
     zr = z3d["resumen"]
 
-    return f"""# Fase 7A — Pirámide de Kelsen (Art. 425 CRE), Instituciones del Estado (Art. 225 CRE), Constitución al 100 % y Registro Canónico de Fuentes Oficiales
+    n_teos_total = 4477 + len(teos)
+    n_semb_total = 388 + len(SEMBRADAS_FASE7A)
+    return f"""# Fase 7A — Pirámide de Kelsen (Art. 425 CRE), Grafo Estatal de 7 Relaciones (Art. 225 CRE), Constitución al 100 %, Modelo Bitemporal y 4 Pilares de Gobierno Completo
 
 > **Aviso legal:** La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial (https://www.registroficial.gob.ec/).
 
@@ -204,12 +248,13 @@ def render_informe(root: pathlib.Path, teos: list[str]) -> str:
 
 | Componente Fase 7A | Métrica certificada | Verificación |
 | --- | --- | --- |
-| `LeyesEc.Jerarquia` (Art. 425 CRE) | `9` peldaños exactos, `21` tipos de cuerpos normativos (incl. Códigos Orgánicos/Ordinarios, `normaRegional`, DDHH, CAN, CC), `30` teoremas | Kernel Lean 4.36.0 (`0 sorry`, `0 axiom`, `0 native_decide`) |
-| `LeyesEc.Instituciones` (Art. 225 CRE) | `{ir['total_instituciones']}` instituciones (`{ir['activas']}` activas + `{ir['extintas_suprimidas']}` extintas/subrogadas), `{ir['total_relaciones']}` relaciones orgánicas, `16` teoremas | Kernel Lean 4 + Z3 `{z3d['z3_version']}` (aciclicidad y límites EP/Agencias/PGE/Vicepresidencia) |
+| `LeyesEc.Jerarquia` (Art. 425 CRE + Bitemporal) | `9` peldaños exactos, `21` tipos de cuerpos normativos (Códigos Orgánicos/Ordinarios, `normaRegional`, DDHH, CAN, CC), `IntervaloBitemporal` (`tiempo_validez`, `tiempo_conocimiento`), `34` teoremas | Kernel Lean 4.36.0 (`0 sorry`, `0 axiom`, `0 native_decide`) |
+| `LeyesEc.Instituciones` + `LeyesEc.Estado` (Grafo 7 Relaciones) | `{ir['total_instituciones']}` instituciones (`{ir['activas']}` activas + `{ir['extintas_suprimidas']}` extintas/subrogadas), `{ir['total_relaciones']}` aristas bitemporales en las **7 relaciones** (`adscripcion`, `competencia`, `delegacion`, `control`, `coordinacion`, `jurisdiccion`, `sucesion`), `22` teoremas | Kernel Lean 4 + Z3 `{z3d['z3_version']}` (DAG `adscripcion`/`delegacion`/`sucesion`, 100 % bitemporal y límites EP/Agencias/PGE/Vicepresidencia) |
 | `LeyesEc.Fase7.Constitucion100` | `{cre['total_unidades']}/{cre['total_unidades']}` unidades (**100 %**): `{cre['articulos_numerados']}` artículos + `{cre['disposiciones_y_regimen_transicion']}` disposiciones (`{cre['motor_profundo']}` motor profundo + `{cre['principio_rector_tipado']}` principio rector Art. 11) | Biyección exacta contra `LeyesEc.Corpus.C05`, `0` unidades sin clasificar |
-| Cacería Z3 institucional y constitucional | `{zr['hallazgos_nuevos_fase7a']}` nuevos hallazgos certificados (`IN7_01`, `CN7_01`) → acumulado **`{zr['total_acumulado_certificado']}`** (`0` falsos positivos, `0` duplicados, `{zr['descartes_fase7a']}` descartes `D7A_01`–`D7A_04`) | Z3 `{z3d['z3_version']}` + Kernel Lean 4 (`LeyesEc.Fase7.Hallazgos7A`) |
-| Registro Canónico de Fuentes (`fuentes/registro_fuentes.json`) | `{rr['total_fuentes']}` orígenes oficiales enlazados a `fuentes/instituciones_estado.json`, Peldaños `1`–`8`, `0` marcas comerciales | Sondeo HTTP real (`{rr['disponibles_ultimo_sondeo']}` disponibles al corte) + prefijo R2 `https://fuentes.intelemi.com/leyes-ec/` |
-| Cobertura de verificación Lean 4 Fase 7A | `{len(teos)}` teoremas nuevos (`#print axioms` 100 %, `0` defs huérfanas) + `{len(SEMBRADAS_FASE7A)}` pruebas sembradas negativas | Acumulado repo: `4.546` teoremas, `401` pruebas sembradas negativas |
+| 4 Pilares de Gobierno Completo (`Normativa/`, `Estado/`, `Finanzas/`, `Operacion/`) | Namespaces Lean 4 base (`LeyesEc.Normativa`, `LeyesEc.Estado`, `LeyesEc.Finanzas`, `LeyesEc.Operacion`) + contratos `Estado/esquema_grafo_7_relaciones.json` y `datos/README.md` (datos operativos fuera de `.lean`) | Kernel Lean 4.36.0 (`12` teoremas base + `3` pruebas sembradas negativas adicionales) |
+| Cacería Z3 institucional y constitucional | `{zr['hallazgos_nuevos_fase7a']}` nuevos hallazgos demostrados en modelo formal (`IN7_01`, `CN7_01`) → acumulado **`{zr['total_acumulado_certificado']}`** (`187` línea base: `21` primarios R.O./Asamblea/CC + `43` estatales limpios + `123` pendientes de cotejo primario; `+2` Fase 7A; `{zr['descartes_fase7a']}` descartes `D7A_01`–`D7A_04`) | Z3 `{z3d['z3_version']}` + Kernel Lean 4 (`LeyesEc.Fase7.Hallazgos7A`) |
+| Registros Canónicos Bitemporales (`fuentes/`) | `{rr['total_fuentes']}` orígenes oficiales Peldaños `1`–`8` (incl. Santo Domingo cantonal y provincial) + `436` cuerpos en `registro_normas_bitemporal.json`, `0` marcas comerciales | Sondeo HTTP real (`{rr['disponibles_ultimo_sondeo']}` disponibles al corte) + prefijo R2 inmutable `https://fuentes.intelemi.com/leyes-ec/` |
+| Cobertura de verificación Lean 4 Fase 7A | `{len(teos)}` teoremas nuevos (`#print axioms` 100 %, `0` defs huérfanas) + `{len(SEMBRADAS_FASE7A)}` pruebas sembradas negativas | Acumulado repo: `{n_teos_total}` teoremas, `{n_semb_total}` pruebas sembradas negativas |
 
 ## 2. Pirámide de Kelsen (`LeyesEc.Jerarquia`)
 
@@ -262,7 +307,7 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     teos = extraer_teoremas_fase7a(ROOT)
-    check_req(len(teos) == 69, f"Esperados 69 teoremas Fase 7A, hallados {len(teos)}")
+    check_req(len(teos) == 88, f"Esperados 88 teoremas Fase 7A, hallados {len(teos)}")
 
     targets: dict[pathlib.Path, str] = {
         ROOT / "lean" / "pruebas" / "fase7a-axiomas.lean": render_axiomas(teos),

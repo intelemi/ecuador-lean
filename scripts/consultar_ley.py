@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Busca normas y artículos en leyes-ecuador.")
+    ap = argparse.ArgumentParser(description="Busca normas y artículos en intelemi/ecuador-lean.")
     ap.add_argument("termino", help="Texto o slug a buscar (p. ej. codigo-tributario o art-185)")
     ap.add_argument("--norma", default="", help="Filtra por slug exacto de ley o reglamento")
     ap.add_argument("--limite", type=int, default=15, help="Máximo de coincidencias a mostrar")

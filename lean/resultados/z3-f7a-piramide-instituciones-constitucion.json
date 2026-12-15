@@ -1,11 +1,24 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "0.1.0-dev",
   "fase": "7A",
   "z3_version": "5.5.0",
   "invariantes_globales_z3": {
     "instituciones": {
       "total_instituciones": 197,
-      "aristas_subordinacion": 37,
+      "total_relaciones": 203,
+      "tipos_relacion_cubiertos": [
+        "adscripcion",
+        "competencia",
+        "control",
+        "coordinacion",
+        "delegacion",
+        "jurisdiccion",
+        "sucesion"
+      ],
+      "aristas_adscripcion": 34,
+      "aristas_delegacion": 14,
+      "aristas_sucesion": 97,
+      "bitemporal_100pct_valido": true,
       "empresas_y_agencias_acotadas": 31,
       "resultado": "SAT",
       "mutacion_ciclo_unsat": true

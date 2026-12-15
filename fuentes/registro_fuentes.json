@@ -1,6 +1,13 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "0.1.0-dev",
   "corte": "2026-12-15",
+  "modelo_bitemporal": {
+    "ejes": [
+      "tiempo_validez",
+      "tiempo_conocimiento"
+    ],
+    "corte_conocimiento": "2026-12-15"
+  },
   "aviso_legal": "La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial (https://www.registroficial.gob.ec/).",
   "mirror_r2_base": "https://fuentes.intelemi.com/leyes-ec/",
   "mirror_r2_layout": "https://fuentes.intelemi.com/leyes-ec/sha256/<sha256>.pdf",
@@ -61,6 +68,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/asamblea-archivo/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -94,6 +111,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/asamblea/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -122,6 +149,16 @@
       "ambito": "internacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/can/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -149,6 +186,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/corte-constitucional/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -176,6 +223,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/corte-constitucional/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -202,6 +259,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/cnj/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -228,6 +295,16 @@
       "ambito": "cantonal_cuenca",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/cuenca/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -254,6 +331,16 @@
       "ambito": "cantonal_guayaquil",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/guayaquil/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -281,6 +368,16 @@
       "ambito": "distrital_quito",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/quito/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": 403,
@@ -308,6 +405,16 @@
       "ambito": "distrital_quito",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/quito/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -334,6 +441,16 @@
       "ambito": "cantonal_santo_domingo",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/santo-domingo-cantonal/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -360,6 +477,16 @@
       "ambito": "provincial_santo_domingo",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/santo-domingo-provincial/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -387,6 +514,16 @@
       "ambito": "internacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/oea-cadh/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": 403,
@@ -414,6 +551,16 @@
       "ambito": "internacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/oit/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": 403,
@@ -441,6 +588,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/presidencia/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -467,6 +624,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/arcotel/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -493,6 +660,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/arcsa/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -518,6 +695,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/iess/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -544,6 +731,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/jprf/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -570,6 +767,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/jprm/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -595,6 +802,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/mdt/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -620,6 +837,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/senae/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -645,6 +872,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/seps/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -671,6 +908,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/sercop/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -697,6 +944,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/sri/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,
@@ -723,6 +980,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/superbancos/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -749,6 +1016,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/supercias/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": false,
         "http_status": null,
@@ -790,6 +1067,16 @@
       "ambito": "nacional",
       "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/ro/",
       "filtro_cero_marcas_comerciales": true,
+      "tiempo_validez": {
+        "desde": "2008-10-20",
+        "hasta": null
+      },
+      "tiempo_conocimiento": {
+        "desde": "2026-12-15",
+        "hasta": null,
+        "fuente": "sondeo-http-oficial",
+        "ultimo_sondeo_utc": "2026-12-15T07:28:25Z"
+      },
       "sondeo_http": {
         "disponible": true,
         "http_status": 200,

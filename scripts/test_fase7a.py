@@ -7,7 +7,7 @@ Verifica bajo `python3 -O`:
   - Manejo explícito de `z3.unknown` (`_StubUnknownSolver`).
   - Higiene estricta: 0 `sorry`, 0 `axiom`, 0 `native_decide`, 0 HTML en informes,
     0 rutas absolutas/internas, 0 marcas comerciales, 0 trazas de modelos.
-  - Cobertura 100 % `#print axioms` sobre los 68 teoremas públicos de Fase 7A y
+  - Cobertura 100 % `#print axioms` sobre los 88 teoremas públicos de Fase 7A y
     alcanzabilidad transitiva estricta para 100 % de `def` (0 huérfanas).
   - Determinismo byte a byte de todos los artefactos JSON, Lean e informes de Fase 7A.
   - Integridad referencial y peldaños 1–8 en `fuentes/registro_fuentes.json` (incluyendo
@@ -84,6 +84,10 @@ class TestFase7A(unittest.TestCase):
             ROOT / "lean" / "LeyesEc" / "Fase7" / "ConstitucionMotores.lean",
             ROOT / "lean" / "LeyesEc" / "Fase7" / "Constitucion100.lean",
             ROOT / "lean" / "LeyesEc" / "Fase7" / "Hallazgos7A.lean",
+            ROOT / "lean" / "LeyesEc" / "Normativa.lean",
+            ROOT / "lean" / "LeyesEc" / "Estado.lean",
+            ROOT / "lean" / "LeyesEc" / "Finanzas.lean",
+            ROOT / "lean" / "LeyesEc" / "Operacion.lean",
             ROOT / "lean" / "LeyesEc" / "Fase7.lean",
             ROOT / "lean" / "pruebas" / "fase7a-axiomas.lean",
             ROOT / "lean" / "pruebas" / "fase7a-control.lean",
@@ -101,6 +105,13 @@ class TestFase7A(unittest.TestCase):
         for p in (
             ROOT / "fuentes" / "instituciones_estado.json",
             ROOT / "fuentes" / "registro_fuentes.json",
+            ROOT / "fuentes" / "registro_normas_bitemporal.json",
+            ROOT / "Estado" / "esquema_grafo_7_relaciones.json",
+            ROOT / "Normativa" / "README.md",
+            ROOT / "Estado" / "README.md",
+            ROOT / "Finanzas" / "README.md",
+            ROOT / "Operacion" / "README.md",
+            ROOT / "datos" / "README.md",
             ROOT / "lean" / "resultados" / "fase7a-constitucion-100.json",
             ROOT / "lean" / "resultados" / "z3-f7a-piramide-instituciones-constitucion.json",
             ROOT / "informes" / "fase7a-piramide-instituciones-constitucion.md",
@@ -120,7 +131,7 @@ class TestFase7A(unittest.TestCase):
 
     def test_cobertura_100pct_axiomas_y_cero_huerfanas_fase7a(self):
         teos = gp7a.extraer_teoremas_fase7a(ROOT)
-        self.assertEqual(len(teos), 69, f"Esperados 69 teoremas públicos en Fase 7A, hallados {len(teos)}")
+        self.assertEqual(len(teos), 88, f"Esperados 88 teoremas públicos en Fase 7A, hallados {len(teos)}")
 
         ax_txt = (ROOT / "lean" / "pruebas" / "fase7a-axiomas.lean").read_text(encoding="utf-8")
         printed = re.findall(r"^#print axioms\s+(\S+)\s*$", ax_txt, re.M)
@@ -192,6 +203,15 @@ class TestFase7A(unittest.TestCase):
         self.assertEqual(inst["resumen"]["total_instituciones"], 197)
         self.assertEqual(inst["resumen"]["activas"], 98)
         self.assertEqual(inst["resumen"]["extintas_suprimidas"], 99)
+        self.assertEqual(
+            set(inst["resumen"]["por_relacion"].keys()),
+            {"adscripcion", "competencia", "delegacion", "control", "coordinacion", "jurisdiccion", "sucesion"},
+        )
+        self.assertTrue(all("tiempo_validez" in x and "tiempo_conocimiento" in x for x in inst["instituciones"]))
+
+        normas_bt = json.loads((ROOT / "fuentes" / "registro_normas_bitemporal.json").read_text(encoding="utf-8"))
+        self.assertEqual(normas_bt["resumen"]["total_cuerpos"], 436)
+        self.assertTrue(all("tiempo_validez" in n and "tiempo_conocimiento" in n for n in normas_bt["normas"]))
 
         cre = json.loads((ROOT / "lean" / "resultados" / "fase7a-constitucion-100.json").read_text(encoding="utf-8"))
         self.assertEqual(cre["total_unidades"], 507)
