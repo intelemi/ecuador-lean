@@ -11,3 +11,6 @@ import LeyesEc.Ejecutable
 import LeyesEc.Fase4
 import LeyesEc.Fase5
 import LeyesEc.Fase6
+import LeyesEc.Jerarquia
+import LeyesEc.Instituciones
+import LeyesEc.Fase7

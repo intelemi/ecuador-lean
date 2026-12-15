@@ -1845,6 +1845,12 @@ def main() -> None:
         root_lean += "import LeyesEc.Fase5\n"
     if (root / "lean" / "LeyesEc" / "Fase6.lean").exists():
         root_lean += "import LeyesEc.Fase6\n"
+    if (root / "lean" / "LeyesEc" / "Jerarquia.lean").exists():
+        root_lean += "import LeyesEc.Jerarquia\n"
+    if (root / "lean" / "LeyesEc" / "Instituciones.lean").exists():
+        root_lean += "import LeyesEc.Instituciones\n"
+    if (root / "lean" / "LeyesEc" / "Fase7.lean").exists():
+        root_lean += "import LeyesEc.Fase7\n"
     (root / "lean" / "LeyesEc.lean").write_text(root_lean, encoding="utf-8")
 
     generar_pruebas(root, num_res, jer_res, cab, n_normas=corpus_res["normas"])

@@ -91,6 +91,8 @@ def contar_axiomas_auditados() -> dict:
         "fase6-axiomas.lean",
         "control.lean",
     ]
+    if (LEAN_DIR / "pruebas" / "fase7a-axiomas.lean").exists():
+        archivos.append("fase7a-axiomas.lean")
     for fn in archivos:
         p = LEAN_DIR / "pruebas" / fn
         txt = p.read_text(encoding="utf-8")
@@ -123,6 +125,7 @@ def contar_pruebas_sembradas() -> dict:
         "fase6b_cruces_transversales": 0,
         "fase6c_leyes_vs_reglamentos": 0,
         "fase6d_auditoria_ro": 0,
+        "fase7a_piramide_instituciones_constitucion": 0,
     }
     for p in sembs:
         name = p.name
@@ -156,6 +159,8 @@ def contar_pruebas_sembradas() -> dict:
             grupos["fase6c_leyes_vs_reglamentos"] += 1
         elif name.startswith("sembrada-fase6d-"):
             grupos["fase6d_auditoria_ro"] += 1
+        elif name.startswith("sembrada-fase7a-"):
+            grupos["fase7a_piramide_instituciones_constitucion"] += 1
         else:
             grupos["estructural_y_reglas"] += 1
     return {"total": len(sembs), "grupos": grupos}
@@ -181,6 +186,9 @@ def contar_tests_python() -> dict:
         "test_fase6_leyes_vs_reglamentos.py",
         "test_fase6_auditoria_ro.py",
     ]
+    for opt_suite in ("test_fase7a.py", "test_verificador_fuentes.py"):
+        if (ROOT / "scripts" / opt_suite).exists():
+            suites.append(opt_suite)
     por_suite: dict[str, int] = {}
     for s in suites:
         sp = ROOT / "scripts" / s
@@ -721,9 +729,9 @@ def construir_informe_maestro_definitivo() -> str:
         "|---|---:|---|",
         f"| Módulos Lean 4 en `Ejecutable` + `Fase4` + `Fase5` + `Fase6` | {modulos_ejec + modulos_fase4 + modulos_fase5 + modulos_fase6} | {modulos_ejec} `Ejecutable` + {modulos_fase4} `Fase4` + {modulos_fase5} `Fase5` + {modulos_fase6} `Fase6` (`Base6`, `DerivaYReboteCC`, `CrucesTransversales`, `LeyesVsReglamentos`, `AuditoriaRO`) |",
         f"| Teoremas públicos Lean 4 totales (`lean/LeyesEc/`) | {fmt_int(teoremas_info['total'])} | " + ", ".join(f"`{k}`: {fmt_int(v)}" for k, v in sorted(teoremas_info["por_carpeta"].items())) + " |",
-        f"| Teoremas únicos auditados por `#print axioms` | {fmt_int(axiomas_info['total_unicos'])} | {fmt_int(axiomas_info['total_directivas'])} directivas en 9 archivos (`axiomas`, `reglas`, `tecnica`, `contradicciones`, `ejecutable`, `fase4`, `fase5`={axiomas_info['por_archivo']['fase5-axiomas.lean']}, `fase6`={axiomas_info['por_archivo']['fase6-axiomas.lean']}, `control`) |",
+        f"| Teoremas únicos auditados por `#print axioms` | {fmt_int(axiomas_info['total_unicos'])} | {fmt_int(axiomas_info['total_directivas'])} directivas en {len(axiomas_info['por_archivo'])} archivos (`axiomas`, `reglas`, `tecnica`, `contradicciones`, `ejecutable`, `fase4`, `fase5`={axiomas_info['por_archivo']['fase5-axiomas.lean']}, `fase6`={axiomas_info['por_archivo']['fase6-axiomas.lean']}, `fase7a`={axiomas_info['por_archivo'].get('fase7a-axiomas.lean', 0)}, `control`) |",
         "| `sorry` / `native_decide` / `axiom` custom | 0 / 0 / 0 | Solo axiomas estándar del núcleo (`propext`, `Classical.choice`, `Quot.sound`) |",
-        f"| Pruebas sembradas negativas (rechazadas por kernel) | {sembradas_info['total']} | Base/Reglas={sg['estructural_y_reglas']}, B1={sg['tecnica_b1']}, B2={sg['contradicciones_b2']}, A1–A6+Global={sg['ejecutable_a1_a6_global']}, 4A={sg['fase4a_remisiones']}, 4B={sg['fase4b_cruces']}, 4C={sg['fase4c_codigos']}, 4D={sg['fase4d_leyes_restantes']}, 5A={sg['fase5a_caceria']}, 5B={sg['fase5b_hibrido']}, 5C={sg['fase5c_grupo_a']}, 5D={sg['fase5d_codigos_ampliado']}, 6A={sg['fase6a_deriva_rebote']}, 6B={sg['fase6b_cruces_transversales']}, 6C={sg['fase6c_leyes_vs_reglamentos']}, 6D={sg['fase6d_auditoria_ro']} |",
+        f"| Pruebas sembradas negativas (rechazadas por kernel) | {sembradas_info['total']} | Base/Reglas={sg['estructural_y_reglas']}, B1={sg['tecnica_b1']}, B2={sg['contradicciones_b2']}, A1–A6+Global={sg['ejecutable_a1_a6_global']}, 4A={sg['fase4a_remisiones']}, 4B={sg['fase4b_cruces']}, 4C={sg['fase4c_codigos']}, 4D={sg['fase4d_leyes_restantes']}, 5A={sg['fase5a_caceria']}, 5B={sg['fase5b_hibrido']}, 5C={sg['fase5c_grupo_a']}, 5D={sg['fase5d_codigos_ampliado']}, 6A={sg['fase6a_deriva_rebote']}, 6B={sg['fase6b_cruces_transversales']}, 6C={sg['fase6c_leyes_vs_reglamentos']}, 6D={sg['fase6d_auditoria_ro']}, 7A={sg['fase7a_piramide_instituciones_constitucion']} |",
         f"| Métodos de prueba Python declarados (`unittest`, AST) | {tests_info['total']} | " + ", ".join(f"`{k}`: {v}" for k, v in tests_info["por_suite"].items()) + f" (recuento estático AST; ejecución completa de las {len(tests_info['por_suite'])} suites verificada en `scripts/validar.sh` bajo `python3 -O` en Fase 4–6, 0 `ast.Assert`) |",
         "| Rastros de servicios externos / 21 normas retiradas / HTML | 0 / 0 / 0 | Comprobado automáticamente en todo `corpus/`, `reglamentos/`, `fuentes/`, `reglas/`, `lean/` e informes formales |",
         "",

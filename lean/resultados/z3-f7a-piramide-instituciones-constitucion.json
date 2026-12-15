@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "fase": "7A",
+  "z3_version": "5.5.0",
+  "invariantes_globales_z3": {
+    "instituciones": {
+      "total_instituciones": 197,
+      "aristas_subordinacion": 37,
+      "empresas_y_agencias_acotadas": 31,
+      "resultado": "SAT",
+      "mutacion_ciclo_unsat": true
+    },
+    "constitucion_507": {
+      "total_unidades": 507,
+      "motor_profundo": 443,
+      "principio_rector": 64,
+      "resultado": "SAT",
+      "mutacion_incompleta_unsat": true
+    }
+  },
+  "hallazgos_nuevos": [
+    {
+      "id": "IN7_01",
+      "bloque": "Fase7A",
+      "subtipo": "competencia_entidad_extinta_sin_subrogacion",
+      "prioridad": "P1-alto",
+      "normas": [
+        "ley-para-la-constitucion-de-gravamenes-y-derechos-tendientes-a-ob",
+        "ley-organica-del-servicio-publico-de-energia-electrica"
+      ],
+      "articulos": [
+        "ley-para-la-constitucion-de-gravamenes-y-derechos-tendientes-a-ob:art-4",
+        "ley-para-la-constitucion-de-gravamenes-y-derechos-tendientes-a-ob:art-8",
+        "ley-organica-del-servicio-publico-de-energia-electrica:art-86",
+        "ley-organica-del-servicio-publico-de-energia-electrica:disposicion-derogatoria-unica"
+      ],
+      "institucion_afectada": "extinta-inecel",
+      "peldanos_art425": {
+        "ley_ordinaria": 4,
+        "ley_organica": 3
+      },
+      "resumen": "La Ley para la Constitución de Gravámenes y Derechos Tendientes a Obras de Electrificación (R.O. 472, 28-11-1977, peldaño 4 vigente) atribuye en exclusiva la declaratoria forzosa de servidumbres (art. 4) y la potestad sancionatoria pecuniaria (art. 8, multas de S/. 1.000 a S/. 20.000) al extinto INECEL y a su Gerente General (extinguido el 31-03-1999 con vacío de subrogación expresa para este régimen sancionatorio), mientras la LOSPEE (peldaño 3 orgánico, arts. 83–87) re-reguló las servidumbres eléctricas obligatorias bajo el Ministerio rector de energía sin derogar expresamente la ley de 1977 en su Disposición Derogatoria Única.",
+      "z3": {
+        "coherencia": "UNSAT",
+        "testigo_defecto": {
+          "entidad": "extinta-inecel",
+          "estado_subrogacion": "vacioSubrogacion",
+          "peldano_ley_gravamenes": 4,
+          "peldano_lospee": 3,
+          "derogatoria_expresa_en_lospee": false
+        },
+        "mutacion_negativa_con_subrogacion_expresa": "SAT"
+      }
+    },
+    {
+      "id": "CN7_01",
+      "bloque": "Fase7A",
+      "subtipo": "contradiccion_constitucional_fiscal_e_institucional",
+      "prioridad": "P0-critico",
+      "normas": [
+        "ley-para-la-reforma-de-las-finanzas-publicas",
+        "constitucion-de-la-republica-del-ecuador",
+        "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion"
+      ],
+      "articulos": [
+        "ley-para-la-reforma-de-las-finanzas-publicas:art-58",
+        "constitucion-de-la-republica-del-ecuador:art-271",
+        "constitucion-de-la-republica-del-ecuador:art-315",
+        "constitucion-de-la-republica-del-ecuador:disposicion-transitoria-trigesima",
+        "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion:art-192"
+      ],
+      "institucion_afectada": "extinta-fondo-de-solidaridad",
+      "peldanos_art425": {
+        "constitucion": 1,
+        "cootad": 3,
+        "ley_rfp": 4
+      },
+      "resumen": "El art. 58 vigente de la Ley para la Reforma de las Finanzas Públicas (R.O. 181-S, 30-04-1999, peldaño 4) impone que los ingresos de entidades descentralizadas y autónomas no podrán crecer por encima del crecimiento de los ingresos corrientes del Gobierno Central, colisionando aritméticamente con el piso constitucional del Art. 271 CRE (>= 15 % de ingresos permanentes y >= 5 % de ingresos no permanentes) y COOTAD Art. 192 (21 % / 10 %) cada vez que los ingresos no permanentes crecen por encima de los corrientes; además contiene una remisión interna rota al «inciso quinto de este artículo» cuando el art. 58 solo posee 3 incisos (3 < 5) y regula excedentes de empresas estatales de propiedad del extinto Fondo de Solidaridad (liquidado por CRE Disp. Trans. 30ª, vacío de subrogación).",
+      "z3": {
+        "coherencia_escenario_np_creciente": "UNSAT",
+        "testigo_aritmetico": {
+          "P0": 100,
+          "P1": 100,
+          "NP0": 100,
+          "NP1": 200,
+          "GAD0_piso_art271": 20,
+          "GAD1_minimo_art271": 25,
+          "GAD1_techo_rfp58": 20,
+          "incisos_reales_art58": 3,
+          "inciso_citado_art58": 5
+        },
+        "mutacion_negativa_np_estable": "SAT"
+      }
+    }
+  ],
+  "descartes": [
+    {
+      "id": "D7A_01",
+      "articulos": [
+        "ley-organica-de-la-contraloria-general-del-estado:art-2",
+        "constitucion-de-la-republica-del-ecuador:art-211"
+      ],
+      "categoria": "armonizacion_legal_sin_contradiccion",
+      "motivo": "El inciso 2 del art. 2 LOCGE excluye del control de la CGE únicamente a bancos privados con participación accionaria estatal que no administren directamente recursos del PGE y estén bajo la Superintendencia de Bancos, manteniendo expresamente el control de la CGE sobre los accionistas que sean entidades públicas."
+    },
+    {
+      "id": "D7A_02",
+      "articulos": [
+        "ley-de-arbitraje-y-mediacion:art-42",
+        "ley-organica-de-la-procuraduria-general-del-estado:art-11",
+        "constitucion-de-la-republica-del-ecuador:art-422"
+      ],
+      "categoria": "subordinacion_constitucional_expresa",
+      "motivo": "El art. 42 inc. 3 LAM remite expresamente a «lo dispuesto en la Constitución y leyes de la República» para el sometimiento estatal a arbitraje internacional; además el Art. 422 CRE prohíbe tratados/instrumentos internacionales con cesión de jurisdicción comercial, distinto de cláusulas contractuales internas."
+    },
+    {
+      "id": "D7A_03",
+      "articulos": [
+        "ley-organica-de-cooperacion-entre-el-estado-ecuatoriano-y-la-corte-penal-internacional:art-14",
+        "constitucion-de-la-republica-del-ecuador:art-77"
+      ],
+      "categoria": "supuesto_distinto_orden_judicial_vs_flagrancia",
+      "motivo": "La detención provisional del art. 14 de la Ley de Cooperación con la CPI opera por orden judicial previa del Presidente de la CNJ en ejecución del Estatuto de Roma (art. 58), no por aprehensión en delito flagrante sin orden judicial (tope de 24 horas del Art. 77 num. 1 CRE)."
+    },
+    {
+      "id": "D7A_04",
+      "articulos": [
+        "ley-organica-de-extradicion:disposicion-general-segunda",
+        "constitucion-de-la-republica-del-ecuador:art-77"
+      ],
+      "categoria": "conformidad_exacta_constitucional",
+      "motivo": "Los plazos máximos de prisión preventiva con fines de extradición (6 meses para penas de hasta 5 años y 1 año para penas mayores a 5 años) coinciden exactamente con el Art. 77 num. 9 CRE."
+    }
+  ],
+  "resumen": {
+    "hallazgos_previos_fase6": 187,
+    "hallazgos_nuevos_fase7a": 2,
+    "total_acumulado_certificado": 189,
+    "descartes_fase7a": 4,
+    "descartes_historicos_acumulados": 294,
+    "falsos_positivos": 0,
+    "duplicados_contra_187": 0
+  }
+}

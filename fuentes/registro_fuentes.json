@@ -1,0 +1,804 @@
+{
+  "schema_version": "1.0.0",
+  "corte": "2026-12-15",
+  "aviso_legal": "La única fuente jurídicamente vinculante en la República del Ecuador es el Registro Oficial (https://www.registroficial.gob.ec/).",
+  "mirror_r2_base": "https://fuentes.intelemi.com/leyes-ec/",
+  "mirror_r2_layout": "https://fuentes.intelemi.com/leyes-ec/sha256/<sha256>.pdf",
+  "politica_fuentes": "Exclusivamente orígenes oficiales estatales, judiciales, GADs y organismos internacionales; 0 plataformas comerciales privadas.",
+  "fecha_ultimo_sondeo_utc": "2026-12-15T07:28:25Z",
+  "resumen": {
+    "total_fuentes": 28,
+    "peldanos_cubiertos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "por_peldano": {
+      "peldano_1": 4,
+      "peldano_2": 5,
+      "peldano_3": 3,
+      "peldano_4": 3,
+      "peldano_5": 3,
+      "peldano_6": 2,
+      "peldano_7": 7,
+      "peldano_8": 14
+    },
+    "por_autoridad": {
+      "estatal_oficial": 13,
+      "gad_oficial": 6,
+      "jurisprudencial_vinculante": 3,
+      "primario_ejecutivo": 1,
+      "primario_legislativo": 1,
+      "primario_vinculante": 1,
+      "supranacional_vinculante": 3
+    },
+    "disponibles_ultimo_sondeo": 19,
+    "no_disponibles_o_bloqueadas_ultimo_sondeo": 9
+  },
+  "fuentes": [
+    {
+      "id": "an-archivo-legislativo",
+      "nombre": "Archivo y Portal de Leyes Aprobadas — Asamblea Nacional",
+      "url": "https://www.asambleanacional.gob.ec/es/leyes-aprobadas",
+      "institucion_id": "asamblea-nacional",
+      "peldanos_art425": [
+        3,
+        4
+      ],
+      "nivel_autoridad": "primario_legislativo",
+      "tipos_documento": [
+        "codigo_organico",
+        "ley_organica",
+        "codigo_ordinario",
+        "ley_ordinaria",
+        "expediente_legislativo"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/asamblea-archivo/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.asambleanacional.gob.ec/es/leyes-aprobadas",
+        "error": null
+      }
+    },
+    {
+      "id": "an-asamblea-nacional",
+      "nombre": "Asamblea Nacional de la República del Ecuador",
+      "url": "https://www.asambleanacional.gob.ec/",
+      "institucion_id": "asamblea-nacional",
+      "peldanos_art425": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "constitucion",
+        "tratado_ratificado",
+        "codigo_organico",
+        "ley_organica",
+        "codigo_ordinario",
+        "ley_ordinaria"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/asamblea/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.asambleanacional.gob.ec/es",
+        "error": null
+      }
+    },
+    {
+      "id": "can-comunidad-andina",
+      "nombre": "Comunidad Andina — Gaceta Oficial y Decisiones Supranacionales",
+      "url": "https://www.comunidadandina.org/",
+      "institucion_id": "ministerio-relaciones-exteriores",
+      "organismo_internacional": "Comunidad Andina (CAN)",
+      "peldanos_art425": [
+        2
+      ],
+      "nivel_autoridad": "supranacional_vinculante",
+      "tipos_documento": [
+        "decision_can",
+        "resolucion_sgcan",
+        "tratado_comunitario"
+      ],
+      "ambito": "internacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/can/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.comunidadandina.org/",
+        "error": null
+      }
+    },
+    {
+      "id": "cce-buscador",
+      "nombre": "Corte Constitucional del Ecuador — Buscador de Jurisprudencia",
+      "url": "https://buscador.corteconstitucional.gob.ec/",
+      "institucion_id": "corte-constitucional",
+      "peldanos_art425": [
+        1
+      ],
+      "nivel_autoridad": "jurisprudencial_vinculante",
+      "tipos_documento": [
+        "sentencia_cc",
+        "dictamen_cc",
+        "precedente_obligatorio"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/corte-constitucional/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://buscador.corteconstitucional.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "cce-esacc",
+      "nombre": "Corte Constitucional del Ecuador — Sistema Automatizado ESACC",
+      "url": "https://esacc.corteconstitucional.gob.ec/",
+      "institucion_id": "corte-constitucional",
+      "peldanos_art425": [
+        1
+      ],
+      "nivel_autoridad": "jurisprudencial_vinculante",
+      "tipos_documento": [
+        "sentencia_cc",
+        "dictamen_cc",
+        "auto_cc"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/corte-constitucional/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://esacc.corteconstitucional.gob.ec/appexterno/",
+        "error": null
+      }
+    },
+    {
+      "id": "cnj-corte-nacional",
+      "nombre": "Corte Nacional de Justicia (Resoluciones con fuerza de ley y precedentes)",
+      "url": "https://www.cortenacional.gob.ec/",
+      "institucion_id": "corte-nacional-justicia",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "jurisprudencial_vinculante",
+      "tipos_documento": [
+        "resolucion_cnj",
+        "precedente_triple_reiteracion"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/cnj/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.cortenacional.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "gad-cuenca",
+      "nombre": "GAD Municipal del Cantón Cuenca — Ordenanzas y Normativa Municipal",
+      "url": "https://www.cuenca.gob.ec/",
+      "institucion_id": "gad-municipal-cuenca",
+      "peldanos_art425": [
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "ordenanza_cantonal",
+        "gaceta_municipal"
+      ],
+      "ambito": "cantonal_cuenca",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/cuenca/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://www.cuenca.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "gad-guayaquil",
+      "nombre": "GAD Municipal de Guayaquil — Gaceta y Ordenanzas Cantonales",
+      "url": "https://www.guayaquil.gob.ec/",
+      "institucion_id": "gad-municipal-guayaquil",
+      "peldanos_art425": [
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "ordenanza_cantonal",
+        "gaceta_municipal"
+      ],
+      "ambito": "cantonal_guayaquil",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/guayaquil/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://guayaquil.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "gad-quito-ordenanzas",
+      "nombre": "GAD del Distrito Metropolitano de Quito — Repositorio de Ordenanzas Metropolitanas",
+      "url": "https://www7.quito.gob.ec/mdmq_ordenanzas/",
+      "institucion_id": "gad-dmq-quito",
+      "peldanos_art425": [
+        5,
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "ordenanza_metropolitana",
+        "codigo_municipal_distrital"
+      ],
+      "ambito": "distrital_quito",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/quito/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": 403,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www7.quito.gob.ec/mdmq_ordenanzas/",
+        "error": "HTTP 403"
+      }
+    },
+    {
+      "id": "gad-quito-portal",
+      "nombre": "GAD del Distrito Metropolitano de Quito — Portal y Código Municipal",
+      "url": "https://www.quito.gob.ec/",
+      "institucion_id": "gad-dmq-quito",
+      "peldanos_art425": [
+        5,
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "codigo_municipal_distrital",
+        "ordenanza_metropolitana"
+      ],
+      "ambito": "distrital_quito",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/quito/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.quito.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "gad-santo-domingo-cantonal",
+      "nombre": "GAD Municipal de Santo Domingo — Gaceta y Ordenanzas Cantonales",
+      "url": "https://www.santodomingo.gob.ec/",
+      "institucion_id": "gad-municipal-santo-domingo",
+      "peldanos_art425": [
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "ordenanza_cantonal",
+        "gaceta_municipal"
+      ],
+      "ambito": "cantonal_santo_domingo",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/santo-domingo-cantonal/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://www.santodomingo.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "gad-santo-domingo-provincial",
+      "nombre": "GAD Provincial de Santo Domingo de los Tsáchilas — Ordenanzas Provinciales",
+      "url": "https://www.gptsachila.gob.ec/",
+      "institucion_id": "gad-provincial-santo-domingo-tsachilas",
+      "peldanos_art425": [
+        7
+      ],
+      "nivel_autoridad": "gad_oficial",
+      "tipos_documento": [
+        "ordenanza_provincial",
+        "gaceta_provincial"
+      ],
+      "ambito": "provincial_santo_domingo",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/gads/santo-domingo-provincial/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://gptsachila.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "oea-cadh",
+      "nombre": "Organización de los Estados Americanos — Convención Americana sobre Derechos Humanos (CADH)",
+      "url": "https://www.oas.org/dil/esp/tratados_b-32_convencion_americana_sobre_derechos_humanos.htm",
+      "institucion_id": "ministerio-relaciones-exteriores",
+      "organismo_internacional": "Organización de los Estados Americanos (OEA)",
+      "peldanos_art425": [
+        2
+      ],
+      "nivel_autoridad": "supranacional_vinculante",
+      "tipos_documento": [
+        "tratado_ddhh",
+        "protocolo_ddhh"
+      ],
+      "ambito": "internacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/oea-cadh/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": 403,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.oas.org/dil/esp/tratados_b-32_convencion_americana_sobre_derechos_humanos.htm",
+        "error": "HTTP 403"
+      }
+    },
+    {
+      "id": "oit-normlex-ecuador",
+      "nombre": "Organización Internacional del Trabajo — NORMLEX Convenios ratificados por Ecuador",
+      "url": "https://normlex.ilo.org/dyn/nrmlx_es/f?p=NORMLEXPUB:11200:0::NO::P11200_COUNTRY_ID:102616",
+      "institucion_id": "ministerio-trabajo-desarrollo-humano",
+      "organismo_internacional": "Organización Internacional del Trabajo (OIT)",
+      "peldanos_art425": [
+        2
+      ],
+      "nivel_autoridad": "supranacional_vinculante",
+      "tipos_documento": [
+        "convenio_oit",
+        "protocolo_oit"
+      ],
+      "ambito": "internacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/oit/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": 403,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://normlex.ilo.org/dyn/nrmlx_es/f?p=NORMLEXPUB:11200:0::NO::P11200_COUNTRY_ID:102616",
+        "error": "HTTP 403"
+      }
+    },
+    {
+      "id": "pr-presidencia-republica",
+      "nombre": "Presidencia de la República del Ecuador (Decretos Ejecutivos y Reglamentos)",
+      "url": "https://www.presidencia.gob.ec/",
+      "institucion_id": "presidencia-republica",
+      "peldanos_art425": [
+        6
+      ],
+      "nivel_autoridad": "primario_ejecutivo",
+      "tipos_documento": [
+        "decreto_ejecutivo",
+        "reglamento_general",
+        "estado_excepcion"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/presidencia/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.presidencia.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-arcotel",
+      "nombre": "Agencia de Regulación y Control de las Telecomunicaciones — Reglamentos Técnicos",
+      "url": "https://www.arcotel.gob.ec/",
+      "institucion_id": "arcotel",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_arcotel",
+        "reglamento_tecnico_telecom"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/arcotel/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.arcotel.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-arcsa",
+      "nombre": "Agencia Nacional de Regulación, Control y Vigilancia Sanitaria — Normativa Técnica Sanitaria",
+      "url": "https://www.controlsanitario.gob.ec/",
+      "institucion_id": "arcsa",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_arcsa",
+        "normativa_tecnica_sanitaria"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/arcsa/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.controlsanitario.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-iess",
+      "nombre": "Instituto Ecuatoriano de Seguridad Social — Resoluciones del Consejo Directivo",
+      "url": "https://www.iess.gob.ec/",
+      "institucion_id": "iess",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_cd_iess"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/iess/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.iess.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-jprf",
+      "nombre": "Junta de Política y Regulación Financiera y Monetaria (JPRF) — Repositorio Oficial BCE",
+      "url": "https://www.bce.fin.ec/",
+      "institucion_id": "jprf",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_jprf",
+        "codificacion_normas_financieras"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/jprf/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.bce.fin.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-jprm",
+      "nombre": "Junta de Política y Regulación Monetaria (JPRM / JPRFM) — Codificación Monetaria BCE",
+      "url": "https://www.bce.fin.ec/index.php/normativa",
+      "institucion_id": "jprm",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_jprm",
+        "codificacion_normas_monetarias"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/jprm/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.bce.fin.ec/normativa/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-mdt",
+      "nombre": "Ministerio de Trabajo y Desarrollo Humano — Acuerdos Ministeriales Laborales",
+      "url": "https://www.trabajo.gob.ec/",
+      "institucion_id": "ministerio-trabajo-desarrollo-humano",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "acuerdo_ministerial_laboral"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/mdt/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://www.trabajo.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "reg-senae",
+      "nombre": "Servicio Nacional de Aduana del Ecuador — Resoluciones Aduaneras",
+      "url": "https://www.aduana.gob.ec/",
+      "institucion_id": "senae",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_senae"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/senae/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.aduana.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-seps",
+      "nombre": "Superintendencia de Economía Popular y Solidaria — Normativa EPS",
+      "url": "https://www.seps.gob.ec/",
+      "institucion_id": "seps",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_seps"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/seps/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.seps.gob.ec/",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-sercop",
+      "nombre": "Servicio Nacional de Contratación Pública — Normativa Secundaria SNCP",
+      "url": "https://portal.compraspublicas.gob.ec/",
+      "institucion_id": "sercop",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_sercop",
+        "normativa_secundaria_sncp"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/sercop/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://portal.compraspublicas.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "reg-sri",
+      "nombre": "Servicio de Rentas Internas — Resoluciones y Circulares Tributarias",
+      "url": "https://www.sri.gob.ec/",
+      "institucion_id": "sri",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_sri",
+        "circular_sri"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/sri/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.sri.gob.ec/web/intersri/home",
+        "error": null
+      }
+    },
+    {
+      "id": "reg-superbancos",
+      "nombre": "Superintendencia de Bancos — Codificación de Normas Bancarias",
+      "url": "https://www.superbancos.gob.ec/",
+      "institucion_id": "superintendencia-bancos",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_sb",
+        "codificacion_normas_sb"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/superbancos/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://www.superbancos.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "reg-supercias",
+      "nombre": "Superintendencia de Compañías, Valores y Seguros — Normativa Societaria y de Valores",
+      "url": "https://www.supercias.gob.ec/",
+      "institucion_id": "superintendencia-companias-valores-seguros",
+      "peldanos_art425": [
+        8
+      ],
+      "nivel_autoridad": "estatal_oficial",
+      "tipos_documento": [
+        "resolucion_scvs",
+        "reglamento_societario"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/reguladores/supercias/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": false,
+        "http_status": null,
+        "content_type": "",
+        "tls_verificado": true,
+        "metodo_sondeo": "GET",
+        "url_final": "https://www.supercias.gob.ec/",
+        "error": "URLError: <urlopen error timed out>"
+      }
+    },
+    {
+      "id": "ro-registro-oficial",
+      "nombre": "Registro Oficial del Ecuador",
+      "url": "https://www.registroficial.gob.ec/",
+      "institucion_id": "registro-oficial",
+      "peldanos_art425": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nivel_autoridad": "primario_vinculante",
+      "tipos_documento": [
+        "constitucion",
+        "ley_organica",
+        "ley_ordinaria",
+        "codigo",
+        "decreto_ejecutivo",
+        "reglamento",
+        "ordenanza",
+        "acuerdo",
+        "resolucion",
+        "sentencia_cc"
+      ],
+      "ambito": "nacional",
+      "mirror_r2_prefijo": "https://fuentes.intelemi.com/leyes-ec/ro/",
+      "filtro_cero_marcas_comerciales": true,
+      "sondeo_http": {
+        "disponible": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "tls_verificado": true,
+        "metodo_sondeo": "HEAD",
+        "url_final": "https://www.registroficial.gob.ec/",
+        "error": null
+      }
+    }
+  ]
+}
