@@ -101,10 +101,26 @@ echo "[5/5] Verificando Lean 4.36.0 (TODOS los motores profundos, 100 % axiomas/
 if [ "$SIN_BUILD" -eq 0 ]; then
   (
     cd "$ROOT/lean"
+    LAKE_PAR=(lake)
+    LAKE_SEQ=(lake)
+    if [ "${GITHUB_ACTIONS:-}" = "true" ] && command -v taskset >/dev/null 2>&1; then
+      LAKE_PAR=(taskset -c 0,1 lake)
+      LAKE_SEQ=(taskset -c 0 lake)
+    fi
     if [ "$MODO_COMPLETO" -eq 1 ]; then
-      lake build
+      "${LAKE_PAR[@]}" build
     else
-      lake build
+      # Compilación por etapas (:olean, verificación completa en kernel sin codegen C innecesario)
+      # para compilar TODOS los motores profundos + raíz LeyesEc sin picos OOM en runners CI de 16 GB.
+      for mod in         LeyesEc.Basic         LeyesEc.Corpus         LeyesEc.Citas         LeyesEc.Integridad         LeyesEc.Reglas         LeyesEc.Tecnica         LeyesEc.Contradicciones         LeyesEc.Ejecutable.A1         LeyesEc.Ejecutable.A2         LeyesEc.Ejecutable.A3         LeyesEc.Ejecutable.A4         LeyesEc.Ejecutable.A5         LeyesEc.Ejecutable.A6         LeyesEc.Ejecutable         LeyesEc.Fase4         LeyesEc.Fase5.CaceriaAltoRetorno; do
+        "${LAKE_PAR[@]}" build "+${mod}:olean"
+      done
+      for mod in         LeyesEc.Fase5.MotorHibrido.HibridoA1         LeyesEc.Fase5.MotorHibrido.HibridoA2         LeyesEc.Fase5.MotorHibrido.HibridoA3         LeyesEc.Fase5.MotorHibrido.HibridoA4         LeyesEc.Fase5.MotorHibrido.HibridoA5         LeyesEc.Fase5.MotorHibrido.HibridoA6         LeyesEc.Fase5.MotorHibrido.MotorHibrido; do
+        "${LAKE_SEQ[@]}" build "+${mod}:olean"
+      done
+      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc; do
+        "${LAKE_PAR[@]}" build "+${mod}:olean"
+      done
     fi
     AX_COUNT=0
     for ax in pruebas/*axiomas.lean; do
