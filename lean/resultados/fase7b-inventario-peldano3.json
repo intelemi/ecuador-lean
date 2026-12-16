@@ -73,14 +73,14 @@
   "peldano2_y_nucleo_artesanal_neon": {
     "modulos": 10,
     "teoremas": 42,
-    "lineas_lean": 1328
+    "lineas_lean": 1343
   },
   "totales_fase7b": {
     "modulos_lean": 225,
     "bloques_granulares_nivel_a": 70,
     "teoremas_publicos": 2017,
     "pruebas_sembradas_negativas": 14,
-    "lineas_lean_totales": 226814
+    "lineas_lean_totales": 226829
   },
   "modulos_nivel_a": [
     {

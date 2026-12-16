@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Validación global autocontenida del monorepo `intelemi/ecuador-lean` (0.1.0-dev).
+# Validación global autocontenida del monorepo `intelemi/ecuador-lean` (0.1.0).
 # Verifica integridad SHA-256 del corpus (420 leyes + 16 reglamentos), higiene estricta,
 # manifiesto oficial, registros bitemporales, grafo estatal de 7 relaciones, reglas,
 # auditorías Z3 en vivo, pruebas Python (-O) y TODOS los motores profundos en Lean 4.36.0.
@@ -7,7 +7,7 @@
 # Uso:
 #   bash scripts/validar.sh              # validación completa estándar (CI: todos los motores profundos Lean 4)
 #   bash scripts/validar.sh --sin-build  # omite compilación Lean 4
-#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 425 sembradas negativas
+#   bash scripts/validar.sh --completo   # compila todo LeyesEc y ejecuta las 437 sembradas negativas
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -45,6 +45,7 @@ python3 -O scripts/generar_benchmark_semantica.py --verificar
 python3 -O scripts/generar_pruebas_fase7b.py --verificar
 python3 -O scripts/verificar_datos_gobierno.py --verificar
 python3 -O scripts/generar_pruebas_fase7c.py --verificar
+python3 -O scripts/generar_pruebas_fase7d.py --verificar
 
 echo "[2/5] Verificando higiene estricta (0 rastros comerciales, 0 sorry/axiom/native_decide, 0 HTML)..."
 if grep -rnEi --exclude-dir='.git' --exclude-dir='.lake' "$PAT" corpus/ leyes/ reglamentos/ reglas/ fuentes/ informes/ lean/ evaluacion/ Normativa/ Estado/ Finanzas/ Operacion/ datos/ ; then
@@ -97,15 +98,17 @@ print(
 )
 PYEOF
 
-echo "[4/5] Ejecutando pruebas unitarias Python (-O) y auditorías Z3 Fases 7A, 7B y 7C..."
+echo "[4/5] Ejecutando pruebas unitarias Python (-O) y auditorías Z3 Fases 7A, 7B, 7C y 7D..."
 "$Z3_PY" -O scripts/auditar_fase7a_z3.py --verificar
 "$Z3_PY" -O scripts/auditar_fase7b_z3.py --verificar
 "$Z3_PY" -O scripts/auditar_fase7bbis_z3.py --verificar
 "$Z3_PY" -O scripts/auditar_fase7c_z3.py --verificar
+"$Z3_PY" -O scripts/auditar_fase7d_z3.py --verificar
 python3 -O -m unittest -v scripts/test_verificador_fuentes.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7a.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7b.py
 "$Z3_PY" -O -m unittest -v scripts/test_fase7c.py
+"$Z3_PY" -O -m unittest -v scripts/test_fase7d.py
 
 echo "[5/5] Verificando Lean 4.36.0 (TODOS los motores profundos, 100 % axiomas/control y sembradas negativas)..."
 if [ "$SIN_BUILD" -eq 0 ]; then
@@ -148,7 +151,7 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         echo "  [Lean] +${mod}:olean (secuencial)"
         "${LAKE_SEQ[@]}" build "+${mod}:olean"
       done
-      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Fase7B.Comun         LeyesEc.Fase7B.Peldano2.Inventario2A         LeyesEc.Fase7B.Peldano2.DdhhBloque2B         LeyesEc.Fase7B.Peldano2.ComunidadAndina2C         LeyesEc.Fase7B.Peldano2.TratadosSectoriales2D         LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E         LeyesEc.Fase7B.CcModuladas         LeyesEc.Fase7B.AuditoriaL4         LeyesEc.Fase7B.Hallazgos7B         LeyesEc.Fase7B.Hallazgos7BBis         LeyesEc.Fase7B         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc.Fase7C         LeyesEc; do
+      for mod in         LeyesEc.Fase5.GrupoACierre.GrupoACierre         LeyesEc.Fase5.CodigosAmpliado.CodigosAmpliado         LeyesEc.Fase5         LeyesEc.Fase6         LeyesEc.Jerarquia         LeyesEc.Instituciones         LeyesEc.Fase7         LeyesEc.Fase7B.Comun         LeyesEc.Fase7B.Peldano2.Inventario2A         LeyesEc.Fase7B.Peldano2.DdhhBloque2B         LeyesEc.Fase7B.Peldano2.ComunidadAndina2C         LeyesEc.Fase7B.Peldano2.TratadosSectoriales2D         LeyesEc.Fase7B.Peldano2.CapaInterpretativa2E         LeyesEc.Fase7B.CcModuladas         LeyesEc.Fase7B.AuditoriaL4         LeyesEc.Fase7B.Hallazgos7B         LeyesEc.Fase7B.Hallazgos7BBis         LeyesEc.Fase7B         LeyesEc.Normativa         LeyesEc.Estado         LeyesEc.Finanzas         LeyesEc.Operacion         LeyesEc.Fase7C         LeyesEc.Fase7D.OrdenanzasGADs         LeyesEc.Fase7D.NormativaSecundaria         LeyesEc.Fase7D.Hallazgos7D         LeyesEc.Fase7D         LeyesEc; do
         echo "  [Lean] +${mod}:olean"
         "${LAKE_PAR[@]}" build "+${mod}:olean"
       done
@@ -156,6 +159,8 @@ if [ "$SIN_BUILD" -eq 0 ]; then
     python3 -O "$ROOT/scripts/evaluar_benchmark_semantica.py" --verificar
     python3 -O "$ROOT/scripts/verificar_mutaciones_ley.py" --dir "$ROOT/lean/LeyesEc/Fase7B/NivelA" --recursivo --solo-estatico
     python3 -O "$ROOT/scripts/verificar_mutaciones_ley.py" --dir "$ROOT/lean/LeyesEc/Fase7B/NivelB" --solo-estatico
+    python3 -O "$ROOT/scripts/verificar_mutaciones_ley.py" --dir "$ROOT/lean/LeyesEc/Fase7D/NivelA" --recursivo --solo-estatico
+    python3 -O "$ROOT/scripts/verificar_mutaciones_ley.py" --dir "$ROOT/lean/LeyesEc/Fase7D/NivelB" --solo-estatico
     AX_COUNT=0
     AX_TMP="$(mktemp)"
     trap 'rm -f "$AX_TMP"' EXIT
@@ -182,7 +187,7 @@ if [ "$SIN_BUILD" -eq 0 ]; then
         SEM_COUNT=$((SEM_COUNT + 1))
       done
     else
-      for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean pruebas/sembrada-fase7b*.lean pruebas/sembrada-fase7c*.lean; do
+      for f in pruebas/sembrada-fase6*.lean pruebas/sembrada-fase7a*.lean pruebas/sembrada-fase7b*.lean pruebas/sembrada-fase7c*.lean pruebas/sembrada-fase7d*.lean; do
         if lake env lean "$f" >/dev/null 2>&1; then
           echo "ERROR: sembrada negativa $f compiló" >&2
           exit 1

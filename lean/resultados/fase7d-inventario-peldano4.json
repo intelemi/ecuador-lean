@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1.0",
+  "corte": "2026-12-16",
+  "peldano4_esperadas": 274,
+  "peldano4_formalizadas": 274,
+  "peldano4_pendientes": 0,
+  "unidades_peldano4_total": 11659,
+  "desglose_por_tier": {
+    "artesanal-neon-nucleos-p4": {
+      "leyes": 10,
+      "modulos_gads_secundaria_hallazgos": 3,
+      "unidades_clasificadas": 89,
+      "teoremas": 68,
+      "lineas_lean": 8862
+    },
+    "autoformalizado-hydrogen-auditado-nivel-a-granular": {
+      "bloques_submodulos": 65,
+      "unidades_clasificadas": 6654,
+      "teoremas": 528,
+      "lineas_lean": 71109
+    },
+    "autoformalizado-hydrogen-auditado-nivel-b": {
+      "leyes": 264,
+      "unidades_clasificadas": 4916,
+      "teoremas": 1066,
+      "lineas_lean": 89464
+    },
+    "formalisation_boundary_total_p4": 39,
+    "pendiente_granular_unidades": 0,
+    "pendiente_leyes": 0
+  },
+  "totales_fase7d": {
+    "modulos_lean_total": 342,
+    "teoremas_publicos_total": 1662,
+    "lineas_lean_total": 169435,
+    "pruebas_sembradas_negativas": 10
+  }
+}

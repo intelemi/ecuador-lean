@@ -1,0 +1,98 @@
+[
+  {
+    "id": "quito_ord_060_2023_cc",
+    "descripcion": "GAD del Distrito Metropolitano de Quito — Ordenanza Metropolitana No. 060-2023 (Infraestructura Verde-Azul / Uso y Gestión del Suelo)",
+    "categoria": "ordenanza_gad_quito",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOicxYTk4NmZjMS0wZTE3LTQ4MTItYjliNy0xYmQ4YjhhODhhNGEucGRmJ30=",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/94a20d65bd0cf9620403434fe5e24234aa27015a0710d76dad8afb64a618d4d2.pdf",
+    "sha256": "94a20d65bd0cf9620403434fe5e24234aa27015a0710d76dad8afb64a618d4d2",
+    "bytes": 1942790,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "gye_tasas_cc",
+    "descripcion": "GAD Municipal de Guayaquil — RO Edición Especial: Ordenanza Reformatoria y Codificadora de la Tasa de Recolección, Transporte y Disposición Final de Desechos Sólidos",
+    "categoria": "ordenanza_gad_guayaquil",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWRlMjY5ODUtOWJkNS00MzVjLTljMDMtNzg0Y2MyMTNhNjEwLnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/82a337216e200a190db5f4872d48ab91902250bee2d780d8d178b36f35a7c227.pdf",
+    "sha256": "82a337216e200a190db5f4872d48ab91902250bee2d780d8d178b36f35a7c227",
+    "bytes": 1575233,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "cuenca_ro1523_excedentes",
+    "descripcion": "GAD Municipal de Cuenca — RO Edición Especial No. 1523 (05-04-2024): Ordenanza de Regularización Administrativa de Excedentes o Diferencias de Superficie Predial (ETAM)",
+    "categoria": "ordenanza_gad_cuenca",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNTc5NmI4MTItZDliZC00M2FiLWJkMjctZDkwMmQ3MWM1YTNjLnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/9267e47cdb39cff0f8cc1f16bd2d9c810bb03612e252acd902a28502a00695eb.pdf",
+    "sha256": "9267e47cdb39cff0f8cc1f16bd2d9c810bb03612e252acd902a28502a00695eb",
+    "bytes": 1467111,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "cuenca_ro1798_recaudo",
+    "descripcion": "GAD Municipal de Cuenca y Cantón Guayaquil — RO Edición Especial No. 1798: Ordenanza Sistema de Recaudo Transporte Público Cuenca + Presupuestos Participativos Parroquiales Cuenca + Ordenanza Estudio de Impacto Vial Guayaquil",
+    "categoria": "ordenanza_gad_cuenca_guayaquil",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZTExNTRhYzYtYzliNS00YzA4LWI0OTMtODUxM2U3MTUwNzA3LnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/1e58e574da0763dfc85743d0909c9dcbb230f2f9485e3bd64ed397a8b1d22989.pdf",
+    "sha256": "1e58e574da0763dfc85743d0909c9dcbb230f2f9485e3bd64ed397a8b1d22989",
+    "bytes": 1478499,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "sd_mun_avaluos_2026_2027",
+    "descripcion": "GAD Municipal de Santo Domingo — RO Edición Especial No. 1194 (25-03-2026): Ordenanza Municipal M-083-WEA Plano del Valor de la Tierra Urbano y Rural Bienio 2026-2027",
+    "categoria": "ordenanza_gad_santo_domingo_municipal",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzllYTBhNGYtZDg1MS00OTNlLWExY2MtOGNlNWM4OWI5YWQyLnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/b76fcc2d50990fa946a53c51566a927b357662e3ce28cf89bdf454941675c215.pdf",
+    "sha256": "b76fcc2d50990fa946a53c51566a927b357662e3ce28cf89bdf454941675c215",
+    "bytes": 1874488,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "sd_prov_ro_3",
+    "descripcion": "GAD Municipal de Santo Domingo — RO Edición Especial No. 1195 (26-03-2026): Ordenanzas E-112-WEA (Ambiente/Publicidad), E-113-WEA (Código Municipal Libro II Uso del Suelo — Regularización Excedentes) y E-116-WEA (Participación Ciudadana)",
+    "categoria": "ordenanza_gad_santo_domingo_municipal",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOWYwMGJhNzAtN2ViNi00YzE4LWJkZDgtZjRkMWI2NjI4ZDMwLnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/5a67146247f229941215200555b5a488bcfff675149cd81995afffc7fbb19fc6.pdf",
+    "sha256": "5a67146247f229941215200555b5a488bcfff675149cd81995afffc7fbb19fc6",
+    "bytes": 1971493,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "sd_prov_ro_2",
+    "descripcion": "GAD Provincial de Santo Domingo de los Tsáchilas — RO Edición Especial No. 1896 (21-01-2022): Ordenanza Provincial No. 009",
+    "categoria": "ordenanza_gad_santo_domingo_provincial",
+    "peldano_art425": 7,
+    "url_oficial": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDNlOGMwMDQtNzA1YS00MWYyLWEyZWQtYjAzODI5ZjRlMjcxLnBkZiJ9",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/89b90c3ce605a5de718591ce6033dd788ea21458158f9c62ffb9e7cd90e45fee.pdf",
+    "sha256": "89b90c3ce605a5de718591ce6033dd788ea21458158f9c62ffb9e7cd90e45fee",
+    "bytes": 1817432,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  },
+  {
+    "id": "sri_tablas_ir",
+    "descripcion": "Servicio de Rentas Internas (SRI) — Resolución Nro. NAC-DGERCGC25-00000043 (RO 2S 194, 30-12-2025): Tablas de Cálculo de Impuesto a la Renta Personas Naturales 2026 (y 2024-2025)",
+    "categoria": "resolucion_secundaria_sri",
+    "peldano_art425": 7,
+    "url_oficial": "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/58a7f4f6-ab51-48b6-b9ff-a8e97e1a28ef/Tablas%20de%20c%c3%a1lculo%20de%20Impuesto%20a%20la%20Renta.pdf",
+    "url_espejo": "https://fuentes.intelemi.com/ecuador-lean/sha256/726b44d1f38e67524d228202c1ba0052efab44917657f534d8cc47ad87c91765.pdf",
+    "sha256": "726b44d1f38e67524d228202c1ba0052efab44917657f534d8cc47ad87c91765",
+    "bytes": 167195,
+    "verificado_cero_pii": true,
+    "verificado_cero_comercial": true
+  }
+]

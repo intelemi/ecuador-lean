@@ -1,16 +1,17 @@
 {
-  "schema_version": "0.1.0-dev",
-  "corte": "2026-12-15",
-  "total_casos": 328,
+  "schema_version": "0.1.0",
+  "corte": "2026-12-16",
+  "total_casos": 344,
   "metricas_separadas": {
-    "casos_ejecutables_lean": 292,
-    "casos_ejecutables_verificados_ok": 292,
+    "casos_ejecutables_lean": 320,
+    "casos_ejecutables_verificados_ok": 320,
     "exactitud_pct": 100.0,
-    "cobertura_ejecutable_pct": 89.02,
-    "cobertura_con_abstenciones_justificadas_pct": 96.34,
+    "cobertura_ejecutable_pct": 93.02,
+    "cobertura_con_abstenciones_justificadas_pct": 100.0,
     "abstenciones_justificadas": 24,
-    "deuda_tecnica_peldano4": 12,
+    "deuda_tecnica_peldano4": 0,
     "deuda_tecnica_peldanos_1_2_3": 0,
+    "deuda_tecnica_peldanos_1_2_3_4": 0,
     "errores_definitivos": 0
   },
   "cruce_montecristi_escanos": {
@@ -21,6 +22,6 @@
     "total_asamblea_cne2025_con_dmq": 151,
     "delta_dmq": 2
   },
-  "modulos_lean_evaluados": 53,
+  "modulos_lean_evaluados": 65,
   "estado": "VERDE"
 }

@@ -12,7 +12,7 @@ FEED_URL = "https://www.registroficial.gob.ec/feed/"
 def main() -> int:
     req = urllib.request.Request(
         FEED_URL,
-        headers={"User-Agent": "intelemi-ecuador-lean/0.1.0-dev (+https://github.com/intelemi/ecuador-lean)"},
+        headers={"User-Agent": "intelemi-ecuador-lean/0.1.0 (+https://github.com/intelemi/ecuador-lean)"},
     )
     try:
         with urllib.request.urlopen(req, timeout=25) as resp:
