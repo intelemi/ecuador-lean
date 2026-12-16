@@ -122,7 +122,7 @@ class TestFase7B(unittest.TestCase):
         self.assertEqual(desp["deuda_tecnica_resuelta_peldano3_nivel_a_artesanal"], 29)
         self.assertEqual(desp["deuda_tecnica_resuelta_peldano3_nivel_a_hydrogen_granular"], 446)
         self.assertEqual(
-            desp["deuda_tecnica_resuelta_total_7a_7b"]
+            desp.get("deuda_tecnica_resuelta_total_7a_7b_7d", desp["deuda_tecnica_resuelta_total_7a_7b"])
             + desp["deuda_tecnica_pendiente_peldano3_nivel_a_granular"]
             + desp["deuda_tecnica_pendiente_peldano4_fase7d"],
             desp["deuda_tecnica_antes"],

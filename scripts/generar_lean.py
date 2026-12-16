@@ -1501,6 +1501,7 @@ def generar_pruebas(root: Path, num_res: dict, jer_res: dict, cab: str, n_normas
             "fase7a-", "sembrada-fase7a",
             "fase7b-", "sembrada-fase7b",
             "fase7c-", "sembrada-fase7c",
+            "fase7d-", "sembrada-fase7d",
         )):
             f.unlink()
 
@@ -1863,6 +1864,8 @@ def main() -> None:
             root_lean += f"import LeyesEc.{pilar_mod}\n"
     if (root / "lean" / "LeyesEc" / "Fase7C.lean").exists():
         root_lean += "import LeyesEc.Fase7C\n"
+    if (root / "lean" / "LeyesEc" / "Fase7D.lean").exists():
+        root_lean += "import LeyesEc.Fase7D\n"
     (root / "lean" / "LeyesEc.lean").write_text(root_lean, encoding="utf-8")
 
     generar_pruebas(root, num_res, jer_res, cab, n_normas=corpus_res["normas"])

@@ -20,3 +20,4 @@ import LeyesEc.Estado
 import LeyesEc.Finanzas
 import LeyesEc.Operacion
 import LeyesEc.Fase7C
+import LeyesEc.Fase7D

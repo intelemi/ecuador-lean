@@ -258,8 +258,21 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
     sent_files = sorted((root / "fuentes" / "sentencias").glob("*.yaml"))
     sentencias = [_extraer_sentencia_yaml(p) for p in sent_files]
 
+    # 4. Consolidar las nuevas fuentes oficiales limpias Fase 7D (GADs y normativa secundaria)
+    #    espejadas bajo el prefijo `https://fuentes.intelemi.com/ecuador-lean/sha256/<sha256>.pdf`
+    nuevas_r2_path = root / "fuentes" / "r2_ecuador_lean_nuevas.json"
+    fuentes_fase7d_r2 = []
+    if nuevas_r2_path.exists():
+        raw_nuevas = json.loads(nuevas_r2_path.read_text(encoding="utf-8"))
+        for item in raw_nuevas:
+            check_req(
+                not pat_prohibido.search(json.dumps(item, ensure_ascii=False)),
+                f"Traza comercial prohibida en r2_ecuador_lean_nuevas.json: {item.get('id')}",
+            )
+            fuentes_fase7d_r2.append(item)
+
     manifiesto = {
-        "version": "0.1.0-dev",
+        "version": "0.1.0",
         "fecha_corte": aud["fecha_corte"],
         "fuente_vinculante": "https://www.registroficial.gob.ec/",
         "aviso_legal": (
@@ -267,6 +280,7 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
             "Este manifiesto consolida exclusivamente URLs oficiales verificadas y huellas SHA-256."
         ),
         "mirror_url_default": "https://fuentes.intelemi.com/leyes-ec",
+        "mirror_url_ecuador_lean": "https://fuentes.intelemi.com/ecuador-lean",
         "mirror_layout": "{mirror_url}/sha256/{sha256}.pdf",
         "resumen": {
             "fuentes_auditoria_ro_total": len(fuentes_auditoria),
@@ -274,6 +288,7 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
             "fuentes_auditoria_ro_estatales": sum(1 for x in fuentes_auditoria if x["tipo"] == "estatal"),
             "facsimiles_primarios_catalogo": len(facsimiles_primarios),
             "sentencias_corte_constitucional": len(sentencias),
+            "fuentes_fase7d_r2_ecuador_lean": len(fuentes_fase7d_r2),
             "hallazgos_verificados_oficiales": aud["resumen"]["verificados_oficiales_total"],
             "hallazgos_pendientes_cotejo_primario": len(pendientes),
             "total_hallazgos_auditados": aud["resumen"]["total_hallazgos_auditados"],
@@ -281,6 +296,7 @@ def construir_manifiesto_oficial(root: pathlib.Path = ROOT) -> dict:
         "fuentes_auditoria_ro": fuentes_auditoria,
         "facsimiles_primarios": facsimiles_primarios,
         "sentencias_corte_constitucional": sentencias,
+        "fuentes_fase7d_gads_secundaria": fuentes_fase7d_r2,
         "pendientes_cotejo_primario": pendientes,
     }
 

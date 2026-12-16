@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "Ecuador Lean — Formalización Verificable del Ordenamiento Jurídico y Gobierno del Ecuador (Lean 4 + Z3)"
 message: "Si utiliza este repositorio, sus pruebas formales o sus registros bitemporales, cite esta obra."
 type: software
-version: "0.1.0-dev"
-date-released: "2026-12-15"
+version: "0.1.0"
+date-released: "2026-12-16"
 repository-code: "https://github.com/intelemi/ecuador-lean"
 url: "https://github.com/intelemi/ecuador-lean"
 license: Apache-2.0

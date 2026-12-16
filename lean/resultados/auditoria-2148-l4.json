@@ -1,6 +1,6 @@
 {
-  "schema_version": "0.1.0-dev",
-  "corte": "2026-12-15",
+  "schema_version": "0.1.0",
+  "corte": "2026-12-16",
   "fuente_base": "lean/resultados/fase5b-motor-hibrido.json",
   "resumen_antes_fase7b": {
     "articulos_solo_l4_total": 2148,
@@ -51,12 +51,19 @@
     "deuda_tecnica_resuelta_peldano3_nivel_b_hydrogen": 713,
     "deuda_tecnica_resuelta_peldano3_organicas": 1188,
     "deuda_tecnica_resuelta_total_7a_7b": 1226,
+    "deuda_tecnica_resuelta_peldano4_nivel_a_artesanal": 17,
+    "deuda_tecnica_resuelta_peldano4_nivel_a_hydrogen_granular": 376,
+    "deuda_tecnica_resuelta_peldano4_nivel_b_hydrogen": 306,
+    "deuda_tecnica_resuelta_peldano4_ordinarias": 699,
+    "deuda_tecnica_resuelta_total_7a_7b_7d": 1925,
     "deuda_tecnica_pendiente_peldano3_nivel_a_granular": 0,
-    "deuda_tecnica_pendiente_peldano4_fase7d": 699,
+    "deuda_tecnica_pendiente_peldano4_fase7d": 0,
     "deuda_tecnica_restante_en_peldano1_y_nivel_b": 0,
     "deuda_tecnica_restante_en_peldanos_1_2_3": 0,
+    "deuda_tecnica_restante_en_peldanos_1_2_3_4": 0,
     "abstenciones_legitimas_preservadas": 223,
-    "articulos_solo_l4_despues_7b": 922
+    "articulos_solo_l4_despues_7b": 922,
+    "articulos_solo_l4_despues_7d": 223
   },
   "ejemplos_auditados": {
     "indeterminacion_juridica_genuina": [

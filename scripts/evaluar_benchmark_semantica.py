@@ -111,8 +111,8 @@ def main() -> int:
     mc_cases = [c for c in exec_cases if c.get("referencia_montecristi")]
 
     report = {
-        "schema_version": "0.1.0-dev",
-        "corte": "2026-12-15",
+        "schema_version": "0.1.0",
+        "corte": "2026-12-16",
         "total_casos": total,
         "metricas_separadas": {
             "casos_ejecutables_lean": n_exec,
@@ -123,6 +123,7 @@ def main() -> int:
             "abstenciones_justificadas": n_abs,
             "deuda_tecnica_peldano4": n_dt,
             "deuda_tecnica_peldanos_1_2_3": 0,
+            "deuda_tecnica_peldanos_1_2_3_4": n_dt,
             "errores_definitivos": errores_definitivos,
         },
         "cruce_montecristi_escanos": {

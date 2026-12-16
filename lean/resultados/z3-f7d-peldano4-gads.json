@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1.0",
+  "corte": "2026-12-16",
+  "z3_version": "5.5.0",
+  "alcance": "Fase 7D — Cruce inter-peldano completo P1 <-> P2 <-> P3 <-> P4 (274 leyes ordinarias) <-> P5 (Reglamentos) <-> P7 (Ordenanzas GADs Quito/Guayaquil/Cuenca/Santo Domingo + Normativa Secundaria SRI/IESS/SERCOP/MDT)",
+  "hallazgos_previos_deduplicados": 201,
+  "pares_previos_indexados": 411,
+  "pares_descartados_historicos_indexados": 82,
+  "hallazgos_nuevos_total": 1,
+  "hallazgos_acumulados_repositorio": 202,
+  "duplicados_detectados": 0,
+  "falsos_positivos": 0,
+  "controles_consistencia_verificados": [
+    {
+      "control": "cre_art263_264_gad_provincial_vs_uso_suelo_urbano",
+      "cruce": "Peldano 1 <-> Peldano 7 (Santo Domingo Provincial vs Municipal)",
+      "resultado": "CONSISTENTE (uso suelo urbano exclusivo municipal Art. 264; vialidad rural provincial Art. 263)"
+    },
+    {
+      "control": "cre_art301_cc_61_21_in_23_peajes_gad",
+      "cruce": "Peldano 1 (CRE Art. 301) <-> Sentencia CC 61-21-IN/23 <-> Ordenanzas GAD",
+      "resultado": "CONSISTENTE (tarifa de peaje exige ordenanza; resolución administrativa expulsada desde 2024-06-01)"
+    },
+    {
+      "control": "cre_art301_sri_resolucion_2026_vs_lrti_art36",
+      "cruce": "Peldano 1 <-> Peldano 4 (LRTI Art. 36) <-> Peldano 7 (Res. SRI NAC-DGERCGC25-00000043)",
+      "resultado": "CONSISTENTE (actualización IPC 11.722 -> 12.208 USD respetando techo legal 37 %)"
+    },
+    {
+      "control": "cc_16_18_in_21_vs_iess_cd554",
+      "cruce": "Peldano 1/CC <-> Peldano 4 (LSS Art. 229) <-> Peldano 7 (Res. IESS C.D. 100/554)",
+      "resultado": "CONSISTENTE (C.D. 554 expulsada por CC 16-18-IN/21; prevalece base 5 mejores años)"
+    },
+    {
+      "control": "losncp_ro140_2025_vs_sercop_0134_y_mdt_2024_039",
+      "cruce": "Peldano 3 (LOSNCP/LOSEP) <-> Peldano 5 (Reglamentos) <-> Peldano 7 (SERCOP/MDT)",
+      "resultado": "CONSISTENTE (subordinación estricta a techo USD 10.000 ínfima, 8%/15% complementarios y RMU < USD 5.072)"
+    }
+  ],
+  "hallazgos_nuevos": [
+    {
+      "id": "P7D_01",
+      "severidad": "P1-alto",
+      "pilar": "pilar:normativa",
+      "cruce_peldanos": "Peldano 1 (CRE Art. 301) + Peldano 3 (COOTAD Art. 566) <-> Peldano 7 (Ordenanza GAD Guayaquil RO Ed. Esp. 1626 Arts. 6-7)",
+      "norma_a": "codigo-organico-de-organizacion-territorial-autonomia-y-descentralizacion",
+      "articulo_a": "art-566",
+      "norma_b": "ordenanza-gad-guayaquil-tasa-desechos-solidos-ro1626",
+      "articulo_b": "art-6-art-7",
+      "titulo": "Discontinuidad no-monótona y ruptura de proporcionalidad retributiva (COOTAD Art. 566 / CRE Art. 301) en la Ordenanza de Tasa de Desechos Sólidos de Guayaquil (RO Ed. Esp. 1626 Arts. 6-7): indexación al 12,5 % de planilla eléctrica/agua con salto abrupto en el umbral del 5 % SBU",
+      "resultado_z3": "SAT (testigo exacto de inversión de monotonicidad: +USD 0,08 de consumo eléctrico reduce la tasa en -USD 26,49)",
+      "testigo_z3": {
+        "sbu_centavos": 47000,
+        "umbral_5pct_sbu_centavos": 2350,
+        "planilla_agua_centavos": 40000,
+        "planilla_luz_menor_centavos": 18800,
+        "planilla_luz_mayor_centavos": 18808,
+        "tasa_usuario_menor_consumo_centavos": 5000,
+        "tasa_usuario_mayor_consumo_centavos": 2351,
+        "salto_negativo_centavos": 2649
+      },
+      "nivel_verificacion": "fuente_primaria_ro_r2_ecuador_lean",
+      "url_espejo_r2": "https://fuentes.intelemi.com/ecuador-lean/sha256/82a337216e200a190db5f4872d48ab91902250bee2d780d8d178b36f35a7c227.pdf",
+      "sha256_fuente": "82a337216e200a190db5f4872d48ab91902250bee2d780d8d178b36f35a7c227",
+      "cita_a": "Las municipalidades y distritos metropolitanos podrán aplicar las tasas retributivas de servicios públicos que se establecen en este Código. Podrán también aplicarse tasas sobre otros servicios públicos municipales o metropolitanos siempre que su monto guarde relación con el costo de producción de dichos servicios. A tal efecto, se entenderá por costo de producción el que resul",
+      "cita_b": "Art. 6.- BASE IMPONIBLE.- Para usuarios >= 300 kWh/mes la base es el consumo mensual de energía eléctrica; si la cuantía no sobrepase el 5% del SBU su base imponible será la planilla de agua potable. Art. 7.- TARIFA.- 12.5% sobre su base imponible (RO Ed. Esp. Nº 1626, 22-07-2021)."
+    }
+  ]
+}

@@ -462,24 +462,60 @@ def build_cases() -> List[dict]:
         add(cid, "abstenciones_justificadas_frontera", peld, norma, art, desc, "abstencion_justificada")
 
     # =========================================================================
-    # SUITE 7: Deuda Técnica Peldaño 4 Explicitada Honestamente (Fase 7D) (12 casos)
+    # SUITE 7: Peldaño 4 — Cierre Completo de los 12 Casos Ex-Deuda Técnica (Fase 7D, 12 casos)
     # =========================================================================
     s7_items = [
-        ("S7_DT_01", 4, "codigo-civil", "art-7", "Regla de vigencia diferida de 2 años en ley posterior (deuda técnica P4 -> 7D)"),
-        ("S7_DT_02", 4, "codigo-civil", "art-2414", "Prescripción adquisitiva extraordinaria de 15 años (pendiente motor profundo P4 -> 7D)"),
-        ("S7_DT_03", 4, "codigo-del-trabajo", "art-188", "Cálculo completo escalonado de indemnización por despido intempestivo P4 -> 7D"),
-        ("S7_DT_04", 4, "codigo-del-trabajo", "art-185", "Bonificación de desahucio 25% por cada año completo de servicio P4 -> 7D"),
-        ("S7_DT_05", 4, "codigo-de-comercio", "art-113", "Prescripción de acciones cambiarias de letra de cambio/pagaré P4 -> 7D"),
-        ("S7_DT_06", 4, "codigo-de-la-ninez-y-adolescencia", "art-2", "Ámbito de protección desde concepción hasta cumplir 18 años (L4 -> P4 7D)"),
-        ("S7_DT_07", 4, "ley-de-regimen-tributario-interno", "art-36", "Tabla progresiva IR personas naturales con rebaja cargas familiares P4 -> 7D"),
-        ("S7_DT_08", 4, "ley-de-companias", "art-147", "Quórum de primera y segunda convocatoria de junta general SA P4 -> 7D"),
-        ("S7_DT_09", 4, "ley-de-seguridad-social", "art-185", "Fórmula actuarial de pensión jubilar ordinaria IESS P4 -> 7D"),
-        ("S7_DT_10", 4, "ley-de-arbitraje-y-mediacion", "art-31", "Acción de nulidad de laudo arbitral (10 días término) P4 -> 7D"),
-        ("S7_DT_11", 4, "ley-de-inquilinato", "art-33", "Desahucio por transferencia de dominio / vencimiento 90 días P4 -> 7D"),
-        ("S7_DT_12", 4, "ley-de-mineria", "art-93", "Cálculo de regalías mineras 3%–8% según fase de explotación P4 -> 7D"),
+        ("S7_DT_01", 4, "codigo-civil", "art-7",
+         "Código Civil Arts. 6–7 — Irretroactividad y plazo especial de vigencia diferida en ley posterior (resuelto Fase 7D)",
+         "(LeyesEc.Fase7D.NivelA.CodigoCivil.leyVigenteEnFechaArt6 ⟨2024, 1, 1⟩ ⟨2025, 12, 31⟩ true ⟨2026, 1, 1⟩ == false && LeyesEc.Fase7D.NivelA.CodigoCivil.aplicaLeyPosteriorArt7 ⟨2025, 1, 1⟩ ⟨2026, 1, 1⟩ false true true == false)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoCivil"),
+        ("S7_DT_02", 4, "codigo-civil", "art-2411",
+         "Código Civil Arts. 2410–2411 y 2414–2415 — Prescripción adquisitiva extraordinaria 15 años y extintiva 5/10 años (resuelto Fase 7D)",
+         "(LeyesEc.Fase7D.NivelA.CodigoCivil.cumplePrescripcionExtraordinariaArt2411 ⟨14⟩ true true true == false && LeyesEc.Fase7D.NivelA.CodigoCivil.cumplePrescripcionExtraordinariaArt2411 ⟨15⟩ true true true == true && LeyesEc.Fase7D.NivelA.CodigoCivil.accionCivilPrescritaArt2415 .ejecutiva ⟨5⟩ == true)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoCivil"),
+        ("S7_DT_03", 4, "codigo-del-trabajo", "art-188",
+         "Código del Trabajo Art. 188 — Indemnización escalonada despido intempestivo (3 meses hasta 3 años, fracción cuenta como año, tope 25 meses)",
+         "(LeyesEc.Fase7D.NivelA.CodigoTrabajo.mesesIndemnizacionDespidoArt188 ⟨3⟩ true == ⟨4⟩ && LeyesEc.Fase7D.NivelA.CodigoTrabajo.mesesIndemnizacionDespidoArt188 ⟨28⟩ false == ⟨25⟩)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoTrabajo"),
+        ("S7_DT_04", 4, "codigo-del-trabajo", "art-185",
+         "Código del Trabajo Art. 185 — Bonificación de desahucio 25 % última remuneración por cada año completo y liquidación en 15 días",
+         "(LeyesEc.Fase7D.NivelA.CodigoTrabajo.bonificacionDesahucioCentavosArt185 ⟨100000⟩ ⟨4⟩ == ⟨100000⟩ && LeyesEc.Fase7D.NivelA.CodigoTrabajo.liquidacionDesahucioEnPlazoArt185 ⟨15⟩ == true)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoTrabajo"),
+        ("S7_DT_05", 4, "codigo-de-comercio", "art-179",
+         "Código de Comercio Arts. 113, 114 y 179 — Validez letra de cambio y prescripción uniforme de 5 años de acciones cambiarias",
+         "(LeyesEc.Fase7D.NivelA.CodigoComercio.accionCambiariaPrescritaArt179 .contraAceptante ⟨4⟩ == false && LeyesEc.Fase7D.NivelA.CodigoComercio.accionCambiariaPrescritaArt179 .contraAceptante ⟨5⟩ == true)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoComercio"),
+        ("S7_DT_06", 4, "codigo-de-la-ninez-y-adolescencia", "art-2",
+         "CONA Art. 2 — Ámbito de protección desde concepción hasta cumplir 18 años salvo excepción legal expresa",
+         "(LeyesEc.Fase7D.NivelA.CodigoNinezAdolescencia.protegidoPorCONAArt2 17 false == true && LeyesEc.Fase7D.NivelA.CodigoNinezAdolescencia.protegidoPorCONAArt2 18 false == false)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoNinezAdolescencia"),
+        ("S7_DT_07", 4, "ley-de-regimen-tributario-interno", "art-36",
+         "LRTI Art. 36 — Tabla progresiva IR personas naturales (fracción exenta estatutaria USD 11.722 y progresividad hasta 37 %)",
+         "(LeyesEc.Fase7D.NivelA.LRTI.calcularIRPersonasNaturalesTablaArt36 ⟨11722⟩ == ⟨0⟩ && LeyesEc.Fase7D.NivelA.LRTI.calcularIRPersonasNaturalesTablaArt36 ⟨105581⟩ == ⟨2359437⟩)",
+         "true", "LeyesEc.Fase7D.NivelA.LRTI"),
+        ("S7_DT_08", 4, "ley-de-companias", "art-237",
+         "Ley de Compañías Arts. 147 y 237 — Suscripción integral/25 % pagado y quórum junta general S.A. (≥50 % 1.ª conv.; 2.ª ≤30 días)",
+         "(LeyesEc.Fase7D.NivelA.LeyCompanias.constitucionSAValidaArt147 ⟨100000⟩ ⟨100000⟩ ⟨25000⟩ == true && LeyesEc.Fase7D.NivelA.LeyCompanias.quorumJuntaGeneralSAArt237 true ⟨10000⟩ ⟨5000⟩ ⟨0⟩ == true && LeyesEc.Fase7D.NivelA.LeyCompanias.quorumJuntaGeneralSAArt237 false ⟨10000⟩ ⟨100⟩ ⟨31⟩ == false)",
+         "true", "LeyesEc.Fase7D.NivelA.LeyCompanias"),
+        ("S7_DT_09", 4, "ley-de-seguridad-social", "art-185",
+         "Ley de Seguridad Social Art. 185 — Elegibilidad jubilación ordinaria de vejez (60 años + 360 imposiciones o 480 sin límite de edad)",
+         "(LeyesEc.Fase7D.NivelA.LeySeguridadSocial.elegibleJubilacionOrdinariaArt185 ⟨60⟩ ⟨360⟩ == true && LeyesEc.Fase7D.NivelA.LeySeguridadSocial.elegibleJubilacionOrdinariaArt185 ⟨59⟩ ⟨360⟩ == false && LeyesEc.Fase7D.NivelA.LeySeguridadSocial.elegibleJubilacionOrdinariaArt185 ⟨45⟩ ⟨480⟩ == true)",
+         "true", "LeyesEc.Fase7D.NivelA.LeySeguridadSocial"),
+        ("S7_DT_10", 4, "ley-de-arbitraje-y-mediacion", "art-31",
+         "Ley de Arbitraje y Mediación Art. 31 — Acción de nulidad de laudo arbitral en término estricto de 10 días",
+         "(LeyesEc.Fase7D.NivelA.LeyArbitrajeMediacion.accionNulidadLaudoAdmisibleArt31 ⟨10⟩ true == true && LeyesEc.Fase7D.NivelA.LeyArbitrajeMediacion.accionNulidadLaudoAdmisibleArt31 ⟨11⟩ true == false)",
+         "true", "LeyesEc.Fase7D.NivelA.LeyArbitrajeMediacion"),
+        ("S7_DT_11", 4, "ley-de-inquilinato", "art-33",
+         "Ley de Inquilinato Art. 33 — Desahucio con al menos 90 días de anticipación (sino renovación 1 año) y subarrendatarios 15 días / 3 meses",
+         "(LeyesEc.Fase7D.NivelA.LeyInquilinato.desahucioArrendadorOportunoArt33 ⟨89⟩ == false && LeyesEc.Fase7D.NivelA.LeyInquilinato.desahucioArrendadorOportunoArt33 ⟨90⟩ == true)",
+         "true", "LeyesEc.Fase7D.NivelA.LeyInquilinato"),
+        ("S7_DT_12", 4, "ley-de-mineria", "art-93",
+         "Ley de Minería Art. 93 — Regalías mineras 3 %–8 % sobre ventas y 60 % inversión social GAD (45/35/20 %)",
+         "(LeyesEc.Fase7D.NivelA.LeyMineria.tasaRegaliaMineraValidaArt93 ⟨300⟩ == true && LeyesEc.Fase7D.NivelA.LeyMineria.tasaRegaliaMineraValidaArt93 ⟨801⟩ == false && LeyesEc.Fase7D.NivelA.LeyMineria.repartoGADRegaliaArt93 ⟨10000⟩ == (⟨4500⟩, ⟨3500⟩, ⟨2000⟩))",
+         "true", "LeyesEc.Fase7D.NivelA.LeyMineria"),
     ]
-    for cid, peld, norma, art, desc in s7_items:
-        add(cid, "deuda_tecnica_peldano4_explicita", peld, norma, art, desc, "deuda_tecnica_peldano4")
+    for cid, peld, norma, art, desc, expr, exp, mod in s7_items:
+        add(cid, "peldano4_nivel_a_resuelto_fase7d", peld, norma, art, desc, "ejecutable_lean", expr, exp, mod)
 
     # =========================================================================
     # SUITE 8: Cobertura Granular Peldaño 3 Nivel A (Fase 7B-bis, 16 casos)
@@ -556,6 +592,78 @@ def build_cases() -> List[dict]:
     for cid, norma, art, desc, expr, exp, mod in s8_items:
         add(cid, "nivel_a_granular_fase7b_bis", 3, norma, art, desc, "ejecutable_lean", expr, exp, mod)
 
+    # =========================================================================
+    # SUITE 9: Ordenanzas GADs (Quito/Guayaquil/Cuenca/Santo Domingo) + Normativa Secundaria + Cruces P4 (Fase 7D, 16 casos)
+    # =========================================================================
+    s9_items = [
+        ("S9_7D_01", 7, "ordenanza-gad-quito-060-2023", "art-34",
+         "GAD DMQ Quito Ord. 060-2023 — Prohibición absoluta de regresividad en infraestructura verde-azul",
+         "LeyesEc.Fase7D.OrdenanzasGADs.intervencionVerdeAzulQuitoValida true true true", "false",
+         "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_02", 7, "ordenanza-gad-guayaquil-ro1626", "art-6",
+         "GAD Guayaquil RO 1626 Arts. 6–7 — Discontinuidad no-monótona en umbral 5 % SBU (P7D_01)",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.tasaDesechosGuayaquilCentavosArt6Art7 350 ⟨18808⟩ ⟨40000⟩ ⟨47000⟩).valor < (LeyesEc.Fase7D.OrdenanzasGADs.tasaDesechosGuayaquilCentavosArt6Art7 350 ⟨18800⟩ ⟨40000⟩ ⟨47000⟩).valor",
+         "True", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_03", 7, "ordenanza-gad-cuenca-ro1523", "art-5",
+         "GAD Cuenca RO 1523 Art. 5 — ETAM simplificado SGT ≤ 3 % y término máximo de 5 días",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.aplicaTramiteSimplificadoETAMCuenca 1000 1030 false false == true && LeyesEc.Fase7D.OrdenanzasGADs.aplicaTramiteSimplificadoETAMCuenca 1000 1031 false false == false && LeyesEc.Fase7D.OrdenanzasGADs.resolucionETAMCuencaEnTermino ⟨5⟩ == true)",
+         "true", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_04", 7, "ordenanza-gad-santo-domingo-e113", "art-5",
+         "GAD Municipal Santo Domingo E-113-WEA RO 1195 — ETAM urbano ≤ 10 % (excedente y déficit) y tasa administrativa USD 50,00",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.dentroETAMSantoDomingoArt5 1000 1100 true == true && LeyesEc.Fase7D.OrdenanzasGADs.dentroETAMSantoDomingoArt5 1000 1101 true == false && LeyesEc.Fase7D.OrdenanzasGADs.dentroETAMSantoDomingoArt5 1000 900 true == true && LeyesEc.Fase7D.OrdenanzasGADs.dentroETAMSantoDomingoArt5 1000 899 true == false && LeyesEc.Fase7D.OrdenanzasGADs.tasaRegularizacionSantoDomingoValidaArt7 ⟨5000⟩ == true)",
+         "true", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_05", 7, "ordenanza-gad-santo-domingo-m083", "art-9",
+         "GAD Municipal Santo Domingo M-083-WEA RO 1194 — Avalúo catastral bienio 2026–2027 (suelo + construcción)",
+         "LeyesEc.Fase7D.OrdenanzasGADs.avaluoCatastralSantoDomingo2026 ⟨5000000⟩ ⟨3000000⟩", "⟨8000000⟩",
+         "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_06", 7, "ordenanza-gad-provincial-sd-009", "art-259",
+         "GAD Provincial Santo Domingo Ord. 009 — Suplemento de crédito exige aprobación del legislativo provincial (Art. 259 COOTAD)",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.reformaPresupuestariaProvincialValida .suplementoCredito true true == true && LeyesEc.Fase7D.OrdenanzasGADs.reformaPresupuestariaProvincialValida .suplementoCredito false true == false)",
+         "true", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_07", 7, "ordenanza-gad-control-cre", "art-301",
+         "CRE Arts. 263, 264 y 301 — Ningún GAD crea impuestos y GAD provincial carece de competencia en uso de suelo urbano",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.ordenanzaGADCompatibleCRE .municipalOMetropolitano .impuestoNuevo true == false && LeyesEc.Fase7D.OrdenanzasGADs.ordenanzaGADCompatibleCRE .provincial .usoYGestionSueloUrbano true == false)",
+         "true", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_08", 7, "ordenanza-gad-peaje-cc6121", "cc-61-21",
+         "Sentencia CC 61-21-IN/23 — Tarifa de peaje GAD por resolución administrativa solo conserva eficacia en ventana diferida (hasta 2024-05-31) y requiere ordenanza desde 2024-06-01 (Art. 301 CRE)",
+         "(LeyesEc.Fase7D.OrdenanzasGADs.tarifaPeajeGADCompatibleCC6121 20240531 20240531 false == true && LeyesEc.Fase7D.OrdenanzasGADs.tarifaPeajeGADCompatibleCC6121 20240601 20240601 false == false && LeyesEc.Fase7D.OrdenanzasGADs.tarifaPeajeGADCompatibleCC6121 20261216 20261216 true == true)",
+         "true", "LeyesEc.Fase7D.OrdenanzasGADs"),
+        ("S9_7D_09", 7, "resolucion-sri-nac-dgercgc25-00000043", "art-1",
+         "SRI Res. NAC-DGERCGC25-00000043 — Tabla IR 2026: fracción exenta USD 12.208 y techo marginal ≤ 37 %",
+         "(LeyesEc.Fase7D.NormativaSecundaria.calcularIR2026ResolucionSRI ⟨12208⟩ == ⟨0⟩ && LeyesEc.Fase7D.NormativaSecundaria.resolucionSRIActualizacionValida ⟨12208⟩ ⟨3700⟩ true == true && LeyesEc.Fase7D.NormativaSecundaria.resolucionSRIActualizacionValida ⟨12208⟩ ⟨3701⟩ true == false)",
+         "true", "LeyesEc.Fase7D.NormativaSecundaria"),
+        ("S9_7D_10", 7, "resolucion-iess-cd100-cd554", "cc-16-18",
+         "IESS C.D. 100 / C.D. 554 + CC 16-18-IN/21 — Fórmula regresiva C.D. 554 inválida; prevalece base 5 mejores años",
+         "(LeyesEc.Fase7D.NormativaSecundaria.resolucionIESSPensionValidaPostCC1618 .promedio5MejoresAniosCD100 false == true && LeyesEc.Fase7D.NormativaSecundaria.resolucionIESSPensionValidaPostCC1618 .formulaRegresivaCD554ExpulsadaCC false == false)",
+         "true", "LeyesEc.Fase7D.NormativaSecundaria"),
+        ("S9_7D_11", 7, "resolucion-sercop-2023-0134", "art-50",
+         "SERCOP R.E-SERCOP-2023-0134 vs. LOSNCP R.O. 140 4S — Techo ínfima USD 10.000 y complementarios 8 %/15 %",
+         "(LeyesEc.Fase7D.NormativaSecundaria.resolucionSERCOPCompatibleLOSNCP ⟨1000000⟩ ⟨800⟩ ⟨1500⟩ == true && LeyesEc.Fase7D.NormativaSecundaria.resolucionSERCOPCompatibleLOSNCP ⟨1000001⟩ ⟨800⟩ ⟨1500⟩ == false)",
+         "true", "LeyesEc.Fase7D.NormativaSecundaria"),
+        ("S9_7D_12", 7, "acuerdo-mdt-2024-039", "dg-7",
+         "MDT Acuerdo MDT-2024-039 vs. LOSEP DG Séptima — Ningún servidor distinto del Presidente puede ganar ≥ USD 5.072,00",
+         "(LeyesEc.Fase7D.NormativaSecundaria.acuerdoMDTEscalaCompatibleLOSEP ⟨507199⟩ false == true && LeyesEc.Fase7D.NormativaSecundaria.acuerdoMDTEscalaCompatibleLOSEP ⟨507200⟩ false == false)",
+         "true", "LeyesEc.Fase7D.NormativaSecundaria"),
+        ("S9_7D_13", 4, "ley-de-seguridad-social", "art-201",
+         "LSS Art. 201 (Libro II régimen solidario 50 %) vs. Art. 229 (Libro III transición 75 %) — Diferencia exacta de 2500 bps entre regímenes",
+         "(LeyesEc.Fase7D.NivelA.LeySeguridadSocial.tasaPensionTransicionArt229Bps - LeyesEc.Fase7D.NivelA.LeySeguridadSocial.tasaPensionBaseArt201Bps)",
+         "2500", "LeyesEc.Fase7D.NivelA.LeySeguridadSocial"),
+        ("S9_7D_14", 4, "codigo-civil", "art-21",
+         "Cómputo etario exacto a los 12 años en Código Civil Art. 21 (impúber) y CONA Art. 4 (adolescente)",
+         "(LeyesEc.Fase7D.NivelA.CodigoCivil.clasificarEdadCivilArt21 12 == .impuber && LeyesEc.Fase7D.NivelA.CodigoNinezAdolescencia.clasificarSujetoCONAArt4 12 == .adolescente)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoCivil"),
+        ("S9_7D_15", 4, "ley-de-regimen-tributario-interno", "art-65",
+         "LRTI Art. 65 — Banda IVA 13 %–15 % exige dictamen favorable MEF sobre el 13 % y rechaza > 15 %",
+         "(LeyesEc.Fase7D.NivelA.LRTI.tarifaIVAValidaArt65 ⟨1300⟩ false == true && LeyesEc.Fase7D.NivelA.LRTI.tarifaIVAValidaArt65 ⟨1500⟩ true == true && LeyesEc.Fase7D.NivelA.LRTI.tarifaIVAValidaArt65 ⟨1501⟩ true == false)",
+         "true", "LeyesEc.Fase7D.NivelA.LRTI"),
+        ("S9_7D_16", 4, "codigo-del-trabajo", "art-69",
+         "Código del Trabajo Art. 69 — Vacaciones anuales 15 días + antigüedad sobre 5 años con tope 30 días",
+         "(LeyesEc.Fase7D.NivelA.CodigoTrabajo.diasVacacionesAnualesArt69 ⟨5⟩ == ⟨15⟩ && LeyesEc.Fase7D.NivelA.CodigoTrabajo.diasVacacionesAnualesArt69 ⟨20⟩ == ⟨30⟩ && LeyesEc.Fase7D.NivelA.CodigoTrabajo.diasVacacionesAnualesArt69 ⟨25⟩ == ⟨30⟩)",
+         "true", "LeyesEc.Fase7D.NivelA.CodigoTrabajo"),
+    ]
+    for cid, peld, norma, art, desc, expr, exp, mod in s9_items:
+        add(cid, "peldano4_gads_secundaria_fase7d", peld, norma, art, desc, "ejecutable_lean", expr, exp, mod)
+
     return cases
 
 
@@ -574,9 +682,9 @@ def main() -> int:
         by_suite[c["suite"]] = by_suite.get(c["suite"], 0) + 1
 
     payload = {
-        "schema_version": "0.1.0-dev",
+        "schema_version": "0.1.0",
         "corte": "2026-12-15",
-        "descripcion": "Benchmark semántico independiente de Ecuador (328 casos reales, incluyendo 16 casos de cierre granular Peldaño 3 Nivel A Fase 7B-bis) que evalúa separadamente exactitud en kernel Lean 4.36.0, cobertura, abstenciones justificadas (FormalisationBoundary), deuda técnica explícita (Peldaño 4 -> 7D) y errores definitivos, incluyendo el cruce exacto de escaños 128 vs. 130 / 151 (CRE Art. 118 vs. Código de la Democracia Art. 150, Censo INEC 2022).",
+        "descripcion": "Benchmark semántico independiente de Ecuador (344 casos reales: cierre completo Peldaños 1–4 + 16 casos de Ordenanzas GADs y Normativa Secundaria Fase 7D) que evalúa separadamente exactitud en kernel Lean 4.36.0, cobertura, abstenciones justificadas (FormalisationBoundary), deuda técnica (0 en Peldaños 1–4) y errores definitivos, incluyendo el cruce exacto de escaños 128 vs. 130 / 151 (CRE Art. 118 vs. Código de la Democracia Art. 150, Censo INEC 2022).",
         "total_casos": len(cases),
         "por_tipo_evaluacion": by_tipo,
         "por_suite": by_suite,
